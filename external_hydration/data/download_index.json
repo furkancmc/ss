@@ -53,18 +53,6 @@
     "body_chars": 52494,
     "footnote_count": 7
   },
-  "KANUN:160": {
-    "norm_id": "KANUN:160",
-    "file_id": "kanun_160",
-    "status": "downloaded",
-    "pdf_path": "C:\\Users\\furka\\Desktop\\mevuzat\\external_hydration\\pdfs\\kanun_160.pdf",
-    "size_bytes": 35115,
-    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.160.pdf",
-    "parsed": true,
-    "page_count": 1,
-    "body_chars": 766,
-    "footnote_count": 0
-  },
   "KANUN:1739": {
     "norm_id": "KANUN:1739",
     "file_id": "kanun_1739",
@@ -86,18 +74,6 @@
     "source_url": null,
     "parsed": false
   },
-  "KANUN:193": {
-    "norm_id": "KANUN:193",
-    "file_id": "kanun_193",
-    "status": "downloaded",
-    "pdf_path": "C:\\Users\\furka\\Desktop\\mevuzat\\external_hydration\\pdfs\\kanun_193.pdf",
-    "size_bytes": 37290,
-    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.193.pdf",
-    "parsed": true,
-    "page_count": 1,
-    "body_chars": 505,
-    "footnote_count": 2
-  },
   "KANUN:2004": {
     "norm_id": "KANUN:2004",
     "file_id": "kanun_2004",
@@ -109,30 +85,6 @@
     "page_count": 171,
     "body_chars": 386926,
     "footnote_count": 143
-  },
-  "KANUN:211": {
-    "norm_id": "KANUN:211",
-    "file_id": "kanun_211",
-    "status": "downloaded",
-    "pdf_path": "C:\\Users\\furka\\Desktop\\mevuzat\\external_hydration\\pdfs\\kanun_211.pdf",
-    "size_bytes": 37056,
-    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.211.pdf",
-    "parsed": true,
-    "page_count": 1,
-    "body_chars": 578,
-    "footnote_count": 6
-  },
-  "KANUN:213": {
-    "norm_id": "KANUN:213",
-    "file_id": "kanun_213",
-    "status": "downloaded",
-    "pdf_path": "C:\\Users\\furka\\Desktop\\mevuzat\\external_hydration\\pdfs\\kanun_213.pdf",
-    "size_bytes": 57685,
-    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.213.pdf",
-    "parsed": true,
-    "page_count": 1,
-    "body_chars": 390,
-    "footnote_count": 5
   },
   "KANUN:2368": {
     "norm_id": "KANUN:2368",
@@ -370,18 +322,6 @@
     "size_bytes": 0,
     "source_url": null,
     "parsed": false
-  },
-  "KANUN:442": {
-    "norm_id": "KANUN:442",
-    "file_id": "kanun_442",
-    "status": "downloaded",
-    "pdf_path": "C:\\Users\\furka\\Desktop\\mevuzat\\external_hydration\\pdfs\\kanun_442.pdf",
-    "size_bytes": 353745,
-    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.442.pdf",
-    "parsed": true,
-    "page_count": 32,
-    "body_chars": 73147,
-    "footnote_count": 1
   },
   "KANUN:4447": {
     "norm_id": "KANUN:4447",
@@ -1321,5 +1261,65 @@
     "page_count": 1,
     "body_chars": 1122,
     "footnote_count": 0
+  },
+  "KANUN:160": {
+    "norm_id": "KANUN:160",
+    "file_id": "kanun_160",
+    "status": "downloaded",
+    "pdf_path": "C:\\Users\\furka\\Desktop\\mevuzat\\external_hydration\\pdfs\\kanun_160.pdf",
+    "size_bytes": 35115,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.160.pdf",
+    "parsed": true,
+    "page_count": 1,
+    "body_chars": 766,
+    "footnote_count": 0
+  },
+  "KANUN:193": {
+    "norm_id": "KANUN:193",
+    "file_id": "kanun_193",
+    "status": "downloaded",
+    "pdf_path": "C:\\Users\\furka\\Desktop\\mevuzat\\external_hydration\\pdfs\\kanun_193.pdf",
+    "size_bytes": 1276607,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.193.pdf",
+    "parsed": true,
+    "page_count": 158,
+    "body_chars": 326352,
+    "footnote_count": 224
+  },
+  "KANUN:211": {
+    "norm_id": "KANUN:211",
+    "file_id": "kanun_211",
+    "status": "downloaded",
+    "pdf_path": "C:\\Users\\furka\\Desktop\\mevuzat\\external_hydration\\pdfs\\kanun_211.pdf",
+    "size_bytes": 400131,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.211.pdf",
+    "parsed": true,
+    "page_count": 35,
+    "body_chars": 73319,
+    "footnote_count": 25
+  },
+  "KANUN:213": {
+    "norm_id": "KANUN:213",
+    "file_id": "kanun_213",
+    "status": "downloaded",
+    "pdf_path": "C:\\Users\\furka\\Desktop\\mevuzat\\external_hydration\\pdfs\\kanun_213.pdf",
+    "size_bytes": 1361447,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.213.pdf",
+    "parsed": true,
+    "page_count": 205,
+    "body_chars": 430560,
+    "footnote_count": 172
+  },
+  "KANUN:442": {
+    "norm_id": "KANUN:442",
+    "file_id": "kanun_442",
+    "status": "downloaded",
+    "pdf_path": "C:\\Users\\furka\\Desktop\\mevuzat\\external_hydration\\pdfs\\kanun_442.pdf",
+    "size_bytes": 353745,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.442.pdf",
+    "parsed": true,
+    "page_count": 32,
+    "body_chars": 73147,
+    "footnote_count": 1
   }
 }
