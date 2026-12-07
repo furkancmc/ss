@@ -1,0 +1,1838 @@
+[
+  {
+    "id": "KAVRAM:SOZLESME",
+    "ad": "Sözleşme",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:16",
+        "tanim": "İdare ile müteahhit veya müşteri arasında yapılan yazılı anlaşmayı, İfade eder."
+      },
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:29",
+        "tanim": "Mal veya hizmet alımları ile yapım işlerinde idare ile yüklenici arasında yapılan yazılı anlaşmayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886",
+      "KANUN:4734"
+    ],
+    "mention_count": 322
+  },
+  {
+    "id": "KAVRAM:TEKLIF",
+    "ad": "Teklif",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:24",
+        "tanim": "Bu Kanuna göre yapılacak ihalelerde isteklinin idareye sunduğu fiyat teklifi ile değerlendirmeye esas belge ve/veya bilgileri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 222
+  },
+  {
+    "id": "KAVRAM:MUSTESAR",
+    "ad": "Müsteşar",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:4",
+        "tanim": "Hazine Müsteşarını,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 156
+  },
+  {
+    "id": "KAVRAM:PROJE",
+    "ad": "Proje",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:40",
+        "tanim": "Yıllık yatırım programlarında yer alan projeleri, milli savunma projelerini, niteliği itibarıyla yıllık yatırım programına tabi olmayan projeler ile yap-işlet- devret, yap-işlet, işletme hakkı devri ve benzeri finansman modelleri çerçevesinde gerçekleştirilen projeleri veya münferiden bunlardan her birini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 127
+  },
+  {
+    "id": "KAVRAM:TASIMA",
+    "ad": "Taşıma",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:7",
+        "tanim": "Yükleme, taşıma, boşaltma, depolama ve bunlara ilişkin ambalaj işlerini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886"
+    ],
+    "mention_count": 121
+  },
+  {
+    "id": "KAVRAM:MUSTESARLIK",
+    "ad": "Müsteşarlık",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:3",
+        "tanim": "Hazine Müsteşarlığını,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 82
+  },
+  {
+    "id": "KAVRAM:IHALE_DOKUMANI",
+    "ad": "İhale dokümanı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:18",
+        "tanim": "İhale konusu mal veya hizmet alımları ile yapım işlerinde; isteklilere talimatları da içeren idari şartnameler ile yaptırılacak işin projesini de kapsayan teknik şartnameler, sözleşme tasarısı ve gerekli diğer belge ve bilgileri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 75
+  },
+  {
+    "id": "KAVRAM:YUKLENICI",
+    "ad": "Yüklenici",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:14",
+        "tanim": "Üzerine ihale yapılan ve sözleşme imzalanan istekliyi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 61
+  },
+  {
+    "id": "KAVRAM:SARTNAME",
+    "ad": "Şartname",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:15",
+        "tanim": "Yapılacak işlerin genel, özel, teknik ve idari esas ve usullerini gösteren belge veya belgeleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886"
+    ],
+    "mention_count": 48
+  },
+  {
+    "id": "KAVRAM:DIS_FINANSMAN",
+    "ad": "Dış finansman",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:14",
+        "tanim": "Herhangi bir dış finansman kaynağından sağlanan Devlet dış borcu, garantili imkân ve hibe veya münferiden bunların her birini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 42
+  },
+  {
+    "id": "KAVRAM:DEVLET_IC_BORCLANMA_SENETLERI",
+    "ad": "Devlet iç borçlanma senetleri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:9",
+        "tanim": "Müsteşarlık tarafından yurt içinde ihraç edilen borçlanma senetlerini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 31
+  },
+  {
+    "id": "KAVRAM:DANISMAN",
+    "ad": "Danışman",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:7",
+        "tanim": "Danışmanlık yapan, bilgi ve deneyimini idarenin yararı için kullanan, danışmanlığını yaptığı işin yüklenicileri ile hiçbir organik bağ içinde bulunmayan, idareden danışmanlık hizmeti karşılığı dışında hiçbir kazanç sağlamayan ve danışmanlık hizmetlerini veren hizmet sunucularını,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 29
+  },
+  {
+    "id": "KAVRAM:DIS_FINANSMAN_KAYNAGI",
+    "ad": "Dış finansman kaynağı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:15",
+        "tanim": "Dış finansman sağlayan yabancı ülkeler, ülkelerce oluşturulan birlikler, resmî finansman fonları, uluslararası ve bölgesel kuruluşlar ile uluslararası sermaye ve finansman piyasalarında faaliyet gösteren yatırım bankaları da dahil olmak üzere bankalar, satıcı veya alıcı kredisi sağlayan kuruluşlar ile firmalar veya münferiden bunların her birini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 29
+  },
+  {
+    "id": "KAVRAM:MALI_YIL",
+    "ad": "Malî yıl",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:O",
+        "tanim": "Takvim yılını,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 29
+  },
+  {
+    "id": "KAVRAM:MUTEAHHIT",
+    "ad": "Müteahhit",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:13",
+        "tanim": "Üzerine ihale yapılan istekli veya isteklileri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886"
+    ],
+    "mention_count": 29
+  },
+  {
+    "id": "KAVRAM:GENEL_YONETIM_KAPSAMINDAKI_KAMU_IDARELERI",
+    "ad": "Genel yönetim kapsamındaki kamu idareleri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:A",
+        "tanim": "Uluslararası sınıflandırmalara göre belirlenmiş olan, merkezî yönetim kapsamındaki kamu idareleri, sosyal güvenlik kurumları ve mahallî idareleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 25
+  },
+  {
+    "id": "KAVRAM:MAHALLI_IDARE",
+    "ad": "Mahallî idare",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:E",
+        "tanim": "Yetkileri belirli bir coğrafi alan ve hizmetlerle sınırlı olarak kamusal faaliyet gösteren belediye, il özel idaresi ile bunlara bağlı veya bunların kurdukları veya üye oldukları birlik ve idareleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 24
+  },
+  {
+    "id": "KAVRAM:HAZINE_GARANTILERI",
+    "ad": "Hazine garantileri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:23",
+        "tanim": "Hazine geri ödeme garantisi, Hazine yatırım garantisi, Hazine karşı garantisi ve Hazine ülke garantisi veya münferiden her birini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 23
+  },
+  {
+    "id": "KAVRAM:SOSYAL_GUVENLIK_KURUMLARI",
+    "ad": "Sosyal güvenlik kurumları",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:D",
+        "tanim": "Bu Kanuna ekli (IV) sayılı cetvelde yer alan kamu kurumlarını,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 23
+  },
+  {
+    "id": "KAVRAM:MUSTERI",
+    "ad": "Müşteri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:14",
+        "tanim": "Artırma sonunda kendisine ihale yapılan istekli veya isteklileri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886"
+    ],
+    "mention_count": 22
+  },
+  {
+    "id": "KAVRAM:STRATEJIK_PLAN",
+    "ad": "Stratejik plan",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:N",
+        "tanim": "Kamu idarelerinin orta ve uzun vadeli amaçlarını, temel ilke ve politikalarını, hedef ve önceliklerini, performans ölçütlerini, bunlara ulaşmak için izlenecek yöntemler ile kaynak dağılımlarını içeren planı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 21
+  },
+  {
+    "id": "KAVRAM:CERCEVE_ANLASMA",
+    "ad": "Çerçeve anlaşma",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:36",
+        "tanim": "Bir veya birden fazla idare ile bir veya birden fazla istekli arasında, belirli bir zaman aralığında gerçekleştirilecek alımların özellikle fiyat ve mümkün olan hallerde öngörülen miktarlarının tespitine ilişkin şartları belirleyen anlaşmayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 19
+  },
+  {
+    "id": "KAVRAM:MERKEZI_YONETIM_KAPSAMINDAKI_KAMU_IDARELERI",
+    "ad": "Merkezî yönetim kapsamındaki kamu idareleri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:B",
+        "tanim": "Bu Kanuna ekli (I), (II) ve (III) sayılı cetvellerde yer alan kamu idarelerini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 19
+  },
+  {
+    "id": "KAVRAM:IHALE_YETKILISI",
+    "ad": "İhale yetkilisi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:16",
+        "tanim": "İdarenin, ihale ve harcama yapma yetki ve sorumluluğuna sahip kişi veya kurulları ile usulüne uygun olarak yetki devri yapılmış görevlilerini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 18
+  },
+  {
+    "id": "KAVRAM:DIS_BORCUN_IKRAZI",
+    "ad": "Dış borcun ikrazı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:12",
+        "tanim": "Müsteşarlık tarafından herhangi bir dış finansman kaynağından sağlanan dış finansman imkânlarının ekonominin çeşitli sektörlerinde gelişmeyi sağlamak ve/veya finansman ihtiyacını karşılamak üzere genel bütçe kapsamındaki kamu idareleri ile Yükseköğretim Kurulu, üniversiteler ve yüksek teknoloji enstitüleri dışındaki kamu kurum ve kuruluşları ile yatırım ve kalkınma bankalarına gerektiğinde anlaşma"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 17
+  },
+  {
+    "id": "KAVRAM:TAHMIN_EDILEN_BEDEL",
+    "ad": "Tahmin edilen bedel",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:8",
+        "tanim": "İhale konusu olan işlerin tahmin edilen bedelini ve yapım işlerinde keşif bedelini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886"
+    ],
+    "mention_count": 16
+  },
+  {
+    "id": "KAVRAM:PAZARLIK_USULU",
+    "ad": "Pazarlık usulü",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:27",
+        "tanim": "Bu Kanunda belirtilen hallerde kullanılabilen, ihale sürecinin iki aşamalı olarak gerçekleştirildiği ve idarenin ihale konusu işin teknik detayları ile gerçekleştirme yöntemlerini ve belli hallerde fiyatı isteklilerle görüştüğü usulü,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 14
+  },
+  {
+    "id": "KAVRAM:ORTAK_GIRISIM",
+    "ad": "Ortak girişim",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:10",
+        "tanim": "İhaleye katılmak üzere birden fazla gerçek veya tüzel kişinin aralarında yaptıkları anlaşma ile oluşturulan iş ortaklığı veya konsorsiyumları,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 13
+  },
+  {
+    "id": "KAVRAM:OZEL_TERTIP_DEVLET_IC_BORCLANMA_SENETLERI",
+    "ad": "Özel tertip Devlet iç borçlanma senetleri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:35",
+        "tanim": "İlgili yıl bütçe kanunu ve ilgili mevzuat çerçevesinde ihraç edilmiş olan ve karşılığında herhangi bir nakit girişi sağlanmayan Devlet iç borçlanma senetlerini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 12
+  },
+  {
+    "id": "KAVRAM:BELLI_ISTEKLILER_ARASINDA_IHALE_USULU",
+    "ad": "Belli istekliler arasında ihale usulü",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:26",
+        "tanim": "Ön yeterlik değerlendirmesi sonucunda idare tarafından davet edilen isteklilerin teklif verebildiği usulü,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 11
+  },
+  {
+    "id": "KAVRAM:DEVLET_DIS_BORCU",
+    "ad": "Devlet dış borcu",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:7",
+        "tanim": "Müsteşarlık tarafından; herhangi bir dış finansman kaynağından belirli bir itfa planına göre geri ödenmek üzere sağlanan finansman imkânları ile borç üstlenimi ve Hazine garantileri kapsamında üstlenilen her türlü mali yükümlülüğü,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 11
+  },
+  {
+    "id": "KAVRAM:DUZENLEYICI_VE_DENETLEYICI_KURUMLAR",
+    "ad": "Düzenleyici ve denetleyici kurumlar",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:C",
+        "tanim": "Bu Kanuna ekli (III) sayılı cetvelde yer alan kurumları,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 11
+  },
+  {
+    "id": "KAVRAM:KAMU_MALI_YONETIMI",
+    "ad": "Kamu malî yönetimi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:L",
+        "tanim": "Kamu kaynaklarının tanımlanmış standartlara uygun olarak etkili, ekonomik ve verimli kullanılmasını sağlayacak yasal ve yönetsel sistem ve süreçleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 11
+  },
+  {
+    "id": "KAVRAM:MALI_KONTROL",
+    "ad": "Malî kontrol",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:M",
+        "tanim": "Kamu kaynaklarının belirlenmiş amaçlar doğrultusunda, ilgili mevzuatla belirlenen kurallara uygun, etkili, ekonomik ve verimli bir şekilde kullanılmasını sağlamak için oluşturulan kontrol sistemi ile kurumsal yapı, yöntem ve süreçleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 11
+  },
+  {
+    "id": "KAVRAM:NET_BORC_KULLANIMI",
+    "ad": "Net borç kullanımı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:34",
+        "tanim": "Yıl içinde yapılan iç ve dış borçlanmalardan yıl içinde vadesi gelen anapara ödemelerinin düşülmesi ile elde edilen tutarı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 11
+  },
+  {
+    "id": "KAVRAM:YERLI_ISTEKLI",
+    "ad": "Yerli istekli",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:13",
+        "tanim": "Türkiye Cumhuriyeti vatandaşı gerçek kişiler ile Türkiye Cumhuriyeti kanunlarına göre kurulmuş tüzel kişilikleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 10
+  },
+  {
+    "id": "KAVRAM:TAKAS",
+    "ad": "Takas",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:45",
+        "tanim": "Devlet borcuna ilişkin nakit akışlarının, taraflardan birisi Müsteşarlık olmak kaydıyla, iki taraf arasında doğrudan veya dolaylı olarak değişimine imkân tanıyan finansal aracı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 9
+  },
+  {
+    "id": "KAVRAM:TUREV_URUN",
+    "ad": "Türev ürün",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:47",
+        "tanim": "Devlet borcunun etkin bir şekilde idare edilebilmesi ve risk yönetimi amacıyla yurt içi veya uluslararası sermaye piyasalarında kullanılan her türlü finansal aracı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 9
+  },
+  {
+    "id": "KAVRAM:ACIK_IHALE_USULU",
+    "ad": "Açık ihale usulü",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:25",
+        "tanim": "Bütün isteklilerin teklif verebildiği usulü,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 8
+  },
+  {
+    "id": "KAVRAM:DINAMIK_ALIM_SISTEMI",
+    "ad": "Dinamik alım sistemi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:34",
+        "tanim": "İhale dokümanına uygun ön teklif veren ve sistemin geçerlik süresi içerisinde yeterlik kriterlerini sağlayan bütün isteklilerin sisteme kabul edildiği, piyasada mamul olarak bulunan malların tedarikine yönelik tamamen elektronik ortamda gerçekleştirilen alım sürecini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 8
+  },
+  {
+    "id": "KAVRAM:ELEKTRONIK_EKSILTME",
+    "ad": "Elektronik eksiltme",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:35",
+        "tanim": "Tekliflerin değerlendirilmesinin ardından elektronik ortamda eksiltme şeklinde sunulan yeni fiyatların veya belirli teklif unsurlarına ilişkin yeni değerlerin bir elektronik araç marifetiyle otomatik değerlendirme metotları kullanılarak yeniden değerlendirilmesi ve sıralandırılması şeklinde tekrar eden işlemleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 8
+  },
+  {
+    "id": "KAVRAM:ELEKTRONIK_KAMU_ALIMLARI_PLATFORMU",
+    "ad": "Elektronik Kamu Alımları Platformu",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:33",
+        "tanim": "İdareler ile kamu alımları sürecine taraf olanların bu sürece ilişkin işlemleri internet üzerinden gerçekleştirebilecekleri ve Kurum tarafından yönetilen elektronik ortamı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 8
+  },
+  {
+    "id": "KAVRAM:HAZINE_ALACAGI",
+    "ad": "Hazine alacağı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:21",
+        "tanim": "Herhangi bir dış finansman kaynağından temin edilen finansman imkânları için verilen Hazine garantileri veya bu imkânların ikrazı suretiyle kullandırılması ya da bunlar dışında olmakla birlikte ilgili mevzuattan kaynaklanan işlemler nedeniyle doğan ve Hazine tarafından üstlenilen her türlü ödemeye ve/veya Hazine tarafından ikrazen ihraç edilen Devlet iç borçlanma senetlerine ilişkin olarak ortaya "
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 8
+  },
+  {
+    "id": "KAVRAM:RISK_HESABI",
+    "ad": "Risk hesabı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:42",
+        "tanim": "Bu Kanunun ilgili hükümleri çerçevesinde Türkiye Cumhuriyet Merkez Bankası nezdinde oluşturulan hesabı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 8
+  },
+  {
+    "id": "KAVRAM:ULUSAL_FON",
+    "ad": "Ulusal Fon",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:48",
+        "tanim": "Mutabakat Zaptında tanımlanan ve Hazine Müsteşarlığı bünyesinde Avrupa Birliği fonlarının aktarıldığı birimi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 8
+  },
+  {
+    "id": "KAVRAM:ISTEKLI_OLABILECEK",
+    "ad": "İstekli olabilecek",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:12",
+        "tanim": "İhale konusu alanda faaliyet gösteren ve ihale veya ön yeterlik dokümanı satın almış gerçek veya tüzel kişiyi ya da bunların oluşturdukları ortak girişimi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 7
+  },
+  {
+    "id": "KAVRAM:KAMU_KAYNAKLARI",
+    "ad": "Kamu kaynakları",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:G",
+        "tanim": "Borçlanma suretiyle elde edilen imkânlar dahil kamuya ait gelirler, taşınır ve taşınmazlar, hesaplarda bulunan para, alacak ve haklar ile her türlü değerleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 7
+  },
+  {
+    "id": "KAVRAM:DEVLET_BORCU",
+    "ad": "Devlet borcu",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:6",
+        "tanim": "Türkiye Cumhuriyeti adına Müsteşarlığın borçlu sıfatı ile taraf olduğu ya da üstlendiği her türlü malî yükümlülükleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 6
+  },
+  {
+    "id": "KAVRAM:GARANTI_UCRETI",
+    "ad": "Garanti ücreti",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:18",
+        "tanim": "Hazine garantileri nedeniyle lehine garanti verilen taraftan verilecek her garanti için bir defaya mahsus olmak kaydıyla alınan ücreti,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 6
+  },
+  {
+    "id": "KAVRAM:ON_ILAN",
+    "ad": "Ön ilan",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:32",
+        "tanim": "Yıl içerisinde ihale edilmesi planlanmış işlere ilişkin olarak, mali yılın başlangıcını izleyen mümkün olan en kısa sürede yapılan duyuruyu,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 6
+  },
+  {
+    "id": "KAVRAM:OZEL_GELIR",
+    "ad": "Özel gelir",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:J",
+        "tanim": "Genel bütçe kapsamındaki idarelerin kamu görevi ve hizmeti dışında ilgili kanunlarında veya Cumhurbaşkanlığı kararnamelerinde belirtilen faaliyetlerinden ve fiyatlandırılabilir nitelikteki mal ve hizmet teslimlerinden sağlanan ve genel bütçede gösterilen gelirleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 6
+  },
+  {
+    "id": "KAVRAM:TEK_HAZINE_KURUMLAR_HESABI",
+    "ad": "Tek hazine kurumlar hesabı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:46",
+        "tanim": "İşsizlik Sigortası Fonu hariç olmak üzere kamu idarelerinin malî kaynaklarının bütçenin gelir ve gider hesapları ile ilişkilendirilmeksizin karşılığı Hazineden alacak kaydedilmek üzere toplandığı ve Müsteşarlık tarafından yönetilen hesabı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 6
+  },
+  {
+    "id": "KAVRAM:UYGUN_BEDEL",
+    "ad": "Uygun bedel",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:9",
+        "tanim": "Artırmalarda, tahmin edilen bedelden aşağı olmamak üzere, teklif edilen bedellerin en yükseğini; eksiltmelerde tahmin edilen bedeli geçmemek üzere, teklif edilen bedellerin tercihe layık görülenini, bedel tahmini yapılamayan ihalelerde teklif edilen bedellerin uygun görülenini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886"
+    ],
+    "mention_count": 6
+  },
+  {
+    "id": "KAVRAM:ALIM_SATIM",
+    "ad": "Alım, Satım",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:2",
+        "tanim": "Taşınır ve taşınmaz mallar ile her türlü ihtiyaç maddeleri, hizmet ve hakların alım ve satımını,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886"
+    ],
+    "mention_count": 5
+  },
+  {
+    "id": "KAVRAM:DEVLET_IC_BORCU",
+    "ad": "Devlet iç borcu",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:8",
+        "tanim": "Müsteşarlık tarafından yurt içinde ihraç olunan Devlet iç borçlanma senetleri, Hazinenin geçici nakit ihtiyacını karşılamak için yurt içi piyasalardan yaptığı borçlanmalar ve senede bağlı olup olmadığına bakılmaksızın Müsteşarlık tarafından üstlenilen her türlü malî yükümlülükleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 5
+  },
+  {
+    "id": "KAVRAM:DIS_BORCUN_DEVRI",
+    "ad": "Dış borcun devri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:11",
+        "tanim": "Müsteşarlık tarafından herhangi bir dış finansman kaynağından sağlanan dış finansman imkânlarının ekonominin çeşitli sektörlerinde gelişmeyi sağlamak ve/veya finansman ihtiyacını karşılamak üzere genel bütçe kapsamındaki kamu idareleri ile Yükseköğretim Kurulu, üniversiteler ve yüksek teknoloji enstitüleri dışındaki kamu kurum ve kuruluşları ile bankalara, anlaşmanın malî şartları ile birlikte, as"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 5
+  },
+  {
+    "id": "KAVRAM:DIS_BORCUN_TAHSISI",
+    "ad": "Dış borcun tahsisi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:13",
+        "tanim": "Müsteşarlık tarafından herhangi bir dış finansman kaynağından sağlanan dış finansman imkânlarının ekonominin çeşitli sektörlerinde gelişmeyi sağlamak ve/veya finansman ihtiyacını karşılamak üzere, genel bütçe kapsamındaki kamu idarelerine, Yükseköğretim Kuruluna, üniversitelere, Karayolları Genel Müdürlüğüne, Devlet Su İşleri Genel Müdürlüğüne, Kentsel Dönüşüm Başkanlığına, Türkiye Sağlık Enstitül"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 5
+  },
+  {
+    "id": "KAVRAM:HAZINE_GERI_ODEME_GARANTISI",
+    "ad": "Hazine geri ödeme garantisi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:24",
+        "tanim": "Kamu iktisadi teşebbüsleri, özel hukuk hükümlerine tâbi olmakla beraber sermayelerinin yüzde ellisinden fazlası kamuya ait olan kuruluşlar, fonlar, kamu bankaları, yatırım ve kalkınma bankaları, büyükşehir belediyeleri, belediyeler ve bunlara bağlı kuruluşlar ile sair yerel yönetim kuruluşları ve 5018 sayılı Kanunun II/B sayılı cetvelinde yer alan idareler lehine bu kuruluşların dış finansman kayn"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 5
+  },
+  {
+    "id": "KAVRAM:HIZMET_SUNUCUSU",
+    "ad": "Hizmet sunucusu",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:6",
+        "tanim": "Hizmet alımı ihalesine teklif veren gerçek veya tüzel kişileri veya bunların oluşturdukları ortak girişimleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 5
+  },
+  {
+    "id": "KAVRAM:KISI_GUVENLIK_BELGESI",
+    "ad": "Kişi Güvenlik Belgesi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5202",
+        "node_id": "KANUN:5202:MADDE:3:FIKRA:1:BENT:E",
+        "tanim": "gizlilik dereceli bilgi, belge, proje veya malzemeye nüfuz edebilmeyi veya bunların bulunduğu yer ve tesislere giriş iznini sağlayan belgeyi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5202"
+    ],
+    "mention_count": 5
+  },
+  {
+    "id": "KAVRAM:PROJE_KREDISI",
+    "ad": "Proje kredisi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:41",
+        "tanim": "Projelerin gerçekleşmesi için herhangi bir dış finansman kaynağından sağlanan finansman imkânını,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 5
+  },
+  {
+    "id": "KAVRAM:GIZLILIK_DERECESI",
+    "ad": "Gizlilik derecesi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5202",
+        "node_id": "KANUN:5202:MADDE:3:FIKRA:1:BENT:A",
+        "tanim": "bilmesi gereken kişiler dışındakilere açıklanması veya verilmesi milli güvenlik ve ülke menfaatleri bakımından sakıncalı görülen bilgi, belge ve malzemenin, önem derecelerine göre \"çok gizli\", \"gizli\", \"özel\" ve \"hizmete özel\" şeklinde sınıflandırılmasını ve adlandırılmasını,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5202"
+    ],
+    "mention_count": 4
+  },
+  {
+    "id": "KAVRAM:HARCAMA_BIRIMI",
+    "ad": "Harcama birimi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:K",
+        "tanim": "Kamu idaresi bütçesinde ödenek tahsis edilen ve harcama yetkisi bulunan birimi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 4
+  },
+  {
+    "id": "KAVRAM:IC_KONTROL",
+    "ad": "İç kontrol",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:55:FIKRA:1",
+        "tanim": "idarenin amaçlarına, belirlenmiş politikalara ve mevzuata uygun olarak faaliyetlerin etkili, ekonomik ve verimli bir şekilde yürütülmesini, varlık ve kaynakların korunmasını, muhasebe kayıtlarının doğru ve tam olarak tutulmasını, malî bilgi ve yönetim bilgisinin zamanında ve güvenilir olarak üretilmesini sağlamak üzere idare tarafından oluşturulan organizasyon, yöntem ve süreçle iç denetimi kapsay"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 4
+  },
+  {
+    "id": "KAVRAM:KESIN_PROJE",
+    "ad": "Kesin proje",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:20",
+        "tanim": "Belli bir yapının onaylanmış ön projesine göre; mümkün olan arazi ve zemin araştırmaları yapılmış olan, yapı elemanlarının ölçülendirilip boyutlandırıldığı, inşaat sistem ve gereçleri ile teknik özelliklerinin belirtildiği projeyi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 4
+  },
+  {
+    "id": "KAVRAM:MUTABAKAT_ZAPTI",
+    "ad": "Mutabakat Zaptı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:32",
+        "tanim": "30/1/2003 tarihli ve 4802 sayılı Kanunla onaylanması uygun bulunan ve 24/2/2003 tarihli ve 2003/5313 sayılı Bakanlar Kurulu Kararıyla onaylanan Ulusal Fon’un Kurulmasına İlişkin Mutabakat Zaptını,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 4
+  },
+  {
+    "id": "KAVRAM:PARA_PIYASASI_NAKIT_ISLEMLERI",
+    "ad": "Para piyasası nakit işlemleri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:36",
+        "tanim": "Hazinenin kısa vadeli nakit ihtiyacını karşılamak üzere fiziken basılı olmayan Devlet iç borçlanma senedi çıkarmak veya para piyasası araçlarını kullanmak suretiyle yapılan azami otuz gün vadeli borçlanmaları,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 4
+  },
+  {
+    "id": "KAVRAM:STRATEJIK_OLCUT",
+    "ad": "Stratejik ölçüt",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:44",
+        "tanim": "Borç, nakit ve risk yönetiminde esas alınacak olan ve genel risk/maliyet hedeflerini ifade eden gösterge ve kriterleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 4
+  },
+  {
+    "id": "KAVRAM:TEMINAT_MEKTUBU",
+    "ad": "Teminat mektubu",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:37",
+        "tanim": "Bankalar tarafından verilen teminat mektupları ile Türkiye’de yerleşik sigorta şirketleri tarafından kefalet sigortası kapsamında düzenlenen kefalet senetlerini, ifade eder."
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 4
+  },
+  {
+    "id": "KAVRAM:DIGER_HAZINE_ALACAGI",
+    "ad": "Diğer Hazine alacağı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:17",
+        "tanim": "Hazine alacağı dışında kalan ve Müsteşarlığın Devlet tüzel kişiliğini temsilen taraf olduğu işlemlerden kaynaklanan alacakları,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:DIS_IMKAN",
+    "ad": "Dış imkân",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:16",
+        "tanim": "Bu Kanun kapsamında yer alan kuruluşların kendi adına herhangi bir dış finansman kaynağından Hazine garantileri olmaksızın sağladıkları finansman imkânı ve hibeyi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:DOGRUDAN_TEMIN",
+    "ad": "Doğrudan temin",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:28",
+        "tanim": "Bu Kanunda belirtilen hallerde ihtiyaçların, idare tarafından davet edilen isteklilerle teknik şartların ve fiyatın görüşülerek doğrudan temin edilebildiği usulü,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:GARANTILI_IMKAN",
+    "ad": "Garantili imkân",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:19",
+        "tanim": "Bu Kanun kapsamında sağlanan Hazine garantilerini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:GENEL_GIDERLER",
+    "ad": "Genel giderler",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:20",
+        "tanim": "Devlet borcunun yürütülmesi ve yönetilmesi için yapılan kayıt ve tescil giderleri, kredi derecelendirme kuruluşlarına ödenen ücretler, avukatlık ücreti, müşavirlik ücreti, kur farkları, komisyon ödemeleri, gecikme faiz ve cezaları, Devlet iç borçlanma senetleri basım ve ilan giderleri ve benzeri tüm masraf ve giderler ile Müsteşarlık tarafından nakit, borç, alacak ve diğer hazine işlemleri kapsamı"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:HAZINE_KARSI_GARANTISI",
+    "ad": "Hazine karşı garantisi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:26",
+        "tanim": "Herhangi bir dış finansman kaynağının ihdas ettiği garanti programları çerçevesinde kamu iktisadi teşebbüsleri, özel hukuk hükümlerine tâbi olmakla beraber sermayelerinin yüzde ellisinden fazlası kamuya ait olan kuruluşlar, fonlar, kamu bankaları, yatırım ve kalkınma bankaları, büyükşehir belediyeleri, belediyeler ve bunlara bağlı kuruluşlar ile sair yerel yönetim kuruluşlarının borçlu sıfatıyla u"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:HAZINE_ULKE_GARANTISI",
+    "ad": "Hazine ülke garantisi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:27",
+        "tanim": "Yabancı ülkelerin herhangi bir dış finansman kaynağından sağlayacakları finansmanın geri ödenmesi hususunda verilen garantileri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:HAZINE_YATIRIM_GARANTISI",
+    "ad": "Hazine yatırım garantisi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:25",
+        "tanim": "Yap-işlet-devret, yap-işlet ve işletme hakkı devri ve benzeri finansman modelleri kapsamında ilgili kanun hükümlerine dayanan ve bunlarla sınırlı olmak üzere verilen garantileri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:IKRAZ_UCRETI",
+    "ad": "İkraz ücreti",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:31",
+        "tanim": "Dış borcun ikrazı nedeniyle ikraz edilen taraftan ikraz edilen tutar üzerinden bir defaya mahsus olmak kaydıyla alınan ücreti,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:TESIS_GUVENLIK_BELGESI",
+    "ad": "Tesis Güvenlik Belgesi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5202",
+        "node_id": "KANUN:5202:MADDE:3:FIKRA:1:BENT:F",
+        "tanim": "bir tesiste bulunan veya bulunabilecek gizlilik dereceli bilgi, belge, proje ve malzemenin fiziki güvenliklerinin sağlanması için, tesisin bulunduğu yer ve çevre şartları ile maruz kalabileceği dış ve iç tehditler göz önüne alınarak projelendirilmiş olan koruma önlemlerinin uygun bulunduğunu belirten belgeyi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5202"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:UYGULAMA_PROJESI",
+    "ad": "Uygulama projesi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:21",
+        "tanim": "Belli bir yapının onaylanmış kesin projesine göre yapının her türlü ayrıntısının belirtildiği projeyi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:YARARLANICI",
+    "ad": "Yararlanıcı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:51",
+        "tanim": "Avrupa Birliği mali iş birliği kapsamında program ve/veya proje yürüten özel veya kamu kurum ve kuruluşlarını, ifade eder."
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 3
+  },
+  {
+    "id": "KAVRAM:BILMESI_GEREKEN_KISI",
+    "ad": "Bilmesi gereken kişi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5202",
+        "node_id": "KANUN:5202:MADDE:3:FIKRA:1:BENT:D",
+        "tanim": "gizlilik dereceli bir bilgiyi, belgeyi, projeyi veya malzemeyi, ancak görevi gereği öğrenme ve kullanma sorumluluğu bulunan ve gerekli gizlilik derecesini haiz “Kişi Güvenlik Belgesi”ne sahip kişiyi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5202"
+    ],
+    "mention_count": 2
+  },
+  {
+    "id": "KAVRAM:BORC_SERVISI",
+    "ad": "Borç servisi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:5",
+        "tanim": "Devlet iç borcu ve Devlet dış borcundan doğan anapara ve faiz ödemeleri ile bu borçlara ilişkin iskonto giderleri ile ücret ve diğer ödemeleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 2
+  },
+  {
+    "id": "KAVRAM:IHRAC_TUTARI",
+    "ad": "İhraç tutarı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:30",
+        "tanim": "Her bir menkul kıymetin satış fiyatı ile nominal tutarının çarpılması suretiyle hesaplanan değeri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 2
+  },
+  {
+    "id": "KAVRAM:ON_PROJE",
+    "ad": "Ön proje",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:19",
+        "tanim": "Belli bir yapının kesin ihtiyaç programına göre; gerekli arazi ve zemin araştırmaları yapılmadan, bilgilerin halihazır haritalardan alındığı, çevresel etki değerlendirme ve fizibilite raporları dahil elde edilen verilere dayanılarak hazırlanan plân, kesit, görünüş ve profillerin belirtildiği bir veya birkaç çözümü içeren projeyi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 2
+  },
+  {
+    "id": "KAVRAM:PIYASA_YAPICILIGI",
+    "ad": "Piyasa yapıcılığı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:37",
+        "tanim": "Devlet iç borçlanma senetleri ihalelerinde ve söz konusu senetlerin ikincil piyasa işlemlerinde etkinliğin artırılması amacıyla önceden belirlenen kriterlere göre seçilmiş bankalara Müsteşarlık tarafından bazı hak ve görevler verilmesini içeren sistemi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 2
+  },
+  {
+    "id": "KAVRAM:PROGRAM_KREDISI",
+    "ad": "Program kredisi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:39",
+        "tanim": "Müsteşarlık tarafından ülkenin makro ekonomik programları çerçevesinde, doğrudan veya Hazine garantisi altında, kamunun finansman ihtiyacının karşılanması amacıyla herhangi bir dış finansman kaynağından sağlanan finansman imkânını,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 2
+  },
+  {
+    "id": "KAVRAM:ULUSAL_YETKILENDIRME_GOREVLISI",
+    "ad": "Ulusal yetkilendirme görevlisi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:49",
+        "tanim": "Mutabakat Zaptına göre Ulusal Fona başkanlık eden görevliyi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 2
+  },
+  {
+    "id": "KAVRAM:YAPIM_MUTEAHHIDI",
+    "ad": "Yapım müteahhidi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:8",
+        "tanim": "Yapım işi ihalesine teklif veren gerçek veya tüzel kişileri veya bunların oluşturdukları ortak girişimleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 2
+  },
+  {
+    "id": "KAVRAM:BASVURU_BELGESI",
+    "ad": "Başvuru belgesi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:17",
+        "tanim": "Belli istekliler arasında ihale usulünde ön yeterliğe katılan aday tarafından yeterliğinin tespitinde kullanılmak üzere sunulan belgeleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:DEVLET_TAHVILI",
+    "ad": "Devlet tahvili",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:10",
+        "tanim": "İhraç edildikleri tarih itibarıyla bir yıl (364 gün) ve daha uzun vadeli Devlet iç borçlanma senetlerini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:GIZLILIK_DERECELI_BILGI_BELGE_VE_MALZEME",
+    "ad": "Gizlilik dereceli bilgi, belge ve malzeme",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5202",
+        "node_id": "KANUN:5202:MADDE:3:FIKRA:1:BENT:B",
+        "tanim": "kriptografik ve atomal bilgi ve malzeme de dahil olmak üzere, gizlilik dereceli içeriğe sahip her türlü kaydı, yazılı ve sözlü haberleşme ortamını, mesajları, belgeleri ve silah, mühimmat, araç ve gereç gibi her çeşit malzeme ile bunların parça ve kısımlarını, yazılım ve donanımları,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5202"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:GIZLILIK_DERECELI_PROJE",
+    "ad": "Gizlilik dereceli proje",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5202",
+        "node_id": "KANUN:5202:MADDE:3:FIKRA:1:BENT:C",
+        "tanim": "savunma ihtiyacı olan ve gizlilik dereceli bilgi ihtiva eden her türlü harp silah, araç ve gereçleri ile bunların önemli ve kritik alt sistemlerinin ve parçalarının alımını ve satımını, her tip üretim faaliyeti ile araştırmasını ve geliştirmesini, bunlarla ilgili hizmet ve alt yapı tesis ve faaliyetlerini kapsayan çalışmaların bütününü,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5202"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:HAZINE_BONOSU",
+    "ad": "Hazine bonosu",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:22",
+        "tanim": "İhraç edildikleri tarih itibarıyla vadeleri bir yıldan kısa olan (364 güne kadar) Devlet iç borçlanma senetlerini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:HAZINE_SAYMANLIGI",
+    "ad": "Hazine saymanlığı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:28",
+        "tanim": "Müsteşarlık Devlet Borçları, İç Ödemeler ve Dış Ödemeler Saymanlıklarının her birini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:KAMU_GELIRI",
+    "ad": "Kamu geliri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:İ",
+        "tanim": "Kanunlarına dayanılarak toplanan vergi, resim, harç, fon kesintisi, pay veya benzeri gelirler, faiz, zam ve ceza gelirleri, taşınır ve taşınmazlardan elde edilen her türlü gelirler ile hizmet karşılığı elde edilen gelirler, borçlanma araçlarının primli satışı suretiyle elde edilen gelirler, sosyal güvenlik primi kesintileri, alınan bağış ve yardımlar ile diğer gelirleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:KAMU_GIDERI",
+    "ad": "Kamu gideri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:H",
+        "tanim": "Kanunlarına veya Cumhurbaşkanlığı kararnamelerine dayanılarak yaptırılan iş, alınan mal ve hizmet bedelleri, sosyal güvenlik katkı payları, iç ve dış borç faizleri, borçlanma genel giderleri, borçlanma araçlarının iskontolu satışından doğan farklar, ekonomik, malî ve sosyal transferler, verilen bağış ve yardımlar ile diğer giderleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:NAKIT_DEVLET_IC_BORCLANMA_SENETLERI",
+    "ad": "Nakit Devlet iç borçlanma senetleri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:33",
+        "tanim": "Karşılığında Hazineye nakit imkânı sağlayan Devlet iç borçlanma senetlerini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:PIYASA_YAPICISI",
+    "ad": "Piyasa yapıcısı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:38",
+        "tanim": "Devlet iç borçlanma senetleri ihalelerinde ve söz konusu senetlerin ikincil piyasa işlemlerinde etkinliğin artırılması amacıyla önceden belirlenen kriterlere göre seçilmiş bankayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:SAVUNMA_SANAYII_MILLI_GUVENLIK_MAKAMI",
+    "ad": "Savunma Sanayii Milli Güvenlik Makamı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5202",
+        "node_id": "KANUN:5202:MADDE:3:FIKRA:1:BENT:G",
+        "tanim": "Millî Savunma Bakanlığını,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5202"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:SIVIL_TOPLUM_ORGUTU",
+    "ad": "Sivil toplum örgütü",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:43",
+        "tanim": "Devlet teşkilatı içinde yer almayan, kendi idari ve malî bağımsızlığı olan, kamu yararına hizmet verdiği Cumhurbaşkanı kararı ile tespit edilen ve kâr amacı gütmeyen hükmi şahsiyeti haiz kuruluşları,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:TRAMPA_VE_MULKIYETIN_GAYRI_AYNI_HAK_TESISI",
+    "ad": "Trampa ve Mülkiyetin Gayri Ayni Hak Tesisi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:6",
+        "tanim": "Borçlar Kanunu ile Türk Medeni Kanununun trampa ve mülkiyetin gayri ayni hak tesisi ile ilgili maddelerinde gösterilmiş işlemleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:UYGULAMA_BIRIMI",
+    "ad": "Uygulama birimi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:50",
+        "tanim": "Avrupa Birliğinden sağlanan fonların, ihaleye çıkmak, sözleşme ve ödeme yapmak, muhasebe ve raporlama işlemlerini yürütmek suretiyle kullanımından sorumlu olan birimleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:ADAY",
+    "ad": "Aday",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:9",
+        "tanim": "Ön yeterlik için başvuran gerçek veya tüzel kişileri veya bunların oluşturdukları ortak girişimleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:BAKAN",
+    "ad": "Bakan",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:2",
+        "tanim": "Hazine Müsteşarlığının bağlı bulunduğu Bakanı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:BASKANLIK",
+    "ad": "Başkanlık",
+    "tanimlar": [
+      {
+        "norm_id": "CBK:7",
+        "node_id": "CBK:7:MADDE:2:FIKRA:1:BENT:A",
+        "tanim": "Savunma Sanayii Başkanlığını,"
+      }
+    ],
+    "defined_in_norms": [
+      "CBK:7"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:BUTCE",
+    "ad": "Bütçe",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:5018",
+        "node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:F",
+        "tanim": "Belirli bir dönemdeki gelir ve gider tahminleri ile bunların uygulanmasına ilişkin hususları gösteren ve usulüne uygun olarak yürürlüğe konulan belgeyi,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:5018"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:FON",
+    "ad": "Fon",
+    "tanimlar": [
+      {
+        "norm_id": "CBK:7",
+        "node_id": "CBK:7:MADDE:2:FIKRA:1:BENT:B",
+        "tanim": "Savunma Sanayii Destekleme Fonunu,"
+      }
+    ],
+    "defined_in_norms": [
+      "CBK:7"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:HIBE",
+    "ad": "Hibe",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4749",
+        "node_id": "KANUN:4749:MADDE:3:FIKRA:29",
+        "tanim": "Herhangi bir dış finansman kaynağından geri ödeme yükümlülüğü olmaksızın Türkiye Cumhuriyetinin aldığı ayni ve/veya nakdi yardım ile Türkiye Cumhuriyetinin yabancı ülkeler, yabancı ülkelerin kuruluşları, uluslararası kuruluşlar ve oluşturulacak uluslararası yardım konsorsiyumlarına verdiği ayni ve/veya nakdi yardımı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4749"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:HIZMET",
+    "ad": "Hizmet",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:3",
+        "tanim": "Kanun ve diğer mevzuata göre çalıştırılan aylıklı, ücretli, yevmiyeli ve sözleşmeli personel istimdamı hariç olmak üzere gerçek veya tüzelkişilere ücret karşılığında yaptırılan araştırma, sondaj, imalat, prototip imalat, istikşaf, etüt, harita plan, proje, kontrollük, müşavirlik ve benzeri her türlü hizmetleri,"
+      },
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:3",
+        "tanim": "Bakım ve onarım, taşıma, haberleşme, sigorta, araştırma ve geliştirme, muhasebe, piyasa araştırması ve anket, danışmanlık, (…), tanıtım, basım ve yayım, temizlik, yemek hazırlama ve dağıtım, toplantı, organizasyon, sergileme, koruma ve güvenlik, meslekî eğitim, fotoğraf, film, fikrî ve güzel sanat, bilgisayar sistemlerine yönelik hizmetler ile yazılım hizmetlerini, taşınır ve taşınmaz mal ve hakla"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886",
+      "KANUN:4734"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:IDARE",
+    "ad": "İdare",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:10",
+        "tanim": "İhaleyi yapan daire, kurum ve kuruluşları,"
+      },
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:15",
+        "tanim": "İhaleyi yapan bu Kanun kapsamındaki kurum ve kuruluşları,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886",
+      "KANUN:4734"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:IHALE",
+    "ad": "İhale",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:12",
+        "tanim": "Bu Kanunda yazılı usul ve şartlarla, işin istekliler arasından seçilecek birisi üzerine bırakıldığını gösteren ve yetkili mercilerin onayı ile tamamlanan sözleşmeden önceki işlemleri,"
+      },
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:23",
+        "tanim": "Bu Kanunda yazılı usul ve şartlarla mal veya hizmet alımları ile yapım işlerinin istekliler arasından seçilecek birisi üzerine bırakıldığını gösteren ve ihale yetkilisinin onayını müteakip sözleşmenin imzalanması ile tamamlanan işlemleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886",
+      "KANUN:4734"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:ISTEKLI",
+    "ad": "İstekli",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:11",
+        "tanim": "İhaleye katılan gerçek veya tüzelkişi veya kişileri,"
+      },
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:11",
+        "tanim": "Mal veya hizmet alımları ile yapım işlerinin ihalesine teklif veren tedarikçi, hizmet sunucusu veya yapım müteahhidini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886",
+      "KANUN:4734"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:KIRA",
+    "ad": "Kira",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:5",
+        "tanim": "Taşınır ve taşınmaz malların ve hakların kiralanmasını veya kiraya verilmesini,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:KOMITE",
+    "ad": "Komite",
+    "tanimlar": [
+      {
+        "norm_id": "CBK:7",
+        "node_id": "CBK:7:MADDE:2:FIKRA:1:BENT:C",
+        "tanim": "Savunma Sanayii İcra Komitesini,"
+      }
+    ],
+    "defined_in_norms": [
+      "CBK:7"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:KURUL",
+    "ad": "Kurul",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:31",
+        "tanim": "Kamu İhale Kurulunu,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:KURUM",
+    "ad": "Kurum",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:30",
+        "tanim": "Kamu İhale Kurumunu, 14/7/2004 tarihli ve 5226 sayılı Kanunun 22 nci maddesiyle bu maddede yer alan “Röleve Projesi”, “Restorasyon projesi” ve “Restitüsyon Projesi” tanımları, madde metninden çıkartılmıştır."
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:MAL",
+    "ad": "Mal",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:2",
+        "tanim": "Satın alınan her türlü ihtiyaç maddeleri ile taşınır ve taşınmaz mal ve hakları,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:TEDARIKCI",
+    "ad": "Tedarikçi",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:5",
+        "tanim": "Mal alımı ihalesine teklif veren gerçek veya tüzel kişileri veya bunların oluşturdukları ortak girişimleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:4734"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:YAPIM",
+    "ad": "Yapım",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2886",
+        "node_id": "KANUN:2886:MADDE:4:FIKRA:4",
+        "tanim": "Her türlü inşaat, ihzarat, imalat, sondaj, tesisat, onarım, yıkma, değiştirme, iyileştirme, yenileştirme ve montaj işlerini,"
+      },
+      {
+        "norm_id": "KANUN:4734",
+        "node_id": "KANUN:4734:MADDE:4:FIKRA:4",
+        "tanim": "Bina, karayolu, demiryolu, otoyol, havalimanı, rıhtım, liman, tersane, köprü, tünel, metro, viyadük, spor tesisi, alt yapı, boru iletim hattı, haberleşme ve enerji nakil hattı, baraj, enerji santrali, rafineri tesisi, sulama tesisi, toprak ıslahı, taşkın koruma ve dekapaj gibi her türlü inşaat işleri ve bu işlerle ilgili tesisat, imalat, ihzarat, nakliye, tamamlama, büyük onarım, restorasyon, çevr"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2886",
+      "KANUN:4734"
+    ],
+    "mention_count": 0
+  }
+]

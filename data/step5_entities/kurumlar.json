@@ -1,0 +1,564 @@
+[
+  {
+    "id": "KURUM:CUMHURBASKANI",
+    "ad": "Cumhurbaşkanı / Cumhurbaşkanlığı",
+    "kategori": "YURUTME",
+    "eski_adlar": [
+      "Bakanlar Kurulu",
+      "Başbakanlık"
+    ],
+    "mention_count": 287,
+    "assign_count": 54,
+    "norms": [
+      "CBK:7",
+      "KANUN:244",
+      "KANUN:2886",
+      "KANUN:2920",
+      "KANUN:3212",
+      "KANUN:3238",
+      "KANUN:3833",
+      "KANUN:4734",
+      "KANUN:4735",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:5201",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
+    "ad": "Hazine ve Maliye Bakanlığı",
+    "kategori": "BAKANLIK",
+    "eski_adlar": [
+      "Maliye Bakanlığı",
+      "Hazine Müsteşarlığı",
+      "Maliye ve Gümrük Bakanlığı"
+    ],
+    "mention_count": 181,
+    "assign_count": 50,
+    "norms": [
+      "KANUN:2886",
+      "KANUN:2920",
+      "KANUN:3212",
+      "KANUN:3238",
+      "KANUN:3833",
+      "KANUN:4734",
+      "KANUN:4735",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:ULASTIRMA_VE_ALTYAPI_BAKANLIGI",
+    "ad": "Ulaştırma ve Altyapı Bakanlığı",
+    "kategori": "BAKANLIK",
+    "eski_adlar": [
+      "Ulaştırma Bakanlığı",
+      "Ulaştırma, Denizcilik ve Haberleşme Bakanlığı"
+    ],
+    "mention_count": 73,
+    "assign_count": 14,
+    "norms": [
+      "KANUN:2920",
+      "KANUN:4734",
+      "KANUN:4749",
+      "KANUN:5018"
+    ]
+  },
+  {
+    "id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
+    "ad": "Millî Savunma Bakanlığı",
+    "kategori": "BAKANLIK",
+    "eski_adlar": [
+      "Savunma Sanayii Milli Güvenlik Makamı"
+    ],
+    "mention_count": 71,
+    "assign_count": 15,
+    "norms": [
+      "CBK:7",
+      "KANUN:2886",
+      "KANUN:2920",
+      "KANUN:3212",
+      "KANUN:3238",
+      "KANUN:3833",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:5201",
+      "KANUN:5202",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:DEVLET_PERSONEL_BASKANLIGI",
+    "ad": "Devlet Personel Başkanlığı (Mülga)",
+    "kategori": "KURUM_TARIHSEL",
+    "eski_adlar": [
+      "Devlet Personel Dairesi"
+    ],
+    "mention_count": 53,
+    "assign_count": 6,
+    "norms": [
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:BAKANLAR_KURULU",
+    "ad": "Bakanlar Kurulu (Mülga - 703 KHK öncesi)",
+    "kategori": "YURUTME_TARIHSEL",
+    "eski_adlar": [],
+    "mention_count": 46,
+    "assign_count": 18,
+    "norms": [
+      "KANUN:244",
+      "KANUN:2531",
+      "KANUN:2886",
+      "KANUN:2920",
+      "KANUN:3212",
+      "KANUN:3238",
+      "KANUN:3833",
+      "KANUN:4734",
+      "KANUN:4735",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:5201",
+      "KANUN:5202",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:ICISLERI_BAKANLIGI",
+    "ad": "İçişleri Bakanlığı",
+    "kategori": "BAKANLIK",
+    "eski_adlar": [],
+    "mention_count": 39,
+    "assign_count": 9,
+    "norms": [
+      "CBK:7",
+      "KANUN:2886",
+      "KANUN:2920",
+      "KANUN:3833",
+      "KANUN:4734",
+      "KANUN:4735",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:5201",
+      "KANUN:5202",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:SAYISTAY",
+    "ad": "Sayıştay",
+    "kategori": "YARGI_DENETIM",
+    "eski_adlar": [],
+    "mention_count": 37,
+    "assign_count": 1,
+    "norms": [
+      "KANUN:2886",
+      "KANUN:3238",
+      "KANUN:4734",
+      "KANUN:4735",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
+    "ad": "Savunma Sanayii Başkanlığı",
+    "kategori": "SAVUNMA",
+    "eski_adlar": [
+      "Savunma Sanayii Müsteşarlığı",
+      "Savunma Sanayii Geliştirme ve Destekleme İdaresi Başkanlığı"
+    ],
+    "mention_count": 32,
+    "assign_count": 7,
+    "norms": [
+      "CBK:7",
+      "KANUN:3238",
+      "KANUN:5018",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:TBMM",
+    "ad": "Türkiye Büyük Millet Meclisi",
+    "kategori": "YASAMA",
+    "eski_adlar": [],
+    "mention_count": 32,
+    "assign_count": 0,
+    "norms": [
+      "KANUN:244",
+      "KANUN:2886",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:TCMB",
+    "ad": "Türkiye Cumhuriyet Merkez Bankası",
+    "kategori": "KURUM",
+    "eski_adlar": [],
+    "mention_count": 30,
+    "assign_count": 8,
+    "norms": [
+      "KANUN:3212",
+      "KANUN:3238",
+      "KANUN:4734",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:TSK",
+    "ad": "Türk Silahlı Kuvvetleri",
+    "kategori": "SAVUNMA",
+    "eski_adlar": [],
+    "mention_count": 30,
+    "assign_count": 6,
+    "norms": [
+      "CBK:7",
+      "KANUN:2886",
+      "KANUN:2920",
+      "KANUN:3212",
+      "KANUN:3238",
+      "KANUN:3833",
+      "KANUN:5018",
+      "KANUN:5202",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:GENELKURMAY_BASKANLIGI",
+    "ad": "Genelkurmay Başkanlığı",
+    "kategori": "SAVUNMA",
+    "eski_adlar": [],
+    "mention_count": 24,
+    "assign_count": 2,
+    "norms": [
+      "CBK:7",
+      "KANUN:2886",
+      "KANUN:2920",
+      "KANUN:3212",
+      "KANUN:5201",
+      "KANUN:5202",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:JANDARMA_GENEL_KOMUTANLIGI",
+    "ad": "Jandarma Genel Komutanlığı",
+    "kategori": "GUVENLIK",
+    "eski_adlar": [],
+    "mention_count": 24,
+    "assign_count": 5,
+    "norms": [
+      "CBK:7",
+      "KANUN:2920",
+      "KANUN:3833",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:EMNIYET_GENEL_MUDURLUGU",
+    "ad": "Emniyet Genel Müdürlüğü",
+    "kategori": "GUVENLIK",
+    "eski_adlar": [],
+    "mention_count": 23,
+    "assign_count": 4,
+    "norms": [
+      "CBK:7",
+      "KANUN:2886",
+      "KANUN:2920",
+      "KANUN:3238",
+      "KANUN:5018",
+      "KANUN:5202",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:MILLI_EGITIM_BAKANLIGI",
+    "ad": "Millî Eğitim Bakanlığı",
+    "kategori": "BAKANLIK",
+    "eski_adlar": [],
+    "mention_count": 23,
+    "assign_count": 2,
+    "norms": [
+      "KANUN:4734",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:SHGM",
+    "ad": "Sivil Havacılık Genel Müdürlüğü",
+    "kategori": "KURUM",
+    "eski_adlar": [],
+    "mention_count": 23,
+    "assign_count": 4,
+    "norms": [
+      "KANUN:2920",
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:YOK",
+    "ad": "Yükseköğretim Kurulu",
+    "kategori": "KURUM",
+    "eski_adlar": [],
+    "mention_count": 21,
+    "assign_count": 2,
+    "norms": [
+      "KANUN:4734",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:SAHIL_GUVENLIK_KOMUTANLIGI",
+    "ad": "Sahil Güvenlik Komutanlığı",
+    "kategori": "GUVENLIK",
+    "eski_adlar": [],
+    "mention_count": 20,
+    "assign_count": 4,
+    "norms": [
+      "CBK:7",
+      "KANUN:3833",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:KAMU_IHALE_KURUMU",
+    "ad": "Kamu İhale Kurumu",
+    "kategori": "DUZENLEYICI_KURUM",
+    "eski_adlar": [],
+    "mention_count": 19,
+    "assign_count": 7,
+    "norms": [
+      "KANUN:4734",
+      "KANUN:4735",
+      "KANUN:5018"
+    ]
+  },
+  {
+    "id": "KURUM:CEVRE_SEHIRCILIK_BAKANLIGI",
+    "ad": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+    "kategori": "BAKANLIK",
+    "eski_adlar": [
+      "Bayındırlık ve İskân Bakanlığı",
+      "Çevre ve Şehircilik Bakanlığı"
+    ],
+    "mention_count": 18,
+    "assign_count": 3,
+    "norms": [
+      "KANUN:2886",
+      "KANUN:2920",
+      "KANUN:4734",
+      "KANUN:4735",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:DISISLERI_BAKANLIGI",
+    "ad": "Dışişleri Bakanlığı",
+    "kategori": "BAKANLIK",
+    "eski_adlar": [],
+    "mention_count": 18,
+    "assign_count": 1,
+    "norms": [
+      "KANUN:2920",
+      "KANUN:3212",
+      "KANUN:4734",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:5201",
+      "KANUN:5202",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:IC_DENETIM_KOORDINASYON_KURULU",
+    "ad": "İç Denetim Koordinasyon Kurulu",
+    "kategori": "KURUM",
+    "eski_adlar": [],
+    "mention_count": 16,
+    "assign_count": 4,
+    "norms": [
+      "KANUN:5018"
+    ]
+  },
+  {
+    "id": "KURUM:MIT",
+    "ad": "Millî İstihbarat Teşkilâtı Başkanlığı",
+    "kategori": "GUVENLIK",
+    "eski_adlar": [
+      "Millî İstihbarat Teşkilâtı Müsteşarlığı"
+    ],
+    "mention_count": 15,
+    "assign_count": 2,
+    "norms": [
+      "KANUN:2886",
+      "KANUN:3238",
+      "KANUN:3833",
+      "KANUN:5018",
+      "KANUN:5202",
+      "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:SANAYI_VE_TEKNOLOJI_BAKANLIGI",
+    "ad": "Sanayi ve Teknoloji Bakanlığı",
+    "kategori": "BAKANLIK",
+    "eski_adlar": [
+      "Sanayi ve Ticaret Bakanlığı",
+      "Bilim, Sanayi ve Teknoloji Bakanlığı"
+    ],
+    "mention_count": 9,
+    "assign_count": 0,
+    "norms": [
+      "KANUN:4734",
+      "KANUN:5018",
+      "KANUN:5201",
+      "KANUN:5202"
+    ]
+  },
+  {
+    "id": "KURUM:ANAYASA_MAHKEMESI",
+    "ad": "Anayasa Mahkemesi",
+    "kategori": "YARGI_DENETIM",
+    "eski_adlar": [],
+    "mention_count": 7,
+    "assign_count": 1,
+    "norms": [
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:TUIK",
+    "ad": "Türkiye İstatistik Kurumu",
+    "kategori": "KURUM",
+    "eski_adlar": [
+      "Devlet İstatistik Enstitüsü"
+    ],
+    "mention_count": 7,
+    "assign_count": 1,
+    "norms": [
+      "KANUN:4735",
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:KAMU_IHALE_KURULU",
+    "ad": "Kamu İhale Kurulu",
+    "kategori": "DUZENLEYICI_KURUM",
+    "eski_adlar": [],
+    "mention_count": 6,
+    "assign_count": 0,
+    "norms": [
+      "KANUN:4734"
+    ]
+  },
+  {
+    "id": "KURUM:SAVUNMA_SANAYII_ICRA_KOMITESI",
+    "ad": "Savunma Sanayii İcra Komitesi",
+    "kategori": "SAVUNMA",
+    "eski_adlar": [],
+    "mention_count": 6,
+    "assign_count": 2,
+    "norms": [
+      "CBK:7",
+      "KANUN:5018"
+    ]
+  },
+  {
+    "id": "KURUM:ADALET_BAKANLIGI",
+    "ad": "Adalet Bakanlığı",
+    "kategori": "BAKANLIK",
+    "eski_adlar": [],
+    "mention_count": 4,
+    "assign_count": 0,
+    "norms": [
+      "KANUN:4734",
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:SAGLIK_BAKANLIGI",
+    "ad": "Sağlık Bakanlığı",
+    "kategori": "BAKANLIK",
+    "eski_adlar": [],
+    "mention_count": 4,
+    "assign_count": 1,
+    "norms": [
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:STRATEJI_VE_BUTCE_BASKANLIGI",
+    "ad": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı",
+    "kategori": "KURUM",
+    "eski_adlar": [
+      "Devlet Planlama Teşkilatı Müsteşarlığı",
+      "Kalkınma Bakanlığı"
+    ],
+    "mention_count": 4,
+    "assign_count": 0,
+    "norms": [
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:NATO_MERKEZ_KURULU",
+    "ad": "Kuzey Atlantik Andlaşması Merkez Kurulu Başkanlığı",
+    "kategori": "SAVUNMA",
+    "eski_adlar": [],
+    "mention_count": 3,
+    "assign_count": 0,
+    "norms": [
+      "KANUN:5202"
+    ]
+  },
+  {
+    "id": "KURUM:DANISTAY",
+    "ad": "Danıştay",
+    "kategori": "YARGI_DENETIM",
+    "eski_adlar": [],
+    "mention_count": 2,
+    "assign_count": 1,
+    "norms": [
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  }
+]

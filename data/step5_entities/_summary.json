@@ -1,0 +1,159 @@
+{
+  "kurum_count": 34,
+  "kavram_count": 120,
+  "defines_edges": 126,
+  "assigns_edges": 234,
+  "assigns_by_type": {
+    "YUKUMLULUK": 29,
+    "YETKI": 189,
+    "YASAK": 16
+  },
+  "mentions_kurum_edges": 1207,
+  "mentions_kavram_edges": 2007,
+  "succeeded_by_edges": 1,
+  "top_10_kurum": [
+    {
+      "id": "KURUM:CUMHURBASKANI",
+      "ad": "Cumhurbaşkanı / Cumhurbaşkanlığı",
+      "mentions": 287,
+      "assigns": 54
+    },
+    {
+      "id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
+      "ad": "Hazine ve Maliye Bakanlığı",
+      "mentions": 181,
+      "assigns": 50
+    },
+    {
+      "id": "KURUM:ULASTIRMA_VE_ALTYAPI_BAKANLIGI",
+      "ad": "Ulaştırma ve Altyapı Bakanlığı",
+      "mentions": 73,
+      "assigns": 14
+    },
+    {
+      "id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
+      "ad": "Millî Savunma Bakanlığı",
+      "mentions": 71,
+      "assigns": 15
+    },
+    {
+      "id": "KURUM:DEVLET_PERSONEL_BASKANLIGI",
+      "ad": "Devlet Personel Başkanlığı (Mülga)",
+      "mentions": 53,
+      "assigns": 6
+    },
+    {
+      "id": "KURUM:BAKANLAR_KURULU",
+      "ad": "Bakanlar Kurulu (Mülga - 703 KHK öncesi)",
+      "mentions": 46,
+      "assigns": 18
+    },
+    {
+      "id": "KURUM:ICISLERI_BAKANLIGI",
+      "ad": "İçişleri Bakanlığı",
+      "mentions": 39,
+      "assigns": 9
+    },
+    {
+      "id": "KURUM:SAYISTAY",
+      "ad": "Sayıştay",
+      "mentions": 37,
+      "assigns": 1
+    },
+    {
+      "id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
+      "ad": "Savunma Sanayii Başkanlığı",
+      "mentions": 32,
+      "assigns": 7
+    },
+    {
+      "id": "KURUM:TBMM",
+      "ad": "Türkiye Büyük Millet Meclisi",
+      "mentions": 32,
+      "assigns": 0
+    }
+  ],
+  "top_10_kavram": [
+    {
+      "id": "KAVRAM:SOZLESME",
+      "ad": "Sözleşme",
+      "mentions": 322,
+      "defined_in": [
+        "KANUN:2886",
+        "KANUN:4734"
+      ]
+    },
+    {
+      "id": "KAVRAM:TEKLIF",
+      "ad": "Teklif",
+      "mentions": 222,
+      "defined_in": [
+        "KANUN:4734"
+      ]
+    },
+    {
+      "id": "KAVRAM:MUSTESAR",
+      "ad": "Müsteşar",
+      "mentions": 156,
+      "defined_in": [
+        "KANUN:4749"
+      ]
+    },
+    {
+      "id": "KAVRAM:PROJE",
+      "ad": "Proje",
+      "mentions": 127,
+      "defined_in": [
+        "KANUN:4749"
+      ]
+    },
+    {
+      "id": "KAVRAM:TASIMA",
+      "ad": "Taşıma",
+      "mentions": 121,
+      "defined_in": [
+        "KANUN:2886"
+      ]
+    },
+    {
+      "id": "KAVRAM:MUSTESARLIK",
+      "ad": "Müsteşarlık",
+      "mentions": 82,
+      "defined_in": [
+        "KANUN:4749"
+      ]
+    },
+    {
+      "id": "KAVRAM:IHALE_DOKUMANI",
+      "ad": "İhale dokümanı",
+      "mentions": 75,
+      "defined_in": [
+        "KANUN:4734"
+      ]
+    },
+    {
+      "id": "KAVRAM:YUKLENICI",
+      "ad": "Yüklenici",
+      "mentions": 61,
+      "defined_in": [
+        "KANUN:4734"
+      ]
+    },
+    {
+      "id": "KAVRAM:SARTNAME",
+      "ad": "Şartname",
+      "mentions": 48,
+      "defined_in": [
+        "KANUN:2886"
+      ]
+    },
+    {
+      "id": "KAVRAM:DIS_FINANSMAN",
+      "ad": "Dış finansman",
+      "mentions": 42,
+      "defined_in": [
+        "KANUN:4749"
+      ]
+    }
+  ]
+}
