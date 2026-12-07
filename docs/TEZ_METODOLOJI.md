@@ -393,6 +393,27 @@ Buna karşılık atıf yapılan tüm 200+ dış kanunu (on binlerce alakasız ma
 `Yetim=0 | Eksik name=0 | Yanlış etiketli stub=0 | Kirli başlık=0 | Boş yürürlükte fıkra=0 | 26/26 İndeks ONLINE`
 (Full-Text BM25 testinde `"hizmet akdi işveren"` sorgusu doğrudan yeni zenginleştirilen `KANUN:5510:MADDE:4:FIKRA:1:BENT:A` düğümünü ilk sırada getirdi.)
 
+---
+
+## 11. Tez İş Paketleri (İP1–İP6) Durum Özeti ve Kaldığımız Yer
+
+*Son güncelleme: 2026-12-07 | Canlı Neo4j: `bolt://localhost:7687` (`neo4j / 123`, `16.445 düğüm, 29.518 kenar`)*
+
+| İş Paketi | Durum | Özet / Sıradaki Adım |
+|---|---|---|
+| **İP1 – Mevzuat Bilgi Grafı** | **~%90 Tamamlandı** | 15 Kanun + `CBK:7` + Hop 1–3 108 dış mevzuattan 288 madde Neo4j'de canlı ve 0 anomali. **Kalan 2 küçük iş:** (1) `5202`, `5201`, `4734` kanunlarına dayanan kilit **Yönetmeliklerin** (*Savunma Sanayii Güvenliği Yönetmeliği* vb.) aynı hattan geçirilip `IMPLEMENTS` / `REFERS_TO` ile bağlanması; (2) ayrıştırma ve atıf doğruluğunun rastgele örneklem üzerinden **elle doğrulama tablosu**. |
+| **İP2 – Veri Seti & Dayanıklılık Test Kümesi** | Bekliyor *(yarın başlayacak)* | EVREN büyük model (üretici) + küçük model (doğrulayıcı/çoğaltıcı) + %15 bilerek boş (`bilgi yetersiz`) örnek + 4 dayanıklılık senaryosu (yanlış/eksik/çelişen/alakasız parça) + insan kontrolü. |
+| **İP3 – Temel Sistemler & İlk Karşılaştırma** | Bekliyor | Klasik Vektör RAG (`qwen3-embedding-8b`) vs. Neo4j GraphRAG karşılaştırması. |
+| **İP4 – Türkçe Erişim Değerlendirici Modeli** | Bekliyor | T5 / Qwen / Gemma aday kıyası + LoRA/QLoRA ince ayar (`Doğru / Yanlış / Belirsiz`). |
+| **İP5 – Kendini Düzelten Graph-CRAG + Self-RAG Prototipi** | Bekliyor | Self-RAG kapıları + CRAG değerlendirici & süzme + graf içi kenar yürüyüşü (`REFERS_TO`, `EXCEPTS`, `SANCTIONS_BY`, `DEFINES`, `IMPLEMENTS`, `CONTAINS`, `ASSIGNS`) + `bilgi yetersiz` öğreten LoRA cevap üretici. |
+| **İP6 – Doğruluk–Maliyet Analizi** | Bekliyor | Aksiyon Precision/Recall/F1, aşırı düzeltme/kaçırma, token–gecikme maliyeti ve ayrı deney koşulu olarak harici kaynak araması (`mevzuat.gov.tr`). |
+
+**Yarınki İlk Başlangıç Noktası:**
+1. Kilit savunma sanayii yönetmeliklerini `mevzuat.gov.tr`'den belirleyip mevcut boru hattıyla Neo4j'ye ekle.
+2. İP1 manuel doğrulama örneklemini oluştur ve doldur → **İP1 kapansın**.
+3. **İP2** (EVREN yerel modellerle veri seti + dayanıklılık test kümesi) tasarımına ve üretimine geç.
+
+
 
 
 
