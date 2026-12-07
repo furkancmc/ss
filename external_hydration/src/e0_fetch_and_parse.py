@@ -60,7 +60,8 @@ def candidate_urls_for_norm(norm_id: str) -> list[str]:
     if tur == "ANAYASA":
         return [f"{base}/1.5.2709.pdf"]
     if tur == "KANUN":
-        return [f"{base}/1.5.{no}.pdf", f"{base}/1.3.{no}.pdf", f"{base}/1.4.{no}.pdf"]
+        # En güncel tertip önce: 5. Tertip (1961+) -> 4. Tertip (1960-61: 193, 211, 213) -> 3. Tertip (1920-60)
+        return [f"{base}/1.5.{no}.pdf", f"{base}/1.4.{no}.pdf", f"{base}/1.3.{no}.pdf"]
     if tur == "KHK":
         return [f"{base}/4.5.{no}.pdf"]
     if tur == "CBK":
