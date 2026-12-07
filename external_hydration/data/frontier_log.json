@@ -1,0 +1,24 @@
+[
+  {
+    "from_hop": 1,
+    "to_hop": 2,
+    "hydrated_maddes_before": 117,
+    "new_frontier_maddes": 96,
+    "new_frontier_norms": 56,
+    "newly_hydrated_maddes": 81,
+    "missed_this_hop": 15,
+    "hydrated_maddes_after": 198,
+    "status": "expanded"
+  },
+  {
+    "from_hop": 2,
+    "to_hop": 3,
+    "hydrated_maddes_before": 198,
+    "new_frontier_maddes": 115,
+    "new_frontier_norms": 49,
+    "newly_hydrated_maddes": 90,
+    "missed_this_hop": 25,
+    "hydrated_maddes_after": 288,
+    "status": "expanded"
+  }
+]
