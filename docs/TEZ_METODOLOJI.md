@@ -167,11 +167,11 @@ Her düğüme benzersiz ve okunabilir bir **kanonik ID**, yürürlük durumu (`Y
 |---|---:|
 | İşlenen mevzuat sayısı | 16 / 16 |
 | Çıkarılan `Kisim` düğümü | 41 |
-| Çıkarılan `Bolum` düğümü | 71 |
+| Çıkarılan `Bolum` düğümü | 66 |
 | Çıkarılan `Madde` düğümü | **1.198** *(173 Mülga, 6 İptal, 1.019 Yürürlükte)* |
 | Çıkarılan `Fikra` düğümü | **2.923** |
 | Çıkarılan `Bent` düğümü | **1.349** |
-| Toplam hiyerarşi düğümü (`Norm` hariç) | **5.582** |
+| Toplam hiyerarşi düğümü (`Norm` hariç) | **5.577** |
 | Kanonik ID çakışması | **0** |
 | Yetim düğüm (`parent_id` geçersiz) | **0** |
 | Yürürlükte olup metni boş düğüm | **0** |
@@ -330,9 +330,21 @@ Mevzuat metinlerinde aynı kurum onlarca farklı çekim ve tarihsel adla geçer 
 2. **Kenar yükleme performansı (`:Entity` indeksi):** Etiketsiz `MATCH (a {id: ...})` yerine tüm düğümlere ortak `:Entity` etiketi + `UNIQUE` kısıtı eklenerek 19.128 kenarın yüklenme süresi ~2,5 dakikadan **~12 saniyeye** (~12× hızlanma) indirildi.
 
 #### Canlı Neo4j Doğrulama Sonuçları (`verify_step6_neo4j.py`)
-- **Canlı Düğüm / Kenar:** **10.940 düğüm** (16 gerçek + 640 dış stub `Norm`), **19.128 kenar**, **0 yetim düğüm**.
+- **Canlı Düğüm / Kenar (Adım 6C kalite denetimi sonrası nihai durum):** **10.973 düğüm** (16 gerçek + 640 dış stub `Norm` [466 Kanun, 118 KHK, 43 `AYMKarari`, 7 CBK, 5 BKK, 1 Anayasa], 1.385 `Madde`, 2.956 `Fikra`, 1.355 `Bent`, 2.880 `Degisiklik`, 1.389 `Atif`, 91 `Tablo`, 34 `Kurum`, 120 `Kavram`), **19.161 kenar**, **0 yetim düğüm**.
 - **En çok atıf alan (merkezi) maddeler:** `657 Madde 36` (29 atıf), `657 Madde 4` (23 atıf), `657 Madde 68` (13 atıf), `4749 Madde 14` (10 atıf), `4734 Madde 13` (10 atıf).
 - **Hibrit Full-Text (BM25) arama testi:** `"gizlilik dereceli proje"` sorgusu doğrudan `KANUN:5202:MADDE:6` ve `KANUN:5202:MADDE:3:FIKRA:1:BENT:C` (kanuni tanım) düğümlerini ilk sırada getirdi.
+
+### 9.2. Adım 6C – Adım 7 Öncesi Neo4j Derin Kalite Denetimi ve Dış Stub Standardizasyonu
+
+Adım 7'ye (GraphRAG) geçmeden önce canlı Neo4j üzerinde kapsamlı bir yapısal denetim yapıldı ve 4 önemli detay kalıcı olarak giderildi:
+1. **Dış KHK/Kanun atıflarında tam hiyerarşi standardizasyonu:** Önceki yüklemede dış kanunların 34 adet fıkra/bent stub'ı doğrudan `:Madde` etiketiyle `Norm`'a bağlıydı (`KANUN:5510:MADDE:4:FIKRA:1:BENT:A`). Bunların tamamı gerçek 16 mevzuatla **birebir aynı hiyerarşi zincirine** (`:Norm -[:CONTAINS]-> :Madde -[:CONTAINS]-> :Fikra -[:CONTAINS]-> :Bent`, her katmanda `is_stub: true`) dönüştürüldü. Ayrıca 43 Anayasa Mahkemesi kararına ikincil **`:AYMKarari`** etiketi eklendi.
+2. **Dış stub norm adlarının normalizasyonu:** Dış kanun/KHK adlarındaki tarih önekleri ve çekim ekleri (*"20/11/2008 tarihli ve 5812 sayılı Kanunun"* → *"5812 sayılı Kanunu"*, *"703 sayılı KHK'nin"* → *"703 sayılı KHK"*) temizlendi.
+3. **Başlıklara yapışan üst simge rakamlarının temizlenmesi:** 13 maddenin başlık sonundaki ardışık dipnot rakamları (*"Tesis edilen sınıflar:2425"*, *"ön ilan232425"*) ardışık sayı kontrolüyle gerçek yıllara dokunulmadan temizlendi (`13 → 0`).
+4. **Boş yürürlükte fıkra düzeltmesi ve `name` etiketleri:** Satır içi değişiklik parantezi silinince metni boşalan 4 fıkra orijinal metniyle kurtarıldı; tüm 10.973 düğüme Neo4j Browser için okunaklı `name` etiketi eklendi.
+
+**Nihai kalite denetim tablosu (`verify_step6_neo4j.py`):**
+`Yetim=0 | Eksik name=0 | Yanlış etiketli stub=0 | Kirli başlık=0 | Boş yürürlükte fıkra=0 | Non-ONLINE indeks=0`
+
 
 
 
