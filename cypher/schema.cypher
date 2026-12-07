@@ -3,6 +3,9 @@
 // ============================================================================
 
 // 1. Benzersizlik Kısıtları (Uniqueness Constraints -> otomatik indeks oluşturur)
+CREATE CONSTRAINT entity_id_unique IF NOT EXISTS
+FOR (e:Entity) REQUIRE e.id IS UNIQUE;
+
 CREATE CONSTRAINT norm_id_unique IF NOT EXISTS
 FOR (n:Norm) REQUIRE n.id IS UNIQUE;
 

@@ -154,7 +154,13 @@ def build_graph_payload() -> dict[str, Any]:
     for s in stubs:
         ensure_stub_norm(s["norm_id"], s.get("ad_observed", ""))
 
-    # 2. Hiyerarşi (Adım 2) + Tablolar (Adım 0) + Değişiklikler (Adım 3) + Atıflar (Adım 4)
+    # 2. PASS 1: Tüm 16 gerçek normun hiyerarşi düğümlerini (Adım 2) ve tablolarını (Adım 0) yükle
+    # (Böylece cbk_7 -> kanun_657 gibi çapraz atıflar işlenirken gerçek hedef düğümler zaten all_node_ids içinde olur!)
+    step0_cache: dict[str, dict[str, Any]] = {}
+    step2_cache: dict[str, dict[str, Any]] = {}
+    step3_cache: dict[str, dict[str, Any]] = {}
+    step4_cache: dict[str, dict[str, Any]] = {}
+
     for n in norms_real:
         fid = n["file_id"]
         nid = n["norm_id"]
@@ -163,9 +169,10 @@ def build_graph_payload() -> dict[str, Any]:
         d2 = json.loads((STEP2_DIR / f"{fid}.json").read_text(encoding="utf-8"))
         d3 = json.loads((STEP3_DIR / f"{fid}.json").read_text(encoding="utf-8"))
         d4 = json.loads((cite_dir / f"{fid}.json").read_text(encoding="utf-8"))
+        step0_cache[fid], step2_cache[fid], step3_cache[fid], step4_cache[fid] = d0, d2, d3, d4
         clean_texts = d3.get("clean_texts", {})
 
-        # Tablolar (içerik tabloları)
+        # Tablolar
         for t in d0.get("tables", []):
             tid = f"{nid}:TABLO:{t['table_id']}"
             nodes["Tablo"].append(
@@ -259,6 +266,13 @@ def build_graph_payload() -> dict[str, Any]:
             )
             all_node_ids.add(bt["id"])
             edges["CONTAINS"].append({"src": bt["parent_id"], "dst": bt["id"]})
+
+    # 2B. PASS 2: Değişiklikler (Adım 3) ve Atıflar (Adım 4)
+    for n in norms_real:
+        fid = n["file_id"]
+        nid = n["norm_id"]
+        d3 = step3_cache[fid]
+        d4 = step4_cache[fid]
 
         # Adım 3: Degisiklik düğümleri ve kenarları
         for ev in d3.get("events", []):
@@ -421,29 +435,22 @@ def load_into_neo4j(payload: dict[str, Any], batch_size: int = 500) -> None:
                     session.run(q)
             print("[OK] schema.cypher kısıt ve indeksleri uygulandı.")
 
-            # 2. Düğümleri UNWIND + MERGE ile yükle
+            # 2. Düğümleri UNWIND + MERGE ile yükle (ortak :Entity etiketi O(1) indeks araması sağlar)
             for label, rows in payload["nodes"].items():
                 if not rows:
                     continue
-                cypher = f"UNWIND $rows AS row MERGE (n:{label} {{id: row.id}}) SET n += row"
+                cypher = f"UNWIND $rows AS row MERGE (n:Entity {{id: row.id}}) SET n:{label}, n += row"
                 for i in range(0, len(rows), batch_size):
                     session.run(cypher, rows=rows[i : i + batch_size])
                 print(f"[OK] Düğüm {label:12}: {len(rows):5} yüklendi")
 
-            # 3. Kenarları UNWIND + MERGE ile yükle
+            # 3. Kenarları UNWIND + MERGE ile yükle (:Entity indeksi ile saniyeler içinde biter)
             for etype, rows in payload["edges"].items():
                 if not rows:
                     continue
-                cypher = (
-                    f"UNWIND $rows AS row "
-                    f"MATCH (a {{id: row.src}}), (b {{id: row.dst}}) "
-                    f"MERGE (a)-[r:{etype}]->(b) "
-                    f"SET r += apoc.map.removeKeys(row, ['src', 'dst'])"
-                )
-                # APOC gereksiz kılsın diye sade Cypher kullan:
                 cypher_plain = (
                     f"UNWIND $rows AS row "
-                    f"MATCH (a {{id: row.src}}), (b {{id: row.dst}}) "
+                    f"MATCH (a:Entity {{id: row.src}}), (b:Entity {{id: row.dst}}) "
                     f"MERGE (a)-[r:{etype}]->(b)"
                 )
                 if etype == "ASSIGNS":

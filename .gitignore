@@ -20,3 +20,6 @@ Thumbs.db
 # Logs & temporary files
 *.log
 tmp/
+
+# Local Neo4j Docker volumes
+neo4j_data/
