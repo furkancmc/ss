@@ -345,6 +345,55 @@ Adım 7'ye (GraphRAG) geçmeden önce canlı Neo4j üzerinde kapsamlı bir yapı
 **Nihai kalite denetim tablosu (`verify_step6_neo4j.py`):**
 `Yetim=0 | Eksik name=0 | Yanlış etiketli stub=0 | Kirli başlık=0 | Boş yürürlükte fıkra=0 | Non-ONLINE indeks=0`
 
+---
+
+## 10. Alt Operasyon – Seçici Çok-Sekmeli Dış Madde Zenginleştirme (`external_hydration/`)
+
+- **Klasör:** `external_hydration/` (`src/e0_fetch_and_parse.py`, `e1_norms.py`, `e2_selective_slice.py`, `e3_amendments.py`, `e4_citations_hop.py`, `e4b_llm_citations.py`, `e5_entities.py`, `e6_merge_neo4j.py`)
+- **Ana Çıktılar:** `external_hydration/data/frontier_log.json`, `step_e1_norms.json`, `step_e2_hierarchy.json`, `step_e3_amendments.json`, `step_e4b_citations.json`, `_e4b_metrics.json`, `step_e5_entities.json`, `step_e6_neo4j_report.json` *(ham dış PDF'ler ve tam JSON'lar disk tasarrufu için `.gitignore` kapsamındadır)*
+
+### Neden bu alt operasyonu yaptık?
+Çekirdek 16 mevzuat (15 Kanun + `CBK:7`) grafı kurulduğunda, kritik bazı maddelerin elimizde PDF'i bulunmayan dış mevzuatların belirli maddelerine atıf yaptığı görüldü. Örneğin `CBK:7 Madde 8` doğrudan **`KHK:375 Ek Madde 25-26`** ve **`5510 sayılı Kanun Madde 4/1-(a),(c)`** hükümlerine gönderme yapıyordu; bu düğümler `is_stub: true` boş yer tutucu olduğu için GraphRAG bir soruda bu atfı izlediğinde dış maddenin içeriğini okuyamayacaktı.
+
+Buna karşılık atıf yapılan tüm 200+ dış kanunu (on binlerce alakasız maddeyi) topluca grafa gömmek savunma sanayii alan odağını bozacak ve anlamsal arama gürültüsü üretecekti. Bu yüzden **Seçici Çok-Sekmeli Zenginleştirme (Selective Multi-Hop Hydration)** stratejisi uygulandı:
+1. Sadece çekirdek 16 mevzuattan doğrudan belirli madde adresiyle sekilen dış maddeler (**Hop 1**) resmi `mevzuat.gov.tr` PDF'lerinden çekilip kesildi; koca kanunun geri kalan yüzlerce maddesi alınmadı.
+2. Kesilen Hop-1 maddelerinin kendi içindeki atıfları taranarak başka bir dış kanunun belirli bir maddesine sekiyorsa **Hop 2** ve **Hop 3** (`MAX_HOPS = 3`, `visited` döngü korumalı BFS) boyunca aynı şekilde sadece ilgili maddeler eklendi.
+3. Kesilen her dış maddeye, çekirdek 16 mevzuata uygulanan **aynı çıkarım hattının tamamı (`E0 → E1 → E2 → E3 → E4 → E4B → E5 → E6`)** uygulandı ve canlı Neo4j'deki eski dış stub düğümler `UNWIND + MERGE` ile silinmeden tam metinli gerçek düğümlere (`is_stub: false`, `source_layer: 'external_hydrated'`, `hydration_hop: 1|2|3`) yükseltildi.
+
+### Çok-Sekmeli Genişleme ve Yakınsama Tablosu (`frontier_log.json`)
+| Sekme (Hop) | İstenen Yeni Madde | İlgili Dış Mevzuat | Kesilip Zenginleştirilen Yeni Madde | Kümülatif Zenginleştirilmiş Madde |
+|---|---:|---:|---:|---:|
+| **Hop 1** *(Çekirdek 16 → Dış)* | 187 | 119 | **117** *(77 mevzuattan)* | **117** |
+| **Hop 2** *(Hop 1 → Dış)* | 96 | 56 | **81** | **198** |
+| **Hop 3** *(Hop 2 → Dış)* | 115 | 49 | **90** | **288** *(108 dış mevzuattan)* |
+
+*(PDF'i `mevzuat.gov.tr`'de bulunmayan eski/mülga kanunlar — ör. `5434`, `765`, `646 KHK` — kayıp olarak loglandı ve hata vermeden atlandı.)*
+
+### Yakalanan ve Düzeltilen 3 Önemli Teknik Detay
+1. **`mevzuat.gov.tr` Tertip Sırası (`1.5 → 1.4 → 1.3`):** İlk denemede 3. Tertip (`1.3.*`) 4. Tertip'ten (`1.4.*`) önce denendiği için `193` (Gelir Vergisi), `211` (TSK İç Hizmet) ve `213` (Vergi Usul) yerine 1922 tarihli eski kanun PDF'leri inmişti. Sıra **`1.5` (5. Tertip) → `1.4` (4. Tertip) → `1.3` (3. Tertip)** olarak düzeltilip doğrulandı.
+2. **Kısmi Zenginleştirilmiş Normlarda Kesin Hedefin Korunması:** Hop 3 sınırında kesilmeyen bir maddenin (ör. `4046 Md.21 → 4046 Md.26`) `PARTIAL_NORM_FALLBACK` ile norm düzeyine düşmemesi için yalnızca 16 tam çekirdek norm kapalı havuz (`real_norms`) olarak tutuldu; zenginleştirilmiş dış düğümler `RESOLVED_HYDRATED` ile içe yükseltilirken Hop-4+ hedefleri tam madde ID'siyle korundu (`needs_llm_review`: `153 → 40`).
+3. **LLM Doğrulaması (`E4B`) ve Sıfır Halüsinasyon:** `deepseek-v4.1-flash` (`workers=2`, `24 çağrı`, `154.611 token`, `0,2142 kredi`) ile 40 belirsiz atıftan **9'u kesin hedefe bağlandı, 31'i `GENERAL_NON_SPECIFIC`** olarak ayrıldı (**0 çözümsüz, 0 halüsinasyon**); 197 nüanslı atıftan **71'inin türü** bağlama göre düzeltildi.
+
+### Canlı Neo4j Önce vs. Sonra Karşılaştırması (`step_e6_neo4j_report.json`)
+| Metrik | Önce *(Sadece Çekirdek 16)* | Sonra *(Çekirdek 16 + Hop 1-3)* | Değişim |
+|---|---:|---:|---:|
+| Toplam Düğüm | 10.973 | **16.445** | **+5.472** |
+| Toplam Kenar | 19.161 | **29.518** | **+10.357** |
+| Tam Metinli `Norm` (`is_stub: false`) | 16 | **124** *(16 çekirdek + 108 dış)* | **+108** |
+| Tam Metinli `Madde` (`is_stub: false`) | 1.198 | **1.486** | **+288** |
+| Tam Metinli `Fikra` (`is_stub: false`) | 2.923 | **4.569** | **+1.646** |
+| Tam Metinli `Bent` (`is_stub: false`) | 1.349 | **2.094** | **+745** |
+| Toplam `Atif` / `Degisiklik` / `AYMKarari` | 1.389 / 2.880 / 43 | **2.666 / 4.029 / 67** | +1.277 / +1.149 / +24 |
+| Yeni Kanuni `Kavram` / `ASSIGNS` / `MENTIONS` | 120 / 234 / 3.214 | **193 / 312 / 4.713** | +73 / +78 / +1.499 |
+| Çekirdek atıflardan gerçek hedefe gidenler | 880 | **1.105** | **+225 içe yükseldi** |
+| Çekirdek atıflardan dış madde/fıkra/bent stub'ına gidenler | 221 | **82** | **%62,9 azaldı** |
+| `CBK:7` dış atıf çözünürlüğü | 4/8 iç, 4/8 boş stub | **8/8 (%100) tam metinli iç hedef** | `KHK:375 Ek Md.25-26`, `5510 Md.4/1-(a),(c)` doldu |
+
+**Birleştirme Sonrası Canlı Bütünlük Doğrulaması:**
+`Yetim=0 | Eksik name=0 | Yanlış etiketli stub=0 | Kirli başlık=0 | Boş yürürlükte fıkra=0 | 26/26 İndeks ONLINE`
+(Full-Text BM25 testinde `"hizmet akdi işveren"` sorgusu doğrudan yeni zenginleştirilen `KANUN:5510:MADDE:4:FIKRA:1:BENT:A` düğümünü ilk sırada getirdi.)
+
+
 
 
 
