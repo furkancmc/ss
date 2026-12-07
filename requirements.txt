@@ -16,6 +16,9 @@ protobuf==7.36.2
 psutil==7.2.2
 pydantic==2.14.4
 pydantic_core==2.50.5
+pymupdf==2.2
+pymupdf4llm==2.2
+pymupdf_layout==2.2
 python-dotenv==1.2.4
 pytz==2026.6
 PyYAML==6.0.4

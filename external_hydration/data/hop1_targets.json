@@ -1,0 +1,427 @@
+{
+  "KANUN:1111": [
+    "KANUN:1111:MADDE:10"
+  ],
+  "KANUN:1309": [
+    "KANUN:1309:EK_GECICI_MADDE:12",
+    "KANUN:1309:EK_GECICI_MADDE:13",
+    "KANUN:1309:MADDE:12",
+    "KANUN:1309:MADDE:4"
+  ],
+  "KANUN:1310": [
+    "KANUN:1310:MADDE:10"
+  ],
+  "KANUN:1327": [
+    "KANUN:1327:EK_GECICI_MADDE:20",
+    "KANUN:1327:MADDE:14",
+    "KANUN:1327:MADDE:43",
+    "KANUN:1327:MADDE:71",
+    "KANUN:1327:MADDE:90",
+    "KANUN:1327:MADDE:92"
+  ],
+  "KANUN:1402": [
+    "KANUN:1402:MADDE:2"
+  ],
+  "KANUN:160": [
+    "KANUN:160:MADDE:4"
+  ],
+  "KANUN:1739": [
+    "KANUN:1739:MADDE:58"
+  ],
+  "KANUN:1897": [
+    "KANUN:1897:MADDE:3",
+    "KANUN:1897:MADDE:4"
+  ],
+  "KANUN:193": [
+    "KANUN:193:MADDE:94"
+  ],
+  "KANUN:2004": [
+    "KANUN:2004:MADDE:26"
+  ],
+  "KANUN:211": [
+    "KANUN:211:MADDE:106"
+  ],
+  "KANUN:213": [
+    "KANUN:213:MADDE:267"
+  ],
+  "KANUN:2368": [
+    "KANUN:2368:MADDE:1"
+  ],
+  "KANUN:2377": [
+    "KANUN:2377:MADDE:1"
+  ],
+  "KANUN:2443": [
+    "KANUN:2443:MADDE:8"
+  ],
+  "KANUN:2547": [
+    "KANUN:2547:MADDE:38"
+  ],
+  "KANUN:2559": [
+    "KANUN:2559:EK_GECICI_MADDE:1",
+    "KANUN:2559:EK_GECICI_MADDE:2"
+  ],
+  "KANUN:2634": [
+    "KANUN:2634:MADDE:19"
+  ],
+  "KANUN:2876": [
+    "KANUN:2876:MADDE:97"
+  ],
+  "KANUN:2945": [
+    "KANUN:2945:MADDE:17"
+  ],
+  "KANUN:2954": [
+    "KANUN:2954:GECICI_MADDE:12",
+    "KANUN:2954:MADDE:37",
+    "KANUN:2954:MADDE:50"
+  ],
+  "KANUN:2985": [
+    "KANUN:2985:EK_MADDE:3",
+    "KANUN:2985:MADDE:5",
+    "KANUN:2985:MADDE:62"
+  ],
+  "KANUN:3056": [
+    "KANUN:3056:MADDE:35"
+  ],
+  "KANUN:3065": [
+    "KANUN:3065:MADDE:60"
+  ],
+  "KANUN:3269": [
+    "KANUN:3269:MADDE:12",
+    "KANUN:3269:MADDE:16"
+  ],
+  "KANUN:3289": [
+    "KANUN:3289:MADDE:30"
+  ],
+  "KANUN:3466": [
+    "KANUN:3466:MADDE:13",
+    "KANUN:3466:MADDE:15",
+    "KANUN:3466:MADDE:16"
+  ],
+  "KANUN:37": [
+    "KANUN:37:EK_GECICI_MADDE:12"
+  ],
+  "KANUN:3797": [
+    "KANUN:3797:MADDE:19"
+  ],
+  "KANUN:4046": [
+    "KANUN:4046:MADDE:9"
+  ],
+  "KANUN:4059": [
+    "KANUN:4059:MADDE:7"
+  ],
+  "KANUN:4353": [
+    "KANUN:4353:MADDE:22",
+    "KANUN:4353:MADDE:36"
+  ],
+  "KANUN:440": [
+    "KANUN:440:GECICI_MADDE:7",
+    "KANUN:440:MADDE:29"
+  ],
+  "KANUN:442": [
+    "KANUN:442:EK_MADDE:16",
+    "KANUN:442:MADDE:74"
+  ],
+  "KANUN:4447": [
+    "KANUN:4447:MADDE:48"
+  ],
+  "KANUN:4481": [
+    "KANUN:4481:MADDE:15"
+  ],
+  "KANUN:4572": [
+    "KANUN:4572:GECICI_MADDE:2"
+  ],
+  "KANUN:4721": [
+    "KANUN:4721:MADDE:12",
+    "KANUN:4721:MADDE:619",
+    "KANUN:4721:MADDE:621",
+    "KANUN:4721:MADDE:777",
+    "KANUN:4721:MADDE:778",
+    "KANUN:4721:MADDE:790",
+    "KANUN:4721:MADDE:791",
+    "KANUN:4721:MADDE:809",
+    "KANUN:4721:MADDE:810",
+    "KANUN:4721:MADDE:811",
+    "KANUN:4721:MADDE:917"
+  ],
+  "KANUN:4833": [
+    "KANUN:4833:MADDE:26"
+  ],
+  "KANUN:4857": [
+    "KANUN:4857:MADDE:2",
+    "KANUN:4857:MADDE:3"
+  ],
+  "KANUN:4904": [
+    "KANUN:4904:MADDE:3"
+  ],
+  "KANUN:4924": [
+    "KANUN:4924:MADDE:48"
+  ],
+  "KANUN:4954": [
+    "KANUN:4954:MADDE:24"
+  ],
+  "KANUN:4964": [
+    "KANUN:4964:MADDE:35"
+  ],
+  "KANUN:5000": [
+    "KANUN:5000:MADDE:26"
+  ],
+  "KANUN:5188": [
+    "KANUN:5188:MADDE:19",
+    "KANUN:5188:MADDE:20"
+  ],
+  "KANUN:5226": [
+    "KANUN:5226:MADDE:22"
+  ],
+  "KANUN:5237": [
+    "KANUN:5237:MADDE:174",
+    "KANUN:5237:MADDE:339",
+    "KANUN:5237:MADDE:340",
+    "KANUN:5237:MADDE:342",
+    "KANUN:5237:MADDE:53"
+  ],
+  "KANUN:5258": [
+    "KANUN:5258:MADDE:3",
+    "KANUN:5258:MADDE:48"
+  ],
+  "KANUN:5326": [
+    "KANUN:5326:MADDE:32"
+  ],
+  "KANUN:5345": [
+    "KANUN:5345:MADDE:29"
+  ],
+  "KANUN:5393": [
+    "KANUN:5393:MADDE:48",
+    "KANUN:5393:MADDE:49"
+  ],
+  "KANUN:5411": [
+    "KANUN:5411:MADDE:104",
+    "KANUN:5411:MADDE:130",
+    "KANUN:5411:MADDE:56"
+  ],
+  "KANUN:5431": [
+    "KANUN:5431:MADDE:25"
+  ],
+  "KANUN:5434": [
+    "KANUN:5434:MADDE:104",
+    "KANUN:5434:MADDE:14",
+    "KANUN:5434:MADDE:31",
+    "KANUN:5434:MADDE:64",
+    "KANUN:5434:MADDE:87",
+    "KANUN:5434:MADDE:92"
+  ],
+  "KANUN:5436": [
+    "KANUN:5436:GECICI_MADDE:2",
+    "KANUN:5436:MADDE:16"
+  ],
+  "KANUN:5441": [
+    "KANUN:5441:MADDE:5"
+  ],
+  "KANUN:5502": [
+    "KANUN:5502:MADDE:28"
+  ],
+  "KANUN:5510": [
+    "KANUN:5510:MADDE:4"
+  ],
+  "KANUN:5520": [
+    "KANUN:5520:MADDE:24"
+  ],
+  "KANUN:5577": [
+    "KANUN:5577:MADDE:1"
+  ],
+  "KANUN:5664": [
+    "KANUN:5664:MADDE:4"
+  ],
+  "KANUN:5673": [
+    "KANUN:5673:GECICI_MADDE:1"
+  ],
+  "KANUN:5737": [
+    "KANUN:5737:MADDE:79"
+  ],
+  "KANUN:5812": [
+    "KANUN:5812:MADDE:21"
+  ],
+  "KANUN:5902": [
+    "KANUN:5902:MADDE:25"
+  ],
+  "KANUN:5952": [
+    "KANUN:5952:MADDE:10",
+    "KANUN:5952:MADDE:13"
+  ],
+  "KANUN:5978": [
+    "KANUN:5978:MADDE:21"
+  ],
+  "KANUN:6009": [
+    "KANUN:6009:MADDE:13",
+    "KANUN:6009:MADDE:24"
+  ],
+  "KANUN:6083": [
+    "KANUN:6083:MADDE:10"
+  ],
+  "KANUN:6093": [
+    "KANUN:6093:MADDE:7"
+  ],
+  "KANUN:6098": [
+    "KANUN:6098:MADDE:360",
+    "KANUN:6098:MADDE:363",
+    "KANUN:6098:MADDE:55"
+  ],
+  "KANUN:6102": [
+    "KANUN:6102:MADDE:781"
+  ],
+  "KANUN:6114": [
+    "KANUN:6114:MADDE:2",
+    "KANUN:6114:MADDE:6"
+  ],
+  "KANUN:6172": [
+    "KANUN:6172:GECICI_MADDE:1",
+    "KANUN:6172:MADDE:48"
+  ],
+  "KANUN:6183": [
+    "KANUN:6183:MADDE:51"
+  ],
+  "KANUN:6245": [
+    "KANUN:6245:MADDE:33"
+  ],
+  "KANUN:6253": [
+    "KANUN:6253:GECICI_MADDE:15",
+    "KANUN:6253:GECICI_MADDE:2",
+    "KANUN:6253:MADDE:29"
+  ],
+  "KANUN:6306": [
+    "KANUN:6306:MADDE:8"
+  ],
+  "KANUN:6360": [
+    "KANUN:6360:GECICI_MADDE:1"
+  ],
+  "KANUN:6362": [
+    "KANUN:6362:MADDE:76"
+  ],
+  "KANUN:6446": [
+    "KANUN:6446:MADDE:3"
+  ],
+  "KANUN:6653": [
+    "KANUN:6653:MADDE:1",
+    "KANUN:6653:MADDE:2",
+    "KANUN:6653:MADDE:3"
+  ],
+  "KANUN:6676": [
+    "KANUN:6676:MADDE:17"
+  ],
+  "KANUN:6741": [
+    "KANUN:6741:MADDE:4"
+  ],
+  "KANUN:703": [
+    "KANUN:703:GECICI_MADDE:1",
+    "KANUN:703:MADDE:221"
+  ],
+  "KANUN:7062": [
+    "KANUN:7062:MADDE:12"
+  ],
+  "KANUN:7103": [
+    "KANUN:7103:MADDE:26"
+  ],
+  "KANUN:7161": [
+    "KANUN:7161:MADDE:31",
+    "KANUN:7161:MADDE:7"
+  ],
+  "KANUN:7176": [
+    "KANUN:7176:GECICI_MADDE:1"
+  ],
+  "KANUN:7197": [
+    "KANUN:7197:MADDE:1",
+    "KANUN:7197:MADDE:12"
+  ],
+  "KANUN:7280": [
+    "KANUN:7280:MADDE:1",
+    "KANUN:7280:MADDE:2",
+    "KANUN:7280:MADDE:3"
+  ],
+  "KANUN:7421": [
+    "KANUN:7421:MADDE:11"
+  ],
+  "KANUN:788": [
+    "KANUN:788:MADDE:238"
+  ],
+  "KANUN:832": [
+    "KANUN:832:MADDE:37"
+  ],
+  "KANUN:91": [
+    "KANUN:91:MADDE:17",
+    "KANUN:91:MADDE:19"
+  ],
+  "KANUN:926": [
+    "KANUN:926:MADDE:50"
+  ],
+  "KANUN:933": [
+    "KANUN:933:MADDE:4",
+    "KANUN:933:MADDE:8"
+  ],
+  "KANUN:99": [
+    "KANUN:99:MADDE:1"
+  ],
+  "KHK:178": [
+    "KHK:178:EK_MADDE:27",
+    "KHK:178:MADDE:146"
+  ],
+  "KHK:190": [
+    "KHK:190:MADDE:152"
+  ],
+  "KHK:203": [
+    "KHK:203:MADDE:33"
+  ],
+  "KHK:217": [
+    "KHK:217:MADDE:2"
+  ],
+  "KHK:241": [
+    "KHK:241:MADDE:39"
+  ],
+  "KHK:3056": [
+    "KHK:3056:MADDE:35"
+  ],
+  "KHK:375": [
+    "KHK:375:EK_MADDE:25",
+    "KHK:375:EK_MADDE:26",
+    "KHK:375:EK_MADDE:37",
+    "KHK:375:EK_MADDE:6",
+    "KHK:375:GECICI_MADDE:33"
+  ],
+  "KHK:388": [
+    "KHK:388:MADDE:6"
+  ],
+  "KHK:5": [
+    "KHK:5:MADDE:4"
+  ],
+  "KHK:631": [
+    "KHK:631:GECICI_MADDE:1"
+  ],
+  "KHK:642": [
+    "KHK:642:MADDE:5"
+  ],
+  "KHK:643": [
+    "KHK:643:MADDE:8"
+  ],
+  "KHK:644": [
+    "KHK:644:MADDE:37"
+  ],
+  "KHK:652": [
+    "KHK:652:EK_MADDE:4"
+  ],
+  "KHK:656": [
+    "KHK:656:MADDE:16"
+  ],
+  "KHK:666": [
+    "KHK:666:MADDE:5"
+  ],
+  "KHK:6758": [
+    "KHK:6758:MADDE:19"
+  ],
+  "KHK:700": [
+    "KHK:700:MADDE:81"
+  ],
+  "KHK:703": [
+    "KHK:703:MADDE:221"
+  ],
+  "KHK:8": [
+    "KHK:8:GECICI_MADDE:1"
+  ]
+}
