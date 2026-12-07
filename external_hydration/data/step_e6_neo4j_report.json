@@ -1,0 +1,155 @@
+{
+  "citation_source": "step_e4b_citations.json",
+  "upgraded_core_stub_citations": 139,
+  "before": {
+    "total_nodes": 10973,
+    "total_edges": 19161,
+    "real_norms": 16,
+    "core_norms": 16,
+    "hydrated_norms": 0,
+    "stub_norms": 640,
+    "real_maddes": 1198,
+    "hydrated_maddes": 0,
+    "stub_maddes": 187,
+    "real_fikras": 2923,
+    "stub_fikras": 33,
+    "real_bents": 1349,
+    "stub_bents": 6,
+    "atif_nodes": 1389,
+    "degisiklik_nodes": 2880,
+    "aym_nodes": 43,
+    "core_citations_pointing_to_real": 880,
+    "core_citations_pointing_to_stub_madde_or_below": 221
+  },
+  "after": {
+    "total_nodes": 16445,
+    "total_edges": 29518,
+    "real_norms": 124,
+    "core_norms": 16,
+    "hydrated_norms": 108,
+    "stub_norms": 803,
+    "real_maddes": 1486,
+    "hydrated_maddes": 288,
+    "stub_maddes": 190,
+    "real_fikras": 4569,
+    "stub_fikras": 45,
+    "real_bents": 2094,
+    "stub_bents": 14,
+    "atif_nodes": 2666,
+    "degisiklik_nodes": 4029,
+    "aym_nodes": 67,
+    "core_citations_pointing_to_real": 1105,
+    "core_citations_pointing_to_stub_madde_or_below": 82
+  },
+  "invariants": {
+    "orphans": 0,
+    "missing_name": 0,
+    "bad_stubs": 0,
+    "dirty_baslik": 0,
+    "empty_active_fikra": 0
+  },
+  "cbk7_after_sample": [
+    {
+      "kaynak": "CBK:7 Md.6 F.1 (f)",
+      "iliski": "EXCEPTS",
+      "hedef_id": "KANUN:3238:MADDE:10:FIKRA:2",
+      "hedef": "3238 Md.10 F.2",
+      "stub": false,
+      "katman": "core",
+      "metin_ozet": "Milli İstihbarat Teşkilatı Müsteşarlığının istihbarat ve güvenliğe ilişkin ihtiyaçları ile"
+    },
+    {
+      "kaynak": "CBK:7 Md.8 F.1",
+      "iliski": "REFERS_TO",
+      "hedef_id": "KANUN:657",
+      "hedef": "657 Devlet Memurları Kanunu",
+      "stub": false,
+      "katman": "core",
+      "metin_ozet": ""
+    },
+    {
+      "kaynak": "CBK:7 Md.8 F.2",
+      "iliski": "REFERS_TO",
+      "hedef_id": "KHK:375:EK_MADDE:26",
+      "hedef": "KHK:375 Ek Md.26",
+      "stub": false,
+      "katman": "external_hydrated",
+      "metin_ozet": "(Başlığı ile Birlikte Değişik:21/5/2025-7548/14 md.)\n\nCumhurbaşkanlığı, bakanlıklar ile di"
+    },
+    {
+      "kaynak": "CBK:7 Md.8 F.2",
+      "iliski": "REFERS_TO",
+      "hedef_id": "KANUN:5510:MADDE:4:FIKRA:1:BENT:A",
+      "hedef": "5510 Md.4 F.1 (a)",
+      "stub": false,
+      "katman": "external_hydrated",
+      "metin_ozet": "Hizmet akdi ile bir veya birden fazla işveren tarafından çalıştırılanlar,"
+    },
+    {
+      "kaynak": "CBK:7 Md.8 F.2",
+      "iliski": "REFERS_TO",
+      "hedef_id": "KANUN:5510:MADDE:4:FIKRA:1:BENT:C",
+      "hedef": "5510 Md.4 F.1 (c)",
+      "stub": false,
+      "katman": "external_hydrated",
+      "metin_ozet": "Kamu idarelerinde;"
+    },
+    {
+      "kaynak": "CBK:7 Md.8 F.2",
+      "iliski": "SANCTIONS_BY",
+      "hedef_id": "KANUN:657",
+      "hedef": "657 Devlet Memurları Kanunu",
+      "stub": false,
+      "katman": "core",
+      "metin_ozet": ""
+    },
+    {
+      "kaynak": "CBK:7 Md.8 F.3",
+      "iliski": "REFERS_TO",
+      "hedef_id": "KHK:375:EK_MADDE:25",
+      "hedef": "KHK:375 Ek Md.25",
+      "stub": false,
+      "katman": "external_hydrated",
+      "metin_ozet": "(Başlığı ile Birlikte Değişik:8/5/2025-7547/24 md.)\n\nHâkim ve savcılar ile bu meslekten sa"
+    },
+    {
+      "kaynak": "CBK:7 Md.8 F.4",
+      "iliski": "REFERS_TO",
+      "hedef_id": "KANUN:657:EK_MADDE:41",
+      "hedef": "657 Ek Md.41",
+      "stub": false,
+      "katman": "core",
+      "metin_ozet": "Bakanlıklar ile diğer kamu kurum ve kuruluşlarının teşkilatlanmalarına ilişkin Cumhurbaşka"
+    }
+  ],
+  "multihop_chain_sample": [
+    {
+      "hop0": "657 Geç.Md.41 F.1 (14)",
+      "r1": "REFERS_TO",
+      "hop1": "5502 Md.28 F.3",
+      "r2": "REFERS_TO",
+      "hop2": "5510 Md.4 F.1 (a)"
+    },
+    {
+      "hop0": "657 Geç.Md.48 F.1 (14)",
+      "r1": "REFERS_TO",
+      "hop1": "6114 Md.6 F.9",
+      "r2": "REFERS_TO",
+      "hop2": "5510 Md.4 F.1 (c)"
+    },
+    {
+      "hop0": "657 Geç.Md.41 F.1 (18)",
+      "r1": "REFERS_TO",
+      "hop1": "6114 Md.6 F.9",
+      "r2": "REFERS_TO",
+      "hop2": "5510 Md.4 F.1 (c)"
+    },
+    {
+      "hop0": "657 Geç.Md.48 F.1 (18)",
+      "r1": "REFERS_TO",
+      "hop1": "KHK:642 Md.5 F.3",
+      "r2": "REFERS_TO",
+      "hop2": "5510 Md.4 F.1 (a)"
+    }
+  ]
+}
