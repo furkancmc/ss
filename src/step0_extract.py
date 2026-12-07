@@ -1,0 +1,597 @@
+"""Adım 0 – PDF Yapısal Ayrıştırma (16 Mevzuat PDF → Yapısal JSON).
+
+Özellikler:
+1. PDF başına dinamik baskın gövde puntosu tespiti (12pt kanunlar + 9pt 3238 desteği).
+2. Vektörel ayırıcı çizgi (get_drawings), metinsel ayırıcı çizgi (–––––) ve
+   küçük punto dipnot bloğu sinyallerini birleştirerek gövde/dipnot ayrımı.
+3. Metne yapışan üst simge (superscript) dipnot numaralarını [FN:n] işaretçisine
+   çevirerek bağlamı koruma (örn. KANUNU123 → KANUNU[FN:123], konulur.5 → konulur.[FN:5]).
+4. PyMuPDF find_tables() ile vektörel tabloları tespit edip Markdown/satır-sütun
+   yapısıyla ayrı saklama ve gövde metninde [TABLE:T{sayfa}_{idx}] yer tutucu bırakma.
+5. Taranmış PDF'leri (metin yoğunluğu düşük) otomatik tespit edip yerel Windows
+   WinRT Türkçe OCR ile metne dökme.
+6. Her belge için kesintisiz body_text + sayfa karakter offset haritası (page_offsets)
+   + yapısal dipnot listesi + tablo listesi üretme.
+"""
+
+from __future__ import annotations
+
+import collections
+import json
+import re
+import sys
+from pathlib import Path
+from typing import Any
+
+import pymupdf
+
+from src.ocr_winrt import run_winrt_ocr_on_pdf
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+OUT_DIR = ROOT_DIR / "data" / "step0_parsed"
+
+DASH_SEP_RE = re.compile(r"^[–—\-_]{5,}\s*")
+FOOTNOTE_START_RE = re.compile(
+    r"^\s*(?:\((\d+)\)|(\d{1,3})\s+(?:[a-zçğıöşü]\s*[-–]|(?:\d{1,2}/\d{1,2}/\d{4}|Bu\s|Anayasa|AYM|bkz|Söz|2/7/2018|10/3/2011|Ek\s|Mülga)))",
+    re.IGNORECASE,
+)
+AMENDMENT_TABLE_KEYWORDS = (
+    "değiştiren kanun",
+    "iptal eden anayasa",
+    "yürürlüğe giriş tarihi",
+    "değişen veya iptal edilen maddeleri",
+    "ek ve değişiklik getiren mevzuat",
+)
+
+
+def derive_norm_id(pdf_path: Path) -> str:
+    """PDF dosya adından deterministik kısa norm kimliği üretir."""
+    name = pdf_path.stem
+    m = re.match(r"^(\d{3,4})\s+Sayılı", name, re.IGNORECASE)
+    if m:
+        return f"kanun_{m.group(1)}"
+    if "cumhurbaşkanlığı kararnamesi" in name.lower():
+        if "savunma sanayii" in name.lower():
+            return "cbk_7"
+        return "cbk_diger"
+    slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
+    return slug[:40]
+
+
+def is_scanned_pdf(doc: pymupdf.Document) -> bool:
+    """Sayfa başına ortalama karakter sayısı çok düşük ve görsel varsa taranmış kabul eder."""
+    total_chars = sum(len(p.get_text().strip()) for p in doc)
+    total_imgs = sum(len(p.get_images()) for p in doc)
+    avg_chars = total_chars / max(1, len(doc))
+    return avg_chars < 150 and total_imgs >= len(doc)
+
+
+def detect_dominant_font_size(doc: pymupdf.Document) -> float:
+    """Belgedeki karakter ağırlıklı en yaygın gövde font boyutunu bulur."""
+    counter: collections.Counter[float] = collections.Counter()
+    for page in doc:
+        pdict = page.get_text("dict")
+        for block in pdict["blocks"]:
+            if block["type"] != 0:
+                continue
+            for line in block["lines"]:
+                for span in line["spans"]:
+                    txt = span["text"].strip()
+                    if txt:
+                        counter[round(span["size"], 1)] += len(txt)
+    if not counter:
+        return 12.0
+    return counter.most_common(1)[0][0]
+
+
+def rect_overlaps(a: tuple[float, float, float, float], b: tuple[float, float, float, float], margin: float = 2.0) -> bool:
+    """İki dikdörtgenin (x0, y0, x1, y1) çakışıp çakışmadığını kontrol eder."""
+    return not (
+        a[2] <= b[0] - margin
+        or a[0] >= b[2] + margin
+        or a[3] <= b[1] - margin
+        or a[1] >= b[3] + margin
+    )
+
+
+def format_table_markdown(rows: list[list[str]]) -> str:
+    """Satır-sütun matrisini temiz Markdown tablosuna çevirir."""
+    if not rows:
+        return ""
+    max_cols = max(len(r) for r in rows)
+    clean_rows: list[list[str]] = []
+    for r in rows:
+        padded = [
+            re.sub(r"\s+", " ", (cell or "")).strip().replace("|", "\\|")
+            for cell in r
+        ]
+        while len(padded) < max_cols:
+            padded.append("")
+        clean_rows.append(padded)
+
+    header = "| " + " | ".join(clean_rows[0]) + " |"
+    sep = "| " + " | ".join(["---"] * max_cols) + " |"
+    body = ["| " + " | ".join(r) + " |" for r in clean_rows[1:]]
+    return "\n".join([header, sep] + body)
+
+
+def is_amendment_table(rows: list[list[str]]) -> bool:
+    """Tablonun kanun sonundaki değişiklik/yürürlük listesi olup olmadığını belirler."""
+    sample = " ".join(
+        (cell or "") for r in rows[:3] for cell in r
+    ).lower()
+    return any(kw in sample for kw in AMENDMENT_TABLE_KEYWORDS)
+
+
+def extract_page_tables(page: pymupdf.Page, page_num: int) -> list[dict[str, Any]]:
+    """PyMuPDF find_tables() ile gerçek vektörel tabloları (en az 2x2) çıkarır."""
+    tables_out: list[dict[str, Any]] = []
+    try:
+        found = page.find_tables()
+    except Exception:
+        return tables_out
+
+    for idx, tbl in enumerate(found.tables, start=1):
+        rows = tbl.extract()
+        if not rows or len(rows) < 2:
+            continue
+        max_cols = max(len(r) for r in rows)
+        if max_cols < 2:
+            continue
+        # En az 2 dolu hücre içermeyen sahte çerçeveleri ele
+        non_empty_cells = sum(
+            1 for r in rows for c in r if c and c.strip()
+        )
+        if non_empty_cells < 4:
+            continue
+
+        clean_rows = [
+            [re.sub(r"\s+", " ", (c or "")).strip() for c in r]
+            for r in rows
+        ]
+        bbox = [round(v, 2) for v in tbl.bbox]
+        tables_out.append(
+            {
+                "table_id": f"T{page_num}_{idx}",
+                "page": page_num,
+                "bbox": bbox,
+                "row_count": len(clean_rows),
+                "col_count": max_cols,
+                "is_amendment_table": is_amendment_table(clean_rows),
+                "rows": clean_rows,
+                "markdown": format_table_markdown(clean_rows),
+            }
+        )
+    return tables_out
+
+
+def find_footnote_hlines(
+    page: pymupdf.Page, table_bboxes: list[list[float]]
+) -> tuple[list[float], list[float]]:
+    """Sayfadaki tablo dışı yatay vektör çizgilerini döndürür.
+
+    Returns:
+        (short_fn_lines, wide_divider_lines):
+        - short_fn_lines: Standart mevzuat.gov.tr dipnot ayırıcı çizgileri (x0<150, width 40..300)
+        - wide_divider_lines: 3238 gibi eski şablonlarda dipnot bloğunu kapatan tam genişlik çizgiler (width > 350)
+    """
+    short_lines: list[float] = []
+    wide_lines: list[float] = []
+    for d in page.get_drawings():
+        r = d["rect"]
+        if r.height > 3.5 or r.width < 40:
+            continue
+        # Tablo içi çizgileri hariç tut
+        line_box = (r.x0, r.y0, r.x1, r.y1)
+        if any(rect_overlaps(line_box, tuple(tb), margin=4.0) for tb in table_bboxes):
+            continue
+        if 90 <= r.width <= 220 and r.x0 <= 85:
+            short_lines.append(r.y0)
+        elif r.width > 350:
+            wide_lines.append(r.y0)
+    return sorted(set(round(y, 1) for y in short_lines)), sorted(
+        set(round(y, 1) for y in wide_lines)
+    )
+
+
+def render_line_with_superscripts(
+    line: dict[str, Any], body_font_size: float, in_footnote: bool
+) -> tuple[str, int]:
+    """Bir satırdaki span'ları birleştirirken üst simge dipnot numaralarını [FN:x] yapar."""
+    parts: list[str] = []
+    sup_count = 0
+    sup_threshold = body_font_size - 2.0  # 12pt -> <=10pt (actual 8pt), 9pt -> <=7pt (actual 6-6.5pt)
+
+    for span in line["spans"]:
+        raw = span["text"]
+        if not raw:
+            continue
+        sz = round(span["size"], 1)
+        flags = span["flags"]
+        stripped = raw.strip()
+
+        is_sup_flag = bool(flags & 1)
+        is_small = sz <= sup_threshold
+        is_fn_token = bool(re.fullmatch(r"(?:\(\d{1,3}\)|\d{1,3})", stripped))
+
+        if (
+            not in_footnote
+            and stripped
+            and is_fn_token
+            and (is_sup_flag or is_small)
+        ):
+            # Örneğin 657 sayfa 1'de '123' tek span olarak gelirse olduğu gibi koru,
+            # parantezli '(1)' ise parantezleri soy
+            fn_label = stripped.strip("()")
+            parts.append(f"[FN:{fn_label}]")
+            sup_count += 1
+        elif in_footnote and stripped and is_fn_token and (is_sup_flag or sz <= body_font_size - 2.5):
+            # Dipnot içindeki baştaki dipnot numarası (ör. 6.5pt '1') -> okunaklı '[1] '
+            fn_label = stripped.strip("()")
+            parts.append(f"[{fn_label}] ")
+        else:
+            parts.append(raw)
+
+    text = "".join(parts)
+    # Çoklu boşlukları normalize et ama satır içi düzeni bozma
+    text = re.sub(r"[ \t]+", " ", text).strip()
+    return text, sup_count
+
+
+def extract_digital_pdf(
+    doc: pymupdf.Document, body_font_size: float
+) -> tuple[list[dict[str, Any]], int]:
+    """Metin tabanlı mevzuat PDF'lerini sayfa sayfa gövde, dipnot ve tablolara ayırır."""
+    pages_out: list[dict[str, Any]] = []
+    total_sups = 0
+    is_compact_template = body_font_size <= 9.5  # 3238 tarzı 9pt şablon
+
+    # 3238'de dipnot bir sayfanın sonunda açık kalıp sonraki sayfanın başında devam edebiliyor
+    carry_over_footnote = False
+
+    for page_idx, page in enumerate(doc, start=1):
+        tables = extract_page_tables(page, page_idx)
+        table_bboxes = [t["bbox"] for t in tables]
+        short_hlines, wide_hlines = find_footnote_hlines(page, table_bboxes)
+
+        # Standart 12pt şablonda sayfadaki dipnot ayırıcı Y eşiği (en alttaki sol-hizalı ayırıcı çizgi)
+        fn_line_y = short_hlines[-1] if (short_hlines and not is_compact_template) else None
+
+        pdict = page.get_text("dict")
+        # Gövde öğelerini (y0, text) olarak topla ki tablolar doğru dikey konuma [TABLE:id] diye girsin
+        body_items: list[tuple[float, str]] = []
+        footnote_lines: list[str] = []
+        page_sups = 0
+
+        for tbl in tables:
+            body_items.append((tbl["bbox"][1], f"[TABLE:{tbl['table_id']}]"))
+
+        # Metin bloklarını Y koordinatına göre sırala
+        text_blocks = [b for b in pdict["blocks"] if b["type"] == 0]
+        text_blocks.sort(key=lambda b: (b["bbox"][1], b["bbox"][0]))
+
+        in_compact_fn = carry_over_footnote if is_compact_template else False
+
+        for block in text_blocks:
+            bb = block["bbox"]
+            # Tablo bbox'ı içindeki metinleri gövdeden çıkar (zaten tables içinde yapısal var)
+            if any(rect_overlaps(bb, tuple(tb), margin=1.0) for tb in table_bboxes):
+                continue
+
+            # Bloktaki anlamlı font boyutları
+            block_sizes = [
+                round(s["size"], 1)
+                for l in block["lines"]
+                for s in l["spans"]
+                if s["text"].strip()
+            ]
+            if not block_sizes:
+                continue
+            block_max_sz = max(block_sizes)
+
+            # Blok satırlarını tek tek işle
+            if not is_compact_template:
+                # 14 standart 12pt kanun:
+                # 1) Vektörel dipnot çizgisinin altındaysa ve gövde puntosunda değilse (<= body - 0.5) kesin dipnot
+                # 2) Çizgi yoksa bile sayfanın alt kısmında (y0 > 380) ve baskın punto <= body - 0.8 (10pt/11pt) ise dipnot
+                is_fn_block = False
+                if (
+                    fn_line_y is not None
+                    and bb[1] >= fn_line_y - 2.0
+                    and block_max_sz <= body_font_size - 0.5
+                ):
+                    is_fn_block = True
+                elif bb[1] > 380.0 and block_max_sz <= body_font_size - 0.8:
+                    is_fn_block = True
+
+                block_lines_text: list[str] = []
+                for line in block["lines"]:
+                    txt, sc = render_line_with_superscripts(
+                        line, body_font_size, in_footnote=is_fn_block
+                    )
+                    page_sups += sc
+                    if txt:
+                        block_lines_text.append(txt)
+
+                if not block_lines_text:
+                    continue
+
+                joined = "\n".join(block_lines_text)
+                if is_fn_block:
+                    footnote_lines.append(joined)
+                else:
+                    body_items.append((bb[1], joined))
+            else:
+                # 3238 kompakt 9pt şablon: satır bazlı dipnot durum makinesi
+                # Dipnot: '–––––' çizgisiyle başlar; sayfa ortasındaki geniş yatay çizgi (wide_hlines)
+                # veya 'Madde X' / bent başlangıcıyla biter.
+                for line in block["lines"]:
+                    ly0 = line["bbox"][1]
+                    raw_line_text = "".join(s["text"] for s in line["spans"]).strip()
+                    if not raw_line_text:
+                        continue
+
+                    # Eğer önceki satır dipnot modundaysa ve aradan tam genişlik çizgi geçtiyse dipnot biter
+                    if in_compact_fn and any(ly0 > wy for wy in wide_hlines):
+                        # Bu çizgiyi tükettik mi diye kontrol etmek için sadece satırın hemen üstündeki çizgilere bak
+                        # Eğer satır 'Madde ' veya bent/başlık gibi yeni hükümle başlıyorsa kesin çık
+                        pass
+
+                    # Geniş yatay çizginin hemen altında dipnot kapanır (3238 p1 y=447, p2 y=139 ve y=489.6)
+                    if in_compact_fn:
+                        # Eğer bu satırla bir önceki satır arasında geniş çizgi varsa veya
+                        # satır açıkça yeni bir Madde/başlık başlatıyorsa dipnottan çık
+                        if re.match(
+                            r"^(?:Madde\s+\d|Ek\s+Madde|Geçici\s+Madde|Savunma\s+Sanayii\s+İcra|[a-zçğıöşü]\)\s)",
+                            raw_line_text,
+                            re.IGNORECASE,
+                        ):
+                            in_compact_fn = False
+
+                    if DASH_SEP_RE.match(raw_line_text):
+                        in_compact_fn = True
+                        cleaned_after_dash = DASH_SEP_RE.sub("", raw_line_text).strip()
+                        if cleaned_after_dash:
+                            footnote_lines.append(cleaned_after_dash)
+                        continue
+
+                    # 3238 p1 özel: künye bloğundaki (1)/(2) dipnotları 8.0pt ile başlar
+                    line_sizes = [
+                        round(s["size"], 1) for s in line["spans"] if s["text"].strip()
+                    ]
+                    if (
+                        not in_compact_fn
+                        and line_sizes
+                        and max(line_sizes) <= 8.0
+                        and re.match(r"^\(\d+\)\s+\d{1,2}/\d{1,2}/\d{4}", raw_line_text)
+                    ):
+                        in_compact_fn = True
+
+                    txt, sc = render_line_with_superscripts(
+                        line, body_font_size, in_footnote=in_compact_fn
+                    )
+                    page_sups += sc
+                    if not txt:
+                        continue
+
+                    if in_compact_fn:
+                        footnote_lines.append(txt)
+                        # Eğer bu satırdan hemen sonra (0..18pt aşağıda) bir wide_hline varsa dipnot kapanır
+                        if any(0 <= (wy - line["bbox"][3]) <= 22.0 for wy in wide_hlines):
+                            in_compact_fn = False
+                    else:
+                        body_items.append((ly0, txt))
+
+        carry_over_footnote = in_compact_fn if is_compact_template else False
+
+        # Gövde öğelerini dikey sıraya koy
+        body_items.sort(key=lambda x: x[0])
+        page_body = "\n".join(item[1] for item in body_items if item[1].strip())
+
+        total_sups += page_sups
+        pages_out.append(
+            {
+                "page": page_idx,
+                "body_text": page_body,
+                "footnote_blocks": footnote_lines,
+                "tables": [t["table_id"] for t in tables],
+                "table_objects": tables,
+                "superscript_count": page_sups,
+            }
+        )
+
+    return pages_out, total_sups
+
+
+def parse_structured_footnotes(pages: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Sayfalardaki ham dipnot satırlarını numaralı yapısal dipnot listesine dönüştürür."""
+    footnotes: list[dict[str, Any]] = []
+    current: dict[str, Any] | None = None
+
+    fn_entry_re = re.compile(r"^(?:\[(\d{1,3})\]|\((\d{1,3})\))\s*(.*)$")
+
+    for p in pages:
+        pnum = p["page"]
+        for block in p.get("footnote_blocks", []):
+            for raw_line in block.splitlines():
+                line = raw_line.strip()
+                if not line:
+                    continue
+                # Aynı satırda birden fazla dipnot başlamış olabilir mi? (örn. 3238: '... (2) 15/8/2017...')
+                # Önce satır başı kontrolü
+                m = fn_entry_re.match(line)
+                if m:
+                    label = m.group(1) or m.group(2)
+                    rest = m.group(3).strip()
+                    if current is not None:
+                        footnotes.append(current)
+                    current = {
+                        "id": f"FN_{len(footnotes) + 1}",
+                        "label": label,
+                        "page": pnum,
+                        "text": rest,
+                    }
+                else:
+                    if current is None:
+                        current = {
+                            "id": f"FN_{len(footnotes) + 1}",
+                            "label": "?",
+                            "page": pnum,
+                            "text": line,
+                        }
+                    else:
+                        current["text"] = (current["text"] + " " + line).strip()
+
+    if current is not None:
+        footnotes.append(current)
+    return footnotes
+
+
+def assemble_document(
+    pdf_path: Path,
+    norm_id: str,
+    extraction_method: str,
+    body_font_size: float | None,
+    pages: list[dict[str, Any]],
+    total_sups: int,
+) -> dict[str, Any]:
+    """Sayfa çıktılarını kesintisiz body_text + page_offsets + footnotes + tables olarak toplar."""
+    body_parts: list[str] = []
+    page_offsets: list[dict[str, int]] = []
+    all_tables: list[dict[str, Any]] = []
+    cursor = 0
+
+    clean_pages: list[dict[str, Any]] = []
+    for p in pages:
+        text = p["body_text"].strip()
+        if body_parts and text:
+            # Önceki sayfa cümle ortasında bittiyse boşlukla, aksi halde satır sonuyla bağla
+            prev_text = body_parts[-1]
+            sep = (
+                " "
+                if prev_text
+                and prev_text[-1] not in ".!?:;)]"
+                and not text.startswith(("[TABLE:", "Madde ", "MADDE ", "Ek ", "Geçici ", "BÖLÜM", "KISIM"))
+                else "\n"
+            )
+            body_parts.append(sep)
+            cursor += len(sep)
+
+        start = cursor
+        body_parts.append(text)
+        cursor += len(text)
+        end = cursor
+
+        page_offsets.append(
+            {"page": p["page"], "start_char": start, "end_char": end}
+        )
+
+        tbl_objs = p.get("table_objects", [])
+        all_tables.extend(tbl_objs)
+
+        clean_pages.append(
+            {
+                "page": p["page"],
+                "body_text": text,
+                "footnote_blocks": p.get("footnote_blocks", []),
+                "tables": p.get("tables", []),
+                "superscript_count": p.get("superscript_count", 0),
+            }
+        )
+
+    full_body = "".join(body_parts)
+    footnotes = parse_structured_footnotes(clean_pages)
+    amendment_table_count = sum(1 for t in all_tables if t.get("is_amendment_table"))
+
+    return {
+        "norm_id": norm_id,
+        "source_file": pdf_path.name,
+        "extraction_method": extraction_method,
+        "stats": {
+            "page_count": len(clean_pages),
+            "body_font_size": body_font_size,
+            "total_body_chars": len(full_body),
+            "footnote_count": len(footnotes),
+            "table_count": len(all_tables),
+            "amendment_table_count": amendment_table_count,
+            "superscript_count": total_sups,
+        },
+        "body_text": full_body,
+        "page_offsets": page_offsets,
+        "footnotes": footnotes,
+        "tables": all_tables,
+        "pages": clean_pages,
+    }
+
+
+def process_pdf(pdf_path: Path) -> dict[str, Any]:
+    """Tek bir PDF dosyasını yapısal olarak ayrıştırır."""
+    norm_id = derive_norm_id(pdf_path)
+    doc = pymupdf.open(str(pdf_path))
+    try:
+        if is_scanned_pdf(doc):
+            doc.close()
+            pages = run_winrt_ocr_on_pdf(pdf_path, dpi=350, lang="tr")
+            return assemble_document(
+                pdf_path=pdf_path,
+                norm_id=norm_id,
+                extraction_method="winrt_ocr_tr",
+                body_font_size=None,
+                pages=pages,
+                total_sups=0,
+            )
+
+        body_font_size = detect_dominant_font_size(doc)
+        pages, total_sups = extract_digital_pdf(doc, body_font_size)
+        return assemble_document(
+            pdf_path=pdf_path,
+            norm_id=norm_id,
+            extraction_method="pymupdf_structural",
+            body_font_size=body_font_size,
+            pages=pages,
+            total_sups=total_sups,
+        )
+    finally:
+        if not doc.is_closed:
+            doc.close()
+
+
+def main() -> None:
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    pdf_files = sorted(ROOT_DIR.glob("*.pdf"))
+    if not pdf_files:
+        print("Hata: Kök dizinde PDF bulunamadı.", file=sys.stderr)
+        sys.exit(1)
+
+    summary: list[dict[str, Any]] = []
+    for pdf_path in pdf_files:
+        result = process_pdf(pdf_path)
+        out_path = OUT_DIR / f"{result['norm_id']}.json"
+        out_path.write_text(
+            json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        st = result["stats"]
+        summary.append(
+            {
+                "norm_id": result["norm_id"],
+                "source_file": result["source_file"],
+                "extraction_method": result["extraction_method"],
+                **st,
+            }
+        )
+        print(
+            f"[OK] {result['norm_id']:12} | method={result['extraction_method']:18} "
+            f"| pages={st['page_count']:3} | body_chars={st['total_body_chars']:7} "
+            f"| fn={st['footnote_count']:4} | sup={st['superscript_count']:4} "
+            f"| tbl={st['table_count']:2} (amend={st['amendment_table_count']:2})"
+        )
+
+    summary_path = OUT_DIR / "_summary.json"
+    summary_path.write_text(
+        json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    print(f"\nToplam {len(summary)} PDF işlendi -> {OUT_DIR}")
+
+
+if __name__ == "__main__":
+    main()
