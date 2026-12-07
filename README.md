@@ -20,9 +20,12 @@ Savunma sanayii ve kamu hukuku eksenindeki 16 mevzuat PDF'inden (15 Kanun + 1 Cu
 - 657 Sayılı Devlet Memurları Kanunu
 - Savunma Sanayii Başkanlığı Hakkında Cumhurbaşkanlığı Kararnamesi
 
+## Tez Dokümantasyonu
+Her adımın *ne yaptık, neden böyle yaptık, nasıl uyguladık ve nasıl doğruladık* kayıtları sade Türkçe ile [docs/TEZ_METODOLOJI.md](docs/TEZ_METODOLOJI.md) dosyasında tutulmaktadır.
+
 ## Planlanan Çıkarım Hattı
-1. **Adım 0 – PDF Yapısal Ayrıştırma:** Gövde metni, dipnot, üst/alt bilgi ve tablo ayrımı (+ taranmış CBK için OCR / dijital kaynak).
-2. **Adım 1 – Künye & Norm Tipi:** Kanun/KHK/CBK künye çıkarımı ve doğrulama.
+1. **Adım 0 – PDF Yapısal Ayrıştırma:** ✅ Tamamlandı (`src/step0_extract.py`, `src/ocr_winrt.py`, `data/step0_parsed/`)
+2. **Adım 1 – Künye & Norm Tipi:** ✅ Tamamlandı (`src/step1_norms.py`, `data/step1_norms.json`)
 3. **Adım 2 – Hiyerarşi & Kanonik ID:** Kısım / Bölüm / Madde / Ek / Geçici / Mükerrer / Fıkra / Bent çıkarımı.
 4. **Adım 3 – Dipnot & Değişiklik Metadata:** Satır içi `(Değişik/Mülga/İptal)` etiketleri ve dipnotların `Degisiklik` düğümlerine bağlanması.
 5. **Adım 4 – Atıf Çıkarımı & Çözümleme:** Hibrit regex + LLM çözümleme, atıf türü sınıflandırması, kısayol kenarları ve `TRANSITIONAL_FOR`.

@@ -1,0 +1,118 @@
+# Tez Metodoloji ve Uygulama Günlüğü: Türk Mevzuatından Bilgi Grafı ve GraphRAG Kurulumu
+
+Bu belge, savunma sanayii ve kamu hukuku eksenindeki **16 resmî mevzuat PDF'inden** (15 Kanun + 1 Cumhurbaşkanlığı Kararnamesi) **Neo4j Bilgi Grafı** ve **GraphRAG** sistemi kurarken izlediğimiz her adımı; **ne yaptık, neden böyle yaptık, nasıl uyguladık, hangi sorunlarla karşılaştık ve nasıl doğruladık** sorularına sade, anlaşılır ve kanıtlı biçimde cevap verecek şekilde kayıt altına alır.
+
+> **Not:** Bu belge canlı bir tez günlüğüdür. Projedeki her yeni adım tamamlandığında bu dosyaya ilgili bölüm eklenir ve GitHub deposuna işlenir.
+
+---
+
+## 1. Projenin Amacı ve Genel Mimari Yaklaşım
+
+### Neyi çözmeye çalışıyoruz?
+Klasik arama veya düz vektör tabanlı RAG (Retrieval-Augmented Generation) sistemleri, kanun metinlerini sabit boyutlu parçalara (örneğin 500 kelimelik bloklara) böler. Oysa hukuk metinleri düz bir yazı değildir; **sıkı bir hiyerarşiye** (*Kanun → Kısım → Bölüm → Madde → Fıkra → Bent*) ve **yoğun çapraz atıf ağına** (*"657 sayılı Kanunun 48 inci maddesi"*, *"yukarıdaki fıkra hariç"*, *"bu maddenin uygulanmasında geçici 10 uncu madde..."*) sahiptir.
+
+Bir soruyu doğru cevaplamak için çoğu zaman tek bir paragraf yetmez; o maddenin **istisnasını**, **tanımını**, **atıf yaptığı başka bir kanunu** ve **geçici maddesini** birlikte görmek gerekir. Bu yüzden mevzuatı düz metin yığını yerine **ilişkisel bir Bilgi Grafına (Knowledge Graph)** dönüştürüp GraphRAG ile sorgulanabilir hale getiriyoruz.
+
+### Neden "Önce Kural/Regex, Sonra LLM" (Hibrit) Mimari Seçtik?
+Tüm PDF'leri doğrudan bir yapay zekâ modeline (LLM) verip graf çıkarttırmak yerine **hibrit ve aşamalı** bir hat tasarladık:
+
+1. **Tekrarlanabilirlik (Deterministiklik):** Kanun numarası, madde/fıkra hiyerarşisi, dipnot ayrımı ve açık kanun atıfları kurallı yapılardır. Bunları kodla (PyMuPDF + Regex) çıkardığımızda aynı PDF'i 100 kez çalıştırsak bile birebir aynı sonucu alırız. Bilimsel bir tez için tekrarlanabilirlik şarttır.
+2. **Maliyet ve Halüsinasyon Kontrolü:** LLM yalnızca kuralların tek başına çözemediği dar ve belirsiz alanlarda (*göreli atıf çözümleme, atıf türü sınıflandırma, kurum/kavram ayrıştırma*) devreye girecektir.
+3. **Aşamalı Ara Çıktılar (JSON):** Her adım kendi çıktısını `data/stepX_...` altına yazar. Böylece bir hata olduğunda sorunun hangi aşamadan kaynaklandığını hemen görebiliyor ve tezde her aşamanın doğruluğunu ayrı ayrı raporlayabiliyoruz.
+4. **Küçükten Büyüğe Test Stratejisi:** Kurallar önce küçük ve temiz kanunlarda (`5202` – 6 sayfa) denenir, ardından Türk mevzuatının en karmaşık örneklerinden biri olan `657 sayılı Devlet Memurları Kanunu` (202 sayfa, 356 dipnot, 52 tablo) ve farklı şablona sahip `3238 sayılı Kanun` üzerinde stres testinden geçirilir.
+
+---
+
+## 2. Veri Seti Özeti
+
+Çalışmada toplam **16 mevzuat PDF'i** (556 sayfa, 7,54 MB) kullanılmaktadır:
+- **15 adet Kanun** (`244, 2531, 2886, 2920, 3212, 3238, 3833, 4734, 4735, 4749, 5018, 5201, 5202, 6136, 657`) — dijital metin tabanlı PDF.
+- **1 adet Cumhurbaşkanlığı Kararnamesi** (`7 sayılı Savunma Sanayii Başkanlığı Hakkında CBK`) — 3 sayfalık taranmış görsel tabanlı PDF.
+
+---
+
+## 3. Adım 0 – PDF Yapısal Ayrıştırma ve Yerel Türkçe OCR
+
+- **Kodlar:** `src/step0_extract.py`, `src/ocr_winrt.py`, `src/verify_step0.py`
+- **Çıktılar:** `data/step0_parsed/*.json` (16 belge + `_summary.json`)
+
+### Ne yaptık?
+Ham PDF dosyalarını doğrudan düz `.txt` metnine dökmek yerine, her belgenin **sayfa düzenini (koordinat, font boyutu, üst simge, çizgiler ve tablolar)** analiz ederek temiz ve yapısal JSON dosyalarına çevirdik.
+
+### Neden düz metin çıkarımı (basit `get_text()`) yerine yapısal ayrıştırma yaptık?
+16 PDF'i incelediğimizde, düz metin çıkarımının tüm projeyi bozacak **5 kritik problem** ürettiğini gerçek veriler üzerinde gördük:
+
+1. **Sayfa altındaki dipnotlar cümleleri ortadan bölüyordu:**
+   - *Gerçek örnek (`657 sayılı Kanun`, Sayfa 1 → 2):* Madde 1'in bir cümlesi 1. sayfanın sonunda yarım kalıyor, altına 10 punto boyutunda uzun bir değişiklik dipnotu (`217 sayılı KHK...`) giriyor, cümle 2. sayfanın başında devam ediyordu. Sayfalar düz birleştirildiğinde o dipnot, Madde 1'in tam ortasına girip cümleyi parçalıyordu.
+   - *Çözüm:* Dipnot blokları gövde metninden tamamen ayrılıp ayrı `footnotes` listesine alındı; böylece Sayfa 1 sonu ile Sayfa 2 başındaki cümle kesintisiz birleşti.
+
+2. **Üst simge (superscript) dipnot numaraları kelimelere yapışıyordu:**
+   - *Gerçek örnek (`657 sayılı Kanun`, Sayfa 1 ve 2):* Düz metinde başlık `DEVLET MEMURLARI KANUNU123`, Madde 2'nin sonu ise `Cumhurbaşkanınca yürürlüğe konulur.5` şeklinde çıkıyordu. Bu numaralar silinseydi hangi cümlenin hangi değişiklik dipnotuna bağlı olduğu kaybolacaktı; bırakılsaydı metin kirlenecekti.
+   - *Çözüm:* PyMuPDF'in `get_text("dict")` çıktısındaki üst simge bayrağı (`flags & 1`) ve küçük punto bilgisi kullanılarak bu numaralar `[FN:123]`, `[FN:5]` şeklinde temiz işaretçilere çevrildi.
+
+3. **Tüm PDF'ler aynı şablon ve font boyutunda değildi:**
+   - *Gerçek örnek (`3238 sayılı Kanun`):* Diğer 14 kanunda gövde 12 punto, dipnotlar 10–11 punto iken; `3238` belgesinde gövde **9 punto** idi. Üstelik aynı sayfada hem 8 punto dipnot bloğu hem de gövdeyle aynı boyutta (9 punto) olup sadece `––––––––––––––` tire çizgisiyle ayrılan dipnotlar bulunuyordu.
+   - *Çözüm:* Sabit punto eşiği yerine her PDF için **dinamik baskın gövde puntosu** hesaplandı. Dipnot ayrımı için 3 sinyal birlikte kullanıldı: (i) sol-hizalı vektörel ayırıcı çizgi (`get_drawings()`), (ii) metinsel tire çizgisi (`–––––`), (iii) gövdeden küçük puntolu dipnot blokları.
+
+4. **Tablolar düz metinde satır satır dağılıp anlamsızlaşıyordu:**
+   - *Gerçek örnek (`657 sayılı Kanun`, Sayfa 16 ve diğer 47 sayfa):* Öğrenim durumuna göre memuriyet giriş derece/kademe tablosu düz metinde `İlkokulu bitirenler / 15 / 1 / 7 / Son` şeklinde kopuk satırlara dönüşüyordu.
+   - *Çözüm:* PyMuPDF `find_tables()` ile tüm 16 PDF'te **91 vektörel tablo** tespit edildi (42'si kanun sonundaki değişiklik/yürürlük listesi, 49'u içerik tablosu/cetvel). Tablo alanları düz metinden çıkarılıp gövdeye `[TABLE:T16_1]` yer tutucusu bırakıldı; tabloların kendisi hem satır-sütun matrisi hem de temiz Markdown tablosu olarak `tables` alanına kaydedildi.
+
+5. **Cumhurbaşkanlığı Kararnamesi (CBK-7) taranmış görselden oluşuyordu:**
+   - *Gerçek örnek (`CBK-7`):* 3 sayfalık belgenin ilk 2 sayfasında **0 karakter** metin vardı, 3. sayfada ise yalnızca en alttaki imza yazısı metin olarak yer alıyordu.
+   - *Çözüm:* Belgenin taranmış olduğu otomatik algılandı (sayfa başı ortalama karakter < 150 ve görsel mevcut). Sayfalar 350 DPI PNG'ye dönüştürülüp Windows'un yerleşik Türkçe OCR motoru (`Windows.Media.Ocr`, `tr`) ile tamamen yerel ve ücretsiz olarak okundu. Kelime koordinatlarına `(Y, X)` göre satır sırası yeniden kuruldu ve OCR'ın ürettiği küçük Türkçe ligatür hataları (ör. `MADDE ı` → `MADDE 1`, `(l)` → `(1)`, `kullamm` → `kullanım`) deterministik kurallarla temizlendi.
+
+### Geliştirme Sırasında Yakalanan Hata ve Düzeltmesi
+İlk çalıştırmadan sonra yazdığımız otomatik tutarlılık betiği (`verify_step0.py`), `657 sayılı Kanun`'un 176. sayfasında alt başlıkların altındaki çizgilerin (`x0 = 106pt`, genişlik `283pt`) yanlışlıkla dipnot çizgisi sanıldığını ve alttaki 2 geçici maddenin dipnot kutusuna düştüğünü yakaladı.
+- **Düzeltme:** Gerçek dipnot ayırıcı çizgisi sol marja yaslı (`x0 <= 85pt`, genişlik `90–220pt`) olarak sınırlandı ve gövde puntosundaki (`12pt`) metinlerin dipnot sayılamayacağı kuralı eklendi.
+- **Sonuç:** `657` gövdesinde 3.901 karakterlik gerçek geçici madde metni kurtarıldı ve global doğrulamada **0 anomali** elde edildi.
+
+### Adım 0 Sayısal Çıktıları ve Doğrulama
+| Metrik | Değer |
+|---|---:|
+| İşlenen toplam PDF | 16 (15 dijital + 1 yerel OCR) |
+| Toplam sayfa sayısı | 556 |
+| Çıkarılan temiz gövde karakteri | 1.093.771 |
+| Yapısal olarak ayrılan dipnot sayısı | 746 |
+| Korunan satır içi üst simge (`[FN:n]`) | 738 |
+| Çıkarılan yapısal tablo sayısı | 91 (42 değişiklik listesi + 49 içerik tablosu) |
+| Etiketsiz/hatalı dipnot (`label == "?"`) | **0** |
+| Dipnota yanlış düşen madde sayısı | **0** |
+| Sayfa karakter offset tutarlılığı (`page_offsets`) | **16 / 16 geçerli** |
+
+---
+
+## 4. Adım 1 – Künye ve Norm Tipi Çıkarımı (`Norm` Düğümleri)
+
+- **Kod:** `src/step1_norms.py`
+- **Çıktı:** `data/step1_norms.json`
+
+### Ne yaptık?
+Adım 0'da temizlenen 16 belgenin başlangıç künye bloklarından her mevzuatın kimlik bilgilerini çıkararak grafın en üst katmanı olacak **16 adet `Norm` düğümünü** oluşturduk.
+
+### Hangi alanları çıkardık ve neden?
+| Alan | Örnek (`5202`) | Neden gerekli? |
+|---|---|---|
+| `norm_id` | `KANUN:5202`, `CBK:7` | Neo4j'de benzersiz birincil anahtar; alt düğümler (`KANUN:5202:MADDE:1`) buna bağlanır. |
+| `tur` & `no` | `KANUN`, `5202` | Kanun, KHK ve CBK ayrımı (normlar hiyerarşisi ve sorgu filtreleri için). |
+| `ad` & `ad_raw` | `Savunma Sanayii Güvenliği Kanunu` | Temiz okunaklı ad + PDF'teki orijinal ham başlık izi. |
+| `kabul_tarihi`, `rg_tarih` | `2004-06-29`, `2004-07-03` | ISO `YYYY-MM-DD` formatı; Neo4j'de tarih karşılaştırmaları ve kronolojik analiz için. |
+| `rg_sayi`, `dustur` | `25511`, `{tertip:5, cilt:43}` | Resmî kaynak izlenebilirliği (provenance). |
+| `title_footnotes` | `["1", "2", "3"]` | Başlığa bağlı değişiklik dipnotlarını (ör. kanun adının değişmesi) kaybetmemek için. |
+| `aliases` | `["5202 sayılı Kanun", ...]` | Adım 4'te (Atıf Çözümleme) numarasız veya eski adla yapılan atıfları doğru norma eşlemek için. |
+| `header_end_char` | `181` | Künyenin bitip ilk Kısım/Bölüm/Madde metninin başladığı tam karakter indeksi (Adım 2'ye temiz giriş). |
+| `is_stub` | `false` | Bizdeki 16 gerçek belge `false`; ileride atıf yapılan ama PDF'i elimizde olmayan dış kanunlar `true` olacak. |
+
+### Karşılaşılan Gerçek Şablon Farklılıkları ve Çözümleri
+16 belgenin tamamını taradığımızda tek tip regex'in kaçıracağı şu gerçek farklılıkları gördük ve koda ekledik:
+- **`4734 sayılı Kanun`:** `Kanun Numarası` yerine **`Kanunun Numarası`** yazıyordu.
+- **`3238 sayılı Kanun`:** `Yayımlandığı Resmî Gazete` yerine kısaltılmış **`Yayımlandığı R.Gazete`** yazıyordu ve başlık sonunda `(1)(2)` vardı.
+- **`4749 sayılı Kanun`:** Kısa başlığın hemen altında 4 satırlık parantez içi uzun kanun adı yer alıyordu; bu metin `ad_uzun` alanına ayrıldı.
+- **`657`, `2920`, `6136` sayılı Kanunlar:** Üst simgeler tek blokta bitişik geliyordu (`[FN:123]`, `[FN:12]`). Bunlar sayfa 1 dipnot etiketleriyle doğrulanarak ayrı ayrı `["1", "2", "3"]` ve `["1", "2"]` listelerine açıldı.
+- **`244 sayılı Kanun`:** Kanunun güncel metindeki adı 703 sayılı KHK ile değişmiş (`Bazı Andlaşmaların Yapılması için Cumhurbaşkanına Yetki Verilmesi Hakkında Kanun`), ancak eski adı dosya adında duruyordu. Eski ad otomatik olarak `aliases` listesine eklendi; böylece eski kanunlarda bu eski ada yapılan atıflar da yakalanabilecek.
+- **`CBK:7`:** PDF'te `Kararname Numarası: 7` dışında Resmî Gazete/Düstur bloğu bulunmuyor. Veri sadakatini korumak (kaynakta olmayan bilgiyi uydurmamak) için bu alanlar bilinçli olarak `null` bırakıldı.
+
+### Adım 1 Doğrulama Sonucu
+- **16 / 16 norm** eksiksiz çıkarıldı (15 `KANUN`, 1 `CBK`).
+- 15 kanunun tamamında `kabul_tarihi`, `rg_tarih`, `rg_sayi` ve `dustur` alanları %100 dolu ve geçerli ISO tarih formatında doğrulandı.
+- Tüm 16 belgede `header_end_char` değerinin tam olarak ilk `KISIM` / `BÖLÜM` / `Madde 1` başlangıcına oturduğu kontrol edildi.
