@@ -252,5 +252,42 @@ Her yürürlükteki düğüm (çift sayımı önlemek için `Bent`, `Fıkra` ve 
 | Geçersiz kaynak / hedef / öz-döngü hatası | **0 / 0 / 0** |
 | Altın kontrol (`CBK:7`: 8/8 atıf, `KANUN:5202`: 10 atıf) | **%100 geçti** |
 
+---
+
+## 8. Adım 5A – Kanonik Kurumlar, Kanuni Kavramlar ve Deontik Görev/Yetki (`ASSIGNS`)
+
+- **Kod:** `src/step5_entities.py`
+- **Çıktılar:** `data/step5_entities/kurumlar.json`, `kavramlar.json`, `relations.json`, `_summary.json`
+
+### Ne yaptık?
+Temiz metinler (`clean_texts`) üzerinde kurumları, kanunların kendi `Tanımlar` maddelerinde tanımladığı hukuki kavramları ve kurumlara verilen **yetki / yükümlülük / yasak** ilişkilerini (`ASSIGNS`) deterministik olarak çıkardık.
+
+### Neden Varlık Tekilleştirme (Entity Resolution) yaptık?
+Mevzuat metinlerinde aynı kurum onlarca farklı çekim ve tarihsel adla geçer (*"Maliye Bakanlığı"*, *"Maliye Bakanlığınca"*, *"Hazine Müsteşarlığı"*, *"Hazine ve Maliye Bakanlığı"*; ya da `5202`'de *"Makam"* = Millî Savunma Bakanlığı, `CBK:7`'de *"Başkanlık"* = Savunma Sanayii Başkanlığı). Tekilleştirme yapılmasaydı aynı kurum grafta 10 ayrı düğüm olur ve GraphRAG / Leiden kümelemesi dağılırdı.
+- **34 kanonik `Kurum` düğümü** oluşturuldu; 703 sayılı KHK ile yetkileri Cumhurbaşkanına devredilen **Bakanlar Kurulu** tarihsel doğruluk için ayrı düğüm olarak tutulup `[:SUCCEEDED_BY {via: "KHK:703"}]` kenarıyla `KURUM:CUMHURBASKANI`'na bağlandı.
+- Tüm 9 `Tanımlar` maddesinden **120 resmî hukuki `Kavram`** (sıfır gürültü, doğrudan kanuni tanım metniyle) ve `DEFINES` kenarları çıkarıldı; kanunlar arası ortak kavramlar (`Sözleşme`, `Teklif`, `Proje`, `İhale Dokümanı`, `Yüklenici` vb.) `MENTIONS` kenarlarıyla bağlandı.
+- Deontik kalıplarla **234 `ASSIGNS`** kenarı üretildi (`YETKI`: **189**, `YUKUMLULUK`: **29**, `YASAK`: **16**).
+
+### Adım 5A Sayısal Özeti
+| Metrik | Değer |
+|---|---:|
+| Kanonik `Kurum` düğümü | **34** |
+| Kanuni `Kavram` düğümü | **120** |
+| `ASSIGNS` (Yetki / Yükümlülük / Yasak) | **234** *(189 / 29 / 16)* |
+| `DEFINES` / `MENTIONS` (Kurum + Kavram) / `SUCCEEDED_BY` | **126** / **3.214** *(1.207 + 2.007)* / **1** |
+
+---
+
+## 9. Adım 6A – Neo4j Şeması, İdempotent Yükleyici ve Çevrimdışı Graf Bütünlüğü
+
+- **Kodlar:** `cypher/schema.cypher`, `src/step6_neo4j_load.py`
+- **Çıktı:** `data/step6_graph_inventory.json`
+
+### Ne yaptık?
+- Neo4j 5.x için tüm 12 düğüm tipinin benzersizlik kısıtlarını (`CREATE CONSTRAINT ... IS UNIQUE`), sorgu indekslerini, hibrit arama için **Full-Text (BM25) indeksini** (`mevzuat_fulltext_idx`) ve Adım 7 vektör indeksi şablonunu içeren `cypher/schema.cypher` dosyasını yazdık.
+- Tüm çıkarım katmanlarını tek seferde idempotent `UNWIND + MERGE` toplu sorgularıyla yükleyen ve Neo4j sunucusu olmadan da tüm düğüm/kenar uçlarını doğrulayabilen (`--dry-run`) `src/step6_neo4j_load.py` modülünü geliştirdik.
+- Çevrimdışı bütünlük doğrulaması (`--dry-run`) sonucu: **10.948 düğüm** (16 gerçek + 640 dış stub `Norm`, 1.399 `Madde`, 2.923 `Fikra`, 1.349 `Bent`, 2.880 `Degisiklik`, 1.389 `Atif`, 91 `Tablo`, 34 `Kurum`, 120 `Kavram`...) ve **19.126 kenar** üzerinde **0 kırık/eksik uçlu kenar** doğrulandı. *(Adım 4B tamamlandığında envanter 4B sonuçlarıyla güncellenecektir.)*
+
+
 
 
