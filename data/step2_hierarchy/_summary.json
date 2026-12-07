@@ -87,10 +87,8 @@
     "madde_iptal": 0,
     "fikra_count": 36,
     "bent_count": 15,
-    "id_collisions": 1,
-    "collision_samples": [
-      "KANUN:3238:ISLENEMEYEN:3704:GECICI_MADDE:1#2"
-    ]
+    "id_collisions": 0,
+    "collision_samples": []
   },
   {
     "norm_id": "KANUN:3833",
@@ -112,15 +110,11 @@
     "bolum_count": 9,
     "madde_count": 106,
     "madde_mulga": 1,
-    "madde_iptal": 0,
-    "fikra_count": 398,
-    "bent_count": 235,
-    "id_collisions": 3,
-    "collision_samples": [
-      "KANUN:4734:MADDE:20#2",
-      "KANUN:4734:GECICI_MADDE:1#2",
-      "KANUN:4734:GECICI_MADDE:2#2"
-    ]
+    "madde_iptal": 1,
+    "fikra_count": 396,
+    "bent_count": 233,
+    "id_collisions": 0,
+    "collision_samples": []
   },
   {
     "norm_id": "KANUN:4735",
@@ -130,12 +124,10 @@
     "madde_count": 51,
     "madde_mulga": 0,
     "madde_iptal": 0,
-    "fikra_count": 106,
-    "bent_count": 62,
-    "id_collisions": 1,
-    "collision_samples": [
-      "KANUN:4735:GECICI_MADDE:1#2"
-    ]
+    "fikra_count": 105,
+    "bent_count": 61,
+    "id_collisions": 0,
+    "collision_samples": []
   },
   {
     "norm_id": "KANUN:4749",
@@ -157,14 +149,11 @@
     "bolum_count": 12,
     "madde_count": 117,
     "madde_mulga": 4,
-    "madde_iptal": 0,
-    "fikra_count": 378,
+    "madde_iptal": 2,
+    "fikra_count": 375,
     "bent_count": 370,
-    "id_collisions": 2,
-    "collision_samples": [
-      "KANUN:5018:GECICI_MADDE:1#2",
-      "KANUN:5018:GECICI_MADDE:2#2"
-    ]
+    "id_collisions": 0,
+    "collision_samples": []
   },
   {
     "norm_id": "KANUN:5201",
@@ -212,16 +201,10 @@
     "bolum_count": 14,
     "madde_count": 438,
     "madde_mulga": 144,
-    "madde_iptal": 0,
-    "fikra_count": 928,
-    "bent_count": 404,
-    "id_collisions": 44,
-    "collision_samples": [
-      "KANUN:657:EK_GECICI_MADDE:1#2",
-      "KANUN:657:EK_GECICI_MADDE:1#3",
-      "KANUN:657:GECICI_MADDE:1#2",
-      "KANUN:657:GECICI_MADDE:2#2",
-      "KANUN:657:GECICI_MADDE:3#2"
-    ]
+    "madde_iptal": 3,
+    "fikra_count": 924,
+    "bent_count": 388,
+    "id_collisions": 0,
+    "collision_samples": []
   }
 ]

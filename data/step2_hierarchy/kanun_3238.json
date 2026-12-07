@@ -9,10 +9,8 @@
     "madde_iptal": 0,
     "fikra_count": 36,
     "bent_count": 15,
-    "id_collisions": 1,
-    "collision_samples": [
-      "KANUN:3238:ISLENEMEYEN:3704:GECICI_MADDE:1#2"
-    ]
+    "id_collisions": 0,
+    "collision_samples": []
   },
   "kisims": [],
   "bolums": [],
@@ -614,7 +612,7 @@
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 35,
-      "metin": "Savunma Sanayii Geliştirme ve Destekleme İdaresi Başkanlığına ait her türlü menkul ve gayrimenkul mallarla alacak ve borçları ile bütçesi ve personeli kadroları ile beraber hiç bir işleme gerek kalmaksızın Savunma Sanayii Müsteşarlığına devredilmiştir. 2) 25/6/1992 tarih ve 3824 sayılı Kanunun Geçici Maddesi:",
+      "metin": "Savunma Sanayii Geliştirme ve Destekleme İdaresi Başkanlığına ait her türlü menkul ve gayrimenkul mallarla alacak ve borçları ile bütçesi ve personeli kadroları ile beraber hiç bir işleme gerek kalmaksızın Savunma Sanayii Müsteşarlığına devredilmiştir.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 4,
       "bitis_sayfa": 4,
@@ -622,7 +620,7 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:3238:ISLENEMEYEN:3704:GECICI_MADDE:1_2",
+      "id": "KANUN:3238:ISLENEMEYEN:3824:GECICI_MADDE:1",
       "norm_id": "KANUN:3238",
       "parent_id": "KANUN:3238",
       "tip": "MADDE",
@@ -1166,7 +1164,7 @@
       "no": "1",
       "numarali": false,
       "sira": 1,
-      "metin": "Savunma Sanayii Geliştirme ve Destekleme İdaresi Başkanlığına ait her türlü menkul ve gayrimenkul mallarla alacak ve borçları ile bütçesi ve personeli kadroları ile beraber hiç bir işleme gerek kalmaksızın Savunma Sanayii Müsteşarlığına devredilmiştir. 2) 25/6/1992 tarih ve 3824 sayılı Kanunun Geçici Maddesi:",
+      "metin": "Savunma Sanayii Geliştirme ve Destekleme İdaresi Başkanlığına ait her türlü menkul ve gayrimenkul mallarla alacak ve borçları ile bütçesi ve personeli kadroları ile beraber hiç bir işleme gerek kalmaksızın Savunma Sanayii Müsteşarlığına devredilmiştir.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 4,
       "bitis_sayfa": 4,
@@ -1174,9 +1172,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:3238:ISLENEMEYEN:3704:GECICI_MADDE:1_2:FIKRA:1",
+      "id": "KANUN:3238:ISLENEMEYEN:3824:GECICI_MADDE:1:FIKRA:1",
       "norm_id": "KANUN:3238",
-      "parent_id": "KANUN:3238:ISLENEMEYEN:3704:GECICI_MADDE:1_2",
+      "parent_id": "KANUN:3238:ISLENEMEYEN:3824:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -1389,9 +1387,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:3238:ISLENEMEYEN:3704:GECICI_MADDE:1_2:FIKRA:1:BENT:A",
+      "id": "KANUN:3238:ISLENEMEYEN:3824:GECICI_MADDE:1:FIKRA:1:BENT:A",
       "norm_id": "KANUN:3238",
-      "parent_id": "KANUN:3238:ISLENEMEYEN:3704:GECICI_MADDE:1_2:FIKRA:1",
+      "parent_id": "KANUN:3238:ISLENEMEYEN:3824:GECICI_MADDE:1:FIKRA:1",
       "tip": "BENT",
       "no": "a",
       "sira": 1,

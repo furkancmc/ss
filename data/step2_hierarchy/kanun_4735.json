@@ -7,12 +7,10 @@
     "madde_count": 51,
     "madde_mulga": 0,
     "madde_iptal": 0,
-    "fikra_count": 106,
-    "bent_count": 62,
-    "id_collisions": 1,
-    "collision_samples": [
-      "KANUN:4735:GECICI_MADDE:1#2"
-    ]
+    "fikra_count": 105,
+    "bent_count": 61,
+    "id_collisions": 0,
+    "collision_samples": []
   },
   "kisims": [
     {
@@ -984,7 +982,7 @@
       "baslik": "Yürütme",
       "degisiklik_notu": null,
       "sira": 50,
-      "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür.\n\n5/1/2002 TARİHLİ VE 4735 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER\n\n1) 30/7/2003 tarihli ve 4964 sayılı Kanunun hükmüdür:",
+      "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 20,
       "bitis_sayfa": 20,
@@ -992,11 +990,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4735:GECICI_MADDE:1_2",
+      "id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
       "norm_id": "KANUN:4735",
-      "parent_id": "KANUN:4735:KISIM:5",
+      "parent_id": "KANUN:4735",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "1",
       "baslik": null,
       "degisiklik_notu": null,
@@ -2428,7 +2426,7 @@
       "numarali": false,
       "sira": 4,
       "metin": "(İptal dördüncü fıkra: Anayasa Mahkemesinin 13/9/2023 Tarihli ve E: 2022/81, K: 2023/153 Sayılı Kararı ile.)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 19,
       "bitis_sayfa": 19,
       "fn_refs": [],
@@ -2443,7 +2441,7 @@
       "numarali": false,
       "sira": 5,
       "metin": "(İptal beşinci fıkra: Anayasa Mahkemesinin 13/9/2023 Tarihli ve E: 2022/81, K: 2023/153 Sayılı Kararı ile.)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 19,
       "bitis_sayfa": 19,
       "fn_refs": [],
@@ -2458,7 +2456,7 @@
       "numarali": false,
       "sira": 6,
       "metin": "(İptal altıncı fıkra: Anayasa Mahkemesinin 13/9/2023 Tarihli ve E: 2022/81, K: 2023/153 Sayılı Kararı ile.)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 19,
       "bitis_sayfa": 19,
       "fn_refs": [],
@@ -2555,24 +2553,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4735:MADDE:41:FIKRA:2",
+      "id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:1",
       "norm_id": "KANUN:4735",
-      "parent_id": "KANUN:4735:MADDE:41",
-      "tip": "FIKRA",
-      "no": "2",
-      "numarali": false,
-      "sira": 2,
-      "metin": "5/1/2002 TARİHLİ VE 4735 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 20,
-      "bitis_sayfa": 20,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:4735:GECICI_MADDE:1_2:FIKRA:1",
-      "norm_id": "KANUN:4735",
-      "parent_id": "KANUN:4735:GECICI_MADDE:1_2",
+      "parent_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -2585,9 +2568,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4735:GECICI_MADDE:1_2:FIKRA:2",
+      "id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:2",
       "norm_id": "KANUN:4735",
-      "parent_id": "KANUN:4735:GECICI_MADDE:1_2",
+      "parent_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -2600,9 +2583,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4735:GECICI_MADDE:1_2:FIKRA:3",
+      "id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:3",
       "norm_id": "KANUN:4735",
-      "parent_id": "KANUN:4735:GECICI_MADDE:1_2",
+      "parent_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -3470,20 +3453,6 @@
       "metin": "İhale dokümanında fiyat farkı hesaplanmasına ilişkin hüküm bulunmayan sözleşmelerde, Türkiye İstatistik Kurumu tarafından aylık olarak yayımlanan yurt içi üretici fiyatı genel endeksinde ihale tarihinin içinde bulunduğu aydan uygulama ayına kadar gerçekleşen değişimin yüzde on beşine kadar fiyat farkı hesaplanabilir.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 19,
-      "bitis_sayfa": 20,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:4735:MADDE:41:FIKRA:2:BENT:1",
-      "norm_id": "KANUN:4735",
-      "parent_id": "KANUN:4735:MADDE:41:FIKRA:2",
-      "tip": "BENT",
-      "no": "1",
-      "sira": 1,
-      "metin": "30/7/2003 tarihli ve 4964 sayılı Kanunun hükmüdür:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 20,
       "bitis_sayfa": 20,
       "fn_refs": [],
       "table_refs": []

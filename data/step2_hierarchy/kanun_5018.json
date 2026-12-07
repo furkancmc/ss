@@ -6,14 +6,11 @@
     "bolum_count": 12,
     "madde_count": 117,
     "madde_mulga": 4,
-    "madde_iptal": 0,
-    "fikra_count": 378,
+    "madde_iptal": 2,
+    "fikra_count": 375,
     "bent_count": 370,
-    "id_collisions": 2,
-    "collision_samples": [
-      "KANUN:5018:GECICI_MADDE:1#2",
-      "KANUN:5018:GECICI_MADDE:2#2"
-    ]
+    "id_collisions": 0,
+    "collision_samples": []
   },
   "kisims": [
     {
@@ -489,7 +486,7 @@
       "degisiklik_notu": null,
       "sira": 14,
       "metin": "(Başlığı ile Birlikte Değişik: 2/7/2018-KHK-703/213 md.) (İptal Madde: Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K: 2023/212 Sayılı Kararı ile.)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 8,
       "bitis_sayfa": 8,
       "fn_refs": [],
@@ -2305,7 +2302,7 @@
       "degisiklik_notu": "(Ek:22/12/2021-7349/7 md.)",
       "sira": 113,
       "metin": "(İptal birinci ve ikinci cümle: Anayasa Mahkemesi’nin 13/10/2022 tarihli ve E.:2021/133, K.:2022/120 sayılı Kararı ile)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 54,
       "bitis_sayfa": 55,
       "fn_refs": [],
@@ -2338,7 +2335,7 @@
       "baslik": "Yürütme",
       "degisiklik_notu": null,
       "sira": 115,
-      "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür.\n\n5018 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER",
+      "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 55,
       "bitis_sayfa": 55,
@@ -2346,13 +2343,13 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:1_2",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:1",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:KISIM:9",
+      "parent_id": "KANUN:5018",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "1",
-      "baslik": "1- 24/7/2008 tarihli ve 5793 sayılı Kanunun geçici maddeleri",
+      "baslik": null,
       "degisiklik_notu": null,
       "sira": 116,
       "metin": "Devlet Su İşleri Genel Müdürlüğünce (DSİ) tahakkuk ettirilen sulama ve kurutma tesisleri işletme ve bakım ücretlerinden vadesi 1/1/2004 tarihinden önce olup bu maddenin yürürlüğe girdiği tarihe kadar tahsil edilememiş olanlar ile bunlara ilişkin fer’ilerin tahsilinden vazgeçilir ve bu alacaklar ilgili muhasebe birimleri tarafından terkin edilir. Bu alacaklardan, maddenin yürürlüğe girdiği tarihe kadar yapılmış olan tahsilât red ve iade edilmez. Bu maddenin uygulamasına ilişkin usul ve esasları belirlemeye Maliye Bakanlığı yetkilidir.",
@@ -2363,11 +2360,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:KISIM:9",
+      "parent_id": "KANUN:5018",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "2",
       "baslik": null,
       "degisiklik_notu": null,
@@ -2966,21 +2963,6 @@
       "metin": "Bütçelerin hazırlanması, uygulanması ve kontrolünde aşağıdaki ilkelere uyulur:",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 7,
-      "bitis_sayfa": 8,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:5018:MADDE:14:FIKRA:1",
-      "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:MADDE:14",
-      "tip": "FIKRA",
-      "no": "1",
-      "numarali": false,
-      "sira": 1,
-      "metin": "(Başlığı ile Birlikte Değişik: 2/7/2018-KHK-703/213 md.) (İptal Madde: Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K: 2023/212 Sayılı Kararı ile.)",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 8,
       "bitis_sayfa": 8,
       "fn_refs": [],
       "table_refs": []
@@ -7375,21 +7357,6 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:23:FIKRA:1",
-      "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:23",
-      "tip": "FIKRA",
-      "no": "1",
-      "numarali": false,
-      "sira": 1,
-      "metin": "(İptal birinci ve ikinci cümle: Anayasa Mahkemesi’nin 13/10/2022 tarihli ve E.:2021/133, K.:2022/120 sayılı Kararı ile)",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 55,
-      "bitis_sayfa": 55,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
       "id": "KANUN:5018:MADDE:82:FIKRA:1",
       "norm_id": "KANUN:5018",
       "parent_id": "KANUN:5018:MADDE:82",
@@ -7435,24 +7402,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:MADDE:83:FIKRA:2",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:1:FIKRA:1",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:MADDE:83",
-      "tip": "FIKRA",
-      "no": "2",
-      "numarali": false,
-      "sira": 2,
-      "metin": "5018 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 55,
-      "bitis_sayfa": 55,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:5018:GECICI_MADDE:1_2:FIKRA:1",
-      "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:1_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -7465,9 +7417,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:1",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:1",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -7480,9 +7432,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:2",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:2",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -7497,9 +7449,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:3",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:3",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -7512,9 +7464,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "4",
       "numarali": false,
@@ -7527,9 +7479,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:5",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:5",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "5",
       "numarali": false,
@@ -7542,9 +7494,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:6",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:6",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "6",
       "numarali": false,
@@ -7557,9 +7509,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "7",
       "numarali": false,
@@ -7572,9 +7524,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:8",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:8",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "8",
       "numarali": false,
@@ -7587,9 +7539,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:9",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:9",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "9",
       "numarali": false,
@@ -7602,9 +7554,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:10",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:10",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "10",
       "numarali": false,
@@ -7617,9 +7569,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:11",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:11",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "11",
       "numarali": false,
@@ -7632,9 +7584,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:12",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:12",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "12",
       "numarali": false,
@@ -7647,9 +7599,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:13",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:13",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "13",
       "numarali": false,
@@ -7662,9 +7614,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:14",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:14",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "14",
       "numarali": false,
@@ -7677,9 +7629,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:15",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:15",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "15",
       "numarali": false,
@@ -7692,9 +7644,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:16",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:16",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "16",
       "numarali": false,
@@ -7707,9 +7659,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:17",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:17",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "17",
       "numarali": false,
@@ -7722,9 +7674,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:18",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:18",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "18",
       "numarali": false,
@@ -7737,9 +7689,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:19",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:19",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "19",
       "numarali": false,
@@ -7752,9 +7704,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:20",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:20",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "20",
       "numarali": false,
@@ -7767,9 +7719,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:21",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:21",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "21",
       "numarali": false,
@@ -7782,9 +7734,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:22",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:22",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "22",
       "numarali": false,
@@ -7797,9 +7749,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:23",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:23",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "23",
       "numarali": false,
@@ -7812,9 +7764,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:24",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:24",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "24",
       "numarali": false,
@@ -7827,9 +7779,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:25",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:25",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "25",
       "numarali": false,
@@ -7842,9 +7794,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:26",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:26",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "26",
       "numarali": false,
@@ -7857,9 +7809,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:27",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:27",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "27",
       "numarali": false,
@@ -7872,9 +7824,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:28",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:28",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "28",
       "numarali": false,
@@ -7887,9 +7839,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:29",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:29",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "29",
       "numarali": false,
@@ -7902,9 +7854,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:30",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:30",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "30",
       "numarali": false,
@@ -7917,9 +7869,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:31",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:31",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "31",
       "numarali": false,
@@ -7932,9 +7884,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:32",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:32",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "32",
       "numarali": false,
@@ -7947,9 +7899,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:33",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:33",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "33",
       "numarali": false,
@@ -7962,9 +7914,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:34",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:34",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "34",
       "numarali": false,
@@ -7977,9 +7929,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:35",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:35",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "35",
       "numarali": false,
@@ -7992,9 +7944,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:36",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:36",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "36",
       "numarali": false,
@@ -8007,9 +7959,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:37",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:37",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "37",
       "numarali": false,
@@ -8022,9 +7974,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:38",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:38",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "38",
       "numarali": false,
@@ -8037,9 +7989,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "39",
       "numarali": false,
@@ -8052,9 +8004,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:40",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:40",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "40",
       "numarali": false,
@@ -8067,9 +8019,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:41",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:41",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "41",
       "numarali": false,
@@ -8082,9 +8034,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "42",
       "numarali": false,
@@ -8097,9 +8049,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:43",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:43",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "43",
       "numarali": false,
@@ -8112,9 +8064,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:44",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:44",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "44",
       "numarali": false,
@@ -8127,9 +8079,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:45",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:45",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "45",
       "numarali": false,
@@ -8142,9 +8094,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:46",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:46",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "46",
       "numarali": false,
@@ -8157,9 +8109,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:47",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:47",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "47",
       "numarali": false,
@@ -10562,9 +10514,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:1",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:1",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "1",
       "sira": 1,
@@ -10576,9 +10528,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:2",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:2",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "2",
       "sira": 2,
@@ -10590,9 +10542,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:3",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:3",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "3",
       "sira": 3,
@@ -10604,9 +10556,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:4",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:4",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "4",
       "sira": 4,
@@ -10618,9 +10570,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:5",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:5",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "5",
       "sira": 5,
@@ -10632,9 +10584,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:6",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:6",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "6",
       "sira": 6,
@@ -10646,9 +10598,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:7",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:7",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "7",
       "sira": 7,
@@ -10660,9 +10612,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:8",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:8",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "8",
       "sira": 8,
@@ -10674,9 +10626,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:9",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:9",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "9",
       "sira": 9,
@@ -10688,9 +10640,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:10",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:10",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "10",
       "sira": 10,
@@ -10704,9 +10656,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:11",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:11",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "11",
       "sira": 11,
@@ -10718,9 +10670,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:12",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:12",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "12",
       "sira": 12,
@@ -10732,9 +10684,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:13",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:13",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "13",
       "sira": 13,
@@ -10746,9 +10698,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:14",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:14",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "14",
       "sira": 14,
@@ -10760,9 +10712,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:15",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:15",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "15",
       "sira": 15,
@@ -10774,9 +10726,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:16",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:16",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "16",
       "sira": 16,
@@ -10788,9 +10740,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:17",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:17",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "17",
       "sira": 17,
@@ -10802,9 +10754,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:18",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:18",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "18",
       "sira": 18,
@@ -10816,9 +10768,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:19",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:19",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "19",
       "sira": 19,
@@ -10830,9 +10782,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:20",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:20",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "20",
       "sira": 20,
@@ -10844,9 +10796,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:21",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:21",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "21",
       "sira": 21,
@@ -10858,9 +10810,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:22",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:22",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "22",
       "sira": 22,
@@ -10872,9 +10824,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:23",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:23",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "23",
       "sira": 23,
@@ -10886,9 +10838,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:24",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:24",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "24",
       "sira": 24,
@@ -10900,9 +10852,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:25",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:25",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "25",
       "sira": 25,
@@ -10914,9 +10866,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:26",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:26",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "26",
       "sira": 26,
@@ -10928,9 +10880,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:27",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:27",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "27",
       "sira": 27,
@@ -10942,9 +10894,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:28",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:28",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "28",
       "sira": 28,
@@ -10956,9 +10908,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:29",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:29",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "29",
       "sira": 29,
@@ -10970,9 +10922,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:30",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:30",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "30",
       "sira": 30,
@@ -10984,9 +10936,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:31",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:31",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "31",
       "sira": 31,
@@ -10998,9 +10950,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:32",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:32",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "32",
       "sira": 32,
@@ -11012,9 +10964,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:33",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:33",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "33",
       "sira": 33,
@@ -11026,9 +10978,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:34",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:34",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "34",
       "sira": 34,
@@ -11040,9 +10992,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:35",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:35",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "35",
       "sira": 35,
@@ -11054,9 +11006,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:36",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:36",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "36",
       "sira": 36,
@@ -11068,9 +11020,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:37",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:37",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "37",
       "sira": 37,
@@ -11082,9 +11034,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:38",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:38",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "38",
       "sira": 38,
@@ -11096,9 +11048,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:39",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:39",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "39",
       "sira": 39,
@@ -11110,9 +11062,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:40",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:40",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "40",
       "sira": 40,
@@ -11124,9 +11076,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:41",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:41",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "41",
       "sira": 41,
@@ -11138,9 +11090,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4:BENT:42",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:42",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:4",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4",
       "tip": "BENT",
       "no": "42",
       "sira": 42,
@@ -11152,9 +11104,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:A",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:A",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "A",
       "sira": 1,
@@ -11166,9 +11118,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:1",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:1",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "1",
       "sira": 2,
@@ -11180,9 +11132,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:2",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:2",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "2",
       "sira": 3,
@@ -11194,9 +11146,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:3",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:3",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "3",
       "sira": 4,
@@ -11208,9 +11160,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:4",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:4",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "4",
       "sira": 5,
@@ -11222,9 +11174,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:5",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:5",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "5",
       "sira": 6,
@@ -11236,9 +11188,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:6",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:6",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "6",
       "sira": 7,
@@ -11250,9 +11202,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:7",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:7",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "7",
       "sira": 8,
@@ -11264,9 +11216,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:8",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:8",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "8",
       "sira": 9,
@@ -11278,9 +11230,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:9",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:9",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "9",
       "sira": 10,
@@ -11292,9 +11244,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:10",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:10",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "10",
       "sira": 11,
@@ -11306,9 +11258,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:11",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:11",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "11",
       "sira": 12,
@@ -11320,9 +11272,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:12",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:12",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "12",
       "sira": 13,
@@ -11334,9 +11286,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:13",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:13",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "13",
       "sira": 14,
@@ -11348,9 +11300,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:14",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:14",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "14",
       "sira": 15,
@@ -11362,9 +11314,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:15",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:15",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "15",
       "sira": 16,
@@ -11376,9 +11328,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:16",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:16",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "16",
       "sira": 17,
@@ -11390,9 +11342,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:17",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:17",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "17",
       "sira": 18,
@@ -11404,9 +11356,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:18",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:18",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "18",
       "sira": 19,
@@ -11418,9 +11370,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:19",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:19",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "19",
       "sira": 20,
@@ -11432,9 +11384,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:20",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:20",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "20",
       "sira": 21,
@@ -11446,9 +11398,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:21",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:21",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "21",
       "sira": 22,
@@ -11460,9 +11412,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:22",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:22",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "22",
       "sira": 23,
@@ -11474,9 +11426,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:23",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:23",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "23",
       "sira": 24,
@@ -11488,9 +11440,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:24",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:24",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "24",
       "sira": 25,
@@ -11502,9 +11454,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:25",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:25",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "25",
       "sira": 26,
@@ -11516,9 +11468,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:26",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:26",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "26",
       "sira": 27,
@@ -11530,9 +11482,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:27",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:27",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "27",
       "sira": 28,
@@ -11544,9 +11496,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:28",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:28",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "28",
       "sira": 29,
@@ -11558,9 +11510,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:29",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:29",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "29",
       "sira": 30,
@@ -11572,9 +11524,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:30",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:30",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "30",
       "sira": 31,
@@ -11586,9 +11538,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:31",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:31",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "31",
       "sira": 32,
@@ -11600,9 +11552,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:32",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:32",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "32",
       "sira": 33,
@@ -11614,9 +11566,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:33",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:33",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "33",
       "sira": 34,
@@ -11628,9 +11580,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:34",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:34",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "34",
       "sira": 35,
@@ -11642,9 +11594,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:35",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:35",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "35",
       "sira": 36,
@@ -11656,9 +11608,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:36",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:36",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "36",
       "sira": 37,
@@ -11670,9 +11622,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:37",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:37",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "37",
       "sira": 38,
@@ -11684,9 +11636,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:38",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:38",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "38",
       "sira": 39,
@@ -11698,9 +11650,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:39",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:39",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "39",
       "sira": 40,
@@ -11712,9 +11664,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:40",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:40",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "40",
       "sira": 41,
@@ -11726,9 +11678,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:41",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:41",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "41",
       "sira": 42,
@@ -11740,9 +11692,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:42",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:42",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "42",
       "sira": 43,
@@ -11754,9 +11706,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:43",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:43",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "43",
       "sira": 44,
@@ -11768,9 +11720,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:44",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:44",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "44",
       "sira": 45,
@@ -11782,9 +11734,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:45",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:45",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "45",
       "sira": 46,
@@ -11796,9 +11748,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:46",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:46",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "46",
       "sira": 47,
@@ -11810,9 +11762,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:47",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:47",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "47",
       "sira": 48,
@@ -11824,9 +11776,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:48",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:48",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "48",
       "sira": 49,
@@ -11838,9 +11790,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:49",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:49",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "49",
       "sira": 50,
@@ -11852,9 +11804,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:50",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:50",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "50",
       "sira": 51,
@@ -11866,9 +11818,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:51",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:51",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "51",
       "sira": 52,
@@ -11880,9 +11832,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:52",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:52",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "52",
       "sira": 53,
@@ -11894,9 +11846,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:53",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:53",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "53",
       "sira": 54,
@@ -11908,9 +11860,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:54",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:54",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "54",
       "sira": 55,
@@ -11922,9 +11874,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:55",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:55",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "55",
       "sira": 56,
@@ -11936,9 +11888,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:56",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:56",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "56",
       "sira": 57,
@@ -11950,9 +11902,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:57",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:57",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "57",
       "sira": 58,
@@ -11964,9 +11916,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:58",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:58",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "58",
       "sira": 59,
@@ -11978,9 +11930,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:59",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:59",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "59",
       "sira": 60,
@@ -11992,9 +11944,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:60",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:60",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "60",
       "sira": 61,
@@ -12006,9 +11958,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:61",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:61",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "61",
       "sira": 62,
@@ -12020,9 +11972,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:62",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:62",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "62",
       "sira": 63,
@@ -12034,9 +11986,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:63",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:63",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "63",
       "sira": 64,
@@ -12048,9 +12000,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:64",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:64",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "64",
       "sira": 65,
@@ -12062,9 +12014,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:65",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:65",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "65",
       "sira": 66,
@@ -12076,9 +12028,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:66",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:66",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "66",
       "sira": 67,
@@ -12090,9 +12042,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:67",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:67",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "67",
       "sira": 68,
@@ -12104,9 +12056,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:68",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:68",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "68",
       "sira": 69,
@@ -12118,9 +12070,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:69",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:69",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "69",
       "sira": 70,
@@ -12132,9 +12084,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:70",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:70",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "70",
       "sira": 71,
@@ -12146,9 +12098,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:71",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:71",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "71",
       "sira": 72,
@@ -12160,9 +12112,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:72",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:72",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "72",
       "sira": 73,
@@ -12176,9 +12128,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:73",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:73",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "73",
       "sira": 74,
@@ -12190,9 +12142,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:74",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:74",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "74",
       "sira": 75,
@@ -12204,9 +12156,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:75",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:75",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "75",
       "sira": 76,
@@ -12218,9 +12170,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:76",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:76",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "76",
       "sira": 77,
@@ -12232,9 +12184,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:77",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:77",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "77",
       "sira": 78,
@@ -12246,9 +12198,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:78",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:78",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "78",
       "sira": 79,
@@ -12260,9 +12212,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:79",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:79",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "79",
       "sira": 80,
@@ -12274,9 +12226,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:80",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:80",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "80",
       "sira": 81,
@@ -12288,9 +12240,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:81",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:81",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "81",
       "sira": 82,
@@ -12302,9 +12254,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:82",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:82",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "82",
       "sira": 83,
@@ -12316,9 +12268,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:83",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:83",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "83",
       "sira": 84,
@@ -12330,9 +12282,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:84",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:84",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "84",
       "sira": 85,
@@ -12344,9 +12296,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:85",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:85",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "85",
       "sira": 86,
@@ -12358,9 +12310,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:86",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:86",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "86",
       "sira": 87,
@@ -12372,9 +12324,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:87",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:87",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "87",
       "sira": 88,
@@ -12386,9 +12338,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:88",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:88",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "88",
       "sira": 89,
@@ -12400,9 +12352,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:89",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:89",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "89",
       "sira": 90,
@@ -12414,9 +12366,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:90",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:90",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "90",
       "sira": 91,
@@ -12428,9 +12380,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:91",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:91",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "91",
       "sira": 92,
@@ -12442,9 +12394,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:92",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:92",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "92",
       "sira": 93,
@@ -12456,9 +12408,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:93",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:93",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "93",
       "sira": 94,
@@ -12470,9 +12422,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:94",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:94",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "94",
       "sira": 95,
@@ -12484,9 +12436,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:95",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:95",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "95",
       "sira": 96,
@@ -12498,9 +12450,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:96",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:96",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "96",
       "sira": 97,
@@ -12512,9 +12464,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:97",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:97",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "97",
       "sira": 98,
@@ -12526,9 +12478,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:98",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:98",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "98",
       "sira": 99,
@@ -12540,9 +12492,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7:BENT:99",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:99",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:7",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7",
       "tip": "BENT",
       "no": "99",
       "sira": 100,
@@ -12554,9 +12506,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:B",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:B",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "B",
       "sira": 1,
@@ -12568,9 +12520,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:1",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:1",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "1",
       "sira": 2,
@@ -12582,9 +12534,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:2",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:2",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "2",
       "sira": 3,
@@ -12596,9 +12548,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:3",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:3",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "3",
       "sira": 4,
@@ -12610,9 +12562,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:4",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:4",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "4",
       "sira": 5,
@@ -12624,9 +12576,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:5",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:5",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "5",
       "sira": 6,
@@ -12638,9 +12590,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:6",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:6",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "6",
       "sira": 7,
@@ -12652,9 +12604,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:7",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:7",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "7",
       "sira": 8,
@@ -12666,9 +12618,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:8",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:8",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "8",
       "sira": 9,
@@ -12680,9 +12632,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:9",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:9",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "9",
       "sira": 10,
@@ -12694,9 +12646,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:10",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:10",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "10",
       "sira": 11,
@@ -12708,9 +12660,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:11",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:11",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "11",
       "sira": 12,
@@ -12722,9 +12674,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:12",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:12",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "12",
       "sira": 13,
@@ -12736,9 +12688,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:13",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:13",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "13",
       "sira": 14,
@@ -12750,9 +12702,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:14",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:14",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "14",
       "sira": 15,
@@ -12764,9 +12716,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:15",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:15",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "15",
       "sira": 16,
@@ -12778,9 +12730,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:16",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:16",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "16",
       "sira": 17,
@@ -12792,9 +12744,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:17",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:17",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "17",
       "sira": 18,
@@ -12806,9 +12758,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:18",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:18",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "18",
       "sira": 19,
@@ -12820,9 +12772,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:19",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:19",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "19",
       "sira": 20,
@@ -12834,9 +12786,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:20",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:20",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "20",
       "sira": 21,
@@ -12848,9 +12800,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:21",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:21",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "21",
       "sira": 22,
@@ -12862,9 +12814,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:22",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:22",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "22",
       "sira": 23,
@@ -12876,9 +12828,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:23",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:23",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "23",
       "sira": 24,
@@ -12890,9 +12842,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:24",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:24",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "24",
       "sira": 25,
@@ -12904,9 +12856,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:25",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:25",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "25",
       "sira": 26,
@@ -12918,9 +12870,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:26",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:26",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "26",
       "sira": 27,
@@ -12932,9 +12884,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:27",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:27",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "27",
       "sira": 28,
@@ -12946,9 +12898,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:28",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:28",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "28",
       "sira": 29,
@@ -12960,9 +12912,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:29",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:29",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "29",
       "sira": 30,
@@ -12974,9 +12926,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:30",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:30",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "30",
       "sira": 31,
@@ -12988,9 +12940,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:31",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:31",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "31",
       "sira": 32,
@@ -13002,9 +12954,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:32",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:32",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "32",
       "sira": 33,
@@ -13016,9 +12968,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:33",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:33",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "33",
       "sira": 34,
@@ -13030,9 +12982,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:34",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:34",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "34",
       "sira": 35,
@@ -13044,9 +12996,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:35",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:35",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "35",
       "sira": 36,
@@ -13058,9 +13010,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:36",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:36",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "36",
       "sira": 37,
@@ -13072,9 +13024,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:37",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:37",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "37",
       "sira": 38,
@@ -13086,9 +13038,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:38",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:38",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "38",
       "sira": 39,
@@ -13100,9 +13052,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:39",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:39",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "39",
       "sira": 40,
@@ -13114,9 +13066,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:40",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:40",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "40",
       "sira": 41,
@@ -13128,9 +13080,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:41",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:41",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "41",
       "sira": 42,
@@ -13142,9 +13094,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:42",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:42",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "42",
       "sira": 43,
@@ -13156,9 +13108,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:43",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:43",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "43",
       "sira": 44,
@@ -13170,9 +13122,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:44",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:44",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "44",
       "sira": 45,
@@ -13184,9 +13136,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:45",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:45",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "45",
       "sira": 46,
@@ -13198,9 +13150,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:46",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:46",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "46",
       "sira": 47,
@@ -13212,9 +13164,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39:BENT:47",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:47",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:39",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "tip": "BENT",
       "no": "47",
       "sira": 48,
@@ -13226,9 +13178,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42:BENT:1",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42:BENT:1",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "tip": "BENT",
       "no": "1",
       "sira": 1,
@@ -13240,9 +13192,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42:BENT:2",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42:BENT:2",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "tip": "BENT",
       "no": "2",
       "sira": 2,
@@ -13254,9 +13206,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42:BENT:3",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42:BENT:3",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "tip": "BENT",
       "no": "3",
       "sira": 3,
@@ -13268,9 +13220,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42:BENT:4",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42:BENT:4",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "tip": "BENT",
       "no": "4",
       "sira": 4,
@@ -13282,9 +13234,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42:BENT:5",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42:BENT:5",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "tip": "BENT",
       "no": "5",
       "sira": 5,
@@ -13296,9 +13248,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42:BENT:6",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42:BENT:6",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "tip": "BENT",
       "no": "6",
       "sira": 6,
@@ -13310,9 +13262,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42:BENT:7",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42:BENT:7",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "tip": "BENT",
       "no": "7",
       "sira": 7,
@@ -13324,9 +13276,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42:BENT:8",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42:BENT:8",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "tip": "BENT",
       "no": "8",
       "sira": 8,
@@ -13338,9 +13290,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42:BENT:9",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42:BENT:9",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "tip": "BENT",
       "no": "9",
       "sira": 9,
@@ -13352,9 +13304,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42:BENT:10",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42:BENT:10",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "tip": "BENT",
       "no": "10",
       "sira": 10,
@@ -13366,9 +13318,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42:BENT:11",
+      "id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42:BENT:11",
       "norm_id": "KANUN:5018",
-      "parent_id": "KANUN:5018:GECICI_MADDE:2_2:FIKRA:42",
+      "parent_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:42",
       "tip": "BENT",
       "no": "11",
       "sira": 11,

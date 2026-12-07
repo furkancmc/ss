@@ -6,15 +6,11 @@
     "bolum_count": 9,
     "madde_count": 106,
     "madde_mulga": 1,
-    "madde_iptal": 0,
-    "fikra_count": 398,
-    "bent_count": 235,
-    "id_collisions": 3,
-    "collision_samples": [
-      "KANUN:4734:MADDE:20#2",
-      "KANUN:4734:GECICI_MADDE:1#2",
-      "KANUN:4734:GECICI_MADDE:2#2"
-    ]
+    "madde_iptal": 1,
+    "fikra_count": 396,
+    "bent_count": 233,
+    "id_collisions": 0,
+    "collision_samples": []
   },
   "kisims": [
     {
@@ -1997,7 +1993,7 @@
       "degisiklik_notu": null,
       "sira": 101,
       "metin": "(Ek:16/11/2022-7421/13 md.) (İptal:Anayasa Mahkemesinin 25/12/2024 tarihli ve E.: 2024/85; K.: 2024/229 sayılı Kararı ile)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 70,
       "bitis_sayfa": 70,
       "fn_refs": [],
@@ -2030,24 +2026,24 @@
       "baslik": "Yürütme",
       "degisiklik_notu": null,
       "sira": 103,
-      "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür.\n\n4/1/2002 TARİHLİ VE 4734 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER\n\n1) 12/6/2002 tarihli ve 4761 sayılı Kanunun hükmüdür:",
+      "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 71,
-      "bitis_sayfa": 72,
+      "bitis_sayfa": 71,
       "fn_refs": [],
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:MADDE:20_2",
+      "id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:KISIM:6",
+      "parent_id": "KANUN:4734",
       "tip": "MADDE",
-      "madde_turu": "ANA",
+      "madde_turu": "ISLENEMEYEN_ANA",
       "no": "20",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 104,
-      "metin": "Özel kanunlarla kamu tüzel kişiliğini ve idarî ve malî özerkliği haiz olarak kurulmuş veya 31.12.2006 tarihine kadar kurulacak kurul, üst kurul, kurum ve kuruluşların Başkan ve üyelerinin aylık ücretleri ile malî ve sosyal hak ve yardımları, bu kurul, üst kurul, kurum ve kuruluşların fonksiyonları, ücret adaleti ve 631 sayılı Kanun Hükmünde Kararnamenin geçici 1 inci maddesi uygulaması dikkate alınarak Bakanlar Kurulu tarafından belirlenir. Bakanlar Kurulu gerektiğinde ücret adaletini sağlamak amacıyla kamu görevlilerine ödenmekte olan temsil ve görev tazminatı tavan gösterge rakamlarını üç katına kadar artırmaya ve artırılan miktar içerisinde kadro ve görev unvanı itibarıyla düzenlemeler yapmaya yetkilidir.\n\nYukarıdaki fıkradaki düzenleme yapılıncaya kadar, Kamu İhale Kurulu Başkanına, Enerji Piyasası Düzenleme Kurulu Başkanına aylık olarak ödenen net ücret ve diğer ödemeler toplamı kadar, Kamu İhale Kurulu üyelerine ise Kurul Başkanına yapılan toplam ödemelerin yüzde doksanyedisi oranında aylık net ödeme yapılır.\n\n2) 30/7/2003 tarihli ve 4964 sayılı Kanunun hükmüdür:",
+      "metin": "Özel kanunlarla kamu tüzel kişiliğini ve idarî ve malî özerkliği haiz olarak kurulmuş veya 31.12.2006 tarihine kadar kurulacak kurul, üst kurul, kurum ve kuruluşların Başkan ve üyelerinin aylık ücretleri ile malî ve sosyal hak ve yardımları, bu kurul, üst kurul, kurum ve kuruluşların fonksiyonları, ücret adaleti ve 631 sayılı Kanun Hükmünde Kararnamenin geçici 1 inci maddesi uygulaması dikkate alınarak Bakanlar Kurulu tarafından belirlenir. Bakanlar Kurulu gerektiğinde ücret adaletini sağlamak amacıyla kamu görevlilerine ödenmekte olan temsil ve görev tazminatı tavan gösterge rakamlarını üç katına kadar artırmaya ve artırılan miktar içerisinde kadro ve görev unvanı itibarıyla düzenlemeler yapmaya yetkilidir.\n\nYukarıdaki fıkradaki düzenleme yapılıncaya kadar, Kamu İhale Kurulu Başkanına, Enerji Piyasası Düzenleme Kurulu Başkanına aylık olarak ödenen net ücret ve diğer ödemeler toplamı kadar, Kamu İhale Kurulu üyelerine ise Kurul Başkanına yapılan toplam ödemelerin yüzde doksanyedisi oranında aylık net ödeme yapılır.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 72,
       "bitis_sayfa": 72,
@@ -2055,11 +2051,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:GECICI_MADDE:1_2",
+      "id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:KISIM:6",
+      "parent_id": "KANUN:4734",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "1",
       "baslik": null,
       "degisiklik_notu": null,
@@ -2072,13 +2068,13 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:GECICI_MADDE:2_2",
+      "id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:KISIM:6",
+      "parent_id": "KANUN:4734",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "2",
-      "baslik": "3)3/7/2005 tarihli ve 5398 sayılı Kanunun hükmüdür",
+      "baslik": null,
       "degisiklik_notu": null,
       "sira": 106,
       "metin": "İstanbul Menkul Kıymetler Borsası, Radyo ve Televizyon Üst Kurulu, Rekabet Kurumu, Sermaye Piyasası Kurulu, Bankacılık Düzenleme ve Denetleme Kurumu, Telekomünikasyon Kurumu, Enerji Piyasası Düzenleme Kurumu, Kamu İhale Kurumu ile Tütün, Tütün Mamulleri ve Alkollü İçkiler Piyasası Düzenleme Kurumunca elde edilen her türlü gelirin 30.6.2005 tarihine kadar birikmiş tutarlarından Maliye Bakanının teklifi ve Başbakanın onayı ile kurum ve kuruluşlar itibarıyla belirlenecek oranlara göre hesaplanacak kısmı; bütçenin (B) işaretli cetveline gelir kaydedilmek üzere Maliye Bakanı tarafından belirlenecek süre içinde Maliye Bakanlığı Merkez Saymanlık Müdürlüğünün Türkiye Cumhuriyet Merkez Bankası nezdindeki hesabına yatırılır. Ayrıca, anılan kurum ve kuruluşların 31.12.2005 tarihine kadar kasalarında oluşacak nakit fazlaları da bunların görüşü alınmak suretiyle bu fıkrada belirlenen esaslara göre kesilerek ilgili hesaba aktarılır.\n\nSöz konusu kurum ve kuruluşlar 30.6.2005 tarihine kadar birikmiş gelir tutarları ile kasa ve banka mevcutlarını 15.7.2005 tarihine kadar; her ayın gelir ve giderleriyle kasa ve banka mevcutlarını gösterir malî bilgileri ise izleyen ayın yedinci günü sonuna kadar Maliye Bakanlığına bildirirler. Bu maddede belirtilen tutarların süresi içinde ödenmemesi halinde, ödenmeyen tutarlar 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre gecikme zammı da uygulanmak suretiyle takip ve tahsil edilir.\n\n4734 SAYILI KAMU İHALE KANUNUNDA YER ALAN EŞİK DEĞERLER VE\n\nPARASAL LİMİTLERİN BİR ÖNCEKİ DÖNEM İLE KARŞILAŞTIRMALI\n\n[TABLE:T74_1]\n\n[TABLE:T74_2]\n\nPARASAL LİMİTLER VE TUTARLAR PARASAL LİMİTLER VE TUTARLAR\n\n[TABLE:T74_5]\n\n[TABLE:T74_7]\n\n[TABLE:T74_9]",
@@ -3151,7 +3147,7 @@
       "numarali": false,
       "sira": 5,
       "metin": "(Ek fıkra: 31/10/2016-KHK-678/30 md.; Değiştirilerek kabul: 1/2/2018-7071/29 md.) (İptal: Anayasa Mahkemesi’nin 14/11/2019 tarihli ve E.: 2018/90, K.: 2019/85 sayılı Kararı ile)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 16,
       "bitis_sayfa": 16,
       "fn_refs": [],
@@ -7934,21 +7930,6 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:GECICI_MADDE:21:FIKRA:1",
-      "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:GECICI_MADDE:21",
-      "tip": "FIKRA",
-      "no": "1",
-      "numarali": false,
-      "sira": 1,
-      "metin": "(Ek:16/11/2022-7421/13 md.) (İptal:Anayasa Mahkemesinin 25/12/2024 tarihli ve E.: 2024/85; K.: 2024/229 sayılı Kararı ile)",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 70,
-      "bitis_sayfa": 70,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
       "id": "KANUN:4734:MADDE:69:FIKRA:1",
       "norm_id": "KANUN:4734",
       "parent_id": "KANUN:4734:MADDE:69",
@@ -7979,24 +7960,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:MADDE:70:FIKRA:2",
+      "id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20:FIKRA:1",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:MADDE:70",
-      "tip": "FIKRA",
-      "no": "2",
-      "numarali": false,
-      "sira": 2,
-      "metin": "4/1/2002 TARİHLİ VE 4734 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 72,
-      "bitis_sayfa": 72,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:4734:MADDE:20_2:FIKRA:1",
-      "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:MADDE:20_2",
+      "parent_id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -8009,9 +7975,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:MADDE:20_2:FIKRA:2",
+      "id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20:FIKRA:2",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:MADDE:20_2",
+      "parent_id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -8024,9 +7990,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:GECICI_MADDE:1_2:FIKRA:1",
+      "id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:1",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:GECICI_MADDE:1_2",
+      "parent_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -8039,9 +8005,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:GECICI_MADDE:1_2:FIKRA:2",
+      "id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:2",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:GECICI_MADDE:1_2",
+      "parent_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -8054,9 +8020,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:GECICI_MADDE:1_2:FIKRA:3",
+      "id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:3",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:GECICI_MADDE:1_2",
+      "parent_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -8069,9 +8035,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:GECICI_MADDE:2_2:FIKRA:1",
+      "id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2:FIKRA:1",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -8084,9 +8050,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:GECICI_MADDE:2_2:FIKRA:2",
+      "id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2:FIKRA:2",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -8099,9 +8065,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:GECICI_MADDE:2_2:FIKRA:3",
+      "id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2:FIKRA:3",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -8114,9 +8080,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:4734:GECICI_MADDE:2_2:FIKRA:4",
+      "id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2:FIKRA:4",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "4",
       "numarali": false,
@@ -8132,9 +8098,9 @@
       ]
     },
     {
-      "id": "KANUN:4734:GECICI_MADDE:2_2:FIKRA:5",
+      "id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2:FIKRA:5",
       "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "5",
       "numarali": false,
@@ -8574,7 +8540,7 @@
       "no": "aa",
       "sira": 24,
       "metin": "(Ek:5/12/2019-7194/44 md.) (İptal bent: Anayasa Mahkemesinin 18/5/2023 Tarihli ve E: 2020/11, K: 2023/98 Sayılı Kararı ile.)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 6,
       "bitis_sayfa": 6,
       "fn_refs": [],
@@ -9146,7 +9112,7 @@
       "no": "g",
       "sira": 7,
       "metin": "(Ek: 31/10/2016-KHK-678/30 md.; Değiştirilerek kabul: 1/2/2018-7071/29 md.) (İptal: Anayasa Mahkemesi’nin 14/11/2019 tarihli ve E.: 2018/90, K.: 2019/85 sayılı Kararı ile)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 15,
       "bitis_sayfa": 15,
       "fn_refs": [],
@@ -11480,34 +11446,6 @@
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 66,
       "bitis_sayfa": 66,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:4734:MADDE:70:FIKRA:2:BENT:1",
-      "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:MADDE:70:FIKRA:2",
-      "tip": "BENT",
-      "no": "1",
-      "sira": 1,
-      "metin": "12/6/2002 tarihli ve 4761 sayılı Kanunun hükmüdür:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 72,
-      "bitis_sayfa": 72,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:4734:MADDE:20_2:FIKRA:2:BENT:2",
-      "norm_id": "KANUN:4734",
-      "parent_id": "KANUN:4734:MADDE:20_2:FIKRA:2",
-      "tip": "BENT",
-      "no": "2",
-      "sira": 1,
-      "metin": "30/7/2003 tarihli ve 4964 sayılı Kanunun hükmüdür:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 72,
-      "bitis_sayfa": 72,
       "fn_refs": [],
       "table_refs": []
     }

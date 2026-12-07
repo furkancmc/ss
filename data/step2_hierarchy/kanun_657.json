@@ -6,17 +6,11 @@
     "bolum_count": 14,
     "madde_count": 438,
     "madde_mulga": 144,
-    "madde_iptal": 0,
-    "fikra_count": 928,
-    "bent_count": 404,
-    "id_collisions": 44,
-    "collision_samples": [
-      "KANUN:657:EK_GECICI_MADDE:1#2",
-      "KANUN:657:EK_GECICI_MADDE:1#3",
-      "KANUN:657:GECICI_MADDE:1#2",
-      "KANUN:657:GECICI_MADDE:2#2",
-      "KANUN:657:GECICI_MADDE:3#2"
-    ]
+    "madde_iptal": 3,
+    "fikra_count": 924,
+    "bent_count": 388,
+    "id_collisions": 0,
+    "collision_samples": []
   },
   "kisims": [
     {
@@ -3539,7 +3533,7 @@
       "baslik": "Fazla çalışma ücreti",
       "degisiklik_notu": "(Değişik: 5/7/1991 – KHK-433/3 md.; İptal: Anayasa Mahkemesinin 5/5/1992 tarihli ve E. 1991/33, K. 1992/32 sayılı Kararı ile, Yeniden düzenleme: 18/5/1994 - KHK-527/8 md.)",
       "sira": 179,
-      "metin": "A) 99 ve 100 üncü maddeler hükümleri uyarınca tespit olunan günlük çalışma saatleri dışında;\n\na) Salgın hastalık ve tabii afetler gibi olağanüstü hallerin olması (Bu hallerin devamı süresince),\n\nb) Fabrika, atelye, şantiye, işletme gibi yerlerde İş Kanununa tabi olarak işçi çalıştıran kurumlarca hizmetin gereği olarak işçi ile birlikte çalışma saatleri ve günü dışında çalışmanın zorunlu bulunması,\n\nhallerine münhasır olmak üzere, yapılan fazla çalışmalar ücretle karşılanır.\n\nYukarıda sayılan hallerde yaptırılacak fazla çalışmanın süresi ve saat başına ödenecek ücret Cumhurbaşkanı kararı ile belirlenir.[FN:274]\n\nB) (İptal: Anayasa Mahkemesinin 14/2/1997 tarihli ve E: 1997/20, K: 1997/32 sayılı Kararı ile; Yeniden düzenleme: 3/4/1998 - 4359/4) Kurumlar gerektiği takdirde personelini günlük çalışma saatleri dışında fazla çalışma ücreti vermeksizin çalıştırabilirler. Bu durumda personele yaptırılacak fazla çalışmanın her sekiz saati için bir gün hesabı ile izin verilir. Ancak, bu suretle verilecek iznin en çok on günlük kısmı yıllık izinle birleştirilerek yılı içinde kullandırılabilir.\n\nFazla çalışmanın uygulama esas ve usulleri Devlet Personel Başkanlığı ile Maliye Bakanlığınca müştereken belirlenir.\n\nMilli İstihbarat Teşkilatı mensuplarına ödenecek fazla çalışma ücretleri ve diğer hususlar Cumhurbaşkanı tarafından onaylanacak bir talimatla tesbit edilir.[FN:275]",
+      "metin": "(Değişik: 5/7/1991 – KHK-433/3 md.; İptal: Anayasa Mahkemesinin 5/5/1992 tarihli ve E. 1991/33, K. 1992/32 sayılı Kararı ile, Yeniden düzenleme: 18/5/1994 - KHK-527/8 md.)\n\nA) 99 ve 100 üncü maddeler hükümleri uyarınca tespit olunan günlük çalışma saatleri dışında;\n\na) Salgın hastalık ve tabii afetler gibi olağanüstü hallerin olması (Bu hallerin devamı süresince),\n\nb) Fabrika, atelye, şantiye, işletme gibi yerlerde İş Kanununa tabi olarak işçi çalıştıran kurumlarca hizmetin gereği olarak işçi ile birlikte çalışma saatleri ve günü dışında çalışmanın zorunlu bulunması,\n\nhallerine münhasır olmak üzere, yapılan fazla çalışmalar ücretle karşılanır.\n\nYukarıda sayılan hallerde yaptırılacak fazla çalışmanın süresi ve saat başına ödenecek ücret Cumhurbaşkanı kararı ile belirlenir.[FN:274]\n\nB) (İptal: Anayasa Mahkemesinin 14/2/1997 tarihli ve E: 1997/20, K: 1997/32 sayılı Kararı ile; Yeniden düzenleme: 3/4/1998 - 4359/4) Kurumlar gerektiği takdirde personelini günlük çalışma saatleri dışında fazla çalışma ücreti vermeksizin çalıştırabilirler. Bu durumda personele yaptırılacak fazla çalışmanın her sekiz saati için bir gün hesabı ile izin verilir. Ancak, bu suretle verilecek iznin en çok on günlük kısmı yıllık izinle birleştirilerek yılı içinde kullandırılabilir.\n\nFazla çalışmanın uygulama esas ve usulleri Devlet Personel Başkanlığı ile Maliye Bakanlığınca müştereken belirlenir.\n\nMilli İstihbarat Teşkilatı mensuplarına ödenecek fazla çalışma ücretleri ve diğer hususlar Cumhurbaşkanı tarafından onaylanacak bir talimatla tesbit edilir.[FN:275]",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 92,
       "bitis_sayfa": 93,
@@ -5108,7 +5102,7 @@
       "baslik": null,
       "degisiklik_notu": "(Ek: 9/4/1990 – KHK- 418/12 md.; İptal: Anayasa Mahkemesinin 5/12/1992 tarihli ve E. 1990/22, K. 1992/6 sayılı Kararı ile, Yeniden düzenleme: 18/5/1994 – KHK-527/11 md.)",
       "sira": 269,
-      "metin": "Eğitim ve öğretim Hizmetleri Sınıfına dahil öğretmen unvanlı kadrolarda görevli olup; fiilen öğretmenlik yapanlara (ilköğretim ve okul müdürleri ile yardımcıları, cezaevi okullarında çalışan öğretmenler, yönetici, eğitim uzmanı ve eğitim uzman yardımcıları dahil (…)[FN:299] her öğretim yılında bir defaya mahsus olmak üzere ve öğretim yılının başladığı ay içinde Milli Eğitim Bakanı tarafından belirlenecek tarihte Cumhurbaşkanınca belirlenecek miktarda, öğretim yılına hazırlık ödeneği ödenir.[FN:300]\n\nBu ödenek damga vergisi hariç diğer vergi ve kesintilere tabi tutulmaz.",
+      "metin": "(Ek: 9/4/1990 – KHK- 418/12 md.; İptal: Anayasa Mahkemesinin 5/12/1992 tarihli ve E. 1990/22, K. 1992/6 sayılı Kararı ile, Yeniden düzenleme: 18/5/1994 – KHK-527/11 md.)\n\nEğitim ve öğretim Hizmetleri Sınıfına dahil öğretmen unvanlı kadrolarda görevli olup; fiilen öğretmenlik yapanlara (ilköğretim ve okul müdürleri ile yardımcıları, cezaevi okullarında çalışan öğretmenler, yönetici, eğitim uzmanı ve eğitim uzman yardımcıları dahil (…)[FN:299] her öğretim yılında bir defaya mahsus olmak üzere ve öğretim yılının başladığı ay içinde Milli Eğitim Bakanı tarafından belirlenecek tarihte Cumhurbaşkanınca belirlenecek miktarda, öğretim yılına hazırlık ödeneği ödenir.[FN:300]\n\nBu ödenek damga vergisi hariç diğer vergi ve kesintilere tabi tutulmaz.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 110,
       "bitis_sayfa": 110,
@@ -5966,7 +5960,7 @@
       "degisiklik_notu": null,
       "sira": 318,
       "metin": "(Ek: 3/6/2011 – KHK-643/10 md.) (İptal Madde: Anayasa Mahkemesinin 14/2/2013 tarihli ve E:2011/89, K:2013/29 sayılı kararı ile.)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 125,
       "bitis_sayfa": 125,
       "fn_refs": [],
@@ -6865,7 +6859,7 @@
       "degisiklik_notu": "(Ek: 1/9/1972 - KHK 1/1. md.; İptal: 23/10/1972 tarihli ve 7/5225 sayılı Bakanlar Kurulu Kararı.)",
       "sira": 370,
       "metin": "(Ek: 1/9/1972 - KHK 1/1. md.; İptal: 23/10/1972 tarihli ve 7/5225 sayılı Bakanlar Kurulu Kararı.)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 148,
       "bitis_sayfa": 148,
       "fn_refs": [],
@@ -7231,29 +7225,29 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:EK_GECICI_MADDE:1_2",
+      "id": "KANUN:657:EK_GECICI_MADDE:NUMARASIZ_1",
       "norm_id": "KANUN:657",
       "parent_id": "KANUN:657:KISIM:9",
       "tip": "MADDE",
       "madde_turu": "EK_GECICI",
-      "no": "1",
+      "no": "NUMARASIZ_1",
       "baslik": null,
       "degisiklik_notu": "(Ek: 9/4/1990 – KHK-418/15 md.; İptal: Anayasa Mahkemenin 5/2/1992 tarihli ve E. 1990/22, K. 1992/6 sayılı Kararı ile.)",
       "sira": 392,
       "metin": "(Ek: 9/4/1990 – KHK-418/15 md.; İptal: Anayasa Mahkemenin 5/2/1992 tarihli ve E. 1990/22, K. 1992/6 sayılı Kararı ile.)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 151,
       "bitis_sayfa": 151,
       "fn_refs": [],
       "table_refs": []
     },
     {
-      "id": "KANUN:657:EK_GECICI_MADDE:1_3",
+      "id": "KANUN:657:EK_GECICI_MADDE:NUMARASIZ_2",
       "norm_id": "KANUN:657",
       "parent_id": "KANUN:657:KISIM:9",
       "tip": "MADDE",
       "madde_turu": "EK_GECICI",
-      "no": "1",
+      "no": "NUMARASIZ_2",
       "baslik": null,
       "degisiklik_notu": "(Ek : 22/9/1991 – KHK-458/1 md.; Mülga: 13/2/2011-6111/117 md.)",
       "sira": 393,
@@ -7310,7 +7304,7 @@
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 396,
-      "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür.\n\nI SAYILI CETVEL\n\n(Ek: 9/4/1990-KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve\n\nE.1990/22, K.1992/6 sayılı Kararı ile; Yeniden düzenleme: 18/5/1994-KHK-527/3\n\nmd.) (Değişik:1/7/2022-7417/6 md.)\n\nHİZMET SINIFLARI İTİBARİYLE UNVAN VEYA AYLIK ALINAN\n\nDERECELERE GÖRE EK GÖSTERGELER\n\n[TABLE:T152_1]\n\n[TABLE:T153_1]\n\n[TABLE:T154_1]\n\n[TABLE:T155_1]\n\n[TABLE:T156_1]\n\n[TABLE:T157_1]\n\n[TABLE:T158_1]\n\n[TABLE:T159_1]\n\n[TABLE:T160_1]\n\n[TABLE:T161_1]\n\n[TABLE:T162_1]\n\nII SAYILI CETVEL\n\n(Ek cetvel: 9/4/1990 – KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve E.1990/22, K.1992/6 sayı kararı ile; Yeniden düzenleme: 18/5/1994 – KHK-\n\n527/3 md.) (Değişik:1/7/2022-7417/6 md.)\n\nKADROLARI GENEL İDARE HİZMETLERİ SINIFININ BİRİNCİ\n\nDERECESİNDE BULUNANLARIN EK GÖSTERGELERİ\n\n[TABLE:T162_2]\n\n[TABLE:T163_1]\n\n[TABLE:T164_1]\n\n[TABLE:T165_1]\n\n[TABLE:T166_1]\n\n[TABLE:T167_1]\n\nIII SAYILI CETVEL\n\nSAYIŞTAY BAŞKANI, DAİRE BAŞKAN VE ÜYELERİ İLE SAYIŞTAY\n\nMESLEK MENSUPLARI\n\nVE SAYIŞTAY SAVCI VE SAVCI YARDIMCILARININ EK\n\nGÖSTERGELERİ\n\n(Ek: 9/4/1990 – KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli\n\nve E. 1990/22, K. 1992/6 sayılı Kararı ile;)\n\nIV SAYILI MAKAM TAZMİNATI CETVELİ:\n\n(Ek: 9/4/1990 – KHK-418/10 md.; Değişik: 20/3/1997 – KHK-570/10 md.)\n\n[TABLE:T168_1]\n\n[TABLE:T169_1]\n\n[TABLE:T170_1]\n\n[TABLE:T171_1]\n\n[TABLE:T172_1]\n\n[TABLE:T173_1]\n\n[TABLE:T174_1]\n\n14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN\n\nKANUN HÜKÜMLERİ\n\n1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:",
+      "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür.\n\nI SAYILI CETVEL\n\n(Ek: 9/4/1990-KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve\n\nE.1990/22, K.1992/6 sayılı Kararı ile; Yeniden düzenleme: 18/5/1994-KHK-527/3\n\nmd.) (Değişik:1/7/2022-7417/6 md.)\n\nHİZMET SINIFLARI İTİBARİYLE UNVAN VEYA AYLIK ALINAN\n\nDERECELERE GÖRE EK GÖSTERGELER\n\n[TABLE:T152_1]\n\n[TABLE:T153_1]\n\n[TABLE:T154_1]\n\n[TABLE:T155_1]\n\n[TABLE:T156_1]\n\n[TABLE:T157_1]\n\n[TABLE:T158_1]\n\n[TABLE:T159_1]\n\n[TABLE:T160_1]\n\n[TABLE:T161_1]\n\n[TABLE:T162_1]\n\nII SAYILI CETVEL\n\n(Ek cetvel: 9/4/1990 – KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve E.1990/22, K.1992/6 sayı kararı ile; Yeniden düzenleme: 18/5/1994 – KHK-\n\n527/3 md.) (Değişik:1/7/2022-7417/6 md.)\n\nKADROLARI GENEL İDARE HİZMETLERİ SINIFININ BİRİNCİ\n\nDERECESİNDE BULUNANLARIN EK GÖSTERGELERİ\n\n[TABLE:T162_2]\n\n[TABLE:T163_1]\n\n[TABLE:T164_1]\n\n[TABLE:T165_1]\n\n[TABLE:T166_1]\n\n[TABLE:T167_1]\n\nIII SAYILI CETVEL\n\nSAYIŞTAY BAŞKANI, DAİRE BAŞKAN VE ÜYELERİ İLE SAYIŞTAY\n\nMESLEK MENSUPLARI\n\nVE SAYIŞTAY SAVCI VE SAVCI YARDIMCILARININ EK\n\nGÖSTERGELERİ\n\n(Ek: 9/4/1990 – KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli\n\nve E. 1990/22, K. 1992/6 sayılı Kararı ile;)\n\nIV SAYILI MAKAM TAZMİNATI CETVELİ:\n\n(Ek: 9/4/1990 – KHK-418/10 md.; Değişik: 20/3/1997 – KHK-570/10 md.)\n\n[TABLE:T168_1]\n\n[TABLE:T169_1]\n\n[TABLE:T170_1]\n\n[TABLE:T171_1]\n\n[TABLE:T172_1]\n\n[TABLE:T173_1]\n\n[TABLE:T174_1]",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 152,
       "bitis_sayfa": 174,
@@ -7343,11 +7337,11 @@
       ]
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "1",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7360,11 +7354,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "2",
       "baslik": "Bu Kanuna göre yapılacak intibak esasları",
       "degisiklik_notu": null,
@@ -7377,11 +7371,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "3",
       "baslik": "Bu Kanun ile yapılan intibaklar sonunda bulunacak derece ve kademe üzerinden yapılacak ödemelere 1/3/1975 tarihinden itibaren başlanacağı",
       "degisiklik_notu": null,
@@ -7394,11 +7388,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:4",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "4",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7411,11 +7405,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:5",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "5",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7428,11 +7422,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:6_2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:6",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "6",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7445,11 +7439,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:7_2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:7",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "7",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7462,11 +7456,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:8_2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:8",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "8",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7479,16 +7473,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:9_2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:9",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "9",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 405,
-      "metin": "197 nci maddeden sonra gelen zam ve tazminatlar başlığı altındaki ek maddenin son fıkrasında yer alan ve yılda bir defa ve bütün kurumlar için toplu olarak tespiti öngörülen tazminat ve zamların 1975 Mali yılına münhasır olmak kaydı ile kurumların müracaatı üzerine yılda 2 defa diğer hükümler saklı kalmak kaydi ile Bakanlar Kurulunca tespit olunabilir.\n\n2) 2/2/1981 tarihli ve 2381 sayılı Kanunun geçici maddesi:",
+      "metin": "197 nci maddeden sonra gelen zam ve tazminatlar başlığı altındaki ek maddenin son fıkrasında yer alan ve yılda bir defa ve bütün kurumlar için toplu olarak tespiti öngörülen tazminat ve zamların 1975 Mali yılına münhasır olmak kaydı ile kurumların müracaatı üzerine yılda 2 defa diğer hükümler saklı kalmak kaydi ile Bakanlar Kurulunca tespit olunabilir.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 176,
       "bitis_sayfa": 176,
@@ -7496,16 +7490,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_3",
+      "id": "KANUN:657:ISLENEMEYEN:2381:GECICI_MADDE:NUMARASIZ_1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
-      "no": "1",
+      "madde_turu": "ISLENEMEYEN_GECICI",
+      "no": "NUMARASIZ_1",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 406,
-      "metin": "Halen sonuçlandırılmamış disiplin ve soruşturma işlemlerinde bu Kanun hükümleri uygulanır.[FN:363]\n\n3) 20/8/1981 tarihli ve 2509 sayılı Kanunun geçici maddesi:",
+      "metin": "Halen sonuçlandırılmamış disiplin ve soruşturma işlemlerinde bu Kanun hükümleri uygulanır.[FN:363]",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 176,
       "bitis_sayfa": 176,
@@ -7515,12 +7509,12 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_4",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
-      "no": "1",
+      "madde_turu": "ISLENEMEYEN_GECICI",
+      "no": "NUMARASIZ_1",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 407,
@@ -7534,11 +7528,11 @@
       ]
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_3",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "2",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7551,11 +7545,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_3",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "3",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7568,11 +7562,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_3",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "4",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7585,11 +7579,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_3",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:5",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "5",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7605,11 +7599,11 @@
       ]
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:6_3",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:6",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "6",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7622,11 +7616,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:7_3",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "7",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7641,11 +7635,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:8_3",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:8",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "8",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7658,11 +7652,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:9_3",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "9",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7675,16 +7669,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:10_2",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:10",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "10",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 416,
-      "metin": "(Ek: 30/12/1982 – 2771/9 md.) 657 sayılı Devlet Memurları Kanununun değişik 43 üncü maddesinin (j) fıkrasında yazılı unvanları bu fıkrada yazılı şartlarla kazanmamış olmakla birlikte, 1/3/1982 tarihine kadar kanun, tüzük ve yönetmelik hükümlerine dayanarak almış bulunanlardan yükseköğrenimli olanlar hakkında da anılan (j) fıkrası hükümleri uygulanır.\n\n5) 24/2/1988 tarihli ve 3409 sayılı Kanunun geçici maddesi:",
+      "metin": "(Ek: 30/12/1982 – 2771/9 md.) 657 sayılı Devlet Memurları Kanununun değişik 43 üncü maddesinin (j) fıkrasında yazılı unvanları bu fıkrada yazılı şartlarla kazanmamış olmakla birlikte, 1/3/1982 tarihine kadar kanun, tüzük ve yönetmelik hükümlerine dayanarak almış bulunanlardan yükseköğrenimli olanlar hakkında da anılan (j) fıkrası hükümleri uygulanır.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 180,
       "bitis_sayfa": 180,
@@ -7692,16 +7686,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_4",
+      "id": "KANUN:657:ISLENEMEYEN:3409:GECICI_MADDE:5",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "5",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 417,
-      "metin": "12.3.1986 tarihli ve 3268 sayılı Memurlar ve Diğer Kamu Görevlileri Hakkındaki Bazı Kanunlarda Değişiklik Yapılmasına Dair ve 9.4.1987 Tarihli ve 3347 Sayılı, 12.3.1986 Tarih ve 3268 Sayılı Kanun ile Kamu Kurum ve Kuruluşlarının Teşkilatlarında Değişiklik Yapılmasına Dair Yetki Kanunları ile Bakanlar Kuruluna verilen Kanun Hükmünde Kararname çıkarma yetkisi 6.6.1985 Tarihli ve 3221 Sayılı, 24.2.1983 Tarihli ve 2802 Sayılı, 14.7.1965 Tarihli ve 657 Sayılı Kanunlar için adı geçen yetki kanunları ile verilen süre bitimine kadar geçerlidir.\n\n\n\n14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN\n\nKANUN HÜKMÜNDE KARARNAME HÜKÜMLERİ\n\n1) 23/12/1972 tarihli ve 2 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
+      "metin": "12.3.1986 tarihli ve 3268 sayılı Memurlar ve Diğer Kamu Görevlileri Hakkındaki Bazı Kanunlarda Değişiklik Yapılmasına Dair ve 9.4.1987 Tarihli ve 3347 Sayılı, 12.3.1986 Tarih ve 3268 Sayılı Kanun ile Kamu Kurum ve Kuruluşlarının Teşkilatlarında Değişiklik Yapılmasına Dair Yetki Kanunları ile Bakanlar Kuruluna verilen Kanun Hükmünde Kararname çıkarma yetkisi 6.6.1985 Tarihli ve 3221 Sayılı, 24.2.1983 Tarihli ve 2802 Sayılı, 14.7.1965 Tarihli ve 657 Sayılı Kanunlar için adı geçen yetki kanunları ile verilen süre bitimine kadar geçerlidir.\n\n",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 180,
       "bitis_sayfa": 180,
@@ -7709,11 +7703,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_5",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "1",
       "baslik": "Bu kararnameye göre yapılacak intibakların esasları",
       "degisiklik_notu": null,
@@ -7726,16 +7720,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_4",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "2",
       "baslik": "Bu Kararname ile yapılan intibaklar sonunda memurlar lehine doğan farkların 1/6/1973 den itibaren ödeneceği",
       "degisiklik_notu": null,
       "sira": 419,
-      "metin": "(Birinci fıkra ile ikinci fıkra-son cümlesi hariç-iptal: Anayasa Mahkemesinin 8/10/1974 tarihli E.:1974/18 K.:1974/42 sayılı kararı)\n\nAynı süre içinde haklarında emeklilik hükümleri uygulanmış olanlara da aylık veya ikramiye farkı ödenmez.\n\n(Üçüncü fıkra İptal: Anayasa Mahkemesinin 8/10/1974 tarihli ve E.:1974/18, K.:1974/42 sayılı kararı)\n\nİntibaklar sonucunda bulunacak derece ve kademe, personelin halen bulunduğu derece ve kademeden aşağı ise, aradaki fark kademe ilerlemesi ve derece yükselmesi suretiyle giderilinceye kadar ödenmeye devam olunur. Ancak, bu yükselmede, emeklilik keseneğine esas aylık dereceleri, ilgililerin öğrenim durumlarına göre yükselebilecekleri dereceleri geçemez.\n\nŞu kadar ki, bunlardan 1/6/1973 tarihinden itibaren bir yıl içinde emekliye ayrılma isteğinde bulunanlar ile maluliyet, yaş haddi veya ölüm sebebiyle görevlerinden ayrılanların emeklilik işlemleri, bu karaname ile getirilen intibak hükümlerinin uygulanmasından önceki emeklilik keseneğine esas aylık derece ve kademeleri üzerinden yapılır. Bu takdirde, kesenek farkları ilgililerce, karşılıkları da kurumlarınca T.C. Emekli Sandığına ödenir.\n\nAyrıca, bu Kararnamenin yürürlüğe girdiği tarihle 1/6/1973 tarihi arasında yaş haddi, maluliyet veya ölüm sebebiyle haklarında emeklilik işlemleri uygulananların kararname hükümlerine göre yapılacak intibakları sonunda kazanılmış hak aylıkları yükselmiş bulunduğu takdirde, emekli aylık ve ikramiyeleri yeni tutarlara göre hesaplanır.\n\n2) 30/5/1973 tarihli ve 5 sayılı Kanun Hükmünde Kararnamenin 2 sayılı Kanun Hükmünde Kararnameye eklenen hükümleri:",
+      "metin": "(Birinci fıkra ile ikinci fıkra-son cümlesi hariç-iptal: Anayasa Mahkemesinin 8/10/1974 tarihli E.:1974/18 K.:1974/42 sayılı kararı)\n\nAynı süre içinde haklarında emeklilik hükümleri uygulanmış olanlara da aylık veya ikramiye farkı ödenmez.\n\n(Üçüncü fıkra İptal: Anayasa Mahkemesinin 8/10/1974 tarihli ve E.:1974/18, K.:1974/42 sayılı kararı)\n\nİntibaklar sonucunda bulunacak derece ve kademe, personelin halen bulunduğu derece ve kademeden aşağı ise, aradaki fark kademe ilerlemesi ve derece yükselmesi suretiyle giderilinceye kadar ödenmeye devam olunur. Ancak, bu yükselmede, emeklilik keseneğine esas aylık dereceleri, ilgililerin öğrenim durumlarına göre yükselebilecekleri dereceleri geçemez.\n\nŞu kadar ki, bunlardan 1/6/1973 tarihinden itibaren bir yıl içinde emekliye ayrılma isteğinde bulunanlar ile maluliyet, yaş haddi veya ölüm sebebiyle görevlerinden ayrılanların emeklilik işlemleri, bu karaname ile getirilen intibak hükümlerinin uygulanmasından önceki emeklilik keseneğine esas aylık derece ve kademeleri üzerinden yapılır. Bu takdirde, kesenek farkları ilgililerce, karşılıkları da kurumlarınca T.C. Emekli Sandığına ödenir.\n\nAyrıca, bu Kararnamenin yürürlüğe girdiği tarihle 1/6/1973 tarihi arasında yaş haddi, maluliyet veya ölüm sebebiyle haklarında emeklilik işlemleri uygulananların kararname hükümlerine göre yapılacak intibakları sonunda kazanılmış hak aylıkları yükselmiş bulunduğu takdirde, emekli aylık ve ikramiyeleri yeni tutarlara göre hesaplanır.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 181,
       "bitis_sayfa": 181,
@@ -7743,11 +7737,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_4",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "3",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7760,11 +7754,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_4",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "4",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7777,16 +7771,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_5",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:5",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "5",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 422,
-      "metin": "Ek geçici 8 inci madde kapsamına girenlerin ek geçici 49 uncu madde gereğince yapılacak değerlendirmeler de dikkate alınarak 1/12/1970 tarihi ile 1/6/1973 tarihi arasında geçen başarılı hizmet süreleri, ilgililerin 30/11/1970 tarihi itibariyle intibak ettirilecekleri derece ve kademeler üzerine eklenerek derece ve kademe verilmek suretiyle değerlendirilir.\n\nBu değerlendirmeden sonra kanuni bekleme sürelerinden artan süreler, üst derecede dikkate alınır.\n\nŞu kadar ki, haklarında bu Kararname hükümlerinin uygulanması sonucunda (her ne suretle olursa olsun görevinden ayrılmış bulunanlar dahil) lehe doğan durumlar dolayısiyle 1/3/1970 tarihinden 1/6/1973 tarihine kadar geçen süre için bir fark ödemesi yapılmaz.\n\n3) 8/10/1973 tarihli ve 8 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+      "metin": "Ek geçici 8 inci madde kapsamına girenlerin ek geçici 49 uncu madde gereğince yapılacak değerlendirmeler de dikkate alınarak 1/12/1970 tarihi ile 1/6/1973 tarihi arasında geçen başarılı hizmet süreleri, ilgililerin 30/11/1970 tarihi itibariyle intibak ettirilecekleri derece ve kademeler üzerine eklenerek derece ve kademe verilmek suretiyle değerlendirilir.\n\nBu değerlendirmeden sonra kanuni bekleme sürelerinden artan süreler, üst derecede dikkate alınır.\n\nŞu kadar ki, haklarında bu Kararname hükümlerinin uygulanması sonucunda (her ne suretle olursa olsun görevinden ayrılmış bulunanlar dahil) lehe doğan durumlar dolayısiyle 1/3/1970 tarihinden 1/6/1973 tarihine kadar geçen süre için bir fark ödemesi yapılmaz.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 182,
       "bitis_sayfa": 182,
@@ -7794,16 +7788,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_6",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_8:GECICI_MADDE:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "1",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 423,
-      "metin": "Durumları bu Kararname ile değiştirilen veya yeniden getirilen hükümlere uyanların intibakları 657 sayılı Kanunun değişik 36 ncı maddesinin bu Kararnameyle değişik hükümleri ile 2 ve 5 sayılı Kanun Hükmünde Kararnamelerin geçici 1- 4 üncü maddeleri hükümleri de gözönünde bulundurularak ve söz konusu geçici maddelerdeki tarihlerden geçerli olmak üzere yeniden düzenlenir. Ancak intibak ve kadro işlemlerinin tamamlanması 28/2/1974 tarihini geçemez.\n\n4) 15/1/1974 tarihli ve 9 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
+      "metin": "Durumları bu Kararname ile değiştirilen veya yeniden getirilen hükümlere uyanların intibakları 657 sayılı Kanunun değişik 36 ncı maddesinin bu Kararnameyle değişik hükümleri ile 2 ve 5 sayılı Kanun Hükmünde Kararnamelerin geçici 1- 4 üncü maddeleri hükümleri de gözönünde bulundurularak ve söz konusu geçici maddelerdeki tarihlerden geçerli olmak üzere yeniden düzenlenir. Ancak intibak ve kadro işlemlerinin tamamlanması 28/2/1974 tarihini geçemez.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 182,
       "bitis_sayfa": 183,
@@ -7811,11 +7805,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_7",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "1",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7828,16 +7822,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_5",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "2",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 425,
-      "metin": "23/12/1972 tarihli ve 7/5519 sayılı Bakanlar Kurulu Kararı ile tesbit olunan katsayılarında değişiklik yapılıncaya kadar, sürekli görevle yurt dışında bulunan memurların aylıklarının hesabında, 657 sayılı Devlet Memurları Kanununun 1327 sayılı Kanunun 14 üncü maddesi ile değişik 43 üncü maddesi ile düzenlenen gösterge tablosu esas alınır.\n\n5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
+      "metin": "23/12/1972 tarihli ve 7/5519 sayılı Bakanlar Kurulu Kararı ile tesbit olunan katsayılarında değişiklik yapılıncaya kadar, sürekli görevle yurt dışında bulunan memurların aylıklarının hesabında, 657 sayılı Devlet Memurları Kanununun 1327 sayılı Kanunun 14 üncü maddesi ile değişik 43 üncü maddesi ile düzenlenen gösterge tablosu esas alınır.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 183,
       "bitis_sayfa": 183,
@@ -7845,11 +7839,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_8",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "1",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7862,11 +7856,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_6",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "2",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7879,11 +7873,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_5",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "3",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7896,11 +7890,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_5",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:4",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "4",
       "baslik": null,
       "degisiklik_notu": null,
@@ -7913,16 +7907,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_6",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "5",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 430,
-      "metin": "İlgili Kanunlarında gerekli düzenleme yapılıncaya kadar, Başbakanlık merkez teşkilatında, Müsteşar, Müsteşar Yardımcısı, Başbakan Müşaviri ve Başbakanlık Müşavirleri, Teftiş Kurulu Başkanı, Hukuk Müşaviri, Basın Müşaviri, Genel Müdür ve Başbakanlık Başkanı ile Uzman ve Uzman Yardımcısı kadroları karşılık gösterilmek kaydıyla, 657 sayılı Devlet Memurları Kanunu ve diğer kanunların sözleşmeli personel çalıştırılması hakkındaki hükümlerine bağlı olmaksızın sözleşmeli personel çalıştırılabilir.\n\nAncak, uzman yardımcısı ve uzman kadrolarında çalıştırılacaklar için 8/6/1984 gün ve 203 Sayılı Kanun Hükmünde Kararnamenin 33 üncü maddesinde belirtilen şartlar, yukarıda sayılan diğer görevlerde çalıştırılacaklar için yüksek öğrenim yanında, 657 Sayılı Kanunun 68 inci maddesinde belirtilen şartlar aranır.\n\nAyrıca, Devlet Arşivleri Genel Müdürlüğünde özel bilgi ve ihtisası gerektiren konularda kadro aranmaksızın ve diğer kanunların sözleşmeli personel çalıştırılması hakkındaki hükümlerine bağlı olmaksızın yerli ve yabancı elemanlar sözleşmeli olarak çalıştırılabilir.\n\nBu suretle çalıştırılacakların sözleşme usul ve esasları ile ücret miktarı ve her çeşit ödemeler Bakanlar Kurulunca tespit edilir.\n\nSözleşme ile çalıştırılacak personel istekleri üzerine T.C. Emekli Sandığı ile ilgilendirilir.\n\n6) 29/11/1984 tarihli ve 243 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+      "metin": "İlgili Kanunlarında gerekli düzenleme yapılıncaya kadar, Başbakanlık merkez teşkilatında, Müsteşar, Müsteşar Yardımcısı, Başbakan Müşaviri ve Başbakanlık Müşavirleri, Teftiş Kurulu Başkanı, Hukuk Müşaviri, Basın Müşaviri, Genel Müdür ve Başbakanlık Başkanı ile Uzman ve Uzman Yardımcısı kadroları karşılık gösterilmek kaydıyla, 657 sayılı Devlet Memurları Kanunu ve diğer kanunların sözleşmeli personel çalıştırılması hakkındaki hükümlerine bağlı olmaksızın sözleşmeli personel çalıştırılabilir.\n\nAncak, uzman yardımcısı ve uzman kadrolarında çalıştırılacaklar için 8/6/1984 gün ve 203 Sayılı Kanun Hükmünde Kararnamenin 33 üncü maddesinde belirtilen şartlar, yukarıda sayılan diğer görevlerde çalıştırılacaklar için yüksek öğrenim yanında, 657 Sayılı Kanunun 68 inci maddesinde belirtilen şartlar aranır.\n\nAyrıca, Devlet Arşivleri Genel Müdürlüğünde özel bilgi ve ihtisası gerektiren konularda kadro aranmaksızın ve diğer kanunların sözleşmeli personel çalıştırılması hakkındaki hükümlerine bağlı olmaksızın yerli ve yabancı elemanlar sözleşmeli olarak çalıştırılabilir.\n\nBu suretle çalıştırılacakların sözleşme usul ve esasları ile ücret miktarı ve her çeşit ödemeler Bakanlar Kurulunca tespit edilir.\n\nSözleşme ile çalıştırılacak personel istekleri üzerine T.C. Emekli Sandığı ile ilgilendirilir.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 184,
       "bitis_sayfa": 184,
@@ -7930,16 +7924,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_7",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_243:GECICI_MADDE:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "2",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 431,
-      "metin": "Bu Kanun Hükmünde Kararnamenin öngördüğü yönetmelikler Devlet Personel Başkanlığınca en geç bir yıl içinde hazırlanarak uygulamaya konulur. Bu süre zarfında uygulanmakta olan mevcut tüzük ve yönetmeliklerin uygulanmasına devam edilir.\n\n7) 23/1/1987 tarihli ve 269 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+      "metin": "Bu Kanun Hükmünde Kararnamenin öngördüğü yönetmelikler Devlet Personel Başkanlığınca en geç bir yıl içinde hazırlanarak uygulamaya konulur. Bu süre zarfında uygulanmakta olan mevcut tüzük ve yönetmeliklerin uygulanmasına devam edilir.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 184,
       "bitis_sayfa": 184,
@@ -7947,16 +7941,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_9",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_269:GECICI_MADDE:NUMARASIZ_1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
-      "no": "1",
+      "madde_turu": "ISLENEMEYEN_GECICI",
+      "no": "NUMARASIZ_1",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 432,
-      "metin": "Gerekli düzenleme yapılıncaya kadar yukarıdaki 2 nci maddedeki oran % 25 olarak uygulanır.[FN:365]\n\n8) 18/5/1987 tarihli ve 281 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+      "metin": "Gerekli düzenleme yapılıncaya kadar yukarıdaki 2 nci maddedeki oran % 25 olarak uygulanır.[FN:365]",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 184,
       "bitis_sayfa": 184,
@@ -7966,16 +7960,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_10",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_281:GECICI_MADDE:NUMARASIZ_1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
-      "no": "1",
+      "madde_turu": "ISLENEMEYEN_GECICI",
+      "no": "NUMARASIZ_1",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 433,
-      "metin": "Bu Kanun Hükmünde Kararnamenin yürürlüğe girdiği tarihte, Türkiye Radyo Televizyon Kurumunun haber ve program hizmetleri ile teknik hizmetlerinde (yöneticiler dahil), Türkiye Cumhuriyeti Emekli Sandığına tabi olarak çalışanlardan, sözleşmeli personel statüsüne geçenlerle, daha önce bu statüye geçmiş olanlardan, Türkiye Cumhuriyeti Emekli Sandığına yazı ile müracaat edenlerin, müracaat tarihini takip eden aybaşından itibaren Sandıkla ilgileri devam ettirilir. Bunların emeklilik kesenekleri; emeklilik keseneğine esas aylıkları üzerinden % 15 olarak kesilir, kurumları da % 20 karşılık öderler.\n\nKesenek ve karşılık yüzdelerinin artması halinde, bu maddedeki yüzdeler de aynı miktarda artırılır.\n\n9) 30/12/1987 tarihli ve 306 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+      "metin": "Bu Kanun Hükmünde Kararnamenin yürürlüğe girdiği tarihte, Türkiye Radyo Televizyon Kurumunun haber ve program hizmetleri ile teknik hizmetlerinde (yöneticiler dahil), Türkiye Cumhuriyeti Emekli Sandığına tabi olarak çalışanlardan, sözleşmeli personel statüsüne geçenlerle, daha önce bu statüye geçmiş olanlardan, Türkiye Cumhuriyeti Emekli Sandığına yazı ile müracaat edenlerin, müracaat tarihini takip eden aybaşından itibaren Sandıkla ilgileri devam ettirilir. Bunların emeklilik kesenekleri; emeklilik keseneğine esas aylıkları üzerinden % 15 olarak kesilir, kurumları da % 20 karşılık öderler.\n\nKesenek ve karşılık yüzdelerinin artması halinde, bu maddedeki yüzdeler de aynı miktarda artırılır.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 184,
       "bitis_sayfa": 185,
@@ -7983,16 +7977,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_11",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_306:GECICI_MADDE:NUMARASIZ_1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
-      "no": "1",
+      "madde_turu": "ISLENEMEYEN_GECICI",
+      "no": "NUMARASIZ_1",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 434,
-      "metin": "Gerekli düzenlemeler yapılıncaya kadar bu Kanun Hükmünde Kararnamenin 6 ncı maddesi ile belirlenen özel hizmet tazminatının hangi miktarlarda uygulanacağı Bakanlar Kurulu Kararı ile tesbit edilir.\n\n10) 28/3/1988 tarihli ve 318 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
+      "metin": "Gerekli düzenlemeler yapılıncaya kadar bu Kanun Hükmünde Kararnamenin 6 ncı maddesi ile belirlenen özel hizmet tazminatının hangi miktarlarda uygulanacağı Bakanlar Kurulu Kararı ile tesbit edilir.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 185,
       "bitis_sayfa": 185,
@@ -8000,11 +7994,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_12",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "1",
       "baslik": null,
       "degisiklik_notu": null,
@@ -8017,16 +8011,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_8",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
+      "madde_turu": "ISLENEMEYEN_GECICI",
       "no": "2",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 436,
-      "metin": "İlgili kanunlarında değişiklik yapılıncaya kadar, 233 sayılı Kanun Hükmünde Kararname kapsamı dışında kalan ve yönetim kurulları ile idare edilen kanunla kurulu teşebbüs ve kurumların yönetim kurulu üyesi genel müdür ve genel müdür yardımcılarına kamu iktisadi teşebbüsleri yönetim kurulu üyeleri için öngörülen miktarda ücret ve ek ödemede bulunulur.\n\n11) 23/12/1988 tarihli ve 351 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+      "metin": "İlgili kanunlarında değişiklik yapılıncaya kadar, 233 sayılı Kanun Hükmünde Kararname kapsamı dışında kalan ve yönetim kurulları ile idare edilen kanunla kurulu teşebbüs ve kurumların yönetim kurulu üyesi genel müdür ve genel müdür yardımcılarına kamu iktisadi teşebbüsleri yönetim kurulu üyeleri için öngörülen miktarda ücret ve ek ödemede bulunulur.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 185,
       "bitis_sayfa": 185,
@@ -8034,16 +8028,16 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_13",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "GECICI",
-      "no": "1",
+      "madde_turu": "ISLENEMEYEN_GECICI",
+      "no": "NUMARASIZ_1",
       "baslik": null,
       "degisiklik_notu": null,
       "sira": 437,
-      "metin": "Müsteşar, Vali ve Emniyet Genel Müdürü (Vali) unvanını almış olup, 13/11/1981 tarihli ve 2559 sayılı Kanunun Ek Geçici 1 inci ve 2 nci maddelerine göre emekli olanlardan 241 sayılı Kanun Hükmünde Kararnamenin değişik 39 uncu maddesinin (b) fıkrasında öngörülen şartları taşımayanlar hakkında da mezkur fıkra hükümleri uygulanır.\n\n12) 27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararnamenin hükmü:",
+      "metin": "Müsteşar, Vali ve Emniyet Genel Müdürü (Vali) unvanını almış olup, 13/11/1981 tarihli ve 2559 sayılı Kanunun Ek Geçici 1 inci ve 2 nci maddelerine göre emekli olanlardan 241 sayılı Kanun Hükmünde Kararnamenin değişik 39 uncu maddesinin (b) fıkrasında öngörülen şartları taşımayanlar hakkında da mezkur fıkra hükümleri uygulanır.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 185,
       "bitis_sayfa": 185,
@@ -8051,11 +8045,11 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:MADDE:3_2",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_375:MADDE:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:KISIM:9",
+      "parent_id": "KANUN:657",
       "tip": "MADDE",
-      "madde_turu": "ANA",
+      "madde_turu": "ISLENEMEYEN_ANA",
       "no": "3",
       "baslik": null,
       "degisiklik_notu": null,
@@ -11693,7 +11687,7 @@
       "numarali": false,
       "sira": 5,
       "metin": "(Ek fıkra: 26/8/1993 – KHK-501/1 md.; İptal Anayasa Mahkemesinin 6/10/1993 tarihli ve E. 1993/32, K. 1993/32 sayılı kararı ile)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 43,
       "bitis_sayfa": 43,
       "fn_refs": [],
@@ -16337,8 +16331,8 @@
       "no": "1",
       "numarali": false,
       "sira": 1,
-      "metin": "",
-      "durum": "YURURLUKTE",
+      "metin": "(Değişik: 5/7/1991 – KHK-433/3 md.; İptal: Anayasa Mahkemesinin 5/5/1992 tarihli ve E. 1991/33, K. 1992/32 sayılı Kararı ile, Yeniden düzenleme: 18/5/1994 - KHK-527/8 md.)",
+      "durum": "IPTAL",
       "kaynak_sayfa": 92,
       "bitis_sayfa": 92,
       "fn_refs": [],
@@ -18079,6 +18073,21 @@
       "no": "1",
       "numarali": false,
       "sira": 1,
+      "metin": "(Ek: 9/4/1990 – KHK- 418/12 md.; İptal: Anayasa Mahkemesinin 5/12/1992 tarihli ve E. 1990/22, K. 1992/6 sayılı Kararı ile, Yeniden düzenleme: 18/5/1994 – KHK-527/11 md.)",
+      "durum": "IPTAL",
+      "kaynak_sayfa": 110,
+      "bitis_sayfa": 110,
+      "fn_refs": [],
+      "table_refs": []
+    },
+    {
+      "id": "KANUN:657:EK_MADDE:32:FIKRA:2",
+      "norm_id": "KANUN:657",
+      "parent_id": "KANUN:657:EK_MADDE:32",
+      "tip": "FIKRA",
+      "no": "2",
+      "numarali": false,
+      "sira": 2,
       "metin": "Eğitim ve öğretim Hizmetleri Sınıfına dahil öğretmen unvanlı kadrolarda görevli olup; fiilen öğretmenlik yapanlara (ilköğretim ve okul müdürleri ile yardımcıları, cezaevi okullarında çalışan öğretmenler, yönetici, eğitim uzmanı ve eğitim uzman yardımcıları dahil (…)[FN:299] her öğretim yılında bir defaya mahsus olmak üzere ve öğretim yılının başladığı ay içinde Milli Eğitim Bakanı tarafından belirlenecek tarihte Cumhurbaşkanınca belirlenecek miktarda, öğretim yılına hazırlık ödeneği ödenir.[FN:300]",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 110,
@@ -18090,13 +18099,13 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:EK_MADDE:32:FIKRA:2",
+      "id": "KANUN:657:EK_MADDE:32:FIKRA:3",
       "norm_id": "KANUN:657",
       "parent_id": "KANUN:657:EK_MADDE:32",
       "tip": "FIKRA",
-      "no": "2",
+      "no": "3",
       "numarali": false,
-      "sira": 2,
+      "sira": 3,
       "metin": "Bu ödenek damga vergisi hariç diğer vergi ve kesintilere tabi tutulmaz.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 110,
@@ -18948,21 +18957,6 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:38:FIKRA:1",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:38",
-      "tip": "FIKRA",
-      "no": "1",
-      "numarali": false,
-      "sira": 1,
-      "metin": "(Ek: 3/6/2011 – KHK-643/10 md.) (İptal Madde: Anayasa Mahkemesinin 14/2/2013 tarihli ve E:2011/89, K:2013/29 sayılı kararı ile.)",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 125,
-      "bitis_sayfa": 125,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
       "id": "KANUN:657:GECICI_MADDE:39:FIKRA:1",
       "norm_id": "KANUN:657",
       "parent_id": "KANUN:657:GECICI_MADDE:39",
@@ -19335,7 +19329,7 @@
       "numarali": false,
       "sira": 1,
       "metin": "(İptal birinci fıkra: Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K: 2023/212 Sayılı Kararı ile.)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 131,
       "bitis_sayfa": 131,
       "fn_refs": [],
@@ -21031,39 +21025,9 @@
       ]
     },
     {
-      "id": "KANUN:657:MADDE:239:FIKRA:22",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:MADDE:239",
-      "tip": "FIKRA",
-      "no": "22",
-      "numarali": false,
-      "sira": 22,
-      "metin": "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 174,
-      "bitis_sayfa": 174,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:MADDE:239:FIKRA:23",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:MADDE:239",
-      "tip": "FIKRA",
-      "no": "23",
-      "numarali": false,
-      "sira": 23,
-      "metin": "KANUN HÜKÜMLERİ",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 174,
-      "bitis_sayfa": 174,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:1_2:FIKRA:1",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21076,9 +21040,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_2:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:1:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -21091,9 +21055,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_2:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:1:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -21106,9 +21070,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_2:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:2:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21121,9 +21085,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_2:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21136,9 +21100,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_2:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -21151,9 +21115,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_2:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -21166,9 +21130,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_2:FIKRA:4",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3:FIKRA:4",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "4",
       "numarali": false,
@@ -21181,9 +21145,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_2:FIKRA:5",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3:FIKRA:5",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "5",
       "numarali": false,
@@ -21196,9 +21160,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_2:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:4:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21211,9 +21175,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_2:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:5:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21226,9 +21190,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_2:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:5:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -21241,9 +21205,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_2:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:5:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -21256,9 +21220,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:6_2:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:6:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:6_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:6",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21271,9 +21235,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:7_2:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:7:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:7_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:7",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21286,9 +21250,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:8_2:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:8:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:8_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:8",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21301,9 +21265,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:9_2:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:9:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:9_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:9",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21316,9 +21280,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_3:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:2381:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2381:GECICI_MADDE:NUMARASIZ_1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21333,9 +21297,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_4:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21348,9 +21312,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_4:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -21363,9 +21327,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_4:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -21380,9 +21344,9 @@
       ]
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_3:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:2:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21395,9 +21359,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_3:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:3:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21410,9 +21374,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_3:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21425,9 +21389,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_3:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -21440,9 +21404,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_3:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -21455,9 +21419,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_3:FIKRA:4",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:4",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "4",
       "numarali": false,
@@ -21470,9 +21434,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_3:FIKRA:5",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:5",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "5",
       "numarali": false,
@@ -21485,9 +21449,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_3:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:5:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21503,9 +21467,9 @@
       ]
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:6_3:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:6:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:6_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:6",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21518,9 +21482,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:7_3:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:7_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21533,9 +21497,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:7_3:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:7_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -21550,9 +21514,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:7_3:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:7_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -21565,9 +21529,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:8_3:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:8:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:8_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:8",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21580,9 +21544,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:9_3:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:9_3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21595,9 +21559,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:10_2:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:10:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:10_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:10",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21610,9 +21574,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_4:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:3409:GECICI_MADDE:5:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:3409:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21625,9 +21589,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_4:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:3409:GECICI_MADDE:5:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:3409:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -21640,39 +21604,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_4:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_4",
-      "tip": "FIKRA",
-      "no": "3",
-      "numarali": false,
-      "sira": 3,
-      "metin": "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 180,
-      "bitis_sayfa": 180,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:5_4:FIKRA:4",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_4",
-      "tip": "FIKRA",
-      "no": "4",
-      "numarali": false,
-      "sira": 4,
-      "metin": "KANUN HÜKMÜNDE KARARNAME HÜKÜMLERİ",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 180,
-      "bitis_sayfa": 180,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:1_5:FIKRA:1",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_5",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21685,9 +21619,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_5:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_5",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -21700,9 +21634,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_5:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_5",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -21715,9 +21649,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_5:FIKRA:4",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1:FIKRA:4",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_5",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "4",
       "numarali": false,
@@ -21730,9 +21664,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_4:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21745,9 +21679,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_4:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -21760,24 +21694,24 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_4:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
       "sira": 3,
       "metin": "(Üçüncü fıkra İptal: Anayasa Mahkemesinin 8/10/1974 tarihli ve E.:1974/18, K.:1974/42 sayılı kararı)",
-      "durum": "YURURLUKTE",
+      "durum": "IPTAL",
       "kaynak_sayfa": 181,
       "bitis_sayfa": 181,
       "fn_refs": [],
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_4:FIKRA:4",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2:FIKRA:4",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "4",
       "numarali": false,
@@ -21790,9 +21724,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_4:FIKRA:5",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2:FIKRA:5",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "5",
       "numarali": false,
@@ -21805,9 +21739,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_4:FIKRA:6",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2:FIKRA:6",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "6",
       "numarali": false,
@@ -21820,9 +21754,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_4:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21835,9 +21769,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_4:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -21850,9 +21784,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_4:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -21865,9 +21799,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_4:FIKRA:4",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3:FIKRA:4",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "4",
       "numarali": false,
@@ -21880,9 +21814,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_4:FIKRA:5",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3:FIKRA:5",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "5",
       "numarali": false,
@@ -21895,9 +21829,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21910,9 +21844,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -21925,9 +21859,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -21940,9 +21874,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:4",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:4",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "4",
       "numarali": false,
@@ -21955,9 +21889,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:5",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:5",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "5",
       "numarali": false,
@@ -21970,9 +21904,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_5:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:5:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_5",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -21985,9 +21919,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_5:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:5:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_5",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -22000,9 +21934,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_5:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:5:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_5",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -22015,9 +21949,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_6:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_8:GECICI_MADDE:1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_6",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_8:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22030,9 +21964,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_7:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_7",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22045,9 +21979,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_5:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:2:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_5",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22060,9 +21994,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_8:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_8",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22075,9 +22009,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_6:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:2:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_6",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22090,9 +22024,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:3_5:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:3:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:3_5",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:3",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22105,9 +22039,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_5:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:4:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_5",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:4",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22120,9 +22054,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_6:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_6",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22135,9 +22069,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_6:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_6",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -22150,9 +22084,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_6:FIKRA:3",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5:FIKRA:3",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_6",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "3",
       "numarali": false,
@@ -22165,9 +22099,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_6:FIKRA:4",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5:FIKRA:4",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_6",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "4",
       "numarali": false,
@@ -22180,9 +22114,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:5_6:FIKRA:5",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5:FIKRA:5",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_6",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5",
       "tip": "FIKRA",
       "no": "5",
       "numarali": false,
@@ -22195,9 +22129,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_7:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_243:GECICI_MADDE:2:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_7",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_243:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22210,9 +22144,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_9:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_269:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_9",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_269:GECICI_MADDE:NUMARASIZ_1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22227,9 +22161,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_10:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_281:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_10",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_281:GECICI_MADDE:NUMARASIZ_1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22242,9 +22176,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_10:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_281:GECICI_MADDE:NUMARASIZ_1:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_10",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_281:GECICI_MADDE:NUMARASIZ_1",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -22257,9 +22191,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_11:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_306:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_11",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_306:GECICI_MADDE:NUMARASIZ_1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22272,9 +22206,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_12:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_12",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22287,9 +22221,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_12:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_12",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -22302,9 +22236,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:2_8:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:2:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_8",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:2",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22317,9 +22251,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:1_13:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_13",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22332,9 +22266,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:MADDE:3_2:FIKRA:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_375:MADDE:3:FIKRA:1",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:MADDE:3_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_375:MADDE:3",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -22349,9 +22283,9 @@
       ]
     },
     {
-      "id": "KANUN:657:MADDE:3_2:FIKRA:2",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_375:MADDE:3:FIKRA:2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:MADDE:3_2",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_375:MADDE:3",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,
@@ -27805,93 +27739,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:MADDE:239:FIKRA:23:BENT:1",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:1:BENT:A",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:MADDE:239:FIKRA:23",
-      "tip": "BENT",
-      "no": "1",
-      "sira": 1,
-      "metin": "15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 174,
-      "bitis_sayfa": 174,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:9_2:FIKRA:1:BENT:2",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:9_2:FIKRA:1",
-      "tip": "BENT",
-      "no": "2",
-      "sira": 1,
-      "metin": "2/2/1981 tarihli ve 2381 sayılı Kanunun geçici maddesi:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 176,
-      "bitis_sayfa": 176,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:1_3:FIKRA:1:BENT:3",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_3:FIKRA:1",
-      "tip": "BENT",
-      "no": "3",
-      "sira": 1,
-      "metin": "20/8/1981 tarihli ve 2509 sayılı Kanunun geçici maddesi:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 176,
-      "bitis_sayfa": 176,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:10_2:FIKRA:1:BENT:5",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:10_2:FIKRA:1",
-      "tip": "BENT",
-      "no": "5",
-      "sira": 1,
-      "metin": "24/2/1988 tarihli ve 3409 sayılı Kanunun geçici maddesi:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 180,
-      "bitis_sayfa": 180,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:5_4:FIKRA:4:BENT:1",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_4:FIKRA:4",
-      "tip": "BENT",
-      "no": "1",
-      "sira": 1,
-      "metin": "23/12/1972 tarihli ve 2 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 180,
-      "bitis_sayfa": 180,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:2_4:FIKRA:6:BENT:2",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_4:FIKRA:6",
-      "tip": "BENT",
-      "no": "2",
-      "sira": 1,
-      "metin": "30/5/1973 tarihli ve 5 sayılı Kanun Hükmünde Kararnamenin 2 sayılı Kanun Hükmünde Kararnameye eklenen hükümleri:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 181,
-      "bitis_sayfa": 181,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:1:BENT:A",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:1",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:1",
       "tip": "BENT",
       "no": "A",
       "sira": 1,
@@ -27903,9 +27753,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:1:BENT:A_2",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:1:BENT:A_2",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:1",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:1",
       "tip": "BENT",
       "no": "a",
       "sira": 2,
@@ -27917,9 +27767,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:1:BENT:B",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:1:BENT:B",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:1",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:1",
       "tip": "BENT",
       "no": "b",
       "sira": 3,
@@ -27931,9 +27781,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:3:BENT:B",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:3:BENT:B",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:3",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:3",
       "tip": "BENT",
       "no": "B",
       "sira": 1,
@@ -27945,9 +27795,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:4:BENT:A",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:4:BENT:A",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:4",
       "tip": "BENT",
       "no": "a",
       "sira": 1,
@@ -27959,9 +27809,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:4:BENT:B",
+      "id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:4:BENT:B",
       "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:4_4:FIKRA:4",
+      "parent_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:4",
       "tip": "BENT",
       "no": "b",
       "sira": 2,
@@ -27969,146 +27819,6 @@
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 182,
       "bitis_sayfa": 182,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:5_5:FIKRA:3:BENT:3",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_5:FIKRA:3",
-      "tip": "BENT",
-      "no": "3",
-      "sira": 1,
-      "metin": "8/10/1973 tarihli ve 8 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 182,
-      "bitis_sayfa": 182,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:1_6:FIKRA:1:BENT:4",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_6:FIKRA:1",
-      "tip": "BENT",
-      "no": "4",
-      "sira": 1,
-      "metin": "15/1/1974 tarihli ve 9 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 183,
-      "bitis_sayfa": 183,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:2_5:FIKRA:1:BENT:5",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_5:FIKRA:1",
-      "tip": "BENT",
-      "no": "5",
-      "sira": 1,
-      "metin": "26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 183,
-      "bitis_sayfa": 183,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:5_6:FIKRA:5:BENT:6",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:5_6:FIKRA:5",
-      "tip": "BENT",
-      "no": "6",
-      "sira": 1,
-      "metin": "29/11/1984 tarihli ve 243 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 184,
-      "bitis_sayfa": 184,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:2_7:FIKRA:1:BENT:7",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_7:FIKRA:1",
-      "tip": "BENT",
-      "no": "7",
-      "sira": 1,
-      "metin": "23/1/1987 tarihli ve 269 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 184,
-      "bitis_sayfa": 184,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:1_9:FIKRA:1:BENT:8",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_9:FIKRA:1",
-      "tip": "BENT",
-      "no": "8",
-      "sira": 1,
-      "metin": "18/5/1987 tarihli ve 281 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 184,
-      "bitis_sayfa": 184,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:1_10:FIKRA:2:BENT:9",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_10:FIKRA:2",
-      "tip": "BENT",
-      "no": "9",
-      "sira": 1,
-      "metin": "30/12/1987 tarihli ve 306 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 185,
-      "bitis_sayfa": 185,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:1_11:FIKRA:1:BENT:10",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_11:FIKRA:1",
-      "tip": "BENT",
-      "no": "10",
-      "sira": 1,
-      "metin": "28/3/1988 tarihli ve 318 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 185,
-      "bitis_sayfa": 185,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:2_8:FIKRA:1:BENT:11",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:2_8:FIKRA:1",
-      "tip": "BENT",
-      "no": "11",
-      "sira": 1,
-      "metin": "23/12/1988 tarihli ve 351 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 185,
-      "bitis_sayfa": 185,
-      "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:657:GECICI_MADDE:1_13:FIKRA:1:BENT:12",
-      "norm_id": "KANUN:657",
-      "parent_id": "KANUN:657:GECICI_MADDE:1_13:FIKRA:1",
-      "tip": "BENT",
-      "no": "12",
-      "sira": 1,
-      "metin": "27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararnamenin hükmü:",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 185,
-      "bitis_sayfa": 185,
       "fn_refs": [],
       "table_refs": []
     }

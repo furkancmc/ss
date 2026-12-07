@@ -66,10 +66,15 @@ ROMAN_NUMS: dict[str, str] = {
 }
 
 TR_UPPER_MAP = str.maketrans("iıçğöşü", "İIÇĞÖŞÜ")
+TR_LOWER_MAP = str.maketrans("IİÇĞÖŞÜ", "ıiçğöşü")
 
 
 def tr_upper(s: str) -> str:
     return s.translate(TR_UPPER_MAP).upper()
+
+
+def tr_lower(s: str) -> str:
+    return s.translate(TR_LOWER_MAP).lower()
 
 
 def parse_ordinal_or_num(token: str) -> str:
@@ -146,6 +151,7 @@ LINE_STARTS_STRUCTURE_RE = re.compile(
     r"|Madde\s+\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?\s*[–—\-:]"
     r"|(?:BİRİNCİ|İKİNCİ|ÜÇÜNCÜ|DÖRDÜNCÜ|BEŞİNCİ|ALTINCI|YEDİNCİ|SEKİZİNCİ|DOKUZUNCU|ONUNCU)\s+(?:KISIM|BÖLÜM)\s*$"
     r"|(?:KISIM|BÖLÜM)\s*[-–:]?\s*(?:[IVXLCDM]+|\d+)\s*$"
+    r"|\d+[.)\-]\s*\d{1,2}[./]\d{1,2}[./]\d{4}\s+tarih"
     r")",
     re.IGNORECASE,
 )
@@ -160,11 +166,11 @@ AMENDMENT_LIST_RE = re.compile(
     re.IGNORECASE,
 )
 ISLENEMEYEN_RE = re.compile(
-    r"ANA\s+KANUNA\s+İŞLENEM[EY]YEN\s+HÜKÜMLER",
+    r"KANUNA\s+İŞLENEM[EY]YEN",
     re.IGNORECASE,
 )
 ISLENEMEYEN_SUBHEADER_RE = re.compile(
-    r"^\d+\)\s*.*?(\d{3,4})\s+sayılı\s+(?:Kanun|KHK|Kanun\s+Hükmünde)",
+    r"^\d+[.)\-]\s*.*?(\d{1,4})\s+sayılı\s+(?:Kanun|KHK|Kanun\s+Hükmünde)",
     re.IGNORECASE | re.DOTALL,
 )
 
@@ -228,10 +234,10 @@ def detect_status(text: str) -> str:
         return "MULGA"
     if ONLY_IPTAL_RE.match(t):
         return "IPTAL"
-    # Çoklu parantezli mülga/iptal (örn. "(Değişik: ...) (Mülga: ...)")
+    # Çoklu parantezli mülga/iptal (örn. "(Ek: ...; İptal: AYM...)" veya "(Değişik: ...) (Mülga: ...)")
     stripped = re.sub(r"\[FN:\d+\]", "", t).strip()
-    if re.fullmatch(r"(?:\([^)]*\)\s*)+", stripped):
-        low = stripped.lower()
+    if re.fullmatch(r"(?:\([^)]*\)\s*\.?\s*)+", stripped):
+        low = tr_lower(stripped)
         if "mülga" in low or "yürürlükten kaldırıl" in low:
             return "MULGA"
         if "iptal" in low:
@@ -485,6 +491,8 @@ def parse_norm_hierarchy(
     in_islenemeyen = False
     current_isl_source: str | None = None
     isl_source_seq = 0
+    isl_kind_tag = "KANUN"
+    unnumbered_seq: dict[tuple[str, str], int] = {}
 
     pending_heading: str | None = None
     current_madde: dict[str, Any] | None = None
@@ -550,8 +558,18 @@ def parse_norm_hierarchy(
             current_kisim = None
             current_bolum = None
             current_isl_source = None
+            isl_kind_tag = "KHK" if "KARARNAME" in tr_upper(text) else "KANUN"
             pending_heading = None
             i += 1
+            # Hemen ardından gelen "KANUN HÜKÜMLERİ" / "KANUN HÜKMÜNDE KARARNAME HÜKÜMLERİ" satırını da tüket
+            if i < len(blocks) and re.fullmatch(
+                r"(?:KANUN(?:\s+HÜKMÜNDE\s+KARARNAME)?\s+HÜKÜMLERİ:?)",
+                normalize_inline_text(blocks[i]["text"]),
+                re.IGNORECASE,
+            ):
+                if "KARARNAME" in tr_upper(blocks[i]["text"]):
+                    isl_kind_tag = "KHK"
+                i += 1
             continue
 
         # İşlenemeyen hükümler alt başlığı: "1) 20/3/1991 tarih ve 3704 sayılı Kanunun Geçici Maddeleri:"
@@ -559,15 +577,19 @@ def parse_norm_hierarchy(
             sub_m = ISLENEMEYEN_SUBHEADER_RE.match(text)
             if sub_m:
                 flush_madde()
-                current_isl_source = sub_m.group(1)
+                is_khk = bool(re.search(r"KHK|Kanun\s+Hükmünde", text, re.IGNORECASE))
+                prefix = "KHK_" if (is_khk or isl_kind_tag == "KHK") else ""
+                current_isl_source = f"{prefix}{sub_m.group(1)}"
                 pending_heading = None
                 i += 1
                 continue
-            elif re.match(r"^\d+\)\s+.*?(?:KHK|Kanun|Kararname)", text, re.IGNORECASE) and len(text) < 220:
+            elif re.match(r"^\d+[.)\-]\s+.*?(?:KHK|Kanun|Kararname)", text, re.IGNORECASE) and len(text) < 260:
                 flush_madde()
                 isl_source_seq += 1
-                num_m = re.search(r"\b(\d{3,4})\b", text)
-                current_isl_source = num_m.group(1) if num_m else f"KAYNAK_{isl_source_seq}"
+                num_m = re.search(r"\b(\d{1,4})\b", text[2:])
+                is_khk = bool(re.search(r"KHK|Kanun\s+Hükmünde", text, re.IGNORECASE))
+                prefix = "KHK_" if (is_khk or isl_kind_tag == "KHK") else ""
+                current_isl_source = f"{prefix}{num_m.group(1)}" if num_m else f"KAYNAK_{isl_source_seq}"
                 pending_heading = None
                 i += 1
                 continue
@@ -645,8 +667,11 @@ def parse_norm_hierarchy(
         if mm:
             flush_madde()
             madde_turu, id_tag, no, rest = mm
+            scope_key = f"ISL:{current_isl_source or 'GENEL'}" if in_islenemeyen else "MAIN"
             if not no:
-                no = "1"
+                u_key = (scope_key, id_tag)
+                unnumbered_seq[u_key] = unnumbered_seq.get(u_key, 0) + 1
+                no = f"NUMARASIZ_{unnumbered_seq[u_key]}"
 
             if in_islenemeyen:
                 src_tag = current_isl_source or "GENEL"
