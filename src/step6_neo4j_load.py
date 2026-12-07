@@ -86,18 +86,73 @@ def build_graph_payload() -> dict[str, Any]:
     all_norm_ids: set[str] = set()
     all_node_ids: set[str] = set()
 
+    def short_norm_label(norm_id: str) -> str:
+        parts = norm_id.split(":")
+        if len(parts) >= 2:
+            return parts[1] if parts[0] == "KANUN" else f"{parts[0]}:{parts[1]}"
+        return norm_id
+
+    def short_madde_name(nid: str, madde_turu: str, no: str, durum: str = "YURURLUKTE") -> str:
+        sn = short_norm_label(nid)
+        prefix_map = {
+            "ANA": "Md.",
+            "EK": "Ek Md.",
+            "GECICI": "Geç.Md.",
+            "EK_GECICI": "Ek Geç.Md.",
+            "MUKERRER": "Mük.Md.",
+        }
+        pref = prefix_map.get(madde_turu, "İşl.Md." if "ISLENEMEYEN" in madde_turu else "Md.")
+        tag = f" ({durum})" if durum not in ("YURURLUKTE", "") else ""
+        return f"{sn} {pref}{no}{tag}"
+
+    def short_node_name_from_id(node_id: str) -> str:
+        parts = node_id.split(":")
+        if len(parts) < 2:
+            return node_id
+        sn = short_norm_label(f"{parts[0]}:{parts[1]}")
+        if len(parts) == 2:
+            return sn
+        # Örn: KANUN:5202:MADDE:4:FIKRA:1:BENT:B -> "5202 Md.4 F.1 (b)"
+        res = [sn]
+        idx = 2
+        while idx < len(parts):
+            k = parts[idx]
+            v = parts[idx + 1] if idx + 1 < len(parts) else ""
+            if k == "MADDE":
+                res.append(f"Md.{v}")
+            elif k == "EK_MADDE":
+                res.append(f"Ek Md.{v}")
+            elif k == "GECICI_MADDE":
+                res.append(f"Geç.Md.{v}")
+            elif k == "EK_GECICI_MADDE":
+                res.append(f"Ek Geç.Md.{v}")
+            elif k == "MUKERRER_MADDE":
+                res.append(f"Mük.Md.{v}")
+            elif k == "ISLENEMEYEN":
+                res.append(f"İşl.{v}")
+            elif k == "FIKRA":
+                res.append(f"F.{v}")
+            elif k == "BENT":
+                res.append(f"({v.lower()})")
+            else:
+                res.append(f"{k}:{v}" if v else k)
+            idx += 2
+        return " ".join(res)
+
     def ensure_stub_norm(norm_id: str, observed_name: str = "") -> None:
         if norm_id in all_norm_ids or not norm_id or norm_id in ("UNRESOLVED", "GENERAL_NON_SPECIFIC"):
             return
         parts = norm_id.split(":")
         tur = parts[0]
         no = parts[1] if len(parts) > 1 else ""
+        ad = observed_name or f"{no} sayılı {tur}"
         nodes["Norm"].append(
             {
                 "id": norm_id,
+                "name": f"{tur} {no} (Dış)",
                 "tur": tur,
                 "no": no,
-                "ad": observed_name or f"{no} sayılı {tur}",
+                "ad": ad,
                 "kabul_tarihi": None,
                 "rg_tarih": None,
                 "rg_sayi": None,
@@ -120,6 +175,7 @@ def build_graph_payload() -> dict[str, Any]:
         nodes["Madde"].append(
             {
                 "id": target_id,
+                "name": f"{short_node_name_from_id(target_id)} (Dış)",
                 "norm_id": target_norm_id,
                 "madde_turu": parts[2] if len(parts) >= 3 else "MADDE",
                 "no": madde_no,
@@ -135,9 +191,11 @@ def build_graph_payload() -> dict[str, Any]:
 
     # 1. Gerçek 16 Norm
     for n in norms_real:
+        short_ad = n["ad"] if len(n["ad"]) <= 34 else n["ad"][:32] + "…"
         nodes["Norm"].append(
             {
                 "id": n["norm_id"],
+                "name": f"{short_norm_label(n['norm_id'])} {short_ad}",
                 "tur": n["tur"],
                 "no": n["no"],
                 "ad": n["ad"],
@@ -178,6 +236,7 @@ def build_graph_payload() -> dict[str, Any]:
             nodes["Tablo"].append(
                 {
                     "id": tid,
+                    "name": f"{short_norm_label(nid)} Tablo {t['table_id']}",
                     "norm_id": nid,
                     "table_id": t["table_id"],
                     "page": t["page"],
@@ -194,6 +253,7 @@ def build_graph_payload() -> dict[str, Any]:
             nodes["Kisim"].append(
                 {
                     "id": k["id"],
+                    "name": f"{short_norm_label(nid)} Kısım {k['no']}",
                     "norm_id": nid,
                     "no": k["no"],
                     "baslik": k.get("baslik"),
@@ -208,6 +268,7 @@ def build_graph_payload() -> dict[str, Any]:
             nodes["Bolum"].append(
                 {
                     "id": b["id"],
+                    "name": f"{short_norm_label(nid)} Bölüm {b['no']}",
                     "norm_id": nid,
                     "no": b["no"],
                     "baslik": b.get("baslik"),
@@ -222,6 +283,7 @@ def build_graph_payload() -> dict[str, Any]:
             nodes["Madde"].append(
                 {
                     "id": m["id"],
+                    "name": short_madde_name(nid, m["madde_turu"], m["no"], m["durum"]),
                     "norm_id": nid,
                     "madde_turu": m["madde_turu"],
                     "no": m["no"],
@@ -240,6 +302,7 @@ def build_graph_payload() -> dict[str, Any]:
             nodes["Fikra"].append(
                 {
                     "id": f["id"],
+                    "name": short_node_name_from_id(f["id"]),
                     "norm_id": nid,
                     "no": f["no"],
                     "sira": f["sira"],
@@ -256,6 +319,7 @@ def build_graph_payload() -> dict[str, Any]:
             nodes["Bent"].append(
                 {
                     "id": bt["id"],
+                    "name": short_node_name_from_id(bt["id"]),
                     "norm_id": nid,
                     "no": bt["no"],
                     "sira": bt["sira"],
@@ -283,6 +347,7 @@ def build_graph_payload() -> dict[str, Any]:
             nodes["Degisiklik"].append(
                 {
                     "id": deg_id,
+                    "name": f"{ev['islem_turu']}: {deg_norm or 'Dipnot'}",
                     "norm_id": nid,
                     "source_channel": ev["source_channel"],
                     "islem_turu": ev["islem_turu"],
@@ -310,6 +375,7 @@ def build_graph_payload() -> dict[str, Any]:
                 nodes["Atif"].append(
                     {
                         "id": aid,
+                        "name": f"{c['atif_turu']} ({c['raw_match'][:24]})",
                         "source_norm_id": nid,
                         "atif_turu": c["atif_turu"],
                         "resolution_status": c["resolution_status"],
@@ -328,6 +394,7 @@ def build_graph_payload() -> dict[str, Any]:
             nodes["Atif"].append(
                 {
                     "id": aid,
+                    "name": f"{c['atif_turu']} → {short_node_name_from_id(tgt)}",
                     "source_norm_id": nid,
                     "atif_turu": c["atif_turu"],
                     "resolution_status": c["resolution_status"],
@@ -358,6 +425,7 @@ def build_graph_payload() -> dict[str, Any]:
             nodes["Kurum"].append(
                 {
                     "id": k["id"],
+                    "name": k["ad"],
                     "ad": k["ad"],
                     "kategori": k["kategori"],
                     "eski_adlar": k.get("eski_adlar", []),
@@ -371,6 +439,7 @@ def build_graph_payload() -> dict[str, Any]:
             nodes["Kavram"].append(
                 {
                     "id": kv["id"],
+                    "name": kv["ad"],
                     "ad": kv["ad"],
                     "tanim": first_def,
                     "defined_in_norms": kv.get("defined_in_norms", []),
