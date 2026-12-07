@@ -210,4 +210,47 @@ Her düğüme benzersiz ve okunabilir bir **kanonik ID**, yürürlük durumu (`Y
 | Dipnotun özgül `Madde/Fıkra/Bent` düğümüne eşlenmesi | **657 / 746 (%88,1)** |
 | Geçersiz hedef düğüm / Bölünmüş AYM hatası | **0 / 0** |
 
+---
+
+## 7. Adım 4A – Deterministik Atıf Çıkarımı, Çözümleme ve Dış Norm Stub'ları
+
+- **Kodlar:** `src/step4a_citations.py`, `src/verify_step4a.py`
+- **Çıktılar:** `data/step4a_citations/*.json` (16 belge + `_summary.json`), `data/step4a_stub_norms.json`
+
+### Ne yaptık?
+Adım 3'te satır içi değişiklik parantezlerinden arındırdığımız temiz metinler (`clean_texts`) üzerinde, hiç LLM çağrısı yapmadan **tamamen deterministik kurallarla** hem kanun içi hem de kanunlar arası tüm hukuki atıfları çıkardık, hedef düğümlere bağladık ve veri setimizde PDF'i bulunmayan dış mevzuatlar için otomatik **dış norm stub'ları (`is_stub: true`)** oluşturduk.
+
+### Neden önce deterministik (4A), sonra LLM (4B) şeklinde ikiye böldük?
+1. **Tezde katkı analizi (ablation study):** Kural tabanlı sistemin tek başına ne kadarını çözdüğünü (%95,2) ve LLM eklendiğinde belirsiz kalan %4,8'lik dilimde ne kadar iyileşme sağlandığını tezde net sayılarla karşılaştırabilmek için.
+2. **Sıfır maliyet ve tekrarlanabilirlik:** 1.389 atıfın 1.323'ü kural motoruyla milisaniyeler içinde ve %100 tekrarlanabilir biçimde çözüldü; LLM yalnızca gerçekten belirsiz kalan **66 kayıt** (ve atıf türü ince doğrulaması) için gerekecek.
+
+### Nasıl yaptık?
+Her yürürlükteki düğüm (çift sayımı önlemek için `Bent`, `Fıkra` ve fıkrasız `Madde` düzeyinde) cümlelere bölündü ve cümle içi bağlam takibiyle şu 5 katman çalıştırıldı:
+1. **Numaralı dış norm tespiti:** `657 sayılı Devlet Memurları Kanunu`, `375 sayılı KHK`, `4734 ve 4735 sayılı kanunlar`, `4833 sayılı 2003 Mali Yılı Bütçe Kanunu` gibi açık atıflar.
+2. **Numarasız kanun adı eşleştirme sözlüğü (alias):** Bizdeki 16 normun Adım 1'de çıkarılan adları + Türkiye'nin en sık atıf yapılan ~30 temel kanunu (`Anayasa`, `Türk Ceza Kanunu`, `Medenî Kanun`, `Borçlar Kanunu`, `İcra ve İflas Kanunu`, `Vergi Usul Kanunu` vb.).
+3. **Madde / Çoklu Madde / Aralık / Fıkra / Bent çözümleme:** Tekil (`10 uncu maddesinin ikinci fıkrası`), çoklu (`6 ncı ve 9 uncu maddeleri`) ve aralık (`48 ila 52 nci maddeleri`) ifadeleri aynı cümlede geçen en son norm bağlamına göre kanonik ID'ye çevrildi; *"bu Kanunun"* ifadesi bağlamı kaynak norma sıfırladı.
+4. **Konum tabanlı göreli atıflar:** Adım 2'den gelen fıkra sırası sayesinde `yukarıdaki fıkra`, `aşağıdaki fıkra`, `birinci fıkra`, `son fıkra` ve `bu maddenin (a) bendi` gibi göreli ifadeler LLM'siz doğrudan hedef ID'ye çözüldü.
+5. **Kural tabanlı ön atıf türü ve kısayol kenarları:** Cümle içi anahtar kalıplarla `ISTISNA` (`EXCEPTS`), `YETKI` (`DELEGATES_TO`), `YAPTIRIM` (`SANCTIONS_BY`), `TANIM` (`DEFINES_BY`), geçici maddeden ana maddeye gidenler için `GECICI_UYGULAMA` (`TRANSITIONAL_FOR`) ve standart göndermeler için `YOLLAMA` (`REFERS_TO`) kenarları türetildi.
+6. **Dış norm stub havuzu:** 16 PDF'imiz dışında kalan her mevzuat (ör. `KANUN:6183`, `ANAYASA:1982`, `KANUN:5237`, `KANUN:5434`, `KHK:190`, `KHK:375`, `KANUN:5510`) otomatik olarak `is_stub: true` etiketiyle `data/step4a_stub_norms.json` dosyasında toplandı.
+
+### Doğrulama Sırasında Yakalanan Uç Durumlar ve Düzeltmeleri
+İlk çalıştırmada 14 adet `PARTIAL_NORM_FALLBACK` (hedef madde bulunamayıp norma düşen kayıt) incelendi ve 3 sistematik eksiklik giderildi:
+- **`Medeni Kanun` / `Ticaret Kanunu` kısaltması:** `2920 sayılı Kanun`'da *"Türk Medeni Kanunu"* yerine doğrudan *"Medeni Kanunun 917 nci maddesi"* şeklinde atıf yapıldığı görüldü; `Türk` ön eki opsiyonel yapılarak 5 madde atfı `KANUN:4721`'e doğru çözüldü.
+- **Bütçe kanunlarındaki yıl rakamları:** `4833 sayılı 2003 Mali Yılı Bütçe Kanunu` ifadesindeki `2003` rakamı dış norm kalıbına eklendi.
+- **İşlenemeyen hükümlerdeki göreli fıkra atıfları:** `ISLENEMEYEN` kapsamındaki maddelerin `yukarıdaki fıkra` / `birinci fıkra` atıflarında doğrudan tam `cur_madde_id` kullanılarak 7 göreli atıf kesinleştirildi.
+- **Kalan tek `PARTIAL_NORM_FALLBACK` (1 adet):** `657 Geçici Madde 48`'in `3238 Ek Madde 2`'ye yaptığı atıf (klasördeki 3238 PDF sürümünde `Ek Madde 2` bulunmadığı için gerçek bir sürüm farkıdır ve doğru biçimde `KANUN:3238` + `needs_llm_review: true` olarak işaretlenmiştir).
+
+### Adım 4A Sayısal Çıktıları ve Doğrulama (`verify_step4a.py`)
+| Metrik | Değer |
+|---|---:|
+| Toplam çıkarılan atıf sayısı | **1.389** |
+| Dağılım (kaynak → hedef) | Kanun içi: **772**, 16 PDF arası çapraz: **93**, Dış stub mevzuat: **459**, Belirsiz (`UNRESOLVED`): **65** |
+| Benzersiz dış stub norm sayısı | **207** *(en sık: `6183`, `Anayasa`, `5237`, `5434`, `KHK:190`, `KHK:375`)* |
+| Atıf türü dağılımı | `YOLLAMA`: **1.032**, `GECICI_UYGULAMA`: **212**, `ISTISNA`: **108**, `YETKI`: **25**, `YAPTIRIM`: **7**, `TANIM`: **5** |
+| Deterministik çözümleme oranı | **1.323 / 1.389 (%95,2)** |
+| Adım 4B (LLM) inceleme kuyruğu | **66 / 1.389 (%4,8)** |
+| Geçersiz kaynak / hedef / öz-döngü hatası | **0 / 0 / 0** |
+| Altın kontrol (`CBK:7`: 8/8 atıf, `KANUN:5202`: 10 atıf) | **%100 geçti** |
+
+
 
