@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -139,17 +140,76 @@ def build_graph_payload() -> dict[str, Any]:
             idx += 2
         return " ".join(res)
 
+    def is_sequential_fn_run(digits: str) -> bool:
+        """'1213', '2425', '232425' gibi ardışık üst simge dizisi mi kontrol eder (yıllara dokunmaz)."""
+        if not digits.isdigit() or len(digits) < 2:
+            return False
+        # Gerçek yıl (1920..2035) tek başına silinmesin (1920 hariç: 19+20 ardışık ama başlık sonunda harfe yapışık!)
+        for start_len in range(1, min(4, len(digits))):
+            n = int(digits[:start_len])
+            if n == 0:
+                continue
+            cur = start_len
+            parts_cnt = 1
+            while cur < len(digits):
+                nxt = str(n + 1)
+                if digits.startswith(nxt, cur):
+                    cur += len(nxt)
+                    n += 1
+                    parts_cnt += 1
+                else:
+                    break
+            if cur == len(digits) and parts_cnt >= 2:
+                return True
+        return False
+
+    def clean_heading(baslik: str | None) -> str | None:
+        """Başlık sonuna yapışan üst simge dipnot rakamlarını (ör. 'ön ilan232425') temizler."""
+        if not baslik:
+            return baslik
+        b = re.sub(r"\[FN:\d+\]", "", baslik).strip()
+        m = re.search(r"([a-zçğıöşüA-ZÇĞİÖŞÜ:’'\"])(\d{2,9})$", b)
+        if m and is_sequential_fn_run(m.group(2)):
+            b = b[: m.start(2)].rstrip(": ").strip()
+        return b or None
+
+    def clean_stub_norm_ad(tur: str, no: str, observed_name: str) -> str:
+        """Dış stub norm adından tarih önekini ve Türkçe çekim eklerini temizler."""
+        if tur == "AYM":
+            return f"Anayasa Mahkemesi Kararı ({no})"
+        if tur == "ANAYASA":
+            return "Türkiye Cumhuriyeti Anayasası"
+        raw = re.sub(r"\s+", " ", (observed_name or "")).strip()
+        # Tarih önekini soy: "20/11/2008 tarihli ve ..."
+        raw = re.sub(r"^\d{1,2}[./]\d{1,2}[./]\d{4}\s+tarih(?:li)?\s+ve\s+", "", raw, flags=re.IGNORECASE).strip()
+        # Sondaki çekim eklerini yalın hale getir
+        raw = re.sub(r"\bKanun(?:unun|una|unda|undan|un|ları|larında|larına|lar)\b$", "Kanunu", raw, flags=re.IGNORECASE)
+        raw = re.sub(r"\bKararname(?:sinin|sine|sinde|sinden|nin|ye|de|den|yi)\b$", "Kararnamesi", raw, flags=re.IGNORECASE)
+        raw = re.sub(r"\bKHK(?:['’]?(?:nin|nın|ye|ya|de|da|den|dan|si|sı))?\b$", "KHK", raw, flags=re.IGNORECASE)
+        if not raw or len(raw) < 4:
+            tur_label = {
+                "KANUN": "Kanun",
+                "KHK": "Kanun Hükmünde Kararname",
+                "CBK": "Cumhurbaşkanlığı Kararnamesi",
+                "BKK": "Bakanlar Kurulu Kararı",
+            }.get(tur, tur)
+            return f"{no} sayılı {tur_label}"
+        # "6111 sayılı KANUN" -> "6111 sayılı Kanun"
+        raw = re.sub(r"\bsayılı\s+KANUN\b", "sayılı Kanun", raw)
+        return raw
+
     def ensure_stub_norm(norm_id: str, observed_name: str = "") -> None:
         if norm_id in all_norm_ids or not norm_id or norm_id in ("UNRESOLVED", "GENERAL_NON_SPECIFIC"):
             return
         parts = norm_id.split(":")
         tur = parts[0]
-        no = parts[1] if len(parts) > 1 else ""
-        ad = observed_name or f"{no} sayılı {tur}"
+        no = ":".join(parts[1:]) if len(parts) > 1 else ""
+        ad = clean_stub_norm_ad(tur, no, observed_name)
+        name_short = f"AYM {no}" if tur == "AYM" else f"{tur} {no} (Dış)"
         nodes["Norm"].append(
             {
                 "id": norm_id,
-                "name": f"{tur} {no} (Dış)",
+                "name": name_short,
                 "tur": tur,
                 "no": no,
                 "ad": ad,
@@ -163,31 +223,95 @@ def build_graph_payload() -> dict[str, Any]:
         all_node_ids.add(norm_id)
 
     def ensure_stub_target_node(target_id: str, target_norm_id: str) -> None:
-        """Dış kanunun belirli bir maddesine/fıkrasına giden stub hedef düğümünü açar."""
+        """Dış kanunun Madde -> Fıkra -> Bent hiyerarşisini gerçek kanunlarla birebir aynı etiketlerle açar."""
         if target_id in all_node_ids or target_id in ("UNRESOLVED", "GENERAL_NON_SPECIFIC"):
             return
         ensure_stub_norm(target_norm_id)
         if target_id == target_norm_id:
             return
-        # Dış madde/fıkra/bent stub'ı -> Madde etiketiyle hafif stub düğüm oluşturup Norm'a bağla
+
+        # ID parçalarını yürüyerek eksik olan her katmanı (Madde -> Fikra -> Bent) doğru etiketle oluştur
+        # Örn: KANUN:5510:MADDE:4:FIKRA:1:BENT:A
         parts = target_id.split(":")
-        madde_no = parts[3] if len(parts) >= 4 else ""
-        nodes["Madde"].append(
-            {
-                "id": target_id,
-                "name": f"{short_node_name_from_id(target_id)} (Dış)",
-                "norm_id": target_norm_id,
-                "madde_turu": parts[2] if len(parts) >= 3 else "MADDE",
-                "no": madde_no,
-                "baslik": None,
-                "metin": "",
-                "durum": "STUB",
-                "kaynak_sayfa": None,
-                "is_stub": True,
+        if len(parts) < 4:
+            return
+
+        # 1) Madde katmanı
+        madde_tag = parts[2]
+        madde_no = parts[3]
+        madde_id = ":".join(parts[:4])
+        if madde_id not in all_node_ids:
+            turu_map = {
+                "MADDE": "ANA",
+                "EK_MADDE": "EK",
+                "GECICI_MADDE": "GECICI",
+                "EK_GECICI_MADDE": "EK_GECICI",
+                "MUKERRER_MADDE": "MUKERRER",
             }
-        )
-        all_node_ids.add(target_id)
-        edges["CONTAINS"].append({"src": target_norm_id, "dst": target_id})
+            nodes["Madde"].append(
+                {
+                    "id": madde_id,
+                    "name": f"{short_node_name_from_id(madde_id)} (Dış)",
+                    "norm_id": target_norm_id,
+                    "madde_turu": turu_map.get(madde_tag, "ANA"),
+                    "no": madde_no,
+                    "baslik": None,
+                    "metin": "",
+                    "durum": "STUB",
+                    "kaynak_sayfa": None,
+                    "is_stub": True,
+                }
+            )
+            all_node_ids.add(madde_id)
+            edges["CONTAINS"].append({"src": target_norm_id, "dst": madde_id})
+
+        if len(parts) < 6:
+            return
+
+        # 2) Fıkra katmanı (varsa)
+        parent_id = madde_id
+        if parts[4] == "FIKRA":
+            fikra_no = parts[5]
+            fikra_id = ":".join(parts[:6])
+            if fikra_id not in all_node_ids:
+                nodes["Fikra"].append(
+                    {
+                        "id": fikra_id,
+                        "name": f"{short_node_name_from_id(fikra_id)} (Dış)",
+                        "norm_id": target_norm_id,
+                        "no": fikra_no,
+                        "sira": int(fikra_no) if fikra_no.isdigit() else 1,
+                        "numarali": True,
+                        "metin": "",
+                        "durum": "STUB",
+                        "kaynak_sayfa": None,
+                        "is_stub": True,
+                    }
+                )
+                all_node_ids.add(fikra_id)
+                edges["CONTAINS"].append({"src": madde_id, "dst": fikra_id})
+            parent_id = fikra_id
+
+        # 3) Bent katmanı (varsa)
+        if len(parts) >= 8 and parts[6] == "BENT":
+            bent_no = parts[7]
+            bent_id = ":".join(parts[:8])
+            if bent_id not in all_node_ids:
+                nodes["Bent"].append(
+                    {
+                        "id": bent_id,
+                        "name": f"{short_node_name_from_id(bent_id)} (Dış)",
+                        "norm_id": target_norm_id,
+                        "no": bent_no.lower(),
+                        "sira": 1,
+                        "metin": "",
+                        "durum": "STUB",
+                        "kaynak_sayfa": None,
+                        "is_stub": True,
+                    }
+                )
+                all_node_ids.add(bent_id)
+                edges["CONTAINS"].append({"src": parent_id, "dst": bent_id})
 
     # 1. Gerçek 16 Norm
     for n in norms_real:
@@ -280,6 +404,7 @@ def build_graph_payload() -> dict[str, Any]:
             edges["CONTAINS"].append({"src": b["parent_id"], "dst": b["id"]})
 
         for m in d2["maddes"]:
+            clean_m = clean_texts.get(m["id"], "") or m["metin"]
             nodes["Madde"].append(
                 {
                     "id": m["id"],
@@ -287,8 +412,8 @@ def build_graph_payload() -> dict[str, Any]:
                     "norm_id": nid,
                     "madde_turu": m["madde_turu"],
                     "no": m["no"],
-                    "baslik": m.get("baslik"),
-                    "metin": clean_texts.get(m["id"], m["metin"]),
+                    "baslik": clean_heading(m.get("baslik")),
+                    "metin": clean_m,
                     "durum": m["durum"],
                     "kaynak_sayfa": m["kaynak_sayfa"],
                     "bitis_sayfa": m["bitis_sayfa"],
@@ -299,6 +424,7 @@ def build_graph_payload() -> dict[str, Any]:
             edges["CONTAINS"].append({"src": m["parent_id"], "dst": m["id"]})
 
         for f in d2["fikras"]:
+            clean_f = clean_texts.get(f["id"], "") or f["metin"]
             nodes["Fikra"].append(
                 {
                     "id": f["id"],
@@ -307,15 +433,17 @@ def build_graph_payload() -> dict[str, Any]:
                     "no": f["no"],
                     "sira": f["sira"],
                     "numarali": f["numarali"],
-                    "metin": clean_texts.get(f["id"], f["metin"]),
+                    "metin": clean_f,
                     "durum": f["durum"],
                     "kaynak_sayfa": f["kaynak_sayfa"],
+                    "is_stub": False,
                 }
             )
             all_node_ids.add(f["id"])
             edges["CONTAINS"].append({"src": f["parent_id"], "dst": f["id"]})
 
         for bt in d2["bents"]:
+            clean_b = clean_texts.get(bt["id"], "") or bt["metin"]
             nodes["Bent"].append(
                 {
                     "id": bt["id"],
@@ -323,9 +451,10 @@ def build_graph_payload() -> dict[str, Any]:
                     "norm_id": nid,
                     "no": bt["no"],
                     "sira": bt["sira"],
-                    "metin": clean_texts.get(bt["id"], bt["metin"]),
+                    "metin": clean_b,
                     "durum": bt["durum"],
                     "kaynak_sayfa": bt["kaynak_sayfa"],
+                    "is_stub": False,
                 }
             )
             all_node_ids.add(bt["id"])
@@ -512,6 +641,10 @@ def load_into_neo4j(payload: dict[str, Any], batch_size: int = 500) -> None:
                 for i in range(0, len(rows), batch_size):
                     session.run(cypher, rows=rows[i : i + batch_size])
                 print(f"[OK] Düğüm {label:12}: {len(rows):5} yüklendi")
+
+            # AYM kararlarına ikincil :AYMKarari etiketi ekle (sorgu kolaylığı için)
+            session.run("MATCH (n:Norm {tur: 'AYM'}) SET n:AYMKarari")
+            print("[OK] AYM kararları :AYMKarari etiketiyle işaretlendi.")
 
             # 3. Kenarları UNWIND + MERGE ile yükle (:Entity indeksi ile saniyeler içinde biter)
             for etype, rows in payload["edges"].items():

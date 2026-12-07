@@ -1,14 +1,14 @@
 {
   "citation_source": "step4b",
-  "total_nodes": 10940,
-  "total_edges": 19148,
+  "total_nodes": 10973,
+  "total_edges": 19181,
   "nodes": {
     "Norm": 656,
     "Kisim": 41,
     "Bolum": 66,
-    "Madde": 1391,
-    "Fikra": 2923,
-    "Bent": 1349,
+    "Madde": 1385,
+    "Fikra": 2956,
+    "Bent": 1355,
     "Tablo": 91,
     "Degisiklik": 2880,
     "Atif": 1389,
@@ -16,7 +16,7 @@
     "Kavram": 120
   },
   "edges": {
-    "CONTAINS": 5770,
+    "CONTAINS": 5803,
     "HAS_TABLE": 91,
     "AMENDED_BY": 1789,
     "ADDED_BY": 596,

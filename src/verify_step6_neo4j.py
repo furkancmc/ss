@@ -29,16 +29,26 @@ def main() -> None:
             orphans = s.run("MATCH (n) WHERE NOT (n)--() RETURN count(n) AS c").single()["c"]
             real_norms = s.run("MATCH (n:Norm {is_stub: false}) RETURN count(n) AS c").single()["c"]
             stub_norms = s.run("MATCH (n:Norm {is_stub: true}) RETURN count(n) AS c").single()["c"]
+            aym_cnt = s.run("MATCH (n:AYMKarari) RETURN count(n) AS c").single()["c"]
+            bad_stubs = s.run("MATCH (m:Madde {is_stub: true}) WHERE m.id CONTAINS ':FIKRA:' OR m.id CONTAINS ':BENT:' RETURN count(m) AS c").single()["c"]
+            dirty_baslik = s.run("MATCH (m:Madde) WHERE m.baslik =~ '.*[a-zçğıöşü:][0-9]{2,9}$' RETURN count(m) AS c").single()["c"]
+            empty_f = s.run("MATCH (f:Fikra {is_stub: false, durum: 'YURURLUKTE'}) WHERE trim(coalesce(f.metin,''))='' AND NOT (f)-[:CONTAINS]->(:Bent) RETURN count(f) AS c").single()["c"]
+            missing_name = s.run("MATCH (n) WHERE n.name IS NULL RETURN count(n) AS c").single()["c"]
 
             print("=== CANLI NEO4J DOĞRULAMA ===")
             print(f"  Düğüm sayısı (Canlı / Beklenen): {live_nodes} / {inv['total_nodes']}")
             print(f"  Kenar sayısı (Canlı / Beklenen): {live_edges} / {inv['total_edges']}")
-            print(f"  Gerçek Norm / Dış Stub Norm:     {real_norms} / {stub_norms}")
-            print(f"  Yetim (bağlantısız) düğüm:       {orphans}")
+            print(f"  Gerçek Norm / Dış Stub Norm:     {real_norms} / {stub_norms} (AYMKarari={aym_cnt})")
+            print(f"  Yetim / Eksik name / Yanlış stub / Kirli başlık / Boş fıkra: "
+                  f"{orphans} / {missing_name} / {bad_stubs} / {dirty_baslik} / {empty_f}")
 
             assert live_nodes == inv["total_nodes"], f"Düğüm sayısı tutmuyor: {live_nodes} != {inv['total_nodes']}"
             assert real_norms == 16, f"Gerçek norm sayısı 16 olmalı, bulunan: {real_norms}"
             assert orphans == 0, f"Yetim düğüm var: {orphans}"
+            assert missing_name == 0, f"Eksik name var: {missing_name}"
+            assert bad_stubs == 0, f"Yanlış etiketli stub var: {bad_stubs}"
+            assert dirty_baslik == 0, f"Kirli başlık var: {dirty_baslik}"
+            assert empty_f == 0, f"Boş yürürlükte fıkra var: {empty_f}"
 
             print("\n--- SORGU 1: CBK:7'den Diğer Mevzuatlara Giden Atıflar ---")
             q1 = s.run(
