@@ -2,18 +2,19 @@
   "norm_id": "KANUN:6136",
   "file_id": "kanun_6136",
   "stats": {
-    "total_events": 112,
-    "inline_events": 72,
+    "total_events": 111,
+    "inline_events": 71,
     "footnote_events": 18,
     "footnote_matched_specific": 18,
     "footnote_fallback": 0,
     "table_events": 22,
-    "resolved_instrument_events": 108,
-    "unique_amending_instruments": 35,
+    "resolved_instrument_events": 109,
+    "unique_amending_instruments": 36,
     "clean_text_nodes": 196
   },
   "unique_amenders": [
     "AYM:1996/68:1999/1",
+    "AYM:2020/9:2021/37",
     "KANUN:1308",
     "KANUN:2249",
     "KANUN:2313",
@@ -793,30 +794,15 @@
       "islem_turu": "IPTAL",
       "edge_type": "ANNULLED_BY",
       "degistiren_tur": "AYM",
-      "degistiren_no": null,
-      "degistiren_norm_id": null,
+      "degistiren_no": "E.2020/9, K.2021/37",
+      "degistiren_norm_id": "AYM:2020/9:2021/37",
       "degistiren_madde": null,
       "tarih": "2021-06-03",
       "kaynak_sayfa": 5,
-      "raw_text": "İptal ibare: Anayasa Mahkemesinin 3/6/2021 tarihli ve E.:2020/9"
+      "raw_text": "İptal ibare: Anayasa Mahkemesinin 3/6/2021 tarihli ve E.:2020/9; K.:2021/37 sayılı Kararı ile"
     },
     {
       "id": "DEG:KANUN:6136:INLINE:51",
-      "norm_id": "KANUN:6136",
-      "target_node_id": "KANUN:6136:MADDE:7:FIKRA:9",
-      "source_channel": "inline",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
-      "degistiren_tur": "UNKNOWN",
-      "degistiren_no": null,
-      "degistiren_norm_id": null,
-      "degistiren_madde": null,
-      "tarih": null,
-      "kaynak_sayfa": 5,
-      "raw_text": "K.:2021/37 sayılı Kararı ile"
-    },
-    {
-      "id": "DEG:KANUN:6136:INLINE:52",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:7:FIKRA:12",
       "source_channel": "inline",
@@ -831,7 +817,7 @@
       "raw_text": "Ek cümle:21/11/2024-7533/9 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:53",
+      "id": "DEG:KANUN:6136:INLINE:52",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:9:FIKRA:3",
       "source_channel": "inline",
@@ -846,7 +832,7 @@
       "raw_text": "Ek fıkra:21/11/2024-7533/10 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:54",
+      "id": "DEG:KANUN:6136:INLINE:53",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:9:FIKRA:4",
       "source_channel": "inline",
@@ -861,7 +847,7 @@
       "raw_text": "Ek fıkra:21/11/2024-7533/10 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:55",
+      "id": "DEG:KANUN:6136:INLINE:54",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:10:FIKRA:3",
       "source_channel": "inline",
@@ -876,7 +862,7 @@
       "raw_text": "Değişik: 23/2/2000 - 4534/2 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:56",
+      "id": "DEG:KANUN:6136:INLINE:55",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:10:FIKRA:4",
       "source_channel": "inline",
@@ -891,7 +877,7 @@
       "raw_text": "Ek fıkra: 9/1/1985 - 3147/1 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:57",
+      "id": "DEG:KANUN:6136:INLINE:56",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:11:FIKRA:10",
       "source_channel": "inline",
@@ -906,7 +892,7 @@
       "raw_text": "Mülga beşinci fıkra: 23/1/2008-5728/578 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:58",
+      "id": "DEG:KANUN:6136:INLINE:57",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:12:FIKRA:6",
       "source_channel": "inline",
@@ -921,7 +907,7 @@
       "raw_text": "Ek fıkra:21/11/2024-7533/11 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:59",
+      "id": "DEG:KANUN:6136:INLINE:58",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:13:FIKRA:5",
       "source_channel": "inline",
@@ -936,7 +922,7 @@
       "raw_text": "Değişik beşinci fıkra:21/11/2024-7533/12 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:60",
+      "id": "DEG:KANUN:6136:INLINE:59",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:13:FIKRA:6",
       "source_channel": "inline",
@@ -951,7 +937,7 @@
       "raw_text": "Ek fıkra:21/11/2024-7533/12 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:61",
+      "id": "DEG:KANUN:6136:INLINE:60",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:13:FIKRA:7",
       "source_channel": "inline",
@@ -966,7 +952,7 @@
       "raw_text": "Ek fıkra:21/11/2024-7533/12 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:62",
+      "id": "DEG:KANUN:6136:INLINE:61",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:15:FIKRA:1",
       "source_channel": "inline",
@@ -981,7 +967,7 @@
       "raw_text": "Değişik birinci fıkra: 23/1/2008-5728/158 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:63",
+      "id": "DEG:KANUN:6136:INLINE:62",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:15:FIKRA:4",
       "source_channel": "inline",
@@ -996,7 +982,7 @@
       "raw_text": "Ek fıkra: 23/1/2008-5728/158 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:64",
+      "id": "DEG:KANUN:6136:INLINE:63",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:1:FIKRA:5",
       "source_channel": "inline",
@@ -1011,7 +997,7 @@
       "raw_text": "Değişik dördüncü fıkra: 23/1/2008-5728/159 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:65",
+      "id": "DEG:KANUN:6136:INLINE:64",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:8:FIKRA:1",
       "source_channel": "inline",
@@ -1026,7 +1012,7 @@
       "raw_text": "Değişik birinci fıkra: 20/11/2017-KHK-696/5 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:66",
+      "id": "DEG:KANUN:6136:INLINE:65",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:8:FIKRA:1",
       "source_channel": "inline",
@@ -1041,7 +1027,7 @@
       "raw_text": "Aynen kabul: 1/2/2018-7079/5 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:67",
+      "id": "DEG:KANUN:6136:INLINE:66",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:8:FIKRA:1",
       "source_channel": "inline",
@@ -1056,7 +1042,7 @@
       "raw_text": "Değişik cümle:24/10/2019-7190/19 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:68",
+      "id": "DEG:KANUN:6136:INLINE:67",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:8:FIKRA:2",
       "source_channel": "inline",
@@ -1071,7 +1057,7 @@
       "raw_text": "Değişik ikinci fıkra: 14/7/2004-5217/16 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:69",
+      "id": "DEG:KANUN:6136:INLINE:68",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:8:FIKRA:3",
       "source_channel": "inline",
@@ -1086,7 +1072,7 @@
       "raw_text": "Mülga üçüncü fıkra: 14/7/2004-5217/31 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:70",
+      "id": "DEG:KANUN:6136:INLINE:69",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:8:FIKRA:5",
       "source_channel": "inline",
@@ -1101,7 +1087,7 @@
       "raw_text": "Değişik beşinci fıkra: 20/11/2017-KHK-696/5 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:71",
+      "id": "DEG:KANUN:6136:INLINE:70",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:8:FIKRA:5",
       "source_channel": "inline",
@@ -1116,7 +1102,7 @@
       "raw_text": "Aynen kabul: 1/2/2018-7079/5 md."
     },
     {
-      "id": "DEG:KANUN:6136:INLINE:72",
+      "id": "DEG:KANUN:6136:INLINE:71",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:10:FIKRA:3",
       "source_channel": "inline",
@@ -1131,7 +1117,7 @@
       "raw_text": "Değişik üçüncü fıkra: 14/7/2004-5217/16 md."
     },
     {
-      "id": "DEG:KANUN:6136:FN:73",
+      "id": "DEG:KANUN:6136:FN:72",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "footnote",
@@ -1149,7 +1135,7 @@
       "raw_text": "12/6/1979 tarih ve 2249 sayılı Kanunun 1 inci maddesiyle kanunun ismi \"Ateşli Silahlar ve Bıçaklar Hakkında Kanun\" iken metne işlendiği şekilde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:74",
+      "id": "DEG:KANUN:6136:FN:73",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "footnote",
@@ -1167,7 +1153,7 @@
       "raw_text": "1/7/2003 tarihli ve 4915 sayılı Kanunun 34 üncü maddesiyle bu Kanunda geçen \"yivsiz av tüfekleri\" ibaresi \"yivsiz tüfekler\" olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:75",
+      "id": "DEG:KANUN:6136:FN:74",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:1:FIKRA:1",
       "source_channel": "footnote",
@@ -1185,7 +1171,7 @@
       "raw_text": "21/11/2024 tarihli ve 7533 sayılı Kanunun 7 nci maddesi ile bu fıkraya “mermilerinin” ibaresinden sonra gelmek üzere “veya bu silahlara ait namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaların” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:76",
+      "id": "DEG:KANUN:6136:FN:75",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:2:FIKRA:2",
       "source_channel": "footnote",
@@ -1203,7 +1189,7 @@
       "raw_text": "Bu hükmün uygulamasında ek 4 üncü maddeye bakınız."
     },
     {
-      "id": "DEG:KANUN:6136:FN:77",
+      "id": "DEG:KANUN:6136:FN:76",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:6:FIKRA:2",
       "source_channel": "footnote",
@@ -1221,7 +1207,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı KHK’nin 33 üncü maddesiyle, bu fıkrada yer alan“Başbakan,” ibaresinden sonra gelmek üzere “Cumhurbaşkanı yardımcıları, bakanlar,” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:78",
+      "id": "DEG:KANUN:6136:FN:77",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:6:FIKRA:2",
       "source_channel": "footnote",
@@ -1239,7 +1225,7 @@
       "raw_text": "23/11/2022 tarihli ve 7422 sayılı Kanunun 5 inci maddesiyle, bu fıkrada yer alan “bu görevlerde bulunmuş olanların” ibaresi “bu görevlerde bulunmuş olanların ve 7 nci maddenin üçüncü fıkrasında belirtilen şehitlerin ana, baba, eş ve çocuklarına intikal eden veya intikal eden yoksa edinecekleri” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:79",
+      "id": "DEG:KANUN:6136:FN:78",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:6:FIKRA:2",
       "source_channel": "footnote",
@@ -1257,7 +1243,7 @@
       "raw_text": "21/11/2024 tarihli ve 7533 sayılı Kanunun 8 inci maddesi ile bu fıkrada yer alan “olanların” ibaresinden sonra gelmek üzere “, gazilerin” ibaresi, “şehitlerin” ibaresinden sonra gelmek üzere “ve gazilerin” ibaresi ve eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:80",
+      "id": "DEG:KANUN:6136:FN:79",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:8:FIKRA:1",
       "source_channel": "footnote",
@@ -1275,7 +1261,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı KHK’nin 33 üncü maddesiyle, bu maddede yer alan “Vekiller Heyeti” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:81",
+      "id": "DEG:KANUN:6136:FN:80",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:10:FIKRA:2",
       "source_channel": "footnote",
@@ -1293,7 +1279,7 @@
       "raw_text": "3/6/2011 tarihli ve 640 sayılı KHK’nin 40 ıncı maddesiyle, bu fıkrada yer alan \"Gümrük ve Muhafaza\" ibaresi \"Gümrük ve Ticaret Bakanlığı Gümrükler Muhafaza\" şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:82",
+      "id": "DEG:KANUN:6136:FN:81",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:10:FIKRA:3",
       "source_channel": "footnote",
@@ -1311,7 +1297,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı KHK’nin 33 üncü maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:83",
+      "id": "DEG:KANUN:6136:FN:82",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:12:FIKRA:1",
       "source_channel": "footnote",
@@ -1329,7 +1315,7 @@
       "raw_text": "21/11/2024 tarihli ve 7533 sayılı Kanunun 11 inci maddesi ile bu maddenin birinci fıkrasında yer alan “silahlarla bunlara ait mermileri” ibaresi “silahları, bunlara ait mermileri veya bunlara ait namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaları” şeklinde değiştirilmiş, “veya mermileri” ibaresinden sonra gelmek üzere “ya da namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaları” ibaresi eklenmiş, dördüncü fıkrasında yer alan “otomatik veya dürbünlü” ibaresi “otomatik, dürbünlü, susturuculu veya hedef noktalayıcı aparat takılı” şeklinde değiştirilmiş, “her türlü mermilerin” ibaresinden sonra gelmek üzere “veya namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaların” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:84",
+      "id": "DEG:KANUN:6136:FN:83",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:MADDE:13",
       "source_channel": "footnote",
@@ -1347,7 +1333,7 @@
       "raw_text": "21/11/2024 tarihli ve 7533 sayılı Kanunun 12 nci maddesi ile bu maddenin birinci fıkrasında yer alan “ateşli silahlarla bunlara ait mermileri” ibaresi “ateşli silahları, bunlara ait mermileri veya bunlara ait namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaları ya da ses veya gaz fişeği atabilen silah iken bu Kanun hükümlerine tabi silah vasfına dönüştürülen silahları” şeklinde, “bir yıldan üç yıla kadar hapis ve otuz günden yüz” ibaresi “iki yıldan dört yıla kadar hapis ve yüz günden beşyüz” şeklinde, ikinci fıkrasında yer alan “silâh veya mermilerin” ibaresi “silahın, mermilerin veya namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaların” şeklinde değiştirilmiş, üçüncü fıkrasına “mermilerinin” ibaresinden sonra gelmek üzere “veya namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaların” ibaresi eklenmiş, “iki yıla kadar hapis ve yirmibeş günden yüz” ibaresi “üç yıla kadar hapis ve yüz günden beşyüz” şeklinde değiştirilmiş, dördüncü fıkrasına “mermilerin” ibaresinden sonra gelmek üzere “veya bunlara ait namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaların” ibaresi eklenmiş, “yüz” ibaresi “otuz günden beşyüz” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:85",
+      "id": "DEG:KANUN:6136:FN:84",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:1:FIKRA:3",
       "source_channel": "footnote",
@@ -1365,7 +1351,7 @@
       "raw_text": "23/1/2008 tarihli ve 5728 sayılı Kanunun 159 uncu maddesiyle bu fıkrada bulunan “264” ibaresi “174” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:86",
+      "id": "DEG:KANUN:6136:FN:85",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:6",
       "source_channel": "footnote",
@@ -1383,7 +1369,7 @@
       "raw_text": "15/8/2017 tarihli ve 694 sayılı KHK’nin 21 inci maddesiyle, bu maddede yer alan “İçişleri Bakanlığının görüşü alınarak Milli İstihbarat Teşkilatı tarafından hazırlanıp Başbakanca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiş, daha sonra bu hüküm 1/2/2018 tarihli ve 7078 sayılı Kanunun 21 inci maddesiyle aynen kabul edilerek kanunlaşmıştır."
     },
     {
-      "id": "DEG:KANUN:6136:FN:87",
+      "id": "DEG:KANUN:6136:FN:86",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:7:FIKRA:3",
       "source_channel": "footnote",
@@ -1401,7 +1387,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı KHK’nin 33 üncü maddesiyle, bu fıkrada yer alan “adı geçen İdarenin görüşü alınarak İçişleri Bakanlığınca hazırlanıp Bakanlar Kurulu Kararı ile” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:88",
+      "id": "DEG:KANUN:6136:FN:87",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:EK_MADDE:12:FIKRA:1",
       "source_channel": "footnote",
@@ -1419,7 +1405,7 @@
       "raw_text": "28/3/2023 tarihli ve 7445 sayılı Kanunun 9 uncu maddesiyle bu fıkrasına “suçlar ile” ibaresinden sonra gelmek üzere “göçmen kaçakçılığı ve” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:FN:89",
+      "id": "DEG:KANUN:6136:FN:88",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:GECICI_MADDE:9:FIKRA:1",
       "source_channel": "footnote",
@@ -1437,7 +1423,7 @@
       "raw_text": "Anayasa Mahkemesinin 6/1/1999 tarih ve E.: 1996/68, K.: 1999/1 sayılı kararı ile bu fıkrada yer alan “Bakanlar Kurulunun tespit edeceği illerde” ibaresi iptal edilmiş olup metinden çıkarılmıştır."
     },
     {
-      "id": "DEG:KANUN:6136:FN:90",
+      "id": "DEG:KANUN:6136:FN:89",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136:GECICI_MADDE:9:FIKRA:1",
       "source_channel": "footnote",
@@ -1455,7 +1441,7 @@
       "raw_text": "14/1/1998 tarih ve 4321 sayılı Kanun ile \"45\" gün ibaresi \"90\" gün olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:6136:TBL:91",
+      "id": "DEG:KANUN:6136:TBL:90",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1473,7 +1459,7 @@
       "raw_text": "6768 | - | 11/7/1956"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:92",
+      "id": "DEG:KANUN:6136:TBL:91",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1491,7 +1477,7 @@
       "raw_text": "6910 | - | 16/2/1957"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:93",
+      "id": "DEG:KANUN:6136:TBL:92",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1509,7 +1495,7 @@
       "raw_text": "1308 | - | 8/7/1970"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:94",
+      "id": "DEG:KANUN:6136:TBL:93",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1527,7 +1513,7 @@
       "raw_text": "2249 | - | 22/6/1979"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:95",
+      "id": "DEG:KANUN:6136:TBL:94",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1545,7 +1531,7 @@
       "raw_text": "2313 | - | 11/10/1980"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:96",
+      "id": "DEG:KANUN:6136:TBL:95",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1563,7 +1549,7 @@
       "raw_text": "2478 | - | 25/6/1981"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:97",
+      "id": "DEG:KANUN:6136:TBL:96",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1581,7 +1567,7 @@
       "raw_text": "2593 | - | 27/1/1982"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:98",
+      "id": "DEG:KANUN:6136:TBL:97",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1599,7 +1585,7 @@
       "raw_text": "2848 | - | 18/6/1983"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:99",
+      "id": "DEG:KANUN:6136:TBL:98",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1617,7 +1603,7 @@
       "raw_text": "3147 | - | 18/1/1985"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:100",
+      "id": "DEG:KANUN:6136:TBL:99",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1635,7 +1621,7 @@
       "raw_text": "3323 | - | 3/12/1986"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:101",
+      "id": "DEG:KANUN:6136:TBL:100",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1653,7 +1639,7 @@
       "raw_text": "3448 | - | 26/5/1988"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:102",
+      "id": "DEG:KANUN:6136:TBL:101",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1671,7 +1657,7 @@
       "raw_text": "3684 | - | 7/12/1990"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:103",
+      "id": "DEG:KANUN:6136:TBL:102",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1689,7 +1675,7 @@
       "raw_text": "3831 | - | 11/7/1992"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:104",
+      "id": "DEG:KANUN:6136:TBL:103",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1707,7 +1693,7 @@
       "raw_text": "4178 | - | 4/9/1996"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:105",
+      "id": "DEG:KANUN:6136:TBL:104",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1725,7 +1711,7 @@
       "raw_text": "4321 | - | 4/9/1996 tarihinden itibaren uygulanmak üzere 17/1/1998"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:106",
+      "id": "DEG:KANUN:6136:TBL:105",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1743,7 +1729,7 @@
       "raw_text": "4534 | - | 27/2/2000"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:107",
+      "id": "DEG:KANUN:6136:TBL:106",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1761,7 +1747,7 @@
       "raw_text": "4915 | - | 11/7/2003"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:108",
+      "id": "DEG:KANUN:6136:TBL:107",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1779,7 +1765,7 @@
       "raw_text": "5217 | Ek Madde 8 ve 10 | 1/1/2005"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:109",
+      "id": "DEG:KANUN:6136:TBL:108",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1797,7 +1783,7 @@
       "raw_text": "5529 | 1 | 4/7/2006"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:110",
+      "id": "DEG:KANUN:6136:TBL:109",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1815,7 +1801,7 @@
       "raw_text": "5728 | 6, 7, 11, 12, 13, 14, 15, Ek Madde 1, Ek Madde 2 | 8/2/2008"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:111",
+      "id": "DEG:KANUN:6136:TBL:110",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",
@@ -1833,7 +1819,7 @@
       "raw_text": "KHK/640 | 10 | 12/6/2011 tarihinde yapılan milletvekili seçiminden sonra kurulan ilk Bakanlar Kurulu üyelerinin atandığı tarihte"
     },
     {
-      "id": "DEG:KANUN:6136:TBL:112",
+      "id": "DEG:KANUN:6136:TBL:111",
       "norm_id": "KANUN:6136",
       "target_node_id": "KANUN:6136",
       "source_channel": "amendment_table",

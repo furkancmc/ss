@@ -292,6 +292,37 @@ def parse_table_instrument(cell_text: str) -> dict[str, Any]:
     return parse_amending_instrument(t)
 
 
+# Bileşik satır içi parantez bölücü: AYM kararlarındaki "E.: 2024/85; K.: 2024/229"
+# içindeki noktalı virgülü bölmez!
+COMPOUND_SPLIT_RE = re.compile(r";\s*(?!\s*K\.?\s*:?\s*\d{4}/)", re.IGNORECASE)
+
+
+def split_sequential_fn_digits(digits: str, target_label: str) -> bool:
+    """'1011', '202122', '123' gibi bitişik üst simge dizisinin target_label içerip içermediğini kontrol eder."""
+    if digits == target_label:
+        return True
+    if not digits.isdigit() or not target_label.isdigit() or len(digits) <= len(target_label):
+        return False
+    # Ardışık sayı ayrıştırması dene (n, n+1, n+2, ...)
+    for start_len in range(1, min(4, len(digits))):
+        n = int(digits[:start_len])
+        if n == 0:
+            continue
+        seq_parts = [str(n)]
+        cur = start_len
+        while cur < len(digits):
+            nxt = str(n + 1)
+            if digits.startswith(nxt, cur):
+                seq_parts.append(nxt)
+                cur += len(nxt)
+                n += 1
+            else:
+                break
+        if cur == len(digits) and len(seq_parts) >= 2 and target_label in seq_parts:
+            return True
+    return False
+
+
 def strip_inline_annotations(text: str) -> str:
     """Adım 4 atıf çıkarımı için satır içi değişiklik parantezlerini temizler."""
     cleaned = INLINE_ANNOTATION_RE.sub("", text)
@@ -319,30 +350,51 @@ def resolve_footnote_target(
     if page == 1 and label in norm.get("title_footnotes", []):
         return norm_id, "title_footnote"
 
-    # 2. En özgül düğüm katmanı: Bent -> Fıkra -> Madde (aynı sayfa veya 1 sayfa taşma)
+    # 2. En özgül düğüm katmanı: Bent -> Fıkra -> Madde (aynı sayfa veya ±1 sayfa taşma)
     for page_delta in (0, -1, 1):
         target_p = page + page_delta
         for layer_name in ("bents", "fikras", "maddes"):
             for node in step2_doc[layer_name]:
                 if node["kaynak_sayfa"] <= target_p <= node["bitis_sayfa"]:
-                    # Birleşik üst simge ('123') içinde de ara (ör. label='2' in fn_refs=['123'])
                     fn_refs = node.get("fn_refs", [])
                     if label in fn_refs:
                         return node["id"], f"{layer_name[:-1]}_exact_p{page_delta:+d}"
                     for ref in fn_refs:
-                        if len(ref) > 1 and ref.isdigit() and label in list(ref):
+                        if split_sequential_fn_digits(ref, label):
                             return node["id"], f"{layer_name[:-1]}_merged_p{page_delta:+d}"
 
-    # 3. Dipnot metni içinde açıkça "... madde" geçmese de 657 gibi büyük kanunlarda
-    # benzersiz dipnot numarası tüm kanunda tek bir düğümde olabilir (sayfa taşması >1)
+    # 3. 4+ basamaklı bitişik üst simgeler (örn. '1011', '202122', '242526') metne yapışık kaldıysa yakala
+    for page_delta in (0, -1, 1):
+        target_p = page + page_delta
+        for layer_name in ("bents", "fikras", "maddes"):
+            for node in step2_doc[layer_name]:
+                if node["kaynak_sayfa"] <= target_p <= node["bitis_sayfa"]:
+                    txt = (node.get("baslik") or "") + " " + (node.get("metin") or "")
+                    for m in re.finditer(r"(?<=[A-Za-zÇĞİÖŞÜçğıöşü\.\)\"’”])(\d{4,9})(?!\d)", txt):
+                        if split_sequential_fn_digits(m.group(1), label):
+                            return node["id"], f"{layer_name[:-1]}_glued_p{page_delta:+d}"
+
+    # 4. Tüm kanunda benzersiz tek bir [FN:label] eşleşmesi varsa (çok sayfalı dipnot taşması)
     for layer_name in ("bents", "fikras", "maddes"):
         matches = [
             node["id"]
             for node in step2_doc[layer_name]
             if label in node.get("fn_refs", [])
+            or any(split_sequential_fn_digits(r, label) for r in node.get("fn_refs", []))
         ]
         if len(matches) == 1:
             return matches[0], f"{layer_name[:-1]}_global_unique"
+
+    # 5. Aynı sayfada yalnızca tek bir Madde varsa ve dipnot "bu madde / bu fıkra / bu bent" diyorsa ona bağla
+    page_maddes = [
+        m["id"]
+        for m in step2_doc["maddes"]
+        if m["kaynak_sayfa"] <= page <= m["bitis_sayfa"]
+    ]
+    if len(page_maddes) == 1 and re.search(
+        r"\bbu\s+(?:madde|fıkra|bent|alt\s+bent|tanım)", tr_lower(fn["text"])
+    ):
+        return page_maddes[0], "single_madde_on_page"
 
     return norm_id, "norm_fallback"
 
@@ -382,8 +434,8 @@ def process_norm_amendments(
             for match in INLINE_ANNOTATION_RE.finditer(src_text):
                 raw_paren = match.group(0)
                 inner = raw_paren[1:-1].strip()
-                # Noktalı virgülle ayrılmış bileşik kayıtları böl
-                for sub in [s.strip() for s in inner.split(";") if s.strip()]:
+                # Noktalı virgülle ayrılmış bileşik kayıtları böl (AYM E.; K. hariç!)
+                for sub in [s.strip() for s in COMPOUND_SPLIT_RE.split(inner) if s.strip()]:
                     islem_turu, edge_type = classify_action(sub, is_footnote=False)
                     inst = parse_amending_instrument(sub)
                     events.append(
@@ -406,7 +458,7 @@ def process_norm_amendments(
         for match in INLINE_ANNOTATION_RE.finditer(node["metin"]):
             raw_paren = match.group(0)
             inner = raw_paren[1:-1].strip()
-            for sub in [s.strip() for s in inner.split(";") if s.strip()]:
+            for sub in [s.strip() for s in COMPOUND_SPLIT_RE.split(inner) if s.strip()]:
                 islem_turu, edge_type = classify_action(sub, is_footnote=False)
                 inst = parse_amending_instrument(sub)
                 events.append(
