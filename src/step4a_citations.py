@@ -71,9 +71,9 @@ WELL_KNOWN_ALIASES: list[tuple[str, str, str, str]] = [
     ("ANAYASA:1982", "ANAYASA", "1982", r"\b(?:Türkiye\s+Cumhuriyeti\s+)?Anayasa(?:sı|sının|sına|sında|sından|nın|ya|da|dan)?\b"),
     ("KANUN:5237", "KANUN", "5237", r"\bTürk\s+Ceza\s+Kanun\w*"),
     ("KANUN:5271", "KANUN", "5271", r"\bCeza\s+Muhakemesi\s+Kanun\w*"),
-    ("KANUN:4721", "KANUN", "4721", r"\bTürk\s+Meden[iî]\s+Kanun\w*"),
+    ("KANUN:4721", "KANUN", "4721", r"\b(?:Türk\s+)?Meden[iî]\s+Kanun\w*"),
     ("KANUN:6098", "KANUN", "6098", r"\b(?:Türk\s+)?Borçlar\s+Kanun\w*"),
-    ("KANUN:6102", "KANUN", "6102", r"\bTürk\s+Ticaret\s+Kanun\w*"),
+    ("KANUN:6102", "KANUN", "6102", r"\b(?:Türk\s+)?Ticaret\s+Kanun\w*"),
     ("KANUN:6100", "KANUN", "6100", r"\bHukuk\s+Muhakemeleri\s+Kanun\w*"),
     ("KANUN:2577", "KANUN", "2577", r"\bİdar[iî]\s+Yargılama\s+Usulü\s+Kanun\w*"),
     ("KANUN:213", "KANUN", "213", r"\bVergi\s+Usul\s+Kanun\w*"),
@@ -110,11 +110,11 @@ MULTI_NORM_RE = re.compile(
     re.IGNORECASE,
 )
 
-# 2. Tekil numaralı dış norm: "(tarihli ve )? N sayılı (...) (Kanun|KHK|CBK)"
+# 2. Tekil numaralı dış norm: "(tarihli ve )? N sayılı (...) (Kanun|KHK|CBK)" (yıl rakamları dahil: "2003 Mali Yılı Bütçe Kanunu")
 EXT_NORM_RE = re.compile(
     r"(?:(?:\d{1,2}[./]\d{1,2}[./]\d{4})\s+tarih(?:li)?\s+ve\s+)?"
     r"\b(\d{1,4})\s+(?:sayılı|numaralı)\s+"
-    r"(?:(?:[A-ZÇĞİÖŞÜa-zçğıöşüâîû,/\-]+\s+){0,14}?)"
+    r"(?:(?:[A-ZÇĞİÖŞÜa-zçğıöşüâîû0-9,/\-]+\s+){0,14}?)"
     r"(Cumhurbaşkanlığı\s+Kararname\w*|Kanun\s+Hükmünde\s+Kararname\w*|KHK(?:'\w+|’\w+)?|Kanun\w*)",
     re.IGNORECASE,
 )
@@ -294,7 +294,7 @@ def classify_citation_type(
     ):
         return "YETKI", "DELEGATES_TO"
     if re.search(
-        r"\b(?:cezalandırılır|hapis\s+cezası|adl[iî]\s+para\s+cezası|idar[iî]\s+para\s+cezası|disiplin\s+cezası|yaptırım)\b",
+        r"\b(?:cezalandırılır|hapis\s+cezası|adl[iî]\s+para\s+cezası|idar[iî]\s+para\s+cezası|disiplin\s+cezası|yaptırım|ceza(?:lar[ıi]|sı)?\s+(?:uygulanır|verilir|hükümleri|ile\s+cezalandırılır))\b",
         ctx,
     ):
         return "YAPTIRIM", "SANCTIONS_BY"
@@ -315,6 +315,7 @@ def resolve_target_node(
     real_norms: set[str],
     valid_nodes_by_norm: dict[str, set[str]],
     last_fikra_by_madde: dict[str, str],
+    explicit_madde_id: str | None = None,
 ) -> tuple[str, str, bool, float, bool]:
     """Hedef bileşenleri kanonik ID'ye çözümler.
 
@@ -324,7 +325,7 @@ def resolve_target_node(
     is_real_norm = target_norm_id in real_norms
 
     # Yalnızca Norm seviyesinde atıf
-    if not madde_no:
+    if not madde_no and not explicit_madde_id:
         return (
             target_norm_id,
             "RESOLVED",
@@ -333,7 +334,7 @@ def resolve_target_node(
             False,
         )
 
-    m_id = f"{target_norm_id}:{madde_tag or 'MADDE'}:{madde_no.upper()}"
+    m_id = explicit_madde_id or f"{target_norm_id}:{madde_tag or 'MADDE'}:{madde_no.upper()}"
 
     # Dış (stub) norm ise en spesifik hedef ID'yi stub olarak oluştur
     if not is_real_norm:
@@ -554,6 +555,7 @@ def extract_citations_for_norm(
                 e_pos: int,
                 raw_txt: str,
                 method: str,
+                explicit_madde_id: str | None = None,
             ) -> None:
                 tid, status, is_stub, conf, needs_llm = resolve_target_node(
                     t_norm,
@@ -564,6 +566,7 @@ def extract_citations_for_norm(
                     real_norms,
                     valid_nodes_by_norm,
                     last_fikra_by_madde,
+                    explicit_madde_id=explicit_madde_id,
                 )
                 key = (node["id"], tid)
                 if key in emitted_keys:
@@ -659,25 +662,23 @@ def extract_citations_for_norm(
                     nid, None, None, None, None, s, e, obs, "regex_norm_level"
                 )
 
-            # C1) Göreli konum atıfları (aynı madde içi fıkra/bent)
-            cur_madde_tag = cur_madde_id.split(":")[2] if len(cur_madde_id.split(":")) >= 4 else "MADDE"
-            cur_madde_no = cur_madde_id.split(":")[3] if len(cur_madde_id.split(":")) >= 4 else None
-
-            if cur_fikra_sira is not None and cur_madde_no is not None:
+            # C1) Göreli konum atıfları (aynı madde içi fıkra/bent — ISLENEMEYEN maddeler dahil exact cur_madde_id!)
+            if cur_fikra_sira is not None and cur_madde_id:
                 for m in REL_PREV_FIKRA_RE.finditer(sent):
                     if span_overlaps_any(m.start(), m.end(), occupied_article_spans):
                         continue
                     if cur_fikra_sira >= 2:
                         emit_resolved(
                             source_norm_id,
-                            cur_madde_tag,
-                            cur_madde_no,
+                            None,
+                            None,
                             str(cur_fikra_sira - 1),
                             None,
                             m.start(),
                             m.end(),
                             m.group(0),
                             "relative_prev_fikra",
+                            explicit_madde_id=cur_madde_id,
                         )
 
                 for m in REL_NEXT_FIKRA_RE.finditer(sent):
@@ -685,14 +686,15 @@ def extract_citations_for_norm(
                         continue
                     emit_resolved(
                         source_norm_id,
-                        cur_madde_tag,
-                        cur_madde_no,
+                        None,
+                        None,
                         str(cur_fikra_sira + 1),
                         None,
                         m.start(),
                         m.end(),
                         m.group(0),
                         "relative_next_fikra",
+                        explicit_madde_id=cur_madde_id,
                     )
 
                 for m in REL_ORD_FIKRA_RE.finditer(sent):
@@ -703,14 +705,15 @@ def extract_citations_for_norm(
                     if f_no:
                         emit_resolved(
                             source_norm_id,
-                            cur_madde_tag,
-                            cur_madde_no,
+                            None,
+                            None,
                             f_no,
                             b_no,
                             m.start(),
                             m.end(),
                             m.group(0),
                             "relative_ord_fikra",
+                            explicit_madde_id=cur_madde_id,
                         )
 
                 for m in REL_THIS_MADDE_BENT_RE.finditer(sent):
@@ -720,14 +723,15 @@ def extract_citations_for_norm(
                     f_no = str(cur_fikra_sira) if "fıkranın" in tr_lower(m.group(0)) else None
                     emit_resolved(
                         source_norm_id,
-                        cur_madde_tag,
-                        cur_madde_no,
+                        None,
+                        None,
                         f_no,
                         b_no,
                         m.start(),
                         m.end(),
                         m.group(0),
                         "relative_this_bent",
+                        explicit_madde_id=cur_madde_id,
                     )
 
             # D) Belirsiz göreli atıflar -> Adım 4B (LLM) inceleme kuyruğu

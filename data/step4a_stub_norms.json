@@ -83,6 +83,19 @@
     ]
   },
   {
+    "norm_id": "KANUN:4721",
+    "tur": "KANUN",
+    "no": "4721",
+    "ad_observed": "Türk Medeni Kanununun",
+    "is_stub": true,
+    "citation_count": 9,
+    "cited_by_norms": [
+      "KANUN:2886",
+      "KANUN:2920",
+      "KANUN:657"
+    ]
+  },
+  {
     "norm_id": "KANUN:6098",
     "tur": "KANUN",
     "no": "6098",
@@ -138,19 +151,6 @@
     ]
   },
   {
-    "norm_id": "KHK:233",
-    "tur": "KHK",
-    "no": "233",
-    "ad_observed": "8/6/1984 tarihli ve 233 sayılı Kamu İktisadi Teşebbüsleri Hakkında Kanun Hükmünde Kararname",
-    "is_stub": true,
-    "citation_count": 7,
-    "cited_by_norms": [
-      "KANUN:4734",
-      "KANUN:4749",
-      "KANUN:657"
-    ]
-  },
-  {
     "norm_id": "KHK:375",
     "tur": "KHK",
     "no": "375",
@@ -199,6 +199,19 @@
     "cited_by_norms": [
       "KANUN:2920",
       "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "norm_id": "KHK:233",
+    "tur": "KHK",
+    "no": "233",
+    "ad_observed": "8/6/1984 tarihli ve 233 sayılı Kamu İktisadi Teşebbüsleri Hakkında Kanun Hükmünde Kararname",
+    "is_stub": true,
+    "citation_count": 6,
+    "cited_by_norms": [
+      "KANUN:4734",
+      "KANUN:4749",
       "KANUN:657"
     ]
   },
@@ -397,6 +410,18 @@
     "cited_by_norms": [
       "KANUN:4734",
       "KANUN:6136"
+    ]
+  },
+  {
+    "norm_id": "KANUN:440",
+    "tur": "KANUN",
+    "no": "440",
+    "ad_observed": "440 sayılı ve 12 Mayıs 1964 gün ve 468 sayılı Kanunlar",
+    "is_stub": true,
+    "citation_count": 3,
+    "cited_by_norms": [
+      "KANUN:2531",
+      "KANUN:657"
     ]
   },
   {
@@ -704,29 +729,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:440",
-    "tur": "KANUN",
-    "no": "440",
-    "ad_observed": "440 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 2,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KANUN:4721",
-    "tur": "KANUN",
-    "no": "4721",
-    "ad_observed": "Türk Medeni Kanununun",
-    "is_stub": true,
-    "citation_count": 2,
-    "cited_by_norms": [
-      "KANUN:2886",
-      "KANUN:657"
-    ]
-  },
-  {
     "norm_id": "KANUN:5000",
     "tur": "KANUN",
     "no": "5000",
@@ -925,6 +927,17 @@
     "cited_by_norms": [
       "KANUN:4734",
       "KANUN:657"
+    ]
+  },
+  {
+    "norm_id": "KANUN:7197",
+    "tur": "KANUN",
+    "no": "7197",
+    "ad_observed": "21/12/2019 tarihli ve 7197 sayılı 2020 Yılı Merkezi Yönetim Bütçe Kanununun",
+    "is_stub": true,
+    "citation_count": 2,
+    "cited_by_norms": [
+      "KANUN:4749"
     ]
   },
   {
@@ -1534,17 +1547,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:468",
-    "tur": "KANUN",
-    "no": "468",
-    "ad_observed": "468 sayılı Kanunlar",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:2531"
-    ]
-  },
-  {
     "norm_id": "KANUN:4691",
     "tur": "KANUN",
     "no": "4691",
@@ -1560,6 +1562,17 @@
     "tur": "KANUN",
     "no": "4802",
     "ad_observed": "30/1/2003 tarihli ve 4802 sayılı Kanunla",
+    "is_stub": true,
+    "citation_count": 1,
+    "cited_by_norms": [
+      "KANUN:4749"
+    ]
+  },
+  {
+    "norm_id": "KANUN:4833",
+    "tur": "KANUN",
+    "no": "4833",
+    "ad_observed": "29.3.2003 tarihli ve 4833 sayılı 2003 Mali Yılı Bütçe Kanununun",
     "is_stub": true,
     "citation_count": 1,
     "cited_by_norms": [
@@ -2018,17 +2031,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:7197",
-    "tur": "KANUN",
-    "no": "7197",
-    "ad_observed": "7197 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:4749"
-    ]
-  },
-  {
     "norm_id": "KANUN:7201",
     "tur": "KANUN",
     "no": "7201",
@@ -2187,6 +2189,17 @@
     "tur": "KHK",
     "no": "3473",
     "ad_observed": "28/9/1988 tarihli ve 3473 sayılı Muhafazasına Lüzum Kalmayan Evrak ve Malzemenin Yok Edilmesi Hakkında Kanun Hükmünde Kararnamenin",
+    "is_stub": true,
+    "citation_count": 1,
+    "cited_by_norms": [
+      "KANUN:4749"
+    ]
+  },
+  {
+    "norm_id": "KHK:399",
+    "tur": "KHK",
+    "no": "399",
+    "ad_observed": "22/1/1990 tarihli ve 399 sayılı Kamu İktisadi Teşebbüsleri Personel Rejiminin Düzenlenmesi ve 233 sayılı Kanun Hükmünde Kararnamenin",
     "is_stub": true,
     "citation_count": 1,
     "cited_by_norms": [

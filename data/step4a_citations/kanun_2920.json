@@ -2,28 +2,45 @@
   "norm_id": "KANUN:2920",
   "file_id": "kanun_2920",
   "stats": {
-    "total_citations": 96,
-    "internal_same_norm": 67,
+    "total_citations": 102,
+    "internal_same_norm": 62,
     "cross_among_16_norms": 6,
-    "external_stub_citations": 21,
-    "needs_llm_review": 7,
+    "external_stub_citations": 32,
+    "needs_llm_review": 2,
     "by_type": {
-      "YOLLAMA": 87,
+      "YOLLAMA": 93,
       "YAPTIRIM": 3,
       "YETKI": 2,
       "ISTISNA": 3,
       "TANIM": 1
     },
     "by_status": {
-      "RESOLVED": 83,
-      "RESOLVED_STUB": 6,
-      "PARTIAL_NORM_FALLBACK": 5,
+      "RESOLVED": 84,
+      "RESOLVED_STUB": 16,
       "UNRESOLVED": 2
     }
   },
   "citations": [
     {
       "id": "ATIF:KANUN:2920:1",
+      "source_norm_id": "KANUN:2920",
+      "source_node_id": "KANUN:2920:MADDE:17:FIKRA:1",
+      "source_madde_id": "KANUN:2920:MADDE:17",
+      "target_id": "KANUN:4721",
+      "target_norm_id": "KANUN:4721",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_norm_level",
+      "kaynak_sayfa": 5,
+      "raw_match": "Medeni Kanun",
+      "context_sentence": "Hava aracında bulunanlar hakkında Medeni Kanun hükümleri ve 5/6/1945 Tarih ve 4749 sayılı Kanun ile onaylanmış olan Uluslararası Sivil Havacılık Anlaşmasının25 inci maddesi hükmü saklıdır"
+    },
+    {
+      "id": "ATIF:KANUN:2920:2",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:17:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:17",
@@ -41,7 +58,7 @@
       "context_sentence": "Hava aracında bulunanlar hakkında Medeni Kanun hükümleri ve 5/6/1945 Tarih ve 4749 sayılı Kanun ile onaylanmış olan Uluslararası Sivil Havacılık Anlaşmasının25 inci maddesi hükmü saklıdır"
     },
     {
-      "id": "ATIF:KANUN:2920:2",
+      "id": "ATIF:KANUN:2920:3",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:19:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:19",
@@ -59,7 +76,7 @@
       "context_sentence": "Hava araçlarıyla ticari amaçla,belirli hatlar üzerinde, ücret karşılığında yolcu veya yük veya yolcu ve yük taşıması yapacak olan gerçek veya tüzelkişilerin 18 inci maddede belirtilen izinden başka, Ulaştırma Bakanlığından işletme ruhsatı almaları şarttır"
     },
     {
-      "id": "ATIF:KANUN:2920:3",
+      "id": "ATIF:KANUN:2920:4",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:22:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:22",
@@ -77,7 +94,7 @@
       "context_sentence": "18 inci maddede yazılı izni almış gerçek ve tüzelkişiler izin başvurusuna ekli projelerini gerçekleştirdiklerini bildirerek işletme ruhsatı almak için Ulaştırma Bakanlığına başvururlar"
     },
     {
-      "id": "ATIF:KANUN:2920:4",
+      "id": "ATIF:KANUN:2920:5",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:26:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:26",
@@ -95,7 +112,7 @@
       "context_sentence": "Ödenecek ücretler 5584 sayılı Posta Kanunu ile Dünya Posta Birliği sözleşmeleriyle saptanan kurallar dairesinde belirlenir"
     },
     {
-      "id": "ATIF:KANUN:2920:5",
+      "id": "ATIF:KANUN:2920:6",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:27:FIKRA:3",
       "source_madde_id": "KANUN:2920:MADDE:27",
@@ -113,7 +130,7 @@
       "context_sentence": "Bu maddenin birinci fıkrasında belirtilen tüm gerçek kişiler, özel hukuk tüzel kişileri, kamu kurum ve kuruluşları, gerçekleştirdiği sivil havacılık faaliyeti ile ilgili; Sivil Havacılık Genel Müdürlüğünün düzenlemelerini takip etmek, verdiği talimatlara uymak, taraf olunan uluslararası anlaşmalar doğrultusunda yapılan denetim ve inceleme kapsamınd"
     },
     {
-      "id": "ATIF:KANUN:2920:6",
+      "id": "ATIF:KANUN:2920:7",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:34:FIKRA:5",
       "source_madde_id": "KANUN:2920:MADDE:34",
@@ -131,7 +148,7 @@
       "context_sentence": "5/6/1945 tarih ve 4749 sayılı Kanunla onaylanan Uluslararası Sivil Havacılık Anlaşması hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:2920:7",
+      "id": "ATIF:KANUN:2920:8",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:37:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:37",
@@ -149,7 +166,7 @@
       "context_sentence": "5/6/1945 tarih ve 4749 sayılı Kanunla onaylanan Uluslararası Sivil Havacılık Anlaşması hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:2920:8",
+      "id": "ATIF:KANUN:2920:9",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:38:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:38",
@@ -167,7 +184,7 @@
       "context_sentence": "10/6/1982 tarih ve 2677 sayılı Sivil Hava Meydanları, Limanlar ve Sınır Kapılarında Görev ve Hizmetlerin Yürütülmesi Hakkında Kanun hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:2920:9",
+      "id": "ATIF:KANUN:2920:10",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:40:FIKRA:3",
       "source_madde_id": "KANUN:2920:MADDE:40",
@@ -185,7 +202,7 @@
       "context_sentence": "Sivil havacılık alanında faaliyet gösteren tüm kurum ve kuruluşlar, şahıslar ve yolcuların uyması gereken güvenlik tedbirleri ile yasaklanan hususlar, 5/6/1945 tarihli ve 4749 sayılı Kanunla uygun bulunan Şikago Sözleşmesinin 17 numaralı eki ile uluslararası uygulamalara ve önlemlere uygun olarak Milli Sivil Havacılık Güvenlik Kurulu tarafından haz"
     },
     {
-      "id": "ATIF:KANUN:2920:10",
+      "id": "ATIF:KANUN:2920:11",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:40:FIKRA:4",
       "source_madde_id": "KANUN:2920:MADDE:40",
@@ -203,7 +220,7 @@
       "context_sentence": "Havaalanlarında, ulusal ve uluslararası mevzuata göre güvenliğin sağlanması, havacılık güvenliğine yönelik kurum ve kuruluşlar arasında işbirliği ve koordinasyonun tesis edilmesi, kurum ve kuruluşların havacılık güvenliğine yönelik çalışmalarının denetlenmesi, denetim sonuçlarının takibi ve icrası, havaalanı güvenlik programının oluşturulması ve ic"
     },
     {
-      "id": "ATIF:KANUN:2920:11",
+      "id": "ATIF:KANUN:2920:12",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:40:FIKRA:5",
       "source_madde_id": "KANUN:2920:MADDE:40",
@@ -221,7 +238,7 @@
       "context_sentence": "Havayolu ile seyahat edecek kişilerin bilgileri kişilerin seyahatini kolaylaştırmak veya güvenlik ve risk değerlendirmesi yapmak amacıyla 24/3/2016 tarihli ve 6698 sayılı Kişisel Verilerin Korunması Kanunu çerçevesinde toplanabilir, kaydedilebilir, işlenebilir, paylaşılabilir, havacılık güvenliği ve emniyetini sağlamak üzere değerlendirilerek gerek"
     },
     {
-      "id": "ATIF:KANUN:2920:12",
+      "id": "ATIF:KANUN:2920:13",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:40:FIKRA:11",
       "source_madde_id": "KANUN:2920:MADDE:40",
@@ -239,7 +256,7 @@
       "context_sentence": "4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanununun adli aramaya ilişkin hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:2920:13",
+      "id": "ATIF:KANUN:2920:14",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:40:FIKRA:12",
       "source_madde_id": "KANUN:2920:MADDE:40",
@@ -257,7 +274,7 @@
       "context_sentence": "Havaalanı mülki idare amiri tarafından havacılık alanında çalışacak ve gizlilik dereceli bilgilere erişim sağlayacak kişiler, 4749 sayılı Kanunla onaylanan Uluslararası Sivil Havacılık Anlaşmasının 17 numaralı eki ile uluslararası uygulamalara ve önlemlere uygun olarak belirlenen, havaalanlarının güvenlik tahditli alanlarına refakat edilmeden erişi"
     },
     {
-      "id": "ATIF:KANUN:2920:14",
+      "id": "ATIF:KANUN:2920:15",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:40:FIKRA:12",
       "source_madde_id": "KANUN:2920:MADDE:40",
@@ -275,7 +292,7 @@
       "context_sentence": "Havaalanı mülki idare amiri tarafından havacılık alanında çalışacak ve gizlilik dereceli bilgilere erişim sağlayacak kişiler, 4749 sayılı Kanunla onaylanan Uluslararası Sivil Havacılık Anlaşmasının 17 numaralı eki ile uluslararası uygulamalara ve önlemlere uygun olarak belirlenen, havaalanlarının güvenlik tahditli alanlarına refakat edilmeden erişi"
     },
     {
-      "id": "ATIF:KANUN:2920:15",
+      "id": "ATIF:KANUN:2920:16",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:47:FIKRA:6",
       "source_madde_id": "KANUN:2920:MADDE:47",
@@ -293,7 +310,7 @@
       "context_sentence": "Millî Savunma Bakanlığının veya Sivil Havacılık Genel Müdürlüğünün yukarıdaki fıkralar hükümlerine göre verdiği emir ve koyduğu yasaklara aykırı hareket eden kişilere, ilgili Mahallin en büyük mülki idare amiri tarafından Kabahatler Kanununun 32 nci maddesi hükmüne göre idarî para cezası verilir"
     },
     {
-      "id": "ATIF:KANUN:2920:16",
+      "id": "ATIF:KANUN:2920:17",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:47:FIKRA:6",
       "source_madde_id": "KANUN:2920:MADDE:47",
@@ -311,7 +328,7 @@
       "context_sentence": "Millî Savunma Bakanlığının veya Sivil Havacılık Genel Müdürlüğünün yukarıdaki fıkralar hükümlerine göre verdiği emir ve koyduğu yasaklara aykırı hareket eden kişilere, ilgili Mahallin en büyük mülki idare amiri tarafından Kabahatler Kanununun 32 nci maddesi hükmüne göre idarî para cezası verilir"
     },
     {
-      "id": "ATIF:KANUN:2920:17",
+      "id": "ATIF:KANUN:2920:18",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:48:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:48",
@@ -329,7 +346,7 @@
       "context_sentence": "47 nci maddede konulan sınırlamalar, 5/6/1945 tarih ve 4749 sayılı Kanunla onaylanan Uluslararası Sivil Havacılık Anlaşmasının eklerinde zikredilen standart ve tavsiyelerin altında olamaz"
     },
     {
-      "id": "ATIF:KANUN:2920:18",
+      "id": "ATIF:KANUN:2920:19",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:48:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:48",
@@ -347,25 +364,25 @@
       "context_sentence": "47 nci maddede konulan sınırlamalar, 5/6/1945 tarih ve 4749 sayılı Kanunla onaylanan Uluslararası Sivil Havacılık Anlaşmasının eklerinde zikredilen standart ve tavsiyelerin altında olamaz"
     },
     {
-      "id": "ATIF:KANUN:2920:19",
+      "id": "ATIF:KANUN:2920:20",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:50:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:50",
-      "target_id": "KANUN:2920",
-      "target_norm_id": "KANUN:2920",
-      "target_is_stub": false,
+      "target_id": "KANUN:4721:MADDE:917",
+      "target_norm_id": "KANUN:4721",
+      "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "PARTIAL_NORM_FALLBACK",
-      "guven": 0.55,
-      "needs_llm_review": true,
+      "resolution_status": "RESOLVED_STUB",
+      "guven": 0.9,
+      "needs_llm_review": false,
       "method": "regex_single_madde",
       "kaynak_sayfa": 14,
       "raw_match": "917 nci maddesi",
       "context_sentence": "Medeni Kanunun 917 nci maddesi hükümleri, sivil uçak sicilleri hakkında da kıyasen uygulanır"
     },
     {
-      "id": "ATIF:KANUN:2920:20",
+      "id": "ATIF:KANUN:2920:21",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:52:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:52",
@@ -383,7 +400,7 @@
       "context_sentence": "Sicilde lehine bir hak tescil edilmiş olan kişiye bu hakkı sebebi ile bir edada bulunulması veya bu kişinin üçüncü kişiler ile tescilli hak üzerinde bir tasarruf muamelesinde bulunması hallerinde de, yukarıdaki fıkra hükmü uygulanır"
     },
     {
-      "id": "ATIF:KANUN:2920:21",
+      "id": "ATIF:KANUN:2920:22",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:55:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:55",
@@ -401,7 +418,7 @@
       "context_sentence": "İlgili mevzuata uygun olarak yurda sokulmuş olan bir sivil hava aracı; Türk Devletine veya kamu tüzelkişilerine veya Türk vatandaşlarına veya 49 uncu maddede yazılı niteliklere sahip tüzelkişilere, en az altı ay süre ile yalnız bunlar adına işletilmek üzere bırakılırsa, sicile geçici olarak tescil olunabilir"
     },
     {
-      "id": "ATIF:KANUN:2920:22",
+      "id": "ATIF:KANUN:2920:23",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:59:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:59",
@@ -419,7 +436,7 @@
       "context_sentence": "Uçak sicilinde alacaklı haklarına ilişkin ipotek, haciz ve buna benzer şerh ve kayıtlar bulunmaması şartıyla sicile kayıtlı bir Türk sivil hava aracı, Ulaştırma Bakanlığınca, Genelkurmay Başkanlığı ile Dışişleri Bakanlığının görüşü alınmak suretiyle yabancı gerçek veya tüzelkişilere veya 49 uncu maddede yazılı niteliklere sahip olmayan klşilere, ya"
     },
     {
-      "id": "ATIF:KANUN:2920:23",
+      "id": "ATIF:KANUN:2920:24",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:61:FIKRA:3",
       "source_madde_id": "KANUN:2920:MADDE:61",
@@ -437,7 +454,7 @@
       "context_sentence": "Bu madde hükmü 55 inci maddede gösterilen hava araçları hakkında da işletme süresinin sona ermesi üzerine uygulanır"
     },
     {
-      "id": "ATIF:KANUN:2920:24",
+      "id": "ATIF:KANUN:2920:25",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:64:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:64",
@@ -455,25 +472,43 @@
       "context_sentence": "Hava araçlarının sınıflandırılması,tescile tabi olmayanlarının belirlenmesi, uçak sicilinin tesisi ve nasıl tutulacağı, personelin nitelikleri, hukuki ilişkilerin nasıl belgeleneceği ve tescil olunacakları, kayıtların düzeltilmesi, değiştirilmesi ve silinmesine ilişkin kurallar ile 55 inci maddenin tatbiki halinde uygulanacak kurallar yönetmelik il"
     },
     {
-      "id": "ATIF:KANUN:2920:25",
+      "id": "ATIF:KANUN:2920:26",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:68:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:68",
-      "target_id": "KANUN:2920",
-      "target_norm_id": "KANUN:2920",
-      "target_is_stub": false,
+      "target_id": "KANUN:4721:MADDE:619",
+      "target_norm_id": "KANUN:4721",
+      "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "PARTIAL_NORM_FALLBACK",
-      "guven": 0.55,
-      "needs_llm_review": true,
+      "resolution_status": "RESOLVED_STUB",
+      "guven": 0.9,
+      "needs_llm_review": false,
       "method": "regex_multi_madde",
       "kaynak_sayfa": 18,
       "raw_match": "619 ve 621 inci maddeleri",
       "context_sentence": "Hava aracının teferruat ve mütemmim cüzüleri hokkında Medeni Kanunun 619 ve 621 inci maddeleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:2920:26",
+      "id": "ATIF:KANUN:2920:27",
+      "source_norm_id": "KANUN:2920",
+      "source_node_id": "KANUN:2920:MADDE:68:FIKRA:1",
+      "source_madde_id": "KANUN:2920:MADDE:68",
+      "target_id": "KANUN:4721:MADDE:621",
+      "target_norm_id": "KANUN:4721",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED_STUB",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_multi_madde",
+      "kaynak_sayfa": 18,
+      "raw_match": "619 ve 621 inci maddeleri",
+      "context_sentence": "Hava aracının teferruat ve mütemmim cüzüleri hokkında Medeni Kanunun 619 ve 621 inci maddeleri uygulanır"
+    },
+    {
+      "id": "ATIF:KANUN:2920:28",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:68/A:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:68/A",
@@ -491,61 +526,133 @@
       "context_sentence": "Türkiye Cumhuriyeti adına 16/11/2001 tarihinde Cape Town’da imzalanan ve 10/3/2011 tarihli ve 6192 sayılı Kanunla onaylanması uygun bulunan “Taşınır Donanım Üzerindeki Uluslararası Teminatlar Hakkında Sözleşme” ve “Taşınır Donanım Üzerindeki Uluslararası Teminatlar Hakkında Sözleşmeye İlişkin Hava Aracı Donanımına Özgü Konulara Dair Protokol” ile k"
     },
     {
-      "id": "ATIF:KANUN:2920:27",
+      "id": "ATIF:KANUN:2920:29",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:71:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:71",
-      "target_id": "KANUN:2920",
-      "target_norm_id": "KANUN:2920",
-      "target_is_stub": false,
+      "target_id": "KANUN:4721:MADDE:809",
+      "target_norm_id": "KANUN:4721",
+      "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "PARTIAL_NORM_FALLBACK",
-      "guven": 0.55,
-      "needs_llm_review": true,
+      "resolution_status": "RESOLVED_STUB",
+      "guven": 0.9,
+      "needs_llm_review": false,
       "method": "regex_multi_madde",
       "kaynak_sayfa": 19,
       "raw_match": "809, 810 ve 811 inci maddeleri",
       "context_sentence": "Bu kanuni ipoteğin tesisi hakkında Medeni Kanunun 809, 810 ve 811 inci maddeleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:2920:28",
+      "id": "ATIF:KANUN:2920:30",
+      "source_norm_id": "KANUN:2920",
+      "source_node_id": "KANUN:2920:MADDE:71:FIKRA:2",
+      "source_madde_id": "KANUN:2920:MADDE:71",
+      "target_id": "KANUN:4721:MADDE:810",
+      "target_norm_id": "KANUN:4721",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED_STUB",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_multi_madde",
+      "kaynak_sayfa": 19,
+      "raw_match": "809, 810 ve 811 inci maddeleri",
+      "context_sentence": "Bu kanuni ipoteğin tesisi hakkında Medeni Kanunun 809, 810 ve 811 inci maddeleri uygulanır"
+    },
+    {
+      "id": "ATIF:KANUN:2920:31",
+      "source_norm_id": "KANUN:2920",
+      "source_node_id": "KANUN:2920:MADDE:71:FIKRA:2",
+      "source_madde_id": "KANUN:2920:MADDE:71",
+      "target_id": "KANUN:4721:MADDE:811",
+      "target_norm_id": "KANUN:4721",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED_STUB",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_multi_madde",
+      "kaynak_sayfa": 19,
+      "raw_match": "809, 810 ve 811 inci maddeleri",
+      "context_sentence": "Bu kanuni ipoteğin tesisi hakkında Medeni Kanunun 809, 810 ve 811 inci maddeleri uygulanır"
+    },
+    {
+      "id": "ATIF:KANUN:2920:32",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:75:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:75",
-      "target_id": "KANUN:2920",
-      "target_norm_id": "KANUN:2920",
-      "target_is_stub": false,
+      "target_id": "KANUN:4721:MADDE:790:FIKRA:1",
+      "target_norm_id": "KANUN:4721",
+      "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "PARTIAL_NORM_FALLBACK",
-      "guven": 0.55,
-      "needs_llm_review": true,
+      "resolution_status": "RESOLVED_STUB",
+      "guven": 0.9,
+      "needs_llm_review": false,
       "method": "regex_single_madde",
       "kaynak_sayfa": 19,
       "raw_match": "790 ıncı maddesinin 1 inci fıkrası",
       "context_sentence": "İpotekli sivil hava araçlarının karşılayacağı alacaklar hakkında, Medeni Kanunun 790 ıncı maddesinin 1 inci fıkrası ile 791 inci maddesi hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:2920:29",
+      "id": "ATIF:KANUN:2920:33",
+      "source_norm_id": "KANUN:2920",
+      "source_node_id": "KANUN:2920:MADDE:75:FIKRA:1",
+      "source_madde_id": "KANUN:2920:MADDE:75",
+      "target_id": "KANUN:4721:MADDE:791",
+      "target_norm_id": "KANUN:4721",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED_STUB",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_single_madde",
+      "kaynak_sayfa": 19,
+      "raw_match": "791 inci maddesi",
+      "context_sentence": "İpotekli sivil hava araçlarının karşılayacağı alacaklar hakkında, Medeni Kanunun 790 ıncı maddesinin 1 inci fıkrası ile 791 inci maddesi hükümleri uygulanır"
+    },
+    {
+      "id": "ATIF:KANUN:2920:34",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:76:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:76",
-      "target_id": "KANUN:2920",
-      "target_norm_id": "KANUN:2920",
-      "target_is_stub": false,
+      "target_id": "KANUN:4721:MADDE:777",
+      "target_norm_id": "KANUN:4721",
+      "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "PARTIAL_NORM_FALLBACK",
-      "guven": 0.55,
-      "needs_llm_review": true,
+      "resolution_status": "RESOLVED_STUB",
+      "guven": 0.9,
+      "needs_llm_review": false,
       "method": "regex_multi_madde",
       "kaynak_sayfa": 19,
       "raw_match": "777 ve 778 inci maddeleri",
       "context_sentence": "İpoteğin kapsamı hakkında Medeni Kanunun 777 ve 778 inci maddeleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:2920:30",
+      "id": "ATIF:KANUN:2920:35",
+      "source_norm_id": "KANUN:2920",
+      "source_node_id": "KANUN:2920:MADDE:76:FIKRA:1",
+      "source_madde_id": "KANUN:2920:MADDE:76",
+      "target_id": "KANUN:4721:MADDE:778",
+      "target_norm_id": "KANUN:4721",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED_STUB",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_multi_madde",
+      "kaynak_sayfa": 19,
+      "raw_match": "777 ve 778 inci maddeleri",
+      "context_sentence": "İpoteğin kapsamı hakkında Medeni Kanunun 777 ve 778 inci maddeleri uygulanır"
+    },
+    {
+      "id": "ATIF:KANUN:2920:36",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:90:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:90",
@@ -563,7 +670,7 @@
       "context_sentence": "Şikago Sözleşmesi 3 üncü maddesi hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:2920:31",
+      "id": "ATIF:KANUN:2920:37",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:94:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:94",
@@ -581,7 +688,7 @@
       "context_sentence": "Birinci fıkra hükmünün uygulanmasında, Ulaştırma Bakanlığı gerektiğinde; Genelkurmay Başkanlığı, İçişleri, Dışişleri ve Gümrük ve Tekel bakanlıkları ile işbirliği yapar"
     },
     {
-      "id": "ATIF:KANUN:2920:32",
+      "id": "ATIF:KANUN:2920:38",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:95:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:95",
@@ -599,7 +706,7 @@
       "context_sentence": "Ulaştırma Bakanlığı yeterlik belgesi almaları gereken birinci fıkrada belirtilen personel ve diğer havacılık personelinin kategorilerinin saptanması, belge verilmesi, geçerliliği, yenilenmesi, geri alınması ve sicillerin tutulması kurallarını yönetmelikle düzenler"
     },
     {
-      "id": "ATIF:KANUN:2920:33",
+      "id": "ATIF:KANUN:2920:39",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:96:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:96",
@@ -617,7 +724,7 @@
       "context_sentence": "Yeterlik belgesini düzenlemiş veya onamış bulunan devletin veya belge sahibinin vatandaşı olduğu devletin, Türk Sivil hava araçlarına veya bu Kanun hükümleri uyarınca verilmiş yeterlik belgelerine veya sahiplerine karşı kasıtlı işlem yapmaları durumunda, birinci fıkra hükmü uygulanmaz"
     },
     {
-      "id": "ATIF:KANUN:2920:34",
+      "id": "ATIF:KANUN:2920:40",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:98:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:98",
@@ -635,7 +742,7 @@
       "context_sentence": "27/7/1967 tarihli ve 926 sayılı Türk Silâhlı Kuvvetleri Personel Kanunu uyarınca belirlenen yükümlülük süresini tamamlamadan bir mahkeme veya disiplin kurulu kararına dayanılarak Türk Silahlı Kuvvetlerinden ilişiği kesilenler, kalan yükümlülük süresi dolmadan yeterlik belgesinin sağladığı yetki ve imtiyazları kullanamazlar"
     },
     {
-      "id": "ATIF:KANUN:2920:35",
+      "id": "ATIF:KANUN:2920:41",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:98:FIKRA:4",
       "source_madde_id": "KANUN:2920:MADDE:98",
@@ -653,7 +760,7 @@
       "context_sentence": "Ceza Muhakemesi Kanununda yer alan koruma tedbirlerine ilişkin hükümler saklıdır"
     },
     {
-      "id": "ATIF:KANUN:2920:36",
+      "id": "ATIF:KANUN:2920:42",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:99:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:99",
@@ -671,7 +778,7 @@
       "context_sentence": "Sivil havacılık sahasında eleman yetiştirmek veya bu sahada öğrencileri yüksek öğretime hazırlamak amacıyla; Ulaştırma Bakanlığına bağlı lise veya dengi okullar 1739 sayılı Milli Eğitim Temel Kanununun 58 inci maddesine uygun olarak açılabilir"
     },
     {
-      "id": "ATIF:KANUN:2920:37",
+      "id": "ATIF:KANUN:2920:43",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:99:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:99",
@@ -689,7 +796,7 @@
       "context_sentence": "Gerçek ve tüzelkişiler de aynı amaçla 625 sayılı Özel Eğitim Kurumları Kanunu esaslarına göre özel okullar açabilirler"
     },
     {
-      "id": "ATIF:KANUN:2920:38",
+      "id": "ATIF:KANUN:2920:44",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:99:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:99",
@@ -707,7 +814,7 @@
       "context_sentence": "Sivil havacılık sahasında meslek elemanı yetiştirmek üzere 2547 sayılı Yükseköğretim Kanunundaki esaslara uygun olarak yüksekokullar kurulabilir"
     },
     {
-      "id": "ATIF:KANUN:2920:39",
+      "id": "ATIF:KANUN:2920:45",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:101:FIKRA:3",
       "source_madde_id": "KANUN:2920:MADDE:101",
@@ -725,7 +832,7 @@
       "context_sentence": "Sorumlu kaptan pilot Kanun, ilgili mevzuat uyarınca hava aracında uçuş sırasında tutulması veya bulundurulması gereken tüm defter, kayıt ve belgelerin bulundurulmasından ve usulü dairesinde tutulmasından sorumludur"
     },
     {
-      "id": "ATIF:KANUN:2920:40",
+      "id": "ATIF:KANUN:2920:46",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:106:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:106",
@@ -743,7 +850,7 @@
       "context_sentence": "Havayolu ile yurt içinde yapılacak taşımalarda; bu Kanunda hüküm bulunmadıkça, Türkiye'nin taraf olduğu uluslararası anlaşmaların hükümleri ve bu anlaşmalarda da hüküm bulunmadığı hallerde, Türk Ticaret Kanunu hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:2920:41",
+      "id": "ATIF:KANUN:2920:47",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:109:FIKRA:4",
       "source_madde_id": "KANUN:2920:MADDE:109",
@@ -761,7 +868,7 @@
       "context_sentence": "Birinci ve ikinci fıkraların hükmü saklı kalmak şartı ile, taşıyıcı bagaj kuponuna konulması gereken bilgilerden yolcu biletinde zaten mevcut bilgileri bagaj kuponuna yazmayabilir veya biletle birleştirmek kaydıyla sadece bir bagaj teşhis kuponu verebilir"
     },
     {
-      "id": "ATIF:KANUN:2920:42",
+      "id": "ATIF:KANUN:2920:48",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:115:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:115",
@@ -779,7 +886,7 @@
       "context_sentence": "Yükleten veya gönderilen, taşıma sözleşmesinden doğan yükümlülüklerini yerine getirmek şartı ile 113 üncü ve 114 üncü maddelerin tanıdığı hakları, müstakilen kendilerinin veya başkalarının adına ileri sürebilir"
     },
     {
-      "id": "ATIF:KANUN:2920:43",
+      "id": "ATIF:KANUN:2920:49",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:115:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:115",
@@ -797,7 +904,7 @@
       "context_sentence": "Yükleten veya gönderilen, taşıma sözleşmesinden doğan yükümlülüklerini yerine getirmek şartı ile 113 üncü ve 114 üncü maddelerin tanıdığı hakları, müstakilen kendilerinin veya başkalarının adına ileri sürebilir"
     },
     {
-      "id": "ATIF:KANUN:2920:44",
+      "id": "ATIF:KANUN:2920:50",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:116:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:116",
@@ -815,7 +922,7 @@
       "context_sentence": "113 üncü, 114 üncüve 115 inci maddeler yükleten ile gönderilenin ilişkilerini veya haklarını yükleten veya gönderilenden devren kazanmış olan üçüncü kişilerin karşılıklı ilişkilerini etkilemez"
     },
     {
-      "id": "ATIF:KANUN:2920:45",
+      "id": "ATIF:KANUN:2920:51",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:116:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:116",
@@ -833,7 +940,7 @@
       "context_sentence": "113 üncü, 114 üncü ve 115 inci maddelerin hükümleri, ancak hava yük senedine konacak açık kayıtlar ile değiştirilebilir"
     },
     {
-      "id": "ATIF:KANUN:2920:46",
+      "id": "ATIF:KANUN:2920:52",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:116:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:116",
@@ -851,7 +958,7 @@
       "context_sentence": "113 üncü, 114 üncü ve 115 inci maddelerin hükümleri, ancak hava yük senedine konacak açık kayıtlar ile değiştirilebilir"
     },
     {
-      "id": "ATIF:KANUN:2920:47",
+      "id": "ATIF:KANUN:2920:53",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:116:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:116",
@@ -869,7 +976,7 @@
       "context_sentence": "113 üncü, 114 üncü ve 115 inci maddelerin hükümleri, ancak hava yük senedine konacak açık kayıtlar ile değiştirilebilir"
     },
     {
-      "id": "ATIF:KANUN:2920:48",
+      "id": "ATIF:KANUN:2920:54",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:118:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:118",
@@ -887,7 +994,7 @@
       "context_sentence": "Uçuş personeli almadan sadece hava aracının kiralanması halinde Borçlar Kanununun ilgili hükümleri, uçuş personeli ile birlikte bir hava aracının tamamının veya bir kısmının yahut mueyyen bir mahallinin kiralanması veya Carter Sözleşmesi halinde Türk Ticaret Kanununun ilgili hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:2920:49",
+      "id": "ATIF:KANUN:2920:55",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:118:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:118",
@@ -905,7 +1012,7 @@
       "context_sentence": "Uçuş personeli almadan sadece hava aracının kiralanması halinde Borçlar Kanununun ilgili hükümleri, uçuş personeli ile birlikte bir hava aracının tamamının veya bir kısmının yahut mueyyen bir mahallinin kiralanması veya Carter Sözleşmesi halinde Türk Ticaret Kanununun ilgili hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:2920:50",
+      "id": "ATIF:KANUN:2920:56",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:121:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:121",
@@ -923,7 +1030,7 @@
       "context_sentence": "Birinci fıkra anlamında havayolu ile taşıma; bagaj veya yükün bir havaalanında veya bir hava aracında veya havaalanı dışına inilmesi halinde o yerde taşıyıcının muhafaza ve nezareti altında bulundukları süreyi kapsar"
     },
     {
-      "id": "ATIF:KANUN:2920:51",
+      "id": "ATIF:KANUN:2920:57",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:121:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:121",
@@ -941,7 +1048,7 @@
       "context_sentence": "Yük için Türk Ticaret Kanununun 781 inci madde hükmü uygulanır"
     },
     {
-      "id": "ATIF:KANUN:2920:52",
+      "id": "ATIF:KANUN:2920:58",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:124:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:124",
@@ -959,7 +1066,7 @@
       "context_sentence": "Taşıyıcı, birinci fıkrada anılan sözleşme ve protokoller ile öngörülmüş bulunan sınırların yükseltilmesine ilişkin özel anlaşmalar yapmak veya bu nitelikteki anlaşmalara katılmak yetkisini haizdir"
     },
     {
-      "id": "ATIF:KANUN:2920:53",
+      "id": "ATIF:KANUN:2920:59",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:124:FIKRA:3",
       "source_madde_id": "KANUN:2920:MADDE:124",
@@ -977,7 +1084,7 @@
       "context_sentence": "Para kıymetinin değişmesi halinde, birinci fıkrada öngörülen sorumluluk sınırlarının yeniden belirlenmesine Cumhurbaşkanı yetkilidir"
     },
     {
-      "id": "ATIF:KANUN:2920:54",
+      "id": "ATIF:KANUN:2920:60",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:125:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:125",
@@ -995,7 +1102,7 @@
       "context_sentence": "Taşıyıcının sorumluluğunu tamamen veya kısmen kaldıran veya 124 üncü maddede sözü geçen Sözleşme veya onu değiştiren protokolde belirtilmiş olan sorumluluk sınırını indirmeyi amaçlayan her şart hükümsüzdür"
     },
     {
-      "id": "ATIF:KANUN:2920:55",
+      "id": "ATIF:KANUN:2920:61",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:125:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:125",
@@ -1013,7 +1120,7 @@
       "context_sentence": "Şu kadar ki, yükün niteliği, özürü veya gizli ayıbından doğacak zararları düzenleyen hükümlere birinci fıkra uygulanmaz"
     },
     {
-      "id": "ATIF:KANUN:2920:56",
+      "id": "ATIF:KANUN:2920:62",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:126:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:126",
@@ -1031,7 +1138,7 @@
       "context_sentence": "Ancak, taşıyıcının işçileri veya temsilcileri gibi yardımcı kişilerinin meydana getirdiği sınırsız sorumluluk talebine mevzu olan zarar hakkında Borçlar Kanununun 55 inci madde hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:2920:57",
+      "id": "ATIF:KANUN:2920:63",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:128:FIKRA:4",
       "source_madde_id": "KANUN:2920:MADDE:128",
@@ -1049,7 +1156,7 @@
       "context_sentence": "İkinci fıkrada belirtilen sürelere uyulmaması halinde, hileli davranması hali hariç, taşıyıcı aleyhine dava açılamaz"
     },
     {
-      "id": "ATIF:KANUN:2920:58",
+      "id": "ATIF:KANUN:2920:64",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:132:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:132",
@@ -1067,7 +1174,7 @@
       "context_sentence": "Yurt içi veya yurt dışı yolcu, yük ve posta taşımaları yapmaya yetkili kılınan taşıyıcılar, taşıma sözleşmelerinden doğabilecek zararlardan dolayı tazminat taleplerinin teminatı olmak üzere, asgari 124 üncü madde esaslarına göre saptanan sorumluluk sınırları içerisinde mali mesuliyet sigortaları yapmakla yükümlüdürler"
     },
     {
-      "id": "ATIF:KANUN:2920:59",
+      "id": "ATIF:KANUN:2920:65",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:141:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:141",
@@ -1085,7 +1192,7 @@
       "context_sentence": "Bu Kanunun 7, 36, 91, 92 ve 94 üncü maddeleri ile 93 üncü maddenin (b), (c), (e) ve (g) bentlerine aykırı davranışta bulunanlar, altı aydan üç yıla kadar hapis cezası ile cezalandırılır"
     },
     {
-      "id": "ATIF:KANUN:2920:60",
+      "id": "ATIF:KANUN:2920:66",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:141:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:141",
@@ -1103,7 +1210,7 @@
       "context_sentence": "Bu Kanunun 7, 36, 91, 92 ve 94 üncü maddeleri ile 93 üncü maddenin (b), (c), (e) ve (g) bentlerine aykırı davranışta bulunanlar, altı aydan üç yıla kadar hapis cezası ile cezalandırılır"
     },
     {
-      "id": "ATIF:KANUN:2920:61",
+      "id": "ATIF:KANUN:2920:67",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:141:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:141",
@@ -1121,7 +1228,7 @@
       "context_sentence": "Bu Kanunun 7, 36, 91, 92 ve 94 üncü maddeleri ile 93 üncü maddenin (b), (c), (e) ve (g) bentlerine aykırı davranışta bulunanlar, altı aydan üç yıla kadar hapis cezası ile cezalandırılır"
     },
     {
-      "id": "ATIF:KANUN:2920:62",
+      "id": "ATIF:KANUN:2920:68",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:141:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:141",
@@ -1139,7 +1246,7 @@
       "context_sentence": "Bu Kanunun 7, 36, 91, 92 ve 94 üncü maddeleri ile 93 üncü maddenin (b), (c), (e) ve (g) bentlerine aykırı davranışta bulunanlar, altı aydan üç yıla kadar hapis cezası ile cezalandırılır"
     },
     {
-      "id": "ATIF:KANUN:2920:63",
+      "id": "ATIF:KANUN:2920:69",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:141:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:141",
@@ -1157,7 +1264,7 @@
       "context_sentence": "Bu Kanunun 7, 36, 91, 92 ve 94 üncü maddeleri ile 93 üncü maddenin (b), (c), (e) ve (g) bentlerine aykırı davranışta bulunanlar, altı aydan üç yıla kadar hapis cezası ile cezalandırılır"
     },
     {
-      "id": "ATIF:KANUN:2920:64",
+      "id": "ATIF:KANUN:2920:70",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:141:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:141",
@@ -1175,7 +1282,7 @@
       "context_sentence": "Bu Kanunun 7, 36, 91, 92 ve 94 üncü maddeleri ile 93 üncü maddenin (b), (c), (e) ve (g) bentlerine aykırı davranışta bulunanlar, altı aydan üç yıla kadar hapis cezası ile cezalandırılır"
     },
     {
-      "id": "ATIF:KANUN:2920:65",
+      "id": "ATIF:KANUN:2920:71",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:141:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:141",
@@ -1193,7 +1300,7 @@
       "context_sentence": "Bu Kanunun 31 ve 32 nci maddeleri ile 9 uncu maddesinin birinci fıkrası ve 93 üncü maddesinin (a), (d), (f) ve (h) bentlerine aykırı davranışta bulunanlar, iki aydan iki yıla kadar hapis cezası ile cezalandırılır"
     },
     {
-      "id": "ATIF:KANUN:2920:66",
+      "id": "ATIF:KANUN:2920:72",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:141:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:141",
@@ -1211,7 +1318,7 @@
       "context_sentence": "Bu Kanunun 31 ve 32 nci maddeleri ile 9 uncu maddesinin birinci fıkrası ve 93 üncü maddesinin (a), (d), (f) ve (h) bentlerine aykırı davranışta bulunanlar, iki aydan iki yıla kadar hapis cezası ile cezalandırılır"
     },
     {
-      "id": "ATIF:KANUN:2920:67",
+      "id": "ATIF:KANUN:2920:73",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:141:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:141",
@@ -1229,7 +1336,7 @@
       "context_sentence": "Bu Kanunun 31 ve 32 nci maddeleri ile 9 uncu maddesinin birinci fıkrası ve 93 üncü maddesinin (a), (d), (f) ve (h) bentlerine aykırı davranışta bulunanlar, iki aydan iki yıla kadar hapis cezası ile cezalandırılır"
     },
     {
-      "id": "ATIF:KANUN:2920:68",
+      "id": "ATIF:KANUN:2920:74",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:141:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:141",
@@ -1247,7 +1354,7 @@
       "context_sentence": "Bu Kanunun 31 ve 32 nci maddeleri ile 9 uncu maddesinin birinci fıkrası ve 93 üncü maddesinin (a), (d), (f) ve (h) bentlerine aykırı davranışta bulunanlar, iki aydan iki yıla kadar hapis cezası ile cezalandırılır"
     },
     {
-      "id": "ATIF:KANUN:2920:69",
+      "id": "ATIF:KANUN:2920:75",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:3",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1265,7 +1372,7 @@
       "context_sentence": "Yukarıdaki fıkralarda belirtilenler dışında kalıp da Sivil Havacılık Genel Müdürlüğünün sivil havacılığı düzenlemek maksadıyla alacağı önlemlere uymayanlara, onbin Türk Lirasından beşyüzbin Türk Lirasına kadar idarî para cezası verilir"
     },
     {
-      "id": "ATIF:KANUN:2920:70",
+      "id": "ATIF:KANUN:2920:76",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:146:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:146",
@@ -1283,7 +1390,7 @@
       "context_sentence": "Sivil hava araçları cebri icra yönünden 2004 sayılı İcra ve İflas Kanununun hükümlerine tabi olup, anılan Kanunun 26 ncı maddesi, bu Kanun bakımından sivil hava araçlarını da kapsar"
     },
     {
-      "id": "ATIF:KANUN:2920:71",
+      "id": "ATIF:KANUN:2920:77",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:146:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:146",
@@ -1301,7 +1408,7 @@
       "context_sentence": "Sivil hava araçları cebri icra yönünden 2004 sayılı İcra ve İflas Kanununun hükümlerine tabi olup, anılan Kanunun 26 ncı maddesi, bu Kanun bakımından sivil hava araçlarını da kapsar"
     },
     {
-      "id": "ATIF:KANUN:2920:72",
+      "id": "ATIF:KANUN:2920:78",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:EK_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:2920:EK_MADDE:1",
@@ -1319,7 +1426,7 @@
       "context_sentence": "Havaalanlarında altı aydan fazla süreyle bekleyen ve sahipleri tarafından alınmayan Türk siciline kayıtlı hava araçlarının maliklerine ve/veya işleticilerine, Sivil Havacılık Genel Müdürlüğü tarafından 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümleri çerçevesinde veya bu şekilde tebligat yapılamaması durumunda Türkiye genelinde yayımlanan"
     },
     {
-      "id": "ATIF:KANUN:2920:73",
+      "id": "ATIF:KANUN:2920:79",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:EK_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:2920:EK_MADDE:1",
@@ -1337,7 +1444,7 @@
       "context_sentence": "Birinci fıkrada belirtilen hava araçları ile aynı durumda olan yabancı bir ülkenin siciline kayıtlı hava araçlarında ise Sivil Havacılık Genel Müdürlüğü tarafından hava aracının siciline kayıtlı olduğu ülke sivil havacılık otoritesine, doksan gün içinde ilgili hava aracının sahipleri tarafından kaldırılması, kaldırılmadığı takdirde tasfiye edileceğ"
     },
     {
-      "id": "ATIF:KANUN:2920:74",
+      "id": "ATIF:KANUN:2920:80",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:150:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:150",
@@ -1355,7 +1462,7 @@
       "context_sentence": "2920 SAYILI KANUNUN 143 VE 144 ÜNCÜ MADDELERİNDEKİ"
     },
     {
-      "id": "ATIF:KANUN:2920:75",
+      "id": "ATIF:KANUN:2920:81",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:150:FIKRA:2",
       "source_madde_id": "KANUN:2920:MADDE:150",
@@ -1373,7 +1480,7 @@
       "context_sentence": "2920 SAYILI KANUNUN 143 VE 144 ÜNCÜ MADDELERİNDEKİ"
     },
     {
-      "id": "ATIF:KANUN:2920:76",
+      "id": "ATIF:KANUN:2920:82",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:150:FIKRA:4",
       "source_madde_id": "KANUN:2920:MADDE:150",
@@ -1391,7 +1498,7 @@
       "context_sentence": "31/12/2024 tarihli ve 32769 (5. Mükerrer) sayılı Resmî Gazete’de yayımlanan “2920 Sayılı Sivil Havacılık Kanunu Uyarınca Verilecek İdari Para Cezalarına İlişkin Tebliği (2025/1)” ile 2920 sayılı Türk Sivil Havacılık Kanununun 143 üncü ve 144 üncü maddelerinde yer alan para cezası miktarları, 1/1/2025 tarihinden itibaren aşağıdaki tabloda gösterildi"
     },
     {
-      "id": "ATIF:KANUN:2920:77",
+      "id": "ATIF:KANUN:2920:83",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:150:FIKRA:4",
       "source_madde_id": "KANUN:2920:MADDE:150",
@@ -1409,7 +1516,7 @@
       "context_sentence": "31/12/2024 tarihli ve 32769 (5. Mükerrer) sayılı Resmî Gazete’de yayımlanan “2920 Sayılı Sivil Havacılık Kanunu Uyarınca Verilecek İdari Para Cezalarına İlişkin Tebliği (2025/1)” ile 2920 sayılı Türk Sivil Havacılık Kanununun 143 üncü ve 144 üncü maddelerinde yer alan para cezası miktarları, 1/1/2025 tarihinden itibaren aşağıdaki tabloda gösterildi"
     },
     {
-      "id": "ATIF:KANUN:2920:78",
+      "id": "ATIF:KANUN:2920:84",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:18:FIKRA:2:BENT:B",
       "source_madde_id": "KANUN:2920:MADDE:18",
@@ -1427,7 +1534,7 @@
       "context_sentence": "Gerçek kişilerin veya tüzel kişilerin kurucu ortakları ile temsile yetkili yöneticilerinin; Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, bankacılık, sermaye piyasası ve kaçakçılık mevzuatında tanımlanan ve hapis cezasını gerektiren suçlar ile hırsızlık, yağma, güveni kötüye kullanma, dolandırıcılık, hileli iflâs, para"
     },
     {
-      "id": "ATIF:KANUN:2920:79",
+      "id": "ATIF:KANUN:2920:85",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:60:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:60",
@@ -1445,7 +1552,7 @@
       "context_sentence": "49 uncu madde uyarınca hava aracının Türk sivil hava aracı sayılması"
     },
     {
-      "id": "ATIF:KANUN:2920:80",
+      "id": "ATIF:KANUN:2920:86",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:61:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:61",
@@ -1463,7 +1570,7 @@
       "context_sentence": "49 uncu madde uyarınca Türk sivil hava aracı sayılması için bulunması gereken nitelikler ortadan kalkarsa veya bu nitelikleri haiz olmayan bir kişinin mülkiyetine geçerse,"
     },
     {
-      "id": "ATIF:KANUN:2920:81",
+      "id": "ATIF:KANUN:2920:87",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1481,7 +1588,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:82",
+      "id": "ATIF:KANUN:2920:88",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1499,7 +1606,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:83",
+      "id": "ATIF:KANUN:2920:89",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1517,7 +1624,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:84",
+      "id": "ATIF:KANUN:2920:90",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1535,7 +1642,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:85",
+      "id": "ATIF:KANUN:2920:91",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1553,7 +1660,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:86",
+      "id": "ATIF:KANUN:2920:92",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1571,7 +1678,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:87",
+      "id": "ATIF:KANUN:2920:93",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1589,7 +1696,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:88",
+      "id": "ATIF:KANUN:2920:94",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1607,7 +1714,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:89",
+      "id": "ATIF:KANUN:2920:95",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1625,7 +1732,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:90",
+      "id": "ATIF:KANUN:2920:96",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1643,7 +1750,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:91",
+      "id": "ATIF:KANUN:2920:97",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1661,7 +1768,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:92",
+      "id": "ATIF:KANUN:2920:98",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1679,7 +1786,7 @@
       "context_sentence": "11, 18, 19, 26, 28, 29, 54, 58 ve 89 uncu maddeleri ile 9 uncu maddesinin üçüncü, 95 inci maddesinin birinci ve 102 nci maddesinin ikinci fıkrasına aykırı davranışta bulunanlara yirmibin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:93",
+      "id": "ATIF:KANUN:2920:99",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1697,7 +1804,7 @@
       "context_sentence": "23, 24 ve 25 inci maddeleri ile 57 nci maddesinin son fıkrasına aykırı davranışta bulunanlara onbin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:94",
+      "id": "ATIF:KANUN:2920:100",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1715,7 +1822,7 @@
       "context_sentence": "23, 24 ve 25 inci maddeleri ile 57 nci maddesinin son fıkrasına aykırı davranışta bulunanlara onbin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:95",
+      "id": "ATIF:KANUN:2920:101",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:2920:MADDE:143",
@@ -1733,7 +1840,7 @@
       "context_sentence": "23, 24 ve 25 inci maddeleri ile 57 nci maddesinin son fıkrasına aykırı davranışta bulunanlara onbin Türk Lirasından beşyüzbin Türk Lirasına kadar,"
     },
     {
-      "id": "ATIF:KANUN:2920:96",
+      "id": "ATIF:KANUN:2920:102",
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:143:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:2920:MADDE:143",

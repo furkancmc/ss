@@ -20,8 +20,8 @@
       "source_norm_id": "KANUN:2531",
       "source_node_id": "KANUN:2531:MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:2531:MADDE:1",
-      "target_id": "KANUN:468",
-      "target_norm_id": "KANUN:468",
+      "target_id": "KANUN:440",
+      "target_norm_id": "KANUN:440",
       "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
@@ -30,7 +30,7 @@
       "needs_llm_review": false,
       "method": "regex_norm_level",
       "kaynak_sayfa": 1,
-      "raw_match": "468 sayılı Kanunlar",
+      "raw_match": "440 sayılı ve 12 Mayıs 1964 gün ve 468 sayılı Kanunlar",
       "context_sentence": "Bu Kanun, genel bütçeye dahil daire, kurum ve kuruluşlar ile katma bütçeli idarelerde, bunlara bağlı döner sermayeli kuruluşlarda, kanunla veya kanunların verdiği yetkiye dayanılarak kurulan fonlarda, belediyelerde, özel idarelerde 12 Mart 1964 gün ve 440 sayılı ve 12 Mayıs 1964 gün ve 468 sayılı Kanunlar kapsamına giren kuruluşlarda, sermayesinin "
     },
     {

@@ -2,24 +2,24 @@
   "norm_id": "KANUN:657",
   "file_id": "kanun_657",
   "stats": {
-    "total_citations": 530,
-    "internal_same_norm": 294,
+    "total_citations": 529,
+    "internal_same_norm": 293,
     "cross_among_16_norms": 4,
     "external_stub_citations": 211,
-    "needs_llm_review": 27,
+    "needs_llm_review": 22,
     "by_type": {
-      "YOLLAMA": 424,
+      "YOLLAMA": 397,
       "ISTISNA": 17,
-      "YETKI": 9,
-      "GECICI_UYGULAMA": 80
+      "YETKI": 8,
+      "GECICI_UYGULAMA": 107
     },
     "by_status": {
-      "RESOLVED": 371,
+      "RESOLVED": 375,
       "RESOLVED_STUB": 117,
       "PARTIAL_MADDE_FALLBACK": 13,
       "UNRESOLVED": 21,
       "PARTIAL_FIKRA_FALLBACK": 2,
-      "PARTIAL_NORM_FALLBACK": 6
+      "PARTIAL_NORM_FALLBACK": 1
     }
   },
   "citations": [
@@ -3217,8 +3217,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:37:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -3361,8 +3361,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:37:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -3541,8 +3541,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -3559,8 +3559,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -3631,8 +3631,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -3685,8 +3685,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:A",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -3703,8 +3703,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -3739,8 +3739,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "PARTIAL_FIKRA_FALLBACK",
       "guven": 0.75,
       "needs_llm_review": false,
@@ -3775,8 +3775,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:A",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -3793,8 +3793,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YETKI",
-      "edge_type": "DELEGATES_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "PARTIAL_FIKRA_FALLBACK",
       "guven": 0.75,
       "needs_llm_review": false,
@@ -3865,8 +3865,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:43:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -3883,8 +3883,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:43:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -3901,8 +3901,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:43:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -4135,8 +4135,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -4153,8 +4153,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -4171,8 +4171,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -4261,8 +4261,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -4297,8 +4297,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -4315,8 +4315,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -4351,8 +4351,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:A",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -4459,8 +4459,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:50:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -4477,8 +4477,8 @@
       "target_id": "KANUN:657:GECICI_MADDE:50:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -5251,8 +5251,8 @@
       "target_id": "KANUN:657:EK_GECICI_MADDE:16:FIKRA:2",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -5539,8 +5539,8 @@
       "target_id": "KANUN:657:EK_GECICI_MADDE:21:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -5827,8 +5827,8 @@
       "target_id": "KANUN:657:EK_GECICI_MADDE:59:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -6128,59 +6128,41 @@
     {
       "id": "ATIF:KANUN:657:340",
       "source_norm_id": "KANUN:657",
-      "source_node_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:9:FIKRA:1",
-      "source_madde_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:9",
-      "target_id": "KANUN:657",
-      "target_norm_id": "KANUN:657",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_NORM_FALLBACK",
-      "guven": 0.55,
-      "needs_llm_review": true,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 176,
-      "raw_match": "son fıkrasında",
-      "context_sentence": "197 nci maddeden sonra gelen zam ve tazminatlar başlığı altındaki ek maddenin son fıkrasında yer alan ve yılda bir defa ve bütün kurumlar için toplu olarak tespiti öngörülen tazminat ve zamların 1975 Mali yılına münhasır olmak kaydı ile kurumların müracaatı üzerine yılda 2 defa diğer hükümler saklı kalmak kaydi ile Bakanlar Kurulunca tespit olunabi"
-    },
-    {
-      "id": "ATIF:KANUN:657:341",
-      "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1:FIKRA:2",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1",
-      "target_id": "KANUN:657",
+      "target_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
       "atif_turu": "GECICI_UYGULAMA",
       "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_NORM_FALLBACK",
-      "guven": 0.55,
-      "needs_llm_review": true,
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
+      "needs_llm_review": false,
       "method": "relative_prev_fikra",
       "kaynak_sayfa": 177,
       "raw_match": "Yukarıdaki fıkra",
       "context_sentence": "Yukarıdaki fıkra hükümleri gereğince unvanları ve kadroları kaldırılanların şahıslarına bağlı ve görevleri süresince geçerli olmak kaydıyla Adalet Bakanlığına aşağıdaki kadrolar ek olarak tahsis edilmiştir"
     },
     {
-      "id": "ATIF:KANUN:657:342",
+      "id": "ATIF:KANUN:657:341",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1:FIKRA:3",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1",
-      "target_id": "KANUN:657",
+      "target_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
       "atif_turu": "GECICI_UYGULAMA",
       "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_NORM_FALLBACK",
-      "guven": 0.55,
-      "needs_llm_review": true,
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
+      "needs_llm_review": false,
       "method": "relative_ord_fikra",
       "kaynak_sayfa": 177,
       "raw_match": "Birinci fıkrada",
       "context_sentence": "Birinci fıkrada belirtilen kadrolarda halen görevli bulunanlar bu Kanunla verilen emekli mükteseplerine uygun kadrolara en geç bir ay içinde atanırlar ve bunlar atandıkları görevin unvanını taşırlar"
     },
     {
-      "id": "ATIF:KANUN:657:343",
+      "id": "ATIF:KANUN:657:342",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:2:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:2",
@@ -6198,7 +6180,7 @@
       "context_sentence": "Genel ve Katma Bütçeli kurumlarda, bunlara bağlı döner sermayeli kuruluşlarda, kanunla kurulan fonlarda, kefalet sandıklarında ve Beden Terbiyesi Bölge Müdürlüklerinde görevli olan memurlar hakkında Kadro Kanunu; bunlar dışında kalan diğer kamu kurum ve kuruluşlarının memurları hakkında ilgili mevzuatında yapılacak düzenleme yürürlüğe konuluncaya k"
     },
     {
-      "id": "ATIF:KANUN:657:344",
+      "id": "ATIF:KANUN:657:343",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:3:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:3",
@@ -6216,7 +6198,7 @@
       "context_sentence": "Bu Kanunun yürürlüğe girdiği tarihten önce derece yükselmesindeki süre kaydı aranmaksızın 1, 2, 3 ve 4 üncü derece kadrolara atanmış olup da, 657 sayılı Kanunun 68 inci maddesinin bu Kanunla yeniden düzenlenen (B) bendinde öngörülen şartları taşıyanlar herhangi bir işleme gerek kalmaksızın; bu şartları taşımayanlardan sicillerine göre başarılı olan"
     },
     {
-      "id": "ATIF:KANUN:657:345",
+      "id": "ATIF:KANUN:657:344",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4",
@@ -6234,7 +6216,7 @@
       "context_sentence": "657 sayılı Devlet Memurları Kanununun bu Kanunla kaldırılan 190 ve Ek Geçici 20 nci maddeleri uyarınca T.C. Merkez Bankasında açılmış bulunan özel hesap Hazineye devredilmiştir"
     },
     {
-      "id": "ATIF:KANUN:657:346",
+      "id": "ATIF:KANUN:657:345",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:3",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4",
@@ -6252,7 +6234,7 @@
       "context_sentence": "Özel hesapta toplanmış bulunan keseneklerden konut edinme ve kullandırma programının finansmanında kullanılmış miktarı 8/7/1981 tarih ve 2487 sayılı Kanun gereğince kurulmuş Kamu Konut Fonuna maledilmesine; özel hesabın mevcut ve alacaklarının tasfiyesine; keseneklerin Bakanlar Kurulunca belirlenecek usul ve esaslar dahilinde ilgililerine iadesine;"
     },
     {
-      "id": "ATIF:KANUN:657:347",
+      "id": "ATIF:KANUN:657:346",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:5:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:5",
@@ -6270,7 +6252,7 @@
       "context_sentence": "Bu Kanunun yürürlüğe girdiği tarihte görevde olup da 657 sayılı Kanunun değişik 146 ncı maddesinin son fıkrası uyarınca kendilerine daha önce tazminat ödenenlerin bu tazminatları, aşağıda yer alan aylık göstergelerin hizalarındaki brüt miktarlar üzerinden ve özlük hakları ile ilgilendirilmeksizin 31/12/1982 tarihine kadar ayrıca ödenmeye devam olun"
     },
     {
-      "id": "ATIF:KANUN:657:348",
+      "id": "ATIF:KANUN:657:347",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:6:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:6",
@@ -6288,7 +6270,7 @@
       "context_sentence": "Bu Kanunla 657 sayılı Devlet Memurları Kanununun “Zam ve Tazminatlar” başlıklı Ek Maddesine eklenen fıkra uyarınca ödenmesi öngörülen özel Hizmet Tazminatı, 31/12/1980 tarih ve 2368 sayılı Kanunun 1 inci maddesinin birinci fıkrasında sayılan ödeme çeşitleri ile birlikte fark tazminatı mukayesesine dahil edilir"
     },
     {
-      "id": "ATIF:KANUN:657:349",
+      "id": "ATIF:KANUN:657:348",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7",
@@ -6306,7 +6288,7 @@
       "context_sentence": "1/4/1981 tarih ve 2443 sayılı Kanunda değişiklik yapılıncaya kadar, Devlet Denetleme Kurulu Başkan ve Üyeleri 657 sayılı Kanunun “Zam ve Tazminatlar” başlıklı maddesine bu Kanunun 13 üncü maddesi ile eklenen (c) bendi hükümlerinden yararlandırılırlar"
     },
     {
-      "id": "ATIF:KANUN:657:350",
+      "id": "ATIF:KANUN:657:349",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7",
@@ -6324,7 +6306,7 @@
       "context_sentence": "1/4/1981 tarih ve 2443 sayılı Kanunda değişiklik yapılıncaya kadar, Devlet Denetleme Kurulu Başkan ve Üyeleri 657 sayılı Kanunun “Zam ve Tazminatlar” başlıklı maddesine bu Kanunun 13 üncü maddesi ile eklenen (c) bendi hükümlerinden yararlandırılırlar"
     },
     {
-      "id": "ATIF:KANUN:657:351",
+      "id": "ATIF:KANUN:657:350",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7:FIKRA:3",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7",
@@ -6342,7 +6324,7 @@
       "context_sentence": "2443 sayılı Kanunun 8 inci maddesine göre Devlet Denetleme Kurulu üyelerine verilecek ücretlerin tespitinde bu tazminat ayrıca dikkate alınmaz"
     },
     {
-      "id": "ATIF:KANUN:657:352",
+      "id": "ATIF:KANUN:657:351",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:8:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:8",
@@ -6360,7 +6342,7 @@
       "context_sentence": "23/1/1981 tarih ve 2377 sayılı Öğretmenlere Eğitim ve Öğretim Tazminatı ödenmesi Hakkında Kanunda değişiklik yapılıncaya kadar, anılan Kanunun 1 inci maddesinde yer alan 1 000 lira 1 500 lira olarak ödenir"
     },
     {
-      "id": "ATIF:KANUN:657:353",
+      "id": "ATIF:KANUN:657:352",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:8:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:8",
@@ -6378,7 +6360,7 @@
       "context_sentence": "23/1/1981 tarih ve 2377 sayılı Öğretmenlere Eğitim ve Öğretim Tazminatı ödenmesi Hakkında Kanunda değişiklik yapılıncaya kadar, anılan Kanunun 1 inci maddesinde yer alan 1 000 lira 1 500 lira olarak ödenir"
     },
     {
-      "id": "ATIF:KANUN:657:354",
+      "id": "ATIF:KANUN:657:353",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9",
@@ -6396,7 +6378,7 @@
       "context_sentence": "Bu Kanuna tabi kurumlarda sürekli işçi statüsü ile çalışanlarla sözleşmeli personelden bu Kanunun yürürlüğe girdiği tarihten itibaren 6 ay içinde memurluğa geçmek için yazılı olarak müracaat edenler, öğrenim durumlarına göre yükselebilecekleri tavanı aşmamak kaydı ile, 657 sayılı Devlet Memurları Kanununun değişik Ek Geçici 1, 2 ve 3 üncü maddeleri"
     },
     {
-      "id": "ATIF:KANUN:657:355",
+      "id": "ATIF:KANUN:657:354",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9",
@@ -6414,7 +6396,7 @@
       "context_sentence": "Bu Kanuna tabi kurumlarda sürekli işçi statüsü ile çalışanlarla sözleşmeli personelden bu Kanunun yürürlüğe girdiği tarihten itibaren 6 ay içinde memurluğa geçmek için yazılı olarak müracaat edenler, öğrenim durumlarına göre yükselebilecekleri tavanı aşmamak kaydı ile, 657 sayılı Devlet Memurları Kanununun değişik Ek Geçici 1, 2 ve 3 üncü maddeleri"
     },
     {
-      "id": "ATIF:KANUN:657:356",
+      "id": "ATIF:KANUN:657:355",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9",
@@ -6432,7 +6414,7 @@
       "context_sentence": "Bu Kanuna tabi kurumlarda sürekli işçi statüsü ile çalışanlarla sözleşmeli personelden bu Kanunun yürürlüğe girdiği tarihten itibaren 6 ay içinde memurluğa geçmek için yazılı olarak müracaat edenler, öğrenim durumlarına göre yükselebilecekleri tavanı aşmamak kaydı ile, 657 sayılı Devlet Memurları Kanununun değişik Ek Geçici 1, 2 ve 3 üncü maddeleri"
     },
     {
-      "id": "ATIF:KANUN:657:357",
+      "id": "ATIF:KANUN:657:356",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9",
@@ -6450,7 +6432,7 @@
       "context_sentence": "Bu Kanuna tabi kurumlarda sürekli işçi statüsü ile çalışanlarla sözleşmeli personelden bu Kanunun yürürlüğe girdiği tarihten itibaren 6 ay içinde memurluğa geçmek için yazılı olarak müracaat edenler, öğrenim durumlarına göre yükselebilecekleri tavanı aşmamak kaydı ile, 657 sayılı Devlet Memurları Kanununun değişik Ek Geçici 1, 2 ve 3 üncü maddeleri"
     },
     {
-      "id": "ATIF:KANUN:657:358",
+      "id": "ATIF:KANUN:657:357",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9",
@@ -6468,7 +6450,7 @@
       "context_sentence": "Bu Kanuna tabi kurumlarda sürekli işçi statüsü ile çalışanlarla sözleşmeli personelden bu Kanunun yürürlüğe girdiği tarihten itibaren 6 ay içinde memurluğa geçmek için yazılı olarak müracaat edenler, öğrenim durumlarına göre yükselebilecekleri tavanı aşmamak kaydı ile, 657 sayılı Devlet Memurları Kanununun değişik Ek Geçici 1, 2 ve 3 üncü maddeleri"
     },
     {
-      "id": "ATIF:KANUN:657:359",
+      "id": "ATIF:KANUN:657:358",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:10:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:10",
@@ -6486,7 +6468,7 @@
       "context_sentence": "657 sayılı Devlet Memurları Kanununun değişik 43 üncü maddesinin (j) fıkrasında yazılı unvanları bu fıkrada yazılı şartlarla kazanmamış olmakla birlikte, 1/3/1982 tarihine kadar kanun, tüzük ve yönetmelik hükümlerine dayanarak almış bulunanlardan yükseköğrenimli olanlar hakkında da anılan (j) fıkrası hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:360",
+      "id": "ATIF:KANUN:657:359",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:3409:GECICI_MADDE:5:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:3409:GECICI_MADDE:5",
@@ -6504,7 +6486,7 @@
       "context_sentence": "12.3.1986 tarihli ve 3268 sayılı Memurlar ve Diğer Kamu Görevlileri Hakkındaki Bazı Kanunlarda Değişiklik Yapılmasına Dair ve 9.4.1987 Tarihli ve 3347 Sayılı, 12.3.1986 Tarih ve 3268 Sayılı Kanun ile Kamu Kurum ve Kuruluşlarının Teşkilatlarında Değişiklik Yapılmasına Dair Yetki Kanunları ile Bakanlar Kuruluna verilen Kanun Hükmünde Kararname çıkarm"
     },
     {
-      "id": "ATIF:KANUN:657:361",
+      "id": "ATIF:KANUN:657:360",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1",
@@ -6522,7 +6504,7 @@
       "context_sentence": "30/11/1970 tarihi ile bu Kararnamenin yürürlüğe girdiği tarih arasında 1327 Sayılı Kanuna göre yapılan intibaklar, 30/11/1970 tarihindeki hukuki durumlar esas alınarak, bu Kararname ile getirilen hükümler çerçevesinde 1/6/1973 tarihinden geçerli olmak üzere ek geçici 45 inci maddede sözü edilen yönetmelik esaslarına göre yeniden düzenlenir"
     },
     {
-      "id": "ATIF:KANUN:657:362",
+      "id": "ATIF:KANUN:657:361",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1",
@@ -6540,7 +6522,7 @@
       "context_sentence": "30/11/1970 tarihi ile bu Kararnamenin yürürlüğe girdiği tarih arasında 1327 Sayılı Kanuna göre yapılan intibaklar, 30/11/1970 tarihindeki hukuki durumlar esas alınarak, bu Kararname ile getirilen hükümler çerçevesinde 1/6/1973 tarihinden geçerli olmak üzere ek geçici 45 inci maddede sözü edilen yönetmelik esaslarına göre yeniden düzenlenir"
     },
     {
-      "id": "ATIF:KANUN:657:363",
+      "id": "ATIF:KANUN:657:362",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1",
@@ -6558,25 +6540,25 @@
       "context_sentence": "Bu değerlendirmede 68 inci maddedeki derece yükselmesine ilişkin kanuni bekleme sürelerinden artan süreler üst derecede kademe ilerlemesi verilmek suretiyle dikkate alınır"
     },
     {
-      "id": "ATIF:KANUN:657:364",
+      "id": "ATIF:KANUN:657:363",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1:FIKRA:3",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1",
-      "target_id": "KANUN:657",
+      "target_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1:FIKRA:2",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
       "atif_turu": "GECICI_UYGULAMA",
       "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_NORM_FALLBACK",
-      "guven": 0.55,
-      "needs_llm_review": true,
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
+      "needs_llm_review": false,
       "method": "relative_prev_fikra",
       "kaynak_sayfa": 180,
       "raw_match": "yukarıdaki fıkra",
       "context_sentence": "Şu kadarki, öğrenim durumları itibariyle yükselebilecekleri dereceleri aşanlar hakkında yukarıdaki fıkra ile değerlendirilmesi öngörülen süreler sadece kademe ilerlemesinden sayılır"
     },
     {
-      "id": "ATIF:KANUN:657:365",
+      "id": "ATIF:KANUN:657:364",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3",
@@ -6594,7 +6576,7 @@
       "context_sentence": "Bu Kararname ile getirilen intibak hükümlerine ait işlemlerin 1/6/1973 tarihine kadar tamamlanamaması halinde yeni intibak çizelgelerinin tanzimini müteakip gerekli tediye ve kesinti işlemleri yapılmak kaydiyle aylıklarının geçici 2 nci maddenin 1 inci fıkrası uyarınca ödenmesine devam olunur"
     },
     {
-      "id": "ATIF:KANUN:657:366",
+      "id": "ATIF:KANUN:657:365",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3:FIKRA:4",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:3",
@@ -6612,7 +6594,7 @@
       "context_sentence": "Kurumların yurt dışı kuruluşlarına dahil kadrolarda görevli Devlet Memurları hakkında intibak hükümlerinin uygulanması sonucunda ulaştıkları dereceleri, yurt dışı görevlerine ilişkin kadro derecesini aşanlar hakkında 161 inci maddenin (B) bendine göre işlem yapılır"
     },
     {
-      "id": "ATIF:KANUN:657:367",
+      "id": "ATIF:KANUN:657:366",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:5:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:5",
@@ -6630,7 +6612,7 @@
       "context_sentence": "Ek geçici 8 inci madde kapsamına girenlerin ek geçici 49 uncu madde gereğince yapılacak değerlendirmeler de dikkate alınarak 1/12/1970 tarihi ile 1/6/1973 tarihi arasında geçen başarılı hizmet süreleri, ilgililerin 30/11/1970 tarihi itibariyle intibak ettirilecekleri derece ve kademeler üzerine eklenerek derece ve kademe verilmek suretiyle değerlen"
     },
     {
-      "id": "ATIF:KANUN:657:368",
+      "id": "ATIF:KANUN:657:367",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:5:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:5",
@@ -6648,7 +6630,7 @@
       "context_sentence": "Ek geçici 8 inci madde kapsamına girenlerin ek geçici 49 uncu madde gereğince yapılacak değerlendirmeler de dikkate alınarak 1/12/1970 tarihi ile 1/6/1973 tarihi arasında geçen başarılı hizmet süreleri, ilgililerin 30/11/1970 tarihi itibariyle intibak ettirilecekleri derece ve kademeler üzerine eklenerek derece ve kademe verilmek suretiyle değerlen"
     },
     {
-      "id": "ATIF:KANUN:657:369",
+      "id": "ATIF:KANUN:657:368",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_8:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_8:GECICI_MADDE:1",
@@ -6666,7 +6648,7 @@
       "context_sentence": "Durumları bu Kararname ile değiştirilen veya yeniden getirilen hükümlere uyanların intibakları 657 sayılı Kanunun değişik 36 ncı maddesinin bu Kararnameyle değişik hükümleri ile 2 ve 5 sayılı Kanun Hükmünde Kararnamelerin geçici 1- 4 üncü maddeleri hükümleri de gözönünde bulundurularak ve söz konusu geçici maddelerdeki tarihlerden geçerli olmak üze"
     },
     {
-      "id": "ATIF:KANUN:657:370",
+      "id": "ATIF:KANUN:657:369",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_8:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_8:GECICI_MADDE:1",
@@ -6684,7 +6666,7 @@
       "context_sentence": "Durumları bu Kararname ile değiştirilen veya yeniden getirilen hükümlere uyanların intibakları 657 sayılı Kanunun değişik 36 ncı maddesinin bu Kararnameyle değişik hükümleri ile 2 ve 5 sayılı Kanun Hükmünde Kararnamelerin geçici 1- 4 üncü maddeleri hükümleri de gözönünde bulundurularak ve söz konusu geçici maddelerdeki tarihlerden geçerli olmak üze"
     },
     {
-      "id": "ATIF:KANUN:657:371",
+      "id": "ATIF:KANUN:657:370",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:2:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:2",
@@ -6702,7 +6684,7 @@
       "context_sentence": "23/12/1972 tarihli ve 7/5519 sayılı Bakanlar Kurulu Kararı ile tesbit olunan katsayılarında değişiklik yapılıncaya kadar, sürekli görevle yurt dışında bulunan memurların aylıklarının hesabında, 657 sayılı Devlet Memurları Kanununun 1327 sayılı Kanunun 14 üncü maddesi ile değişik 43 üncü maddesi ile düzenlenen gösterge tablosu esas alınır"
     },
     {
-      "id": "ATIF:KANUN:657:372",
+      "id": "ATIF:KANUN:657:371",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:2:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:2",
@@ -6720,7 +6702,7 @@
       "context_sentence": "23/12/1972 tarihli ve 7/5519 sayılı Bakanlar Kurulu Kararı ile tesbit olunan katsayılarında değişiklik yapılıncaya kadar, sürekli görevle yurt dışında bulunan memurların aylıklarının hesabında, 657 sayılı Devlet Memurları Kanununun 1327 sayılı Kanunun 14 üncü maddesi ile değişik 43 üncü maddesi ile düzenlenen gösterge tablosu esas alınır"
     },
     {
-      "id": "ATIF:KANUN:657:373",
+      "id": "ATIF:KANUN:657:372",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:1",
@@ -6738,7 +6720,7 @@
       "context_sentence": "233 sayılı Kamu İktisadi Teşebbüsleri Hakkında Kanun Hükmünde Kararname uyarınca personel rejimi ile ilgili düzenleme yapılıncaya kadar, anılan Kararname Kapsamına giren kuruluşlarda, 1, 2, 3 ve 4 üncü derecelerden alınabilecek kadrolar ve 500 veya 400 ek gösterge verilebilecek görevler, genel ve katma bütçeli kuruluşlarda bu derecelere tahsis edil"
     },
     {
-      "id": "ATIF:KANUN:657:374",
+      "id": "ATIF:KANUN:657:373",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:3:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:3",
@@ -6756,7 +6738,7 @@
       "context_sentence": "Bu Kanun Hükmünde Kararname hükümleri uyarınca ek göstergelerin yeniden tespiti dolayısıyla aylıklarda meydana gelen artışlar hakkında 5434 sayılı T.C. Emekli Sandığı Kanununun 14 üncü maddesinin (c) fıkrası uygulanmaz"
     },
     {
-      "id": "ATIF:KANUN:657:375",
+      "id": "ATIF:KANUN:657:374",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:4:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:4",
@@ -6774,7 +6756,7 @@
       "context_sentence": "657 sayılı Devlet Memurları Kanununun değişik 43 üncü maddesinin (j) fıkrasına dahil edilen “Başbakanlık Uzmanı” ünvanı ile aynı maddeye eklenen (k) fıkrasında yazılı ünvanları ilgili fıkralarda yazılı şartlarla kazanmamış olmakla birlikte, kanun, kanun hükmünde kararname, tüzük ve yönetmelik hükümlerine dayanarak almış bulunanlardan yükseköğreniml"
     },
     {
-      "id": "ATIF:KANUN:657:376",
+      "id": "ATIF:KANUN:657:375",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:4:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:4",
@@ -6792,7 +6774,7 @@
       "context_sentence": "657 sayılı Devlet Memurları Kanununun değişik 43 üncü maddesinin (j) fıkrasına dahil edilen “Başbakanlık Uzmanı” ünvanı ile aynı maddeye eklenen (k) fıkrasında yazılı ünvanları ilgili fıkralarda yazılı şartlarla kazanmamış olmakla birlikte, kanun, kanun hükmünde kararname, tüzük ve yönetmelik hükümlerine dayanarak almış bulunanlardan yükseköğreniml"
     },
     {
-      "id": "ATIF:KANUN:657:377",
+      "id": "ATIF:KANUN:657:376",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5",
@@ -6810,7 +6792,7 @@
       "context_sentence": "İlgili Kanunlarında gerekli düzenleme yapılıncaya kadar, Başbakanlık merkez teşkilatında, Müsteşar, Müsteşar Yardımcısı, Başbakan Müşaviri ve Başbakanlık Müşavirleri, Teftiş Kurulu Başkanı, Hukuk Müşaviri, Basın Müşaviri, Genel Müdür ve Başbakanlık Başkanı ile Uzman ve Uzman Yardımcısı kadroları karşılık gösterilmek kaydıyla, 657 sayılı Devlet Memu"
     },
     {
-      "id": "ATIF:KANUN:657:378",
+      "id": "ATIF:KANUN:657:377",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5:FIKRA:2",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5",
@@ -6828,7 +6810,7 @@
       "context_sentence": "Ancak, uzman yardımcısı ve uzman kadrolarında çalıştırılacaklar için 8/6/1984 gün ve 203 Sayılı Kanun Hükmünde Kararnamenin 33 üncü maddesinde belirtilen şartlar, yukarıda sayılan diğer görevlerde çalıştırılacaklar için yüksek öğrenim yanında, 657 Sayılı Kanunun 68 inci maddesinde belirtilen şartlar aranır"
     },
     {
-      "id": "ATIF:KANUN:657:379",
+      "id": "ATIF:KANUN:657:378",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5:FIKRA:2",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:5",
@@ -6846,7 +6828,7 @@
       "context_sentence": "Ancak, uzman yardımcısı ve uzman kadrolarında çalıştırılacaklar için 8/6/1984 gün ve 203 Sayılı Kanun Hükmünde Kararnamenin 33 üncü maddesinde belirtilen şartlar, yukarıda sayılan diğer görevlerde çalıştırılacaklar için yüksek öğrenim yanında, 657 Sayılı Kanunun 68 inci maddesinde belirtilen şartlar aranır"
     },
     {
-      "id": "ATIF:KANUN:657:380",
+      "id": "ATIF:KANUN:657:379",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_269:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_269:GECICI_MADDE:NUMARASIZ_1",
@@ -6864,7 +6846,7 @@
       "context_sentence": "Gerekli düzenleme yapılıncaya kadar yukarıdaki 2 nci maddedeki oran % 25 olarak uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:381",
+      "id": "ATIF:KANUN:657:380",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_306:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_306:GECICI_MADDE:NUMARASIZ_1",
@@ -6882,7 +6864,7 @@
       "context_sentence": "Gerekli düzenlemeler yapılıncaya kadar bu Kanun Hükmünde Kararnamenin 6 ncı maddesi ile belirlenen özel hizmet tazminatının hangi miktarlarda uygulanacağı Bakanlar Kurulu Kararı ile tesbit edilir"
     },
     {
-      "id": "ATIF:KANUN:657:382",
+      "id": "ATIF:KANUN:657:381",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1",
@@ -6900,7 +6882,7 @@
       "context_sentence": "657 sayılı Devlet Memurları Kanununun 36 ncı maddesinin Ortak Hükümler Bölümünün (A) bendinin 11 inci fıkrasında sayılan unvanları sözkonusu fıkrada belirtilen şartlarla kazanmamış olmakla birlikte ilgili kanun, tüzük ve yönetmelik hükümlerine dayanarak almış bulunanlardan bir derece yükseltmesinden yararlanmamış olanlar hakkında, bir defaya mahsus"
     },
     {
-      "id": "ATIF:KANUN:657:383",
+      "id": "ATIF:KANUN:657:382",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1",
@@ -6918,7 +6900,7 @@
       "context_sentence": "657 sayılı Devlet Memurları Kanununun 36 ncı maddesinin Ortak Hükümler Bölümünün (A) bendinin 11 inci fıkrasında sayılan unvanları sözkonusu fıkrada belirtilen şartlarla kazanmamış olmakla birlikte ilgili kanun, tüzük ve yönetmelik hükümlerine dayanarak almış bulunanlardan bir derece yükseltmesinden yararlanmamış olanlar hakkında, bir defaya mahsus"
     },
     {
-      "id": "ATIF:KANUN:657:384",
+      "id": "ATIF:KANUN:657:383",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1",
@@ -6936,25 +6918,25 @@
       "context_sentence": "657 sayılı Devlet Memurları Kanununun ek geçici 9 uncu maddesinde belirtilen kuruluşlarda görevli bulunanlar hakkında da yukarıdaki fıkra hükmü uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:385",
+      "id": "ATIF:KANUN:657:384",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1",
-      "target_id": "KANUN:657",
+      "target_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:1:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
       "atif_turu": "GECICI_UYGULAMA",
       "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_NORM_FALLBACK",
-      "guven": 0.55,
-      "needs_llm_review": true,
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
+      "needs_llm_review": false,
       "method": "relative_prev_fikra",
       "kaynak_sayfa": 185,
       "raw_match": "yukarıdaki fıkra",
       "context_sentence": "657 sayılı Devlet Memurları Kanununun ek geçici 9 uncu maddesinde belirtilen kuruluşlarda görevli bulunanlar hakkında da yukarıdaki fıkra hükmü uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:386",
+      "id": "ATIF:KANUN:657:385",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:2:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:2",
@@ -6972,7 +6954,7 @@
       "context_sentence": "İlgili kanunlarında değişiklik yapılıncaya kadar, 233 sayılı Kanun Hükmünde Kararname kapsamı dışında kalan ve yönetim kurulları ile idare edilen kanunla kurulu teşebbüs ve kurumların yönetim kurulu üyesi genel müdür ve genel müdür yardımcılarına kamu iktisadi teşebbüsleri yönetim kurulu üyeleri için öngörülen miktarda ücret ve ek ödemede bulunulur"
     },
     {
-      "id": "ATIF:KANUN:657:387",
+      "id": "ATIF:KANUN:657:386",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:2:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_318:GECICI_MADDE:2",
@@ -6990,7 +6972,7 @@
       "context_sentence": "İlgili kanunlarında değişiklik yapılıncaya kadar, 233 sayılı Kanun Hükmünde Kararname kapsamı dışında kalan ve yönetim kurulları ile idare edilen kanunla kurulu teşebbüs ve kurumların yönetim kurulu üyesi genel müdür ve genel müdür yardımcılarına kamu iktisadi teşebbüsleri yönetim kurulu üyeleri için öngörülen miktarda ücret ve ek ödemede bulunulur"
     },
     {
-      "id": "ATIF:KANUN:657:388",
+      "id": "ATIF:KANUN:657:387",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1",
@@ -7008,7 +6990,7 @@
       "context_sentence": "Müsteşar, Vali ve Emniyet Genel Müdürü (Vali) unvanını almış olup, 13/11/1981 tarihli ve 2559 sayılı Kanunun Ek Geçici 1 inci ve 2 nci maddelerine göre emekli olanlardan 241 sayılı Kanun Hükmünde Kararnamenin değişik 39 uncu maddesinin (b) fıkrasında öngörülen şartları taşımayanlar hakkında da mezkur fıkra hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:389",
+      "id": "ATIF:KANUN:657:388",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1",
@@ -7026,7 +7008,7 @@
       "context_sentence": "Müsteşar, Vali ve Emniyet Genel Müdürü (Vali) unvanını almış olup, 13/11/1981 tarihli ve 2559 sayılı Kanunun Ek Geçici 1 inci ve 2 nci maddelerine göre emekli olanlardan 241 sayılı Kanun Hükmünde Kararnamenin değişik 39 uncu maddesinin (b) fıkrasında öngörülen şartları taşımayanlar hakkında da mezkur fıkra hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:390",
+      "id": "ATIF:KANUN:657:389",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1",
@@ -7044,7 +7026,7 @@
       "context_sentence": "Müsteşar, Vali ve Emniyet Genel Müdürü (Vali) unvanını almış olup, 13/11/1981 tarihli ve 2559 sayılı Kanunun Ek Geçici 1 inci ve 2 nci maddelerine göre emekli olanlardan 241 sayılı Kanun Hükmünde Kararnamenin değişik 39 uncu maddesinin (b) fıkrasında öngörülen şartları taşımayanlar hakkında da mezkur fıkra hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:391",
+      "id": "ATIF:KANUN:657:390",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1",
@@ -7062,7 +7044,7 @@
       "context_sentence": "Müsteşar, Vali ve Emniyet Genel Müdürü (Vali) unvanını almış olup, 13/11/1981 tarihli ve 2559 sayılı Kanunun Ek Geçici 1 inci ve 2 nci maddelerine göre emekli olanlardan 241 sayılı Kanun Hükmünde Kararnamenin değişik 39 uncu maddesinin (b) fıkrasında öngörülen şartları taşımayanlar hakkında da mezkur fıkra hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:392",
+      "id": "ATIF:KANUN:657:391",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_375:MADDE:3:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_375:MADDE:3",
@@ -7080,7 +7062,7 @@
       "context_sentence": "657 sayılı Devlet Memurları Kanunu, 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu, 2914 sayılı Yükseköğretim Personel Kanunu, 2802 sayılı Hakimler ve Savcılar Kanunu ve diğer kanunlar uyarınca ek göstergeden yararlanan personelin ek gösterge rakamları aşağıdaki şekilde değiştirilmiştir"
     },
     {
-      "id": "ATIF:KANUN:657:393",
+      "id": "ATIF:KANUN:657:392",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_375:MADDE:3:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_375:MADDE:3",
@@ -7098,7 +7080,7 @@
       "context_sentence": "657 sayılı Devlet Memurları Kanunu, 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu, 2914 sayılı Yükseköğretim Personel Kanunu, 2802 sayılı Hakimler ve Savcılar Kanunu ve diğer kanunlar uyarınca ek göstergeden yararlanan personelin ek gösterge rakamları aşağıdaki şekilde değiştirilmiştir"
     },
     {
-      "id": "ATIF:KANUN:657:394",
+      "id": "ATIF:KANUN:657:393",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_375:MADDE:3:FIKRA:1",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_375:MADDE:3",
@@ -7116,7 +7098,7 @@
       "context_sentence": "657 sayılı Devlet Memurları Kanunu, 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu, 2914 sayılı Yükseköğretim Personel Kanunu, 2802 sayılı Hakimler ve Savcılar Kanunu ve diğer kanunlar uyarınca ek göstergeden yararlanan personelin ek gösterge rakamları aşağıdaki şekilde değiştirilmiştir"
     },
     {
-      "id": "ATIF:KANUN:657:395",
+      "id": "ATIF:KANUN:657:394",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:36:FIKRA:46:BENT:D",
       "source_madde_id": "KANUN:657:MADDE:36",
@@ -7134,7 +7116,7 @@
       "context_sentence": "Memuriyette iken veya memuriyetten ayrılarak (87 nci maddeye tâbi kurumlarda çalışanlar dahil) üst öğrenimi bitirenler, aynı üst öğrenimi tahsile ara vermeden başlayan ve normal süresi içinde bitirdikten sonra memuriyete giren emsallerinin ulaştıkları derece ve kademeyi aşmamak kaydıyla, bitirdikleri üst öğrenimin giriş derece ve kademesine memuriy"
     },
     {
-      "id": "ATIF:KANUN:657:396",
+      "id": "ATIF:KANUN:657:395",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:36:FIKRA:49:BENT:C_2",
       "source_madde_id": "KANUN:657:MADDE:36",
@@ -7152,7 +7134,7 @@
       "context_sentence": "1 - Teknik hizmetler sınıfına girenlerden memurluğa girmeden önce yurt içinde veya yurt dışında mesleklerini serbest olarak veya resmi veya özel müesseselerde ifa edenlerle memuriyetten ayrıldıktan sonra bu işlerde çalışarak yeniden memuriyete girmek isteyenlerin teknik hizmetlerde geçen süresinden bu kanun ve bu kanunun 87 nci maddesinde sözü edil"
     },
     {
-      "id": "ATIF:KANUN:657:397",
+      "id": "ATIF:KANUN:657:396",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:36:FIKRA:59:BENT:D",
       "source_madde_id": "KANUN:657:MADDE:36",
@@ -7170,7 +7152,7 @@
       "context_sentence": "Memur iken, girişteki öğrenim derecelerinden bir üst derecedeki öğrenimi tamamlayanlar, bu üst öğrenim derecesi için 36 ncı maddede yazılı memuriyete giriş derecelerinde boş kadro bulunduğu takdirde bu kanunun 68 inci maddesinde yazılı derece yükselmesinde süre kaydı aranmaksızın bu derecedeki görevlere atanabilirler"
     },
     {
-      "id": "ATIF:KANUN:657:398",
+      "id": "ATIF:KANUN:657:397",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:36:FIKRA:59:BENT:D",
       "source_madde_id": "KANUN:657:MADDE:36",
@@ -7188,7 +7170,7 @@
       "context_sentence": "Memur iken, girişteki öğrenim derecelerinden bir üst derecedeki öğrenimi tamamlayanlar, bu üst öğrenim derecesi için 36 ncı maddede yazılı memuriyete giriş derecelerinde boş kadro bulunduğu takdirde bu kanunun 68 inci maddesinde yazılı derece yükselmesinde süre kaydı aranmaksızın bu derecedeki görevlere atanabilirler"
     },
     {
-      "id": "ATIF:KANUN:657:399",
+      "id": "ATIF:KANUN:657:398",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:36:FIKRA:59:BENT:D",
       "source_madde_id": "KANUN:657:MADDE:36",
@@ -7206,7 +7188,7 @@
       "context_sentence": "68 inci maddenin (A) bendinin (b) ve (c) fıkralarındaki hükümler saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:400",
+      "id": "ATIF:KANUN:657:399",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:36:FIKRA:59:BENT:E",
       "source_madde_id": "KANUN:657:MADDE:36",
@@ -7224,7 +7206,7 @@
       "context_sentence": "Sınıfların giriş derecelerinin ileri kademelerinden işe başlayanlarla yukarıdaki fıkralar uyarınca kendilerine kademe ilerlemesi uygulananların, kademe ilerlemesine tekabül eden süreleri 68 inci maddede derece yükselmesi için gerekli olduğu öngörülen sürelerin hesabında ayrıca değerlendirilir"
     },
     {
-      "id": "ATIF:KANUN:657:401",
+      "id": "ATIF:KANUN:657:400",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:36:FIKRA:59:BENT:E",
       "source_madde_id": "KANUN:657:MADDE:36",
@@ -7242,7 +7224,7 @@
       "context_sentence": "Sınıfların giriş derecelerinin ileri kademelerinden işe başlayanlarla yukarıdaki fıkralar uyarınca kendilerine kademe ilerlemesi uygulananların, kademe ilerlemesine tekabül eden süreleri 68 inci maddede derece yükselmesi için gerekli olduğu öngörülen sürelerin hesabında ayrıca değerlendirilir"
     },
     {
-      "id": "ATIF:KANUN:657:402",
+      "id": "ATIF:KANUN:657:401",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:68:FIKRA:7:BENT:C",
       "source_madde_id": "KANUN:657:MADDE:68",
@@ -7260,7 +7242,7 @@
       "context_sentence": "Üst derece kadroya atanmış olup da kazanılmış hak ve emeklilik keseneğine esas aylık dereceleri daha aşağıda bulunanların (45 inci maddenin ikinci fıkrasına göre yapılan atamalar hariç), kazanılmış hak ve emeklilik keseneğine esas aylık derecelerinin yükseltilmeleri için, bu hâlin devamı süresince yukarıda belirtilen onay aranmaz"
     },
     {
-      "id": "ATIF:KANUN:657:403",
+      "id": "ATIF:KANUN:657:402",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:88:FIKRA:1:BENT:1",
       "source_madde_id": "KANUN:657:MADDE:88",
@@ -7278,7 +7260,7 @@
       "context_sentence": "87 nci maddede yazılı kurumların tabiplikleri, diş tabiplikleri, eczacılıkları, kimyagerlikleri, veterinerlikleri, avukatlıkları ile Adli Tıp Kurumu Uzmanlıkları,"
     },
     {
-      "id": "ATIF:KANUN:657:404",
+      "id": "ATIF:KANUN:657:403",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:97:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:MADDE:97",
@@ -7296,7 +7278,7 @@
       "context_sentence": "94 üncü maddenin 2 nci ve 3 üncü fıkrasına uygun olarak memuriyetten çekilenler altı ay geçmeden,"
     },
     {
-      "id": "ATIF:KANUN:657:405",
+      "id": "ATIF:KANUN:657:404",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:97:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:MADDE:97",
@@ -7314,7 +7296,7 @@
       "context_sentence": "Bu Kanuna göre çekilmiş sayılanlar ile 94 üncü maddenin 2 nci fıkrasına uymadan görevlerinden ayrılanlar bir yıl geçmeden,"
     },
     {
-      "id": "ATIF:KANUN:657:406",
+      "id": "ATIF:KANUN:657:405",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:97:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:657:MADDE:97",
@@ -7332,7 +7314,7 @@
       "context_sentence": "95 inci maddede yazılı zorunluluklara uymayanlar 3 yıl geçmeden,"
     },
     {
-      "id": "ATIF:KANUN:657:407",
+      "id": "ATIF:KANUN:657:406",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:97:FIKRA:1:BENT:D",
       "source_madde_id": "KANUN:657:MADDE:97",
@@ -7350,7 +7332,7 @@
       "context_sentence": "96 ncı maddeye aykırı hareket edenler hiçbir surette,"
     },
     {
-      "id": "ATIF:KANUN:657:408",
+      "id": "ATIF:KANUN:657:407",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:MADDE:108",
@@ -7368,7 +7350,7 @@
       "context_sentence": "Memura, 105 inci maddenin son fıkrası uyarınca verilen iznin bitiminden itibaren, sağlık kurulu raporuyla belgelendirilmesi şartıyla, istekleri üzerine onsekiz aya kadar aylıksız izin verilebilir"
     },
     {
-      "id": "ATIF:KANUN:657:409",
+      "id": "ATIF:KANUN:657:408",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:MADDE:108",
@@ -7386,7 +7368,7 @@
       "context_sentence": "Doğum yapan memura, 104 üncü madde uyarınca verilen doğum sonrası analık izni süresinin veya aynı maddenin (F) fıkrası uyarınca verilen izin süresinin bitiminden; eşi doğum yapan memura ise, doğum tarihinden itibaren istekleri üzerine yirmidört aya kadar aylıksız izin verilir"
     },
     {
-      "id": "ATIF:KANUN:657:410",
+      "id": "ATIF:KANUN:657:409",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:657:MADDE:108",
@@ -7404,7 +7386,7 @@
       "context_sentence": "Üç yaşını doldurmamış bir çocuğu eşiyle birlikte veya münferit olarak evlat edinen memurlar ile memur olmayan eşin münferit olarak evlat edinmesi hâlinde memur olan eşlerine, 104 üncü maddenin (A) fıkrası uyarınca verilen sekiz haftalık iznin veya aynı maddenin (F) fıkrası uyarınca izin kullanılması hâlinde bu iznin bitiminden itibaren, istekleri ü"
     },
     {
-      "id": "ATIF:KANUN:657:411",
+      "id": "ATIF:KANUN:657:410",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:D",
       "source_madde_id": "KANUN:657:MADDE:108",
@@ -7422,7 +7404,7 @@
       "context_sentence": "Özel burs sağlayan ve bu burstan istifade etmesi için kendilerine aylıksız izin verilenler de dâhil olmak üzere burslu olarak ya da bütçe imkânlarıyla yetiştirilmek üzere yurtdışına gönderilen veya sürekli görevle yurtiçine ya da yurtdışına atanan veya en az altı ay süreyle yurtdışında geçici olarak görevlendirilen memurlar veya diğer personel kanu"
     },
     {
-      "id": "ATIF:KANUN:657:412",
+      "id": "ATIF:KANUN:657:411",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:E",
       "source_madde_id": "KANUN:657:MADDE:108",
@@ -7440,7 +7422,7 @@
       "context_sentence": "Ancak, (…) olağanüstü hâl veya genel hayata müessir afet hâli ilan edilen bölgelere 72 nci madde gereğince belli bir süre görev yapmak üzere zorunlu olarak sürekli görevle atananlar hakkında bu bölgelerdeki görev süreleri içinde bu fıkra hükmü uygulanmaz"
     },
     {
-      "id": "ATIF:KANUN:657:413",
+      "id": "ATIF:KANUN:657:412",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:125:FIKRA:11:BENT:K",
       "source_madde_id": "KANUN:657:MADDE:125",
@@ -7458,7 +7440,7 @@
       "context_sentence": "5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkındaki Kanuna aykırı fiilleri işlemek"
     },
     {
-      "id": "ATIF:KANUN:657:414",
+      "id": "ATIF:KANUN:657:413",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:MADDE:147",
@@ -7476,7 +7458,7 @@
       "context_sentence": "Sözleşmeli ücreti: 4 üncü maddenin (B) bendi gereğince çalıştırılan personele ödenen parayı,"
     },
     {
-      "id": "ATIF:KANUN:657:415",
+      "id": "ATIF:KANUN:657:414",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:657:MADDE:147",
@@ -7494,7 +7476,7 @@
       "context_sentence": "Gündelik: 4 üncü maddenin (C) ve (D) bentleri gereğince çalıştırılan personele ödenen parayı,"
     },
     {
-      "id": "ATIF:KANUN:657:416",
+      "id": "ATIF:KANUN:657:415",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:Ç",
       "source_madde_id": "KANUN:657:MADDE:147",
@@ -7512,7 +7494,7 @@
       "context_sentence": "Ödül: Kanunun 123 üncü maddesinde yazılı hallerde memurlara ödenen parayı,"
     },
     {
-      "id": "ATIF:KANUN:657:417",
+      "id": "ATIF:KANUN:657:416",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:F",
       "source_madde_id": "KANUN:657:MADDE:147",
@@ -7530,7 +7512,7 @@
       "context_sentence": "Fazla çalışma ücreti: Kurumların, bu Kanunun 178 inci maddesinde yazılı esaslar çerçevesinde normal çalışma saatleri dışında çalıştırdıkları memurlara, fazla çalışma saati itibariyle ödenen parayı,"
     },
     {
-      "id": "ATIF:KANUN:657:418",
+      "id": "ATIF:KANUN:657:417",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:161:FIKRA:1:BENT:A_2",
       "source_madde_id": "KANUN:657:MADDE:161",
@@ -7548,7 +7530,7 @@
       "context_sentence": "68 nci maddenin (B) bendi hükümleri saklı kalmak kaydıyla, yeni girdiği derecenin ilk kademe göstergesine,"
     },
     {
-      "id": "ATIF:KANUN:657:419",
+      "id": "ATIF:KANUN:657:418",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:178:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:MADDE:178",
@@ -7566,7 +7548,7 @@
       "context_sentence": "99 ve 100 üncü maddeler hükümleri uyarınca tespit olunan günlük çalışma saatleri dışında;"
     },
     {
-      "id": "ATIF:KANUN:657:420",
+      "id": "ATIF:KANUN:657:419",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:178:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:MADDE:178",
@@ -7584,7 +7566,7 @@
       "context_sentence": "99 ve 100 üncü maddeler hükümleri uyarınca tespit olunan günlük çalışma saatleri dışında;"
     },
     {
-      "id": "ATIF:KANUN:657:421",
+      "id": "ATIF:KANUN:657:420",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:178:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:MADDE:178",
@@ -7602,7 +7584,7 @@
       "context_sentence": "Fabrika, atelye, şantiye, işletme gibi yerlerde İş Kanununa tabi olarak işçi çalıştıran kurumlarca hizmetin gereği olarak işçi ile birlikte çalışma saatleri ve günü dışında çalışmanın zorunlu bulunması,"
     },
     {
-      "id": "ATIF:KANUN:657:422",
+      "id": "ATIF:KANUN:657:421",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:186:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:MADDE:186",
@@ -7620,7 +7602,7 @@
       "context_sentence": "Bunlardan yedek subay, yedek askeri memur veya yedek astsubay olanların rütbe aylıklarının açık aylıklarından fazla veya eksik olmasına göre haklarında 183 ve 184 üncü madde hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:423",
+      "id": "ATIF:KANUN:657:422",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:186:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:MADDE:186",
@@ -7638,7 +7620,7 @@
       "context_sentence": "Bunlardan yedek subay, yedek askeri memur veya yedek astsubay olanların rütbe aylıklarının açık aylıklarından fazla veya eksik olmasına göre haklarında 183 ve 184 üncü madde hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:424",
+      "id": "ATIF:KANUN:657:423",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_MADDE:26:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:EK_MADDE:26",
@@ -7656,7 +7638,7 @@
       "context_sentence": "Bu görevlerde (...) makam tazminatını almaya müstehak oldukları tarihten itibaren toplam iki yıl süre ile çalıştıktan sonra emekliye ayrılanlara yukarıdaki fıkraya göre bulunacak miktarın tamamı (926 sayılı Kanuna tabi profesörlere yarısı) hayatta bulundukları sürece her ay T.C. Emekli Sandığınca ödenir"
     },
     {
-      "id": "ATIF:KANUN:657:425",
+      "id": "ATIF:KANUN:657:424",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:34:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:GECICI_MADDE:34",
@@ -7674,15 +7656,15 @@
       "context_sentence": "Bunlardan 657 sayılı Devlet Memurları Kanununun ek 34 üncü maddesinin yürürlüğe girdiği 5/8/1996 tarihinden sonra yüklenme senedi ile muteber imzalı müteselsil kefalet senedi alınanlar hakkında, anılan maddenin ikinci fıkrası hükümlerine göre bu Kanunun yayımı tarihinden önceki süreler için faiz uygulanmaksızın hesaplama yapılır"
     },
     {
-      "id": "ATIF:KANUN:657:426",
+      "id": "ATIF:KANUN:657:425",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:34:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:GECICI_MADDE:34",
       "target_id": "KANUN:657:GECICI_MADDE:34:FIKRA:2",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -7692,7 +7674,7 @@
       "context_sentence": "Bunlardan 657 sayılı Devlet Memurları Kanununun ek 34 üncü maddesinin yürürlüğe girdiği 5/8/1996 tarihinden sonra yüklenme senedi ile muteber imzalı müteselsil kefalet senedi alınanlar hakkında, anılan maddenin ikinci fıkrası hükümlerine göre bu Kanunun yayımı tarihinden önceki süreler için faiz uygulanmaksızın hesaplama yapılır"
     },
     {
-      "id": "ATIF:KANUN:657:427",
+      "id": "ATIF:KANUN:657:426",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:34:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:GECICI_MADDE:34",
@@ -7710,7 +7692,7 @@
       "context_sentence": "Bunlardan 657 sayılı Devlet Memurları Kanununun ek 34 üncü maddesinin yürürlüğe girdiği 5/8/1996 tarihinden sonra yüklenme senedi ile muteber imzalı müteselsil kefalet senedi alınanlar hakkında, anılan maddenin ikinci fıkrası hükümlerine göre bu Kanunun yayımı tarihinden önceki süreler için faiz uygulanmaksızın hesaplama yapılır"
     },
     {
-      "id": "ATIF:KANUN:657:428",
+      "id": "ATIF:KANUN:657:427",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:36:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:GECICI_MADDE:36",
@@ -7728,7 +7710,7 @@
       "context_sentence": "Bu maddenin yayımı tarihinden önceki son altı yıllık sicil notu ortalaması doksan ve daha yukarı olanlardan 37 nci maddede yer alan bir üst dereceye yükseltme uygulamasından yararlanmamış olanlar hakkında, bu maddenin yürürlük tarihi itibarıyla değiştirilen 37 nci maddenin değişiklikten önceki hükmü uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:429",
+      "id": "ATIF:KANUN:657:428",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:36:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:GECICI_MADDE:36",
@@ -7746,7 +7728,7 @@
       "context_sentence": "Bu maddenin yürürlük tarihi itibarıyla değiştirilen 37 nci maddede yer alan sekiz yıllık süre, ilk sekiz yıllık dönem için, bu maddenin yürürlüğe girdiği tarihten önceki;"
     },
     {
-      "id": "ATIF:KANUN:657:430",
+      "id": "ATIF:KANUN:657:429",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:36:FIKRA:2:BENT:C",
       "source_madde_id": "KANUN:657:GECICI_MADDE:36",
@@ -7764,7 +7746,7 @@
       "context_sentence": "Bu maddenin yayımı tarihinden önceki son altı yıllık sicil notu ortalaması doksan ve daha yukarı olanlardan bir kademe ilerlemesi uygulamasından yararlanmamış olanlar hakkında, bu maddenin yürürlüğe girdiği tarih itibarıyla değiştirilen 64 üncü maddenin ikinci fıkrasının değişiklikten önceki hükmü uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:431",
+      "id": "ATIF:KANUN:657:430",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:36:FIKRA:2:BENT:C",
       "source_madde_id": "KANUN:657:GECICI_MADDE:36",
@@ -7782,7 +7764,7 @@
       "context_sentence": "Bu maddenin yürürlüğe girdiği tarih itibarıyla değiştirilen 64 üncü maddenin dördüncü fıkrasında yer alan sekiz yıllık süre, ilk sekiz yıllık dönem için, bu maddenin yürürlüğe girdiği tarihten önceki;"
     },
     {
-      "id": "ATIF:KANUN:657:432",
+      "id": "ATIF:KANUN:657:431",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:1",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7800,7 +7782,7 @@
       "context_sentence": "Bu Kanunun 4 üncü maddesinin (B) fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:433",
+      "id": "ATIF:KANUN:657:432",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:2",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7818,7 +7800,7 @@
       "context_sentence": "11/8/1983 tarihli ve 2876 sayılı Atatürk Kültür, Dil ve Tarih Yüksek Kurumu Kanununun 97 nci maddesinin birinci fıkrasının (a) bendi,"
     },
     {
-      "id": "ATIF:KANUN:657:434",
+      "id": "ATIF:KANUN:657:433",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:3",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7836,7 +7818,7 @@
       "context_sentence": "9/11/1983 tarihli ve 2945 sayılı Milli Güvenlik Kurulu ve Milli Güvenlik Kurulu Genel Sekreterliği Kanununun 17 nci maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:435",
+      "id": "ATIF:KANUN:657:434",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:4",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7854,7 +7836,7 @@
       "context_sentence": "2/3/1984 tarihli ve 2985 sayılı Toplu Konut Kanununun ek 3 üncü maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:436",
+      "id": "ATIF:KANUN:657:435",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:5",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7872,7 +7854,7 @@
       "context_sentence": "10/10/1984 tarihli ve 3056 sayılı Başbakanlık Teşkilatı Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabulü Hakkında Kanunun 35 inci maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:437",
+      "id": "ATIF:KANUN:657:436",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:6",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7890,7 +7872,7 @@
       "context_sentence": "7/11/1985 tarihli ve 3238 sayılı Kanunun 8 inci maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:438",
+      "id": "ATIF:KANUN:657:437",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:7",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7908,7 +7890,7 @@
       "context_sentence": "21/5/1986 tarihli ve 3289 sayılı Spor Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanunun 30 uncu maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:439",
+      "id": "ATIF:KANUN:657:438",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:8",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7926,7 +7908,7 @@
       "context_sentence": "09/12/1994 tarihli ve 4059 sayılı Hazine Müsteşarlığının Teşkilat ve Görevleri Hakkında Kanunun 7 nci maddesinin (e) fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:440",
+      "id": "ATIF:KANUN:657:439",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:9",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7944,7 +7926,7 @@
       "context_sentence": "10/7/2003 tarihli ve 4924 sayılı Eleman Temininde Güçlük Çekilen Yerlerde Sözleşmeli Sağlık Personeli Çalıştırılması ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanun,"
     },
     {
-      "id": "ATIF:KANUN:657:441",
+      "id": "ATIF:KANUN:657:440",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:10",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7962,7 +7944,7 @@
       "context_sentence": "23/7/2003 tarihli ve 4954 sayılı Türkiye Adalet Akademisi Kanununun 24 üncü maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:442",
+      "id": "ATIF:KANUN:657:441",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:11",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7980,7 +7962,7 @@
       "context_sentence": "6/11/2003 tarihli ve 5000 sayılı Türk Patent ve Marka Kurumu Kuruluş ve Görevleri Hakkında Kanunun 26 ncı maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:443",
+      "id": "ATIF:KANUN:657:442",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:12",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -7998,7 +7980,7 @@
       "context_sentence": "5/5/2005 tarihli ve 5345 sayılı Gelir İdaresi Başkanlığının Teşkilat ve Görevleri Hakkında Kanunun 29 uncu maddesinin sekizinci fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:444",
+      "id": "ATIF:KANUN:657:443",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:13",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8016,7 +7998,7 @@
       "context_sentence": "10/11/2005 tarihli ve 5431 sayılı Sivil Havacılık Genel Müdürlüğü Teşkilat ve Görevleri Hakkında Kanunun 25 inci maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:445",
+      "id": "ATIF:KANUN:657:444",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:14",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8034,7 +8016,7 @@
       "context_sentence": "16/5/2006 tarihli ve 5502 sayılı Sosyal Güvenlik Kurumu Kanununun 28 inci maddesinin üçüncü fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:446",
+      "id": "ATIF:KANUN:657:445",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:15",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8052,7 +8034,7 @@
       "context_sentence": "17/2/2010 tarihli ve 5952 sayılı Kamu Düzeni ve Güvenliği Müsteşarlığının Teşkilat ve Görevleri Hakkında Kanunun 10 uncu maddesinin birinci fıkrasının (c) bendi ile 13 üncü maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:447",
+      "id": "ATIF:KANUN:657:446",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:15",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8070,7 +8052,7 @@
       "context_sentence": "17/2/2010 tarihli ve 5952 sayılı Kamu Düzeni ve Güvenliği Müsteşarlığının Teşkilat ve Görevleri Hakkında Kanunun 10 uncu maddesinin birinci fıkrasının (c) bendi ile 13 üncü maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:448",
+      "id": "ATIF:KANUN:657:447",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:16",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8088,7 +8070,7 @@
       "context_sentence": "24/4/2010 tarihli ve 5978 sayılı Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı Teşkilat ve Görevleri Hakkında Kanunun 21 inci maddesinin üçüncü fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:449",
+      "id": "ATIF:KANUN:657:448",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:17",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8106,7 +8088,7 @@
       "context_sentence": "28/12/2010 tarihli ve 6093 sayılı Türkiye Yazma Eserler Kurumu Başkanlığı Kuruluş ve Görevleri Hakkında Kanunun 7 nci maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:450",
+      "id": "ATIF:KANUN:657:449",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:18",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8124,7 +8106,7 @@
       "context_sentence": "17/2/2011 tarihli ve 6114 sayılı Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığının Teşkilat ve Görevleri Hakkında Kanunun 6 ncı maddesinin dokuzuncu fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:451",
+      "id": "ATIF:KANUN:657:450",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:19",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8142,7 +8124,7 @@
       "context_sentence": "16/5/2012 tarihli ve 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanunun 8 inci maddesinin dördüncü fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:452",
+      "id": "ATIF:KANUN:657:451",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:20",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8160,7 +8142,7 @@
       "context_sentence": "27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararnamenin ek 6 ncı maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:453",
+      "id": "ATIF:KANUN:657:452",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:21",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8178,7 +8160,7 @@
       "context_sentence": "27/10/1989 tarihli ve 388 sayılı Güneydoğu Anadolu Projesi Bölge Kalkınma İdaresi Teşkilatının Kuruluş ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 6 ncı maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:454",
+      "id": "ATIF:KANUN:657:453",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:22",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8196,7 +8178,7 @@
       "context_sentence": "3/6/2011 tarihli ve 642 sayılı Doğu Anadolu Projesi, Doğu Karadeniz Projesi ve Konya Ovası Projesi Bölge Kalkınma İdaresi Başkanlıklarının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 5 inci maddesinin üçüncü fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:455",
+      "id": "ATIF:KANUN:657:454",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:23",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8214,7 +8196,7 @@
       "context_sentence": "29/6/2011 tarihli ve 644 sayılı Çevre ve Şehircilik Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 36/A maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:456",
+      "id": "ATIF:KANUN:657:455",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:1:BENT:24",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8232,7 +8214,7 @@
       "context_sentence": "24/11/2011 tarihli ve 656 sayılı Türk İşbirliği ve Koordinasyon Ajansı Başkanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 16 ncı maddesinin yedinci fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:457",
+      "id": "ATIF:KANUN:657:456",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:2:BENT:B",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8250,7 +8232,7 @@
       "context_sentence": "İl özel idaresi, belediye ve bağlı kuruluşları ile mahalli idare birliklerinde 3/7/2005 tarihli ve 5393 sayılı Belediye Kanununun 49 uncu maddesinin üçüncü fıkrası çerçevesinde 25/6/2013 tarihi itibarıyla çalışmakta olan ve 48 inci maddede belirtilen genel şartları taşıyanlardan, bu maddenin yürürlüğe girdiği tarihten itibaren otuz gün içinde yazıl"
     },
     {
-      "id": "ATIF:KANUN:657:458",
+      "id": "ATIF:KANUN:657:457",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:2:BENT:B",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8268,7 +8250,7 @@
       "context_sentence": "İl özel idaresi, belediye ve bağlı kuruluşları ile mahalli idare birliklerinde 3/7/2005 tarihli ve 5393 sayılı Belediye Kanununun 49 uncu maddesinin üçüncü fıkrası çerçevesinde 25/6/2013 tarihi itibarıyla çalışmakta olan ve 48 inci maddede belirtilen genel şartları taşıyanlardan, bu maddenin yürürlüğe girdiği tarihten itibaren otuz gün içinde yazıl"
     },
     {
-      "id": "ATIF:KANUN:657:459",
+      "id": "ATIF:KANUN:657:458",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:2:BENT:C",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8286,7 +8268,7 @@
       "context_sentence": "Türkiye Radyo ve Televizyon Kurumunda 11/11/1983 tarihli ve 2954 sayılı Kanunun 50 nci maddesinin birinci fıkrasının (ı) bendi ile geçici 12 nci maddesi çerçevesinde 25/6/2013 tarihi itibarıyla sözleşmeli personel pozisyonlarında çalışmakta olan ve Türkiye Radyo-Televizyon Kurumunda Memur Statüsünde İstihdam Edilen Personel Yönetmeliğinin 37 nci ma"
     },
     {
-      "id": "ATIF:KANUN:657:460",
+      "id": "ATIF:KANUN:657:459",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:2:BENT:C",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8304,7 +8286,7 @@
       "context_sentence": "Türkiye Radyo ve Televizyon Kurumunda 11/11/1983 tarihli ve 2954 sayılı Kanunun 50 nci maddesinin birinci fıkrasının (ı) bendi ile geçici 12 nci maddesi çerçevesinde 25/6/2013 tarihi itibarıyla sözleşmeli personel pozisyonlarında çalışmakta olan ve Türkiye Radyo-Televizyon Kurumunda Memur Statüsünde İstihdam Edilen Personel Yönetmeliğinin 37 nci ma"
     },
     {
-      "id": "ATIF:KANUN:657:461",
+      "id": "ATIF:KANUN:657:460",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:41:FIKRA:2:BENT:C",
       "source_madde_id": "KANUN:657:GECICI_MADDE:41",
@@ -8322,7 +8304,7 @@
       "context_sentence": "Türkiye Radyo ve Televizyon Kurumunda 11/11/1983 tarihli ve 2954 sayılı Kanunun 50 nci maddesinin birinci fıkrasının (ı) bendi ile geçici 12 nci maddesi çerçevesinde 25/6/2013 tarihi itibarıyla sözleşmeli personel pozisyonlarında çalışmakta olan ve Türkiye Radyo-Televizyon Kurumunda Memur Statüsünde İstihdam Edilen Personel Yönetmeliğinin 37 nci ma"
     },
     {
-      "id": "ATIF:KANUN:657:462",
+      "id": "ATIF:KANUN:657:461",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:1",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8340,7 +8322,7 @@
       "context_sentence": "Bu Kanunun 4 üncü maddesinin (B) fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:463",
+      "id": "ATIF:KANUN:657:462",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:2",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8358,7 +8340,7 @@
       "context_sentence": "22/6/1965 tarihli ve 633 sayılı Diyanet İşleri Başkanlığı Kuruluş ve Görevleri Hakkında Kanunun 10/A maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:464",
+      "id": "ATIF:KANUN:657:463",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:3",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8376,7 +8358,7 @@
       "context_sentence": "2876 sayılı Kanunun 97 nci maddesinin birinci fıkrasının (a) bendi,"
     },
     {
-      "id": "ATIF:KANUN:657:465",
+      "id": "ATIF:KANUN:657:464",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:4",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8394,7 +8376,7 @@
       "context_sentence": "2985 sayılı Kanunun ek 3 üncü maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:466",
+      "id": "ATIF:KANUN:657:465",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:5",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8412,7 +8394,7 @@
       "context_sentence": "Mülga 3056 sayılı Kanunun 35 inci maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:467",
+      "id": "ATIF:KANUN:657:466",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:6",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8430,7 +8412,7 @@
       "context_sentence": "3238 sayılı Kanunun ek 2 nci maddesinin birinci fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:468",
+      "id": "ATIF:KANUN:657:467",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:7",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8448,15 +8430,15 @@
       "context_sentence": "3289 sayılı Kanunun 30 uncu maddesinin mülga birinci fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:469",
+      "id": "ATIF:KANUN:657:468",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:7",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
       "target_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -8466,7 +8448,7 @@
       "context_sentence": "3289 sayılı Kanunun 30 uncu maddesinin mülga birinci fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:470",
+      "id": "ATIF:KANUN:657:469",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:8",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8484,7 +8466,7 @@
       "context_sentence": "4924 sayılı Kanun,"
     },
     {
-      "id": "ATIF:KANUN:657:471",
+      "id": "ATIF:KANUN:657:470",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:9",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8502,7 +8484,7 @@
       "context_sentence": "5000 sayılı Kanunun mülga 26 ncı maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:472",
+      "id": "ATIF:KANUN:657:471",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:10",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8520,7 +8502,7 @@
       "context_sentence": "5345 sayılı Kanunun 29 uncu maddesinin yedinci fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:473",
+      "id": "ATIF:KANUN:657:472",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:11",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8538,15 +8520,15 @@
       "context_sentence": "5431 sayılı Kanunun 25 inci maddesinin mülga birinci fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:474",
+      "id": "ATIF:KANUN:657:473",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:11",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
       "target_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1",
       "target_norm_id": "KANUN:657",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -8556,7 +8538,7 @@
       "context_sentence": "5431 sayılı Kanunun 25 inci maddesinin mülga birinci fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:475",
+      "id": "ATIF:KANUN:657:474",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:12",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8574,7 +8556,7 @@
       "context_sentence": "5502 sayılı Kanunun 28 inci maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:476",
+      "id": "ATIF:KANUN:657:475",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:13",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8592,7 +8574,7 @@
       "context_sentence": "5978 sayılı Kanunun mülga 21 inci maddesinin üçüncü fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:477",
+      "id": "ATIF:KANUN:657:476",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:14",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8610,7 +8592,7 @@
       "context_sentence": "6114 sayılı Kanunun 6 ncı maddesinin dokuzuncu fıkrasının mülga birinci cümlesi,"
     },
     {
-      "id": "ATIF:KANUN:657:478",
+      "id": "ATIF:KANUN:657:477",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:15",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8628,7 +8610,7 @@
       "context_sentence": "6306 sayılı Kanunun 8 inci maddesinin dördüncü fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:479",
+      "id": "ATIF:KANUN:657:478",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:16",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8646,7 +8628,7 @@
       "context_sentence": "375 sayılı Kanun Hükmünde Kararnamenin ek 6 ncı ve ek 26 ncı maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:480",
+      "id": "ATIF:KANUN:657:479",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:17",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8664,7 +8646,7 @@
       "context_sentence": "388 sayılı Kanun Hükmünde Kararnamenin 6 ncı maddesinin üçüncü fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:481",
+      "id": "ATIF:KANUN:657:480",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:18",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8682,7 +8664,7 @@
       "context_sentence": "642 sayılı Kanun Hükmünde Kararnamenin 5 inci maddesinin üçüncü fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:482",
+      "id": "ATIF:KANUN:657:481",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:19",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8700,7 +8682,7 @@
       "context_sentence": "Mülga 644 sayılı Kanun Hükmünde Kararnamenin 36/A maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:483",
+      "id": "ATIF:KANUN:657:482",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:20",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8718,7 +8700,7 @@
       "context_sentence": "25/8/2011 tarihli ve 652 sayılı Özel Barınma Hizmeti Veren Kurumlar ve Bazı Düzenlemeler Hakkında Kanun Hükmünde Kararnamenin ek 4 üncü maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:484",
+      "id": "ATIF:KANUN:657:483",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:21",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8736,7 +8718,7 @@
       "context_sentence": "11/10/2011 tarihli ve 663 sayılı Sağlık Alanında Bazı Düzenlemeler Hakkında Kanun Hükmünde Kararnamenin 45/A maddesi,"
     },
     {
-      "id": "ATIF:KANUN:657:485",
+      "id": "ATIF:KANUN:657:484",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:1:BENT:22",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8754,7 +8736,7 @@
       "context_sentence": "656 sayılı Kanun Hükmünde Kararnamenin mülga 16 ncı maddesinin yedinci fıkrası,"
     },
     {
-      "id": "ATIF:KANUN:657:486",
+      "id": "ATIF:KANUN:657:485",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:2:BENT:B",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8772,7 +8754,7 @@
       "context_sentence": "İl özel idaresi, belediye ve bağlı kuruluşları ile mahalli idare birliklerinde 5393 sayılı Kanunun 49 uncu maddesinin üçüncü fıkrası çerçevesinde 28/11/2022 tarihi itibarıyla çalışmakta olanlardan bu maddenin yürürlüğe girdiği tarihte sözleşmesi devam eden ve 48 inci maddede belirtilen genel şartları taşıyanlardan bu maddenin yürürlüğe girdiği tari"
     },
     {
-      "id": "ATIF:KANUN:657:487",
+      "id": "ATIF:KANUN:657:486",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:2:BENT:B",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8790,7 +8772,7 @@
       "context_sentence": "İl özel idaresi, belediye ve bağlı kuruluşları ile mahalli idare birliklerinde 5393 sayılı Kanunun 49 uncu maddesinin üçüncü fıkrası çerçevesinde 28/11/2022 tarihi itibarıyla çalışmakta olanlardan bu maddenin yürürlüğe girdiği tarihte sözleşmesi devam eden ve 48 inci maddede belirtilen genel şartları taşıyanlardan bu maddenin yürürlüğe girdiği tari"
     },
     {
-      "id": "ATIF:KANUN:657:488",
+      "id": "ATIF:KANUN:657:487",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:2:BENT:C",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8808,7 +8790,7 @@
       "context_sentence": "5258 sayılı Kanunun 3 üncü maddesinin ikinci fıkrasının son cümlesi kapsamında Sağlık Bakanlığıyla imzalanan sözleşmeye dayalı olarak 28/11/2022 tarihi itibarıyla çalışmakta olanlardan bu maddenin yürürlüğe girdiği tarihte sözleşmesi devam eden ve 48 inci maddede belirtilen genel şartları taşıyanlardan bu maddenin yürürlüğe girdiği tarihten itibare"
     },
     {
-      "id": "ATIF:KANUN:657:489",
+      "id": "ATIF:KANUN:657:488",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:2:BENT:C",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8826,7 +8808,7 @@
       "context_sentence": "5258 sayılı Kanunun 3 üncü maddesinin ikinci fıkrasının son cümlesi kapsamında Sağlık Bakanlığıyla imzalanan sözleşmeye dayalı olarak 28/11/2022 tarihi itibarıyla çalışmakta olanlardan bu maddenin yürürlüğe girdiği tarihte sözleşmesi devam eden ve 48 inci maddede belirtilen genel şartları taşıyanlardan bu maddenin yürürlüğe girdiği tarihten itibare"
     },
     {
-      "id": "ATIF:KANUN:657:490",
+      "id": "ATIF:KANUN:657:489",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:2:BENT:Ç",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8844,7 +8826,7 @@
       "context_sentence": "8/3/2011 tarihli ve 6172 sayılı Sulama Birlikleri Kanununun geçici 1 inci maddesinin üçüncü fıkrası çerçevesinde 28/11/2022 tarihi itibarıyla çalışmakta olan ve 48 inci maddede belirtilen genel şartları taşıyanlardan bu maddenin yürürlüğe girdiği tarihten itibaren otuz gün içinde yazılı olarak başvuranlar, Devlet Su İşleri Genel Müdürlüğü bölge müd"
     },
     {
-      "id": "ATIF:KANUN:657:491",
+      "id": "ATIF:KANUN:657:490",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:48:FIKRA:2:BENT:Ç",
       "source_madde_id": "KANUN:657:GECICI_MADDE:48",
@@ -8862,7 +8844,7 @@
       "context_sentence": "8/3/2011 tarihli ve 6172 sayılı Sulama Birlikleri Kanununun geçici 1 inci maddesinin üçüncü fıkrası çerçevesinde 28/11/2022 tarihi itibarıyla çalışmakta olan ve 48 inci maddede belirtilen genel şartları taşıyanlardan bu maddenin yürürlüğe girdiği tarihten itibaren otuz gün içinde yazılı olarak başvuranlar, Devlet Su İşleri Genel Müdürlüğü bölge müd"
     },
     {
-      "id": "ATIF:KANUN:657:492",
+      "id": "ATIF:KANUN:657:491",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:50:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:GECICI_MADDE:50",
@@ -8880,7 +8862,7 @@
       "context_sentence": "Solist sanatçı ve sanatçılar; ek geçici 12 nci, ek geçici 14 üncü ve ek geçici 16 ncı maddeler ile kurumlarının özel mevzuat hükümleri kapsamında durumlarına uygun sanatçı pozisyonlarına,"
     },
     {
-      "id": "ATIF:KANUN:657:493",
+      "id": "ATIF:KANUN:657:492",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:50:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:GECICI_MADDE:50",
@@ -8898,7 +8880,7 @@
       "context_sentence": "Sahne üstü ve gerisinde görev yapan personel; ek geçici 12 nci, ek geçici 14 üncü ve ek geçici 16 ncı maddeler ile kurumlarının özel mevzuat hükümleri kapsamında; 10/6/1949 tarihli ve 5441 sayılı Devlet Tiyatroları Personeli Hakkında Kanunun 5 inci maddesinin (B) ve (C) fıkraları ile 14/7/1970 tarihli ve 1309 sayılı Devlet Opera ve Balesi Personeli"
     },
     {
-      "id": "ATIF:KANUN:657:494",
+      "id": "ATIF:KANUN:657:493",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:50:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:GECICI_MADDE:50",
@@ -8916,7 +8898,7 @@
       "context_sentence": "Sahne üstü ve gerisinde görev yapan personel; ek geçici 12 nci, ek geçici 14 üncü ve ek geçici 16 ncı maddeler ile kurumlarının özel mevzuat hükümleri kapsamında; 10/6/1949 tarihli ve 5441 sayılı Devlet Tiyatroları Personeli Hakkında Kanunun 5 inci maddesinin (B) ve (C) fıkraları ile 14/7/1970 tarihli ve 1309 sayılı Devlet Opera ve Balesi Personeli"
     },
     {
-      "id": "ATIF:KANUN:657:495",
+      "id": "ATIF:KANUN:657:494",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:GECICI_MADDE:50:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:GECICI_MADDE:50",
@@ -8934,7 +8916,7 @@
       "context_sentence": "Sahne üstü ve gerisinde görev yapan personel; ek geçici 12 nci, ek geçici 14 üncü ve ek geçici 16 ncı maddeler ile kurumlarının özel mevzuat hükümleri kapsamında; 10/6/1949 tarihli ve 5441 sayılı Devlet Tiyatroları Personeli Hakkında Kanunun 5 inci maddesinin (B) ve (C) fıkraları ile 14/7/1970 tarihli ve 1309 sayılı Devlet Opera ve Balesi Personeli"
     },
     {
-      "id": "ATIF:KANUN:657:496",
+      "id": "ATIF:KANUN:657:495",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:2",
@@ -8952,7 +8934,7 @@
       "context_sentence": "Başlangıç derece ve kademesi olarak 1/3/1975 tarihindeki öğrenim durumuna göre 36 ncı maddede tesbit olunan hizmete giriş derece ve kademesi esas alınır"
     },
     {
-      "id": "ATIF:KANUN:657:497",
+      "id": "ATIF:KANUN:657:496",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:2",
@@ -8970,7 +8952,7 @@
       "context_sentence": "18 yaşın bitirilmesinden sonra, 87 nci maddede belirtilen kurumlarda geçen başarılı hizmet süreleri değerlendirilir"
     },
     {
-      "id": "ATIF:KANUN:657:498",
+      "id": "ATIF:KANUN:657:497",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:1:BENT:C_2",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:2",
@@ -8988,7 +8970,7 @@
       "context_sentence": "Hazırlık kıtası ile okul dönemi dahil yedek subaylıkta (Muvazzaflık dışında geçen süre dahil), yedek subay öğretmenlikte, muvazzaf ve ihtiyat erlikte, (84 üncü madde hükümleri saklıdır.)"
     },
     {
-      "id": "ATIF:KANUN:657:499",
+      "id": "ATIF:KANUN:657:498",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:1:BENT:E",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:2",
@@ -9006,7 +8988,7 @@
       "context_sentence": "Teknik hizmetler sınıfı, sağlık hizmetleri ve yardımcı sağlık hizmetleri sınıfında bulunanlar ile bu sınıflara girecek nitelikte olanların yurt içinde veya yurt dışında 87 nci madde kapsamına girmeyen yerlerde, (12 yılı geçmemek üzere, meslekleri ile ilgili hizmetlerin 3/4'ü),"
     },
     {
-      "id": "ATIF:KANUN:657:500",
+      "id": "ATIF:KANUN:657:499",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:1:BENT:C_3",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:2",
@@ -9024,7 +9006,7 @@
       "context_sentence": "7163, 1323, 1134, 4273, 4454, 4489, 5442, 2556 ve 5931 sayılı Kanunlardan veya benzer nitelikteki hükümleri taşıyan kanunlardan yararlanmak suretiyle kazanılan kıdemler,"
     },
     {
-      "id": "ATIF:KANUN:657:501",
+      "id": "ATIF:KANUN:657:500",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:1:BENT:C_3",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:2",
@@ -9042,7 +9024,7 @@
       "context_sentence": "7163, 1323, 1134, 4273, 4454, 4489, 5442, 2556 ve 5931 sayılı Kanunlardan veya benzer nitelikteki hükümleri taşıyan kanunlardan yararlanmak suretiyle kazanılan kıdemler,"
     },
     {
-      "id": "ATIF:KANUN:657:502",
+      "id": "ATIF:KANUN:657:501",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:1:BENT:E_2",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:2",
@@ -9060,7 +9042,7 @@
       "context_sentence": "36 ncı maddenin (A) bendinin çeşitli fıkralarında kademe veya derece verilmesi öngörülen durumları bu fıkralardaki esaslar dairesinde 1/3/1975 tarihinden önce ibraz etmiş bulunanlara sözü edilen hükümler uyarınca durumlarına göre verilmesi gereken derece ve kademeler, bu maddenin (B) fıkrasındaki süreler ayrıca eklenir"
     },
     {
-      "id": "ATIF:KANUN:657:503",
+      "id": "ATIF:KANUN:657:502",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:2:BENT:İ",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:2",
@@ -9078,7 +9060,7 @@
       "context_sentence": "Bu kanunun 92 nci maddesinin 6 ncı fıkrası hükmü mahfuzdur"
     },
     {
-      "id": "ATIF:KANUN:657:504",
+      "id": "ATIF:KANUN:657:503",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:4:BENT:B",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:2",
@@ -9096,7 +9078,7 @@
       "context_sentence": "T.C. Emekli Sandığı Kanunu hükümlerine göre emeklilik keseneğine esas aylıkları, (87 nci maddeye tabi kurumlar dışında sigorta primi ödenmek suretiyle geçen süreler nedeniyle emeklilik keseneğine esas aylıkta yapılan yükselmeler hariç),"
     },
     {
-      "id": "ATIF:KANUN:657:505",
+      "id": "ATIF:KANUN:657:504",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:9:FIKRA:2:BENT:A",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:9",
@@ -9114,7 +9096,7 @@
       "context_sentence": "Söz konusu kurumlar bu Kanunun yürürlüğe girdiği tarihten itibaren hizmetlerinin gerektirdiği görevler için 657 sayılı Kanunun 36 ncı maddesinde belirtilen sınıflara göre ve 35 inci maddedeki esaslar dairesinde kadrolarını tespit ederler"
     },
     {
-      "id": "ATIF:KANUN:657:506",
+      "id": "ATIF:KANUN:657:505",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:9:FIKRA:2:BENT:A",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:9",
@@ -9132,7 +9114,7 @@
       "context_sentence": "Söz konusu kurumlar bu Kanunun yürürlüğe girdiği tarihten itibaren hizmetlerinin gerektirdiği görevler için 657 sayılı Kanunun 36 ncı maddesinde belirtilen sınıflara göre ve 35 inci maddedeki esaslar dairesinde kadrolarını tespit ederler"
     },
     {
-      "id": "ATIF:KANUN:657:507",
+      "id": "ATIF:KANUN:657:506",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:12:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:12",
@@ -9150,7 +9132,7 @@
       "context_sentence": "14/7/1970 tarihli ve 1309 sayılı Kanunun 12 nci maddesi ile 14/7/1970 tarih ve 1310 Sayılı Kanunun 10 uncu maddesinde idari sözleşme ücret limitleri aşağıdaki tutarlara yükseltilmiştir"
     },
     {
-      "id": "ATIF:KANUN:657:508",
+      "id": "ATIF:KANUN:657:507",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:12:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:12",
@@ -9168,7 +9150,7 @@
       "context_sentence": "14/7/1970 tarihli ve 1309 sayılı Kanunun 12 nci maddesi ile 14/7/1970 tarih ve 1310 Sayılı Kanunun 10 uncu maddesinde idari sözleşme ücret limitleri aşağıdaki tutarlara yükseltilmiştir"
     },
     {
-      "id": "ATIF:KANUN:657:509",
+      "id": "ATIF:KANUN:657:508",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:12:FIKRA:6:BENT:D",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:12",
@@ -9186,7 +9168,7 @@
       "context_sentence": "Devlet Tiyatro, Opera ve Balesinin (A) bendinde tespit edilen personelin dışında kalan personeli hakkında Devlet Memurları Kanununun (1327 Sayılı Kanunun 90 ıncı maddesiyle eklenen ek geçici 20 nci maddesi hükümleri hariç) bütün hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:510",
+      "id": "ATIF:KANUN:657:509",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:12:FIKRA:6:BENT:D",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:12",
@@ -9204,7 +9186,7 @@
       "context_sentence": "Devlet Tiyatro, Opera ve Balesinin (A) bendinde tespit edilen personelin dışında kalan personeli hakkında Devlet Memurları Kanununun (1327 Sayılı Kanunun 90 ıncı maddesiyle eklenen ek geçici 20 nci maddesi hükümleri hariç) bütün hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:511",
+      "id": "ATIF:KANUN:657:510",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:EK_GECICI_MADDE:13:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:EK_GECICI_MADDE:13",
@@ -9222,7 +9204,7 @@
       "context_sentence": "Teknik bünyeye dahil stajyer ve sanatkarların sözleşme ücretleri ve emeklilik keseneğine esas aylıkları bakımından başlangıç ve en son yükselebilecekleri derece ve kademeleri hakkında, bu Kanunun ek geçici 12 nci maddesinin (A) bendi ile (B) bendinde tesbit edilen taban ve tavan rakamları uygulanır"
     },
     {
-      "id": "ATIF:KANUN:657:512",
+      "id": "ATIF:KANUN:657:511",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9240,7 +9222,7 @@
       "context_sentence": "31/3/1926 tarih ve 788 sayılı Kanun ile ek ve tadilleri (238 inci maddenin 3 ve 4 üncü fıkralarında söz konusu edilen maddelerin düzenlediği konularla ilgili hükümler, bu Kanunun yürürlüğe girdiği tarihi izliyen mali yıl başına kadar saklı kalmak şartiyle) bu Kanunun yürürlüğe girdiği tarihte;"
     },
     {
-      "id": "ATIF:KANUN:657:513",
+      "id": "ATIF:KANUN:657:512",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9258,7 +9240,7 @@
       "context_sentence": "20/6/1927 tarih ve 1108 sayılı, 30/6/1939 tarih ve 3656 sayılı, 28/2/1959 tarih ve 7244 sayılı kanunlarla bu kanunların ek ve tadilleri, 23 Temmuz 1965 tarihinden evvel ve sonra yürürlüğe giren teşkilat kanunları ile diğer kanunların bu kanuna aykırı hükümleri ve Devlet memurlarının hizmet şartlarını, niteliklerini,atanma ve yetiştirilmelerini, ile"
     },
     {
-      "id": "ATIF:KANUN:657:514",
+      "id": "ATIF:KANUN:657:513",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9276,7 +9258,7 @@
       "context_sentence": "Ancak, Atom Enerjisi Komisyonunda hangi hizmetlerin 234 sayılı Kanun hükumleri uyarınca sözleşme ile yürütülmesine devam olunacağı Atom Enerjisi Komisyonunun teklifi üzerine Maliye Bakanlığı ile Devlet Personel Başkanlığının mütalaası alınmak suretiyle Bakanlar Kurulunca tespit olunur"
     },
     {
-      "id": "ATIF:KANUN:657:515",
+      "id": "ATIF:KANUN:657:514",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:1:BENT:D",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9294,7 +9276,7 @@
       "context_sentence": "1211 sayılı Türkiye Cumhuriyet Merkez Bankası Kanunu hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:516",
+      "id": "ATIF:KANUN:657:515",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:1:BENT:E",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9312,7 +9294,7 @@
       "context_sentence": "30/9/1960 tarihli ve 91 sayılı Kanunun 17 ve 19 uncu maddeleri, 12/10/1960 tarihli ve 99 sayılı Kanunun 1 inci maddesi, 933 sayılı Kanunun 4 ve 8 inci maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:517",
+      "id": "ATIF:KANUN:657:516",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:1:BENT:E",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9330,7 +9312,7 @@
       "context_sentence": "30/9/1960 tarihli ve 91 sayılı Kanunun 17 ve 19 uncu maddeleri, 12/10/1960 tarihli ve 99 sayılı Kanunun 1 inci maddesi, 933 sayılı Kanunun 4 ve 8 inci maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:518",
+      "id": "ATIF:KANUN:657:517",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:1:BENT:E",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9348,7 +9330,7 @@
       "context_sentence": "30/9/1960 tarihli ve 91 sayılı Kanunun 17 ve 19 uncu maddeleri, 12/10/1960 tarihli ve 99 sayılı Kanunun 1 inci maddesi, 933 sayılı Kanunun 4 ve 8 inci maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:519",
+      "id": "ATIF:KANUN:657:518",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:1:BENT:E",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9366,7 +9348,7 @@
       "context_sentence": "30/9/1960 tarihli ve 91 sayılı Kanunun 17 ve 19 uncu maddeleri, 12/10/1960 tarihli ve 99 sayılı Kanunun 1 inci maddesi, 933 sayılı Kanunun 4 ve 8 inci maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:520",
+      "id": "ATIF:KANUN:657:519",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:1:BENT:E",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9384,7 +9366,7 @@
       "context_sentence": "30/9/1960 tarihli ve 91 sayılı Kanunun 17 ve 19 uncu maddeleri, 12/10/1960 tarihli ve 99 sayılı Kanunun 1 inci maddesi, 933 sayılı Kanunun 4 ve 8 inci maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:521",
+      "id": "ATIF:KANUN:657:520",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:2:BENT:F",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9402,7 +9384,7 @@
       "context_sentence": "Toprak ve Tarım Reformu Kanununun 189, 191, 192, 193, 195, 197, 199 ve 200 üncü maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:522",
+      "id": "ATIF:KANUN:657:521",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:2:BENT:F",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9420,7 +9402,7 @@
       "context_sentence": "Toprak ve Tarım Reformu Kanununun 189, 191, 192, 193, 195, 197, 199 ve 200 üncü maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:523",
+      "id": "ATIF:KANUN:657:522",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:2:BENT:F",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9438,7 +9420,7 @@
       "context_sentence": "Toprak ve Tarım Reformu Kanununun 189, 191, 192, 193, 195, 197, 199 ve 200 üncü maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:524",
+      "id": "ATIF:KANUN:657:523",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:2:BENT:F",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9456,7 +9438,7 @@
       "context_sentence": "Toprak ve Tarım Reformu Kanununun 189, 191, 192, 193, 195, 197, 199 ve 200 üncü maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:525",
+      "id": "ATIF:KANUN:657:524",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:2:BENT:F",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9474,7 +9456,7 @@
       "context_sentence": "Toprak ve Tarım Reformu Kanununun 189, 191, 192, 193, 195, 197, 199 ve 200 üncü maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:526",
+      "id": "ATIF:KANUN:657:525",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:2:BENT:F",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9492,7 +9474,7 @@
       "context_sentence": "Toprak ve Tarım Reformu Kanununun 189, 191, 192, 193, 195, 197, 199 ve 200 üncü maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:527",
+      "id": "ATIF:KANUN:657:526",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:2:BENT:F",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9510,7 +9492,7 @@
       "context_sentence": "Toprak ve Tarım Reformu Kanununun 189, 191, 192, 193, 195, 197, 199 ve 200 üncü maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:528",
+      "id": "ATIF:KANUN:657:527",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:MADDE:237:FIKRA:2:BENT:F",
       "source_madde_id": "KANUN:657:MADDE:237",
@@ -9528,7 +9510,7 @@
       "context_sentence": "Toprak ve Tarım Reformu Kanununun 189, 191, 192, 193, 195, 197, 199 ve 200 üncü maddeleri hükümleri saklıdır"
     },
     {
-      "id": "ATIF:KANUN:657:529",
+      "id": "ATIF:KANUN:657:528",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:3:BENT:B",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4",
@@ -9546,7 +9528,7 @@
       "context_sentence": "Ulaştığı derece 31/5/1973 tarihinde işgal etmekte olduğu kadro derecesinin altında olan Devlet Memuru hakkında bu Kararnamenin geçici 2 nci maddesine göre işlem yapılır"
     },
     {
-      "id": "ATIF:KANUN:657:530",
+      "id": "ATIF:KANUN:657:529",
       "source_norm_id": "KANUN:657",
       "source_node_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4:FIKRA:4:BENT:B",
       "source_madde_id": "KANUN:657:ISLENEMEYEN:KHK_5:GECICI_MADDE:4",

@@ -8,7 +8,8 @@
     "external_stub_citations": 5,
     "needs_llm_review": 1,
     "by_type": {
-      "YOLLAMA": 10
+      "YOLLAMA": 8,
+      "YAPTIRIM": 2
     },
     "by_status": {
       "RESOLVED": 7,
@@ -97,8 +98,8 @@
       "target_id": "KANUN:5188:MADDE:19",
       "target_norm_id": "KANUN:5188",
       "target_is_stub": true,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "YAPTIRIM",
+      "edge_type": "SANCTIONS_BY",
       "resolution_status": "RESOLVED_STUB",
       "guven": 0.9,
       "needs_llm_review": false,
@@ -115,8 +116,8 @@
       "target_id": "KANUN:5188:MADDE:20",
       "target_norm_id": "KANUN:5188",
       "target_is_stub": true,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "YAPTIRIM",
+      "edge_type": "SANCTIONS_BY",
       "resolution_status": "RESOLVED_STUB",
       "guven": 0.9,
       "needs_llm_review": false,

@@ -71,22 +71,21 @@
   {
     "norm_id": "KANUN:2920",
     "file_id": "kanun_2920",
-    "total_citations": 96,
-    "internal_same_norm": 67,
+    "total_citations": 102,
+    "internal_same_norm": 62,
     "cross_among_16_norms": 6,
-    "external_stub_citations": 21,
-    "needs_llm_review": 7,
+    "external_stub_citations": 32,
+    "needs_llm_review": 2,
     "by_type": {
-      "YOLLAMA": 87,
+      "YOLLAMA": 93,
       "YAPTIRIM": 3,
       "YETKI": 2,
       "ISTISNA": 3,
       "TANIM": 1
     },
     "by_status": {
-      "RESOLVED": 83,
-      "RESOLVED_STUB": 6,
-      "PARTIAL_NORM_FALLBACK": 5,
+      "RESOLVED": 84,
+      "RESOLVED_STUB": 16,
       "UNRESOLVED": 2
     }
   },
@@ -147,20 +146,19 @@
     "internal_same_norm": 139,
     "cross_among_16_norms": 10,
     "external_stub_citations": 36,
-    "needs_llm_review": 5,
+    "needs_llm_review": 4,
     "by_type": {
-      "YOLLAMA": 135,
-      "ISTISNA": 31,
-      "YETKI": 6,
-      "GECICI_UYGULAMA": 17
+      "YOLLAMA": 132,
+      "ISTISNA": 30,
+      "YETKI": 4,
+      "GECICI_UYGULAMA": 23
     },
     "by_status": {
-      "RESOLVED": 159,
+      "RESOLVED": 160,
       "RESOLVED_STUB": 19,
       "PARTIAL_FIKRA_FALLBACK": 1,
       "PARTIAL_MADDE_FALLBACK": 5,
-      "UNRESOLVED": 4,
-      "PARTIAL_NORM_FALLBACK": 1
+      "UNRESOLVED": 4
     }
   },
   {
@@ -172,10 +170,10 @@
     "external_stub_citations": 8,
     "needs_llm_review": 2,
     "by_type": {
-      "YOLLAMA": 68,
+      "YOLLAMA": 64,
       "TANIM": 2,
-      "ISTISNA": 15,
-      "GECICI_UYGULAMA": 1
+      "ISTISNA": 14,
+      "GECICI_UYGULAMA": 6
     },
     "by_status": {
       "RESOLVED": 80,
@@ -187,24 +185,23 @@
   {
     "norm_id": "KANUN:4749",
     "file_id": "kanun_4749",
-    "total_citations": 171,
-    "internal_same_norm": 95,
+    "total_citations": 172,
+    "internal_same_norm": 93,
     "cross_among_16_norms": 22,
-    "external_stub_citations": 45,
-    "needs_llm_review": 10,
+    "external_stub_citations": 48,
+    "needs_llm_review": 9,
     "by_type": {
-      "YOLLAMA": 111,
-      "YETKI": 9,
-      "ISTISNA": 23,
-      "GECICI_UYGULAMA": 27,
+      "YOLLAMA": 96,
+      "YETKI": 8,
+      "ISTISNA": 19,
+      "GECICI_UYGULAMA": 48,
       "YAPTIRIM": 1
     },
     "by_status": {
       "RESOLVED": 139,
       "UNRESOLVED": 9,
-      "RESOLVED_STUB": 12,
-      "PARTIAL_MADDE_FALLBACK": 10,
-      "PARTIAL_NORM_FALLBACK": 1
+      "RESOLVED_STUB": 14,
+      "PARTIAL_MADDE_FALLBACK": 10
     }
   },
   {
@@ -216,10 +213,10 @@
     "external_stub_citations": 21,
     "needs_llm_review": 22,
     "by_type": {
-      "YOLLAMA": 63,
+      "YOLLAMA": 61,
       "ISTISNA": 9,
       "YETKI": 2,
-      "GECICI_UYGULAMA": 4
+      "GECICI_UYGULAMA": 6
     },
     "by_status": {
       "RESOLVED": 50,
@@ -252,7 +249,8 @@
     "external_stub_citations": 5,
     "needs_llm_review": 1,
     "by_type": {
-      "YOLLAMA": 10
+      "YOLLAMA": 8,
+      "YAPTIRIM": 2
     },
     "by_status": {
       "RESOLVED": 7,
@@ -267,42 +265,41 @@
     "internal_same_norm": 48,
     "cross_among_16_norms": 3,
     "external_stub_citations": 36,
-    "needs_llm_review": 4,
+    "needs_llm_review": 3,
     "by_type": {
-      "YOLLAMA": 69,
+      "YOLLAMA": 67,
       "ISTISNA": 5,
       "TANIM": 2,
       "YAPTIRIM": 1,
-      "GECICI_UYGULAMA": 13
+      "GECICI_UYGULAMA": 15
     },
     "by_status": {
-      "RESOLVED": 72,
+      "RESOLVED": 73,
       "RESOLVED_STUB": 14,
-      "UNRESOLVED": 3,
-      "PARTIAL_NORM_FALLBACK": 1
+      "UNRESOLVED": 3
     }
   },
   {
     "norm_id": "KANUN:657",
     "file_id": "kanun_657",
-    "total_citations": 530,
-    "internal_same_norm": 294,
+    "total_citations": 529,
+    "internal_same_norm": 293,
     "cross_among_16_norms": 4,
     "external_stub_citations": 211,
-    "needs_llm_review": 27,
+    "needs_llm_review": 22,
     "by_type": {
-      "YOLLAMA": 424,
+      "YOLLAMA": 397,
       "ISTISNA": 17,
-      "YETKI": 9,
-      "GECICI_UYGULAMA": 80
+      "YETKI": 8,
+      "GECICI_UYGULAMA": 107
     },
     "by_status": {
-      "RESOLVED": 371,
+      "RESOLVED": 375,
       "RESOLVED_STUB": 117,
       "PARTIAL_MADDE_FALLBACK": 13,
       "UNRESOLVED": 21,
       "PARTIAL_FIKRA_FALLBACK": 2,
-      "PARTIAL_NORM_FALLBACK": 6
+      "PARTIAL_NORM_FALLBACK": 1
     }
   }
 ]

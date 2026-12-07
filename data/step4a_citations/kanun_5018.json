@@ -8,10 +8,10 @@
     "external_stub_citations": 21,
     "needs_llm_review": 22,
     "by_type": {
-      "YOLLAMA": 63,
+      "YOLLAMA": 61,
       "ISTISNA": 9,
       "YETKI": 2,
-      "GECICI_UYGULAMA": 4
+      "GECICI_UYGULAMA": 6
     },
     "by_status": {
       "RESOLVED": 50,
@@ -856,8 +856,8 @@
       "target_id": "KANUN:5018:GECICI_MADDE:5:FIKRA:3",
       "target_norm_id": "KANUN:5018",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -1090,8 +1090,8 @@
       "target_id": "KANUN:5018:GECICI_MADDE:21:FIKRA:3",
       "target_norm_id": "KANUN:5018",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
