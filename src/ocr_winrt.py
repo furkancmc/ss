@@ -88,9 +88,16 @@ foreach ($f in $files) {
     }
 
     $outLines = @()
+    $minX = ($rows | ForEach-Object { ($_ | Sort-Object X)[0].X } | Measure-Object -Minimum).Minimum
     foreach ($r in $rows) {
-        $ordered = ($r | Sort-Object X | ForEach-Object { $_.Text }) -join ' '
-        $outLines += $ordered
+        $sortedRow = $r | Sort-Object X
+        $firstX = [double]$sortedRow[0].X
+        $ordered = ($sortedRow | ForEach-Object { $_.Text }) -join ' '
+        $outLines += [PSCustomObject]@{
+            text = $ordered
+            x0 = [Math]::Round($firstX, 1)
+            indented = ($firstX -ge ($minX + 45.0))
+        }
     }
 
     $results += [PSCustomObject]@{
@@ -200,13 +207,30 @@ def run_winrt_ocr_on_pdf(
         pages_out: list[dict[str, Any]] = []
         for idx, item in enumerate(raw, start=1):
             raw_lines = item.get("lines") or []
-            if isinstance(raw_lines, str):
+            if isinstance(raw_lines, dict):
                 raw_lines = [raw_lines]
-            cleaned = [clean_ocr_line(ln) for ln in raw_lines if ln and ln.strip()]
+            parts: list[str] = []
+            first_indented = False
+            for li, entry in enumerate(raw_lines):
+                if isinstance(entry, dict):
+                    raw_t = entry.get("text", "")
+                    indented = bool(entry.get("indented", False))
+                else:
+                    raw_t = str(entry)
+                    indented = False
+                cleaned = clean_ocr_line(raw_t)
+                if not cleaned:
+                    continue
+                if not parts:
+                    first_indented = indented
+                    parts.append(cleaned)
+                else:
+                    parts.append(("\n\n" if indented else "\n") + cleaned)
             pages_out.append(
                 {
                     "page": idx,
-                    "body_text": "\n".join(cleaned),
+                    "body_text": "".join(parts),
+                    "starts_new_paragraph": first_indented,
                     "footnote_blocks": [],
                     "tables": [],
                     "superscript_count": 0,

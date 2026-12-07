@@ -238,6 +238,24 @@ def render_line_with_superscripts(
     return text, sup_count
 
 
+def detect_left_margin(doc: pymupdf.Document) -> float:
+    """Belgedeki gövde satırlarının baskın sol marj (x0) koordinatını bulur."""
+    xs: collections.Counter[float] = collections.Counter()
+    for page in doc[: min(20, len(doc))]:
+        for block in page.get_text("dict")["blocks"]:
+            if block["type"] != 0:
+                continue
+            for line in block["lines"]:
+                txt = "".join(s["text"] for s in line["spans"]).strip()
+                if txt:
+                    x0 = round(line["bbox"][0], 0)
+                    if 40.0 <= x0 <= 95.0:
+                        xs[x0] += 1
+    if not xs:
+        return 71.0
+    return xs.most_common(1)[0][0]
+
+
 def extract_digital_pdf(
     doc: pymupdf.Document, body_font_size: float
 ) -> tuple[list[dict[str, Any]], int]:
@@ -245,6 +263,8 @@ def extract_digital_pdf(
     pages_out: list[dict[str, Any]] = []
     total_sups = 0
     is_compact_template = body_font_size <= 9.5  # 3238 tarzı 9pt şablon
+    left_margin = detect_left_margin(doc)
+    indent_threshold = left_margin + 12.0  # 71 -> 83 (3238: 85/99, diğer 14 kanun: 106)
 
     # 3238'de dipnot bir sayfanın sonunda açık kalıp sonraki sayfanın başında devam edebiliyor
     carry_over_footnote = False
@@ -258,13 +278,13 @@ def extract_digital_pdf(
         fn_line_y = short_hlines[-1] if (short_hlines and not is_compact_template) else None
 
         pdict = page.get_text("dict")
-        # Gövde öğelerini (y0, text) olarak topla ki tablolar doğru dikey konuma [TABLE:id] diye girsin
-        body_items: list[tuple[float, str]] = []
+        # Gövde satırlarını (y0, x0, is_new_para, text) olarak topla
+        body_lines: list[tuple[float, float, bool, str]] = []
         footnote_lines: list[str] = []
         page_sups = 0
 
         for tbl in tables:
-            body_items.append((tbl["bbox"][1], f"[TABLE:{tbl['table_id']}]"))
+            body_lines.append((tbl["bbox"][1], left_margin, True, f"[TABLE:{tbl['table_id']}]"))
 
         # Metin bloklarını Y koordinatına göre sırala
         text_blocks = [b for b in pdict["blocks"] if b["type"] == 0]
@@ -304,43 +324,34 @@ def extract_digital_pdf(
                 elif bb[1] > 380.0 and block_max_sz <= body_font_size - 0.8:
                     is_fn_block = True
 
-                block_lines_text: list[str] = []
+                block_fn_lines: list[str] = []
                 for line in block["lines"]:
                     txt, sc = render_line_with_superscripts(
                         line, body_font_size, in_footnote=is_fn_block
                     )
                     page_sups += sc
-                    if txt:
-                        block_lines_text.append(txt)
+                    if not txt:
+                        continue
+                    if is_fn_block:
+                        block_fn_lines.append(txt)
+                    else:
+                        lx0 = line["bbox"][0]
+                        ly0 = line["bbox"][1]
+                        is_indented = lx0 >= indent_threshold
+                        body_lines.append((ly0, lx0, is_indented, txt))
 
-                if not block_lines_text:
-                    continue
-
-                joined = "\n".join(block_lines_text)
-                if is_fn_block:
-                    footnote_lines.append(joined)
-                else:
-                    body_items.append((bb[1], joined))
+                if is_fn_block and block_fn_lines:
+                    footnote_lines.append("\n".join(block_fn_lines))
             else:
                 # 3238 kompakt 9pt şablon: satır bazlı dipnot durum makinesi
-                # Dipnot: '–––––' çizgisiyle başlar; sayfa ortasındaki geniş yatay çizgi (wide_hlines)
-                # veya 'Madde X' / bent başlangıcıyla biter.
                 for line in block["lines"]:
                     ly0 = line["bbox"][1]
+                    lx0 = line["bbox"][0]
                     raw_line_text = "".join(s["text"] for s in line["spans"]).strip()
                     if not raw_line_text:
                         continue
 
-                    # Eğer önceki satır dipnot modundaysa ve aradan tam genişlik çizgi geçtiyse dipnot biter
-                    if in_compact_fn and any(ly0 > wy for wy in wide_hlines):
-                        # Bu çizgiyi tükettik mi diye kontrol etmek için sadece satırın hemen üstündeki çizgilere bak
-                        # Eğer satır 'Madde ' veya bent/başlık gibi yeni hükümle başlıyorsa kesin çık
-                        pass
-
-                    # Geniş yatay çizginin hemen altında dipnot kapanır (3238 p1 y=447, p2 y=139 ve y=489.6)
                     if in_compact_fn:
-                        # Eğer bu satırla bir önceki satır arasında geniş çizgi varsa veya
-                        # satır açıkça yeni bir Madde/başlık başlatıyorsa dipnottan çık
                         if re.match(
                             r"^(?:Madde\s+\d|Ek\s+Madde|Geçici\s+Madde|Savunma\s+Sanayii\s+İcra|[a-zçğıöşü]\)\s)",
                             raw_line_text,
@@ -355,7 +366,6 @@ def extract_digital_pdf(
                             footnote_lines.append(cleaned_after_dash)
                         continue
 
-                    # 3238 p1 özel: künye bloğundaki (1)/(2) dipnotları 8.0pt ile başlar
                     line_sizes = [
                         round(s["size"], 1) for s in line["spans"] if s["text"].strip()
                     ]
@@ -376,23 +386,42 @@ def extract_digital_pdf(
 
                     if in_compact_fn:
                         footnote_lines.append(txt)
-                        # Eğer bu satırdan hemen sonra (0..18pt aşağıda) bir wide_hline varsa dipnot kapanır
                         if any(0 <= (wy - line["bbox"][3]) <= 22.0 for wy in wide_hlines):
                             in_compact_fn = False
                     else:
-                        body_items.append((ly0, txt))
+                        is_indented = lx0 >= indent_threshold
+                        body_lines.append((ly0, lx0, is_indented, txt))
 
         carry_over_footnote = in_compact_fn if is_compact_template else False
 
-        # Gövde öğelerini dikey sıraya koy
-        body_items.sort(key=lambda x: x[0])
-        page_body = "\n".join(item[1] for item in body_items if item[1].strip())
+        # Gövde satırlarını dikey sıraya koy ve x0 girintisine göre paragrafları (\n\n) koru
+        body_lines.sort(key=lambda x: (x[0], x[1]))
+        starts_new_para = bool(body_lines and body_lines[0][2])
+        reconstructed: list[str] = []
+        prev_y0: float | None = None
+        for ly0, lx0, is_new_para, txt in body_lines:
+            if not reconstructed:
+                reconstructed.append(txt)
+            else:
+                # Girintili satır veya büyük dikey boşluk (>= body*2.1) yeni paragraf başlatır
+                # Künye bloklarında ':' aynı y0'daysa boşlukla birleştir
+                same_visual_line = prev_y0 is not None and abs(ly0 - prev_y0) <= 2.5
+                if same_visual_line:
+                    reconstructed.append(" " + txt)
+                elif is_new_para or (prev_y0 is not None and (ly0 - prev_y0) >= body_font_size * 2.3):
+                    reconstructed.append("\n\n" + txt)
+                else:
+                    reconstructed.append("\n" + txt)
+            prev_y0 = ly0
+
+        page_body = "".join(reconstructed)
 
         total_sups += page_sups
         pages_out.append(
             {
                 "page": page_idx,
                 "body_text": page_body,
+                "starts_new_paragraph": starts_new_para,
                 "footnote_blocks": footnote_lines,
                 "tables": [t["table_id"] for t in tables],
                 "table_objects": tables,
@@ -465,15 +494,18 @@ def assemble_document(
     for p in pages:
         text = p["body_text"].strip()
         if body_parts and text:
-            # Önceki sayfa cümle ortasında bittiyse boşlukla, aksi halde satır sonuyla bağla
+            # Yeni sayfa girintili (yeni paragraf) veya tablo/madde başıyla başlıyorsa \n\n;
+            # aksi halde cümlenin/paragrafın devamıdır (\n veya boşluk).
             prev_text = body_parts[-1]
-            sep = (
-                " "
-                if prev_text
-                and prev_text[-1] not in ".!?:;)]"
-                and not text.startswith(("[TABLE:", "Madde ", "MADDE ", "Ek ", "Geçici ", "BÖLÜM", "KISIM"))
-                else "\n"
-            )
+            starts_para = bool(p.get("starts_new_paragraph", False))
+            if starts_para or text.startswith(
+                ("[TABLE:", "Madde ", "MADDE ", "Ek ", "Geçici ", "BÖLÜM", "KISIM")
+            ):
+                sep = "\n\n"
+            elif prev_text and prev_text[-1] not in ".!?:;)]":
+                sep = " "
+            else:
+                sep = "\n"
             body_parts.append(sep)
             cursor += len(sep)
 
