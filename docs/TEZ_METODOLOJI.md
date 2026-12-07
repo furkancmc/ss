@@ -116,3 +116,64 @@ Adım 0'da temizlenen 16 belgenin başlangıç künye bloklarından her mevzuat�
 - **16 / 16 norm** eksiksiz çıkarıldı (15 `KANUN`, 1 `CBK`).
 - 15 kanunun tamamında `kabul_tarihi`, `rg_tarih`, `rg_sayi` ve `dustur` alanları %100 dolu ve geçerli ISO tarih formatında doğrulandı.
 - Tüm 16 belgede `header_end_char` değerinin tam olarak ilk `KISIM` / `BÖLÜM` / `Madde 1` başlangıcına oturduğu kontrol edildi.
+
+---
+
+## 5. Adım 2 – Hiyerarşi Ağacı ve Kanonik ID Çıkarımı
+
+- **Kodlar:** `src/step0_extract.py` *(x0 paragraf girintisi iyileştirmesi)*, `src/step2_hierarchy.py`, `src/verify_step2.py`
+- **Çıktılar:** `data/step2_hierarchy/*.json` (16 belge + `_summary.json`)
+
+### Ne yaptık?
+Her mevzuatın gövde metnini (`header_end_char` sonrası) yasal yapısına uygun olarak şu 5 katmanlı ağaç yapısına böldük:
+
+`Norm` → `[Kısım]` → `[Bölüm]` → `Madde` → `Fıkra` → `[Bent]`
+
+Her düğüme benzersiz ve okunabilir bir **kanonik ID**, yürürlük durumu (`YURURLUKTE`, `MULGA`, `IPTAL`), `kaynak_sayfa` / `bitis_sayfa` aralığı ve içinde geçen dipnot (`fn_refs`) / tablo (`table_refs`) referansları atandı.
+
+### Neden böyle yaptık? (Gerçek 16 Belgeden Çıkan Tasarım Kararları)
+
+1. **Numarasız fıkraları tahminle değil, PDF girinti geometrisiyle (`x0`) ayırdık:**
+   - Veri setimizdeki 15 kanunun neredeyse tamamında `(1), (2)` şeklinde numaralı fıkra bulunmaz; fıkralar yalnızca paragraf olarak akar.
+   - PDF satır koordinatlarını incelediğimizde, tüm standart kanunlarda normal satır devamının **`x0 ≈ 71pt`** hizasında, her yeni fıkra/madde/bent başının ise **`x0 ≈ 106pt`** (3238'de `85pt` / `99pt`) girintisinde başladığını gördük.
+   - Bu nedenle Adım 0'a dinamik sol marj + girinti tespiti ekleyerek yeni paragrafları `\n\n` ile işaretledik (CBK-7 OCR tarafında da aynı mantık kelime X koordinatıyla uygulandı). Böylece numarasız fıkra ayrımı kırılgan metin kuralları yerine **geometrik kesinliğe** dayandırıldı.
+
+2. **5 farklı madde tipini ve `Ek Geçici Madde` yapısını destekledik:**
+   - Türk mevzuatında yalnızca `Madde` yoktur. Veri setimizde `Ana Madde`, `Ek Madde`, `Geçici Madde`, `Mükerrer Madde` yanında **`657`'de 61 ve `6136`'da 3 adet `Ek Geçici Madde`** bulunduğu tespit edildi ve hepsi kendi kanonik ID şemasına alındı:
+     - `KANUN:5202:MADDE:4`
+     - `KANUN:657:EK_MADDE:41`
+     - `KANUN:3238:GECICI_MADDE:10`
+     - `KANUN:657:EK_GECICI_MADDE:12`
+     - `KANUN:5202:MADDE:4:FIKRA:1:BENT:B`
+
+3. **`ANA KANUNA İŞLENEMEYEN HÜKÜMLER` bölümünü ayrı kapsama (scope) aldık:**
+   - `3238, 4734, 4735, 5018, 6136` ve `657` sayılı kanunların sonunda, sonradan çıkan başka kanunların/KHK'lerin kendi geçici maddeleri listelenir. Bunlar ayrılmazsa aynı kanun içinde birden fazla `Geçici Madde 1` oluşur ve ID çakışması yaşanır.
+   - Bu bölümü otomatik tespit edip her alt başlığın kaynak kanun/KHK numarasına göre izole ID ürettik (ör. `KANUN:3238:ISLENEMEYEN:3704:GECICI_MADDE:1`, `KANUN:3238:ISLENEMEYEN:3824:GECICI_MADDE:1`).
+
+4. **Arka değişiklik tablolarını son maddeden kestik:**
+   - Kanun sonlarındaki *"EK VE DEĞİŞİKLİK GETİREN MEVZUATIN YÜRÜRLÜĞE GİRİŞ TARİHİNİ GÖSTERİR LİSTE"* başlıklarından sonrası gövde ayrıştırmasından kesilerek son maddenin (`Yürütme`) içine karışması önlendi. Bu tablolar zaten Adım 0'da yapısal olarak ayrılmış durumda ve Adım 3'te kullanılacak.
+
+### Doğrulama Sırasında Yakalanan Gerçek Hatalar ve Çözümleri
+İlk çalıştırmada `verify_step2.py` iki önemli uç durumu yakaladı:
+1. **51 adet kanonik ID çakışması:**
+   - `4734`, `4735`, `5018` ve `657`'de işlenemeyen hükümler başlığında `ANA` kelimesinin olmaması veya başlığın 2 satıra bölünmesi (`...ANA KANUNA İŞLENEMEYEN\n\nKANUN HÜKÜMLERİ`) ile `5018`'deki `1-` tireli alt başlık ve `657`'deki tek basamaklı `2 sayılı KHK` alt başlığı yakalandı.
+   - Ayrıca `657`'nin 151. sayfasında KHK-418 ve KHK-458 tarafından eklenen **numarasız** `Ek Geçici Madde` kayıtlarının `1` numaralı maddeyle çakıştığı görüldü; numarasız maddelere `NUMARASIZ_1`, `NUMARASIZ_2` kimliği verildi.
+   - *Sonuç:* 51 çakışmanın tamamı **0'a indirildi**.
+2. **Türkçe `İ` harfi nedeniyle `IPTAL` durumunun kaçması:**
+   - Python'da standart `"İptal".lower()` çağrısı birleşik noktalı `i\u0307ptal` ürettiği için `"iptal" in text.lower()` kontrolü `False` dönüyordu. Türkçe karakter eşlemeli `tr_lower()` fonksiyonu eklenerek AYM tarafından iptal edilen maddeler (`4734`: 1, `5018`: 2, `657`: 3 → toplam 6 iptal madde) doğru etiketlendi.
+
+### Adım 2 Sayısal Çıktıları ve Doğrulama (`verify_step2.py`)
+| Metrik | Değer |
+|---|---:|
+| İşlenen mevzuat sayısı | 16 / 16 |
+| Çıkarılan `Kisim` düğümü | 41 |
+| Çıkarılan `Bolum` düğümü | 71 |
+| Çıkarılan `Madde` düğümü | **1.198** *(173 Mülga, 6 İptal, 1.019 Yürürlükte)* |
+| Çıkarılan `Fikra` düğümü | **2.923** |
+| Çıkarılan `Bent` düğümü | **1.349** |
+| Toplam hiyerarşi düğümü (`Norm` hariç) | **5.582** |
+| Kanonik ID çakışması | **0** |
+| Yetim düğüm (`parent_id` geçersiz) | **0** |
+| Yürürlükte olup metni boş düğüm | **0** |
+| Altın örnek kontrolü (`5202`: 15 Ana + 1 Geçici, `CBK:7`: 14 Ana) | **%100 geçerli** |
+

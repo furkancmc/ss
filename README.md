@@ -26,7 +26,7 @@ Her adımın *ne yaptık, neden böyle yaptık, nasıl uyguladık ve nasıl doğ
 ## Planlanan Çıkarım Hattı
 1. **Adım 0 – PDF Yapısal Ayrıştırma:** ✅ Tamamlandı (`src/step0_extract.py`, `src/ocr_winrt.py`, `data/step0_parsed/`)
 2. **Adım 1 – Künye & Norm Tipi:** ✅ Tamamlandı (`src/step1_norms.py`, `data/step1_norms.json`)
-3. **Adım 2 – Hiyerarşi & Kanonik ID:** Kısım / Bölüm / Madde / Ek / Geçici / Mükerrer / Fıkra / Bent çıkarımı.
+3. **Adım 2 – Hiyerarşi & Kanonik ID:** ✅ Tamamlandı (`src/step2_hierarchy.py`, `src/verify_step2.py`, `data/step2_hierarchy/`) — 1.198 Madde, 2.923 Fıkra, 1.349 Bent, 0 çakışma.
 4. **Adım 3 – Dipnot & Değişiklik Metadata:** Satır içi `(Değişik/Mülga/İptal)` etiketleri ve dipnotların `Degisiklik` düğümlerine bağlanması.
 5. **Adım 4 – Atıf Çıkarımı & Çözümleme:** Hibrit regex + LLM çözümleme, atıf türü sınıflandırması, kısayol kenarları ve `TRANSITIONAL_FOR`.
 6. **Adım 5 – Kurum, Kavram ve Yetki/Yükümlülük:** Entity resolution + deontik ilişkiler (`ASSIGNS`).
