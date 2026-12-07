@@ -1,0 +1,100 @@
+{
+  "norm_id": "KANUN:2531",
+  "file_id": "kanun_2531",
+  "stats": {
+    "total_citations": 4,
+    "internal_same_norm": 0,
+    "cross_among_16_norms": 0,
+    "external_stub_citations": 4,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 4
+    },
+    "by_status": {
+      "RESOLVED": 4
+    },
+    "llm_updated_count": 0
+  },
+  "citations": [
+    {
+      "id": "ATIF:KANUN:2531:1",
+      "source_norm_id": "KANUN:2531",
+      "source_node_id": "KANUN:2531:MADDE:1:FIKRA:1",
+      "source_madde_id": "KANUN:2531:MADDE:1",
+      "target_id": "KANUN:440",
+      "target_norm_id": "KANUN:440",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_norm_level",
+      "kaynak_sayfa": 1,
+      "raw_match": "440 sayılı ve 12 Mayıs 1964 gün ve 468 sayılı Kanunlar",
+      "context_sentence": "Bu Kanun, genel bütçeye dahil daire, kurum ve kuruluşlar ile katma bütçeli idarelerde, bunlara bağlı döner sermayeli kuruluşlarda, kanunla veya kanunların verdiği yetkiye dayanılarak kurulan fonlarda, belediyelerde, özel idarelerde 12 Mart 1964 gün ve 440 sayılı ve 12 Mayıs 1964 gün ve 468 sayılı Kanunlar kapsamına giren kuruluşlarda, sermayesinin ",
+      "rule_atif_turu": "YOLLAMA",
+      "llm_updated": false
+    },
+    {
+      "id": "ATIF:KANUN:2531:2",
+      "source_norm_id": "KANUN:2531",
+      "source_node_id": "KANUN:2531:MADDE:2:FIKRA:3",
+      "source_madde_id": "KANUN:2531:MADDE:2",
+      "target_id": "KANUN:3568",
+      "target_norm_id": "KANUN:3568",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_norm_level",
+      "kaynak_sayfa": 1,
+      "raw_match": "1/6/1989 tarihli ve 3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu",
+      "context_sentence": "Vergi incelemesine yetkili olanlar; görevlerinden ayrıldıktan sonra üç yıl süreyle, görevden ayrılış tarihi itibarıyla son üç yıl içinde nezdinde inceleme yaptıkları mükellefler veya bu mükelleflerin veya ortaklarının idaresi, denetimi veya sermayesi bakımından doğrudan veya dolaylı olarak bağlı bulunduğu ya da nüfuzu altında bulundurduğu kurumlard",
+      "rule_atif_turu": "YOLLAMA",
+      "llm_updated": false
+    },
+    {
+      "id": "ATIF:KANUN:2531:3",
+      "source_norm_id": "KANUN:2531",
+      "source_node_id": "KANUN:2531:MADDE:5:FIKRA:1",
+      "source_madde_id": "KANUN:2531:MADDE:5",
+      "target_id": "KANUN:1339",
+      "target_norm_id": "KANUN:1339",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_norm_level",
+      "kaynak_sayfa": 2,
+      "raw_match": "1339 sayılı Orduya Müteahhitlik ve Komisyonculuktan Memnu Olanlar Hakkında Kanun",
+      "context_sentence": "28 Mayıs 1926 tarih ve 1339 sayılı Orduya Müteahhitlik ve Komisyonculuktan Memnu Olanlar Hakkında Kanun ile 3 Ocak 1940 tarih ve 3762 sayılı Hizmetten Ayrılan Bazı Memur ve Müstahdemlerin Yapamayacakları İşler Hakkında Kanun yürürlükten kaldırılmıştır",
+      "rule_atif_turu": "YOLLAMA",
+      "llm_updated": false
+    },
+    {
+      "id": "ATIF:KANUN:2531:4",
+      "source_norm_id": "KANUN:2531",
+      "source_node_id": "KANUN:2531:MADDE:5:FIKRA:1",
+      "source_madde_id": "KANUN:2531:MADDE:5",
+      "target_id": "KANUN:3762",
+      "target_norm_id": "KANUN:3762",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_norm_level",
+      "kaynak_sayfa": 2,
+      "raw_match": "3762 sayılı Hizmetten Ayrılan Bazı Memur ve Müstahdemlerin Yapamayacakları İşler Hakkında Kanun",
+      "context_sentence": "28 Mayıs 1926 tarih ve 1339 sayılı Orduya Müteahhitlik ve Komisyonculuktan Memnu Olanlar Hakkında Kanun ile 3 Ocak 1940 tarih ve 3762 sayılı Hizmetten Ayrılan Bazı Memur ve Müstahdemlerin Yapamayacakları İşler Hakkında Kanun yürürlükten kaldırılmıştır",
+      "rule_atif_turu": "YOLLAMA",
+      "llm_updated": false
+    }
+  ]
+}

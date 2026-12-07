@@ -1,0 +1,1790 @@
+{
+  "resolve": {
+    "ATIF:KANUN:4734:105": {
+      "id": "ATIF:KANUN:4734:105",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "“İlgili mevzuat” tek bir kanun veya maddeyi göstermeyen genel ifadedir."
+    },
+    "ATIF:KANUN:4734:134": {
+      "id": "ATIF:KANUN:4734:134",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "“İlgili mevzuat” belirli bir norma işaret etmeyen genel göndermedir."
+    },
+    "ATIF:KANUN:4734:174": {
+      "id": "ATIF:KANUN:4734:174",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "“İlgili mevzuat” ifadesi belirli bir kanun veya maddeye bağlanamaz."
+    },
+    "ATIF:KANUN:4735:3": {
+      "id": "ATIF:KANUN:4735:3",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:4734",
+      "target_norm_id": "KANUN:4734",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.97,
+      "gerekce": "“Söz konusu Kanun” ifadesi Kamu İhale Kanunu’na (4734) açıkça gönderme yapar."
+    },
+    "ATIF:KANUN:4735:48": {
+      "id": "ATIF:KANUN:4735:48",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili mevzuat ifadesi belirli bir kanun veya maddeye işaret etmemektedir."
+    },
+    "ATIF:KANUN:4749:3": {
+      "id": "ATIF:KANUN:4749:3",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili kanun ifadesi belirli bir kanun hükmüne yönelik değildir."
+    },
+    "ATIF:KANUN:4749:5": {
+      "id": "ATIF:KANUN:4749:5",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "İlgili mevzuat ifadesi genel nitelikte olup tek bir hedefe bağlanamaz."
+    },
+    "ATIF:KANUN:4749:9": {
+      "id": "ATIF:KANUN:4749:9",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili mevzuat çerçevesinde ifadesi belirli bir mevzuat hükmüne atıf yapmamaktadır."
+    },
+    "ATIF:KANUN:4749:38": {
+      "id": "ATIF:KANUN:4749:38",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:4749:MADDE:7/A",
+      "target_norm_id": "KANUN:4749",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Aynı Kanunun 7/A maddesine açık gönderme yapıyor."
+    },
+    "ATIF:KANUN:4749:120": {
+      "id": "ATIF:KANUN:4749:120",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel ifade."
+    },
+    "ATIF:KANUN:4749:124": {
+      "id": "ATIF:KANUN:4749:124",
+      "resolution": "EXTERNAL_STUB",
+      "target_id": null,
+      "target_norm_id": "KANUN:6183",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "6183 sayılı Kanuna dış gönderme yapıyor."
+    },
+    "ATIF:KANUN:4749:130": {
+      "id": "ATIF:KANUN:4749:130",
+      "resolution": "EXTERNAL_STUB",
+      "target_id": null,
+      "target_norm_id": "KANUN:6183",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "6183 sayılı Kanuna dış gönderme yapıyor."
+    },
+    "ATIF:KANUN:2920:45": {
+      "id": "ATIF:KANUN:2920:45",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili mevzuat ifadesi belirli bir kanun veya maddeye işaret etmiyor."
+    },
+    "ATIF:KANUN:2920:77": {
+      "id": "ATIF:KANUN:2920:77",
+      "resolution": "EXTERNAL_STUB",
+      "target_id": null,
+      "target_norm_id": "KANUN:2004",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.98,
+      "gerekce": "Anılan Kanun, 2004 sayılı İcra ve İflas Kanunu'na açıkça gönderme yapıyor."
+    },
+    "ATIF:KANUN:3238:18": {
+      "id": "ATIF:KANUN:3238:18",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili mevzuat hükümleri ifadesi belirli bir normu göstermiyor."
+    },
+    "ATIF:KANUN:4734:53": {
+      "id": "ATIF:KANUN:4734:53",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:4734:MADDE:53",
+      "target_norm_id": "KANUN:4734",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.75,
+      "gerekce": "Yukarıda belirtilen esaslar aynı madde içindeki önceki düzenlemelere gönderme yapıyor."
+    },
+    "ATIF:KANUN:4749:152": {
+      "id": "ATIF:KANUN:4749:152",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel mevzuat ifadesidir."
+    },
+    "ATIF:KANUN:4749:162": {
+      "id": "ATIF:KANUN:4749:162",
+      "resolution": "EXTERNAL_STUB",
+      "target_id": null,
+      "target_norm_id": "KANUN:6183",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "6183 sayılı Kanun'a açık gönderme vardır; norm listesinde yer almadığından dış stub yapıldı."
+    },
+    "ATIF:KANUN:5018:2": {
+      "id": "ATIF:KANUN:5018:2",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Kamu idarelerinin kendi ilgili kanunlarına genel gönderme olup tekil hedef yoktur."
+    },
+    "ATIF:KANUN:5018:3": {
+      "id": "ATIF:KANUN:5018:3",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "ISTISNA",
+      "guven": 0.9,
+      "gerekce": "Saklı kalmak kaydıyla genel ilgili kanunlara gönderme yapılmış, tekil hedef belirtilmemiştir."
+    },
+    "ATIF:KANUN:5018:14": {
+      "id": "ATIF:KANUN:5018:14",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili kanunlar ifadesi belirli bir kanun veya maddeye işaret etmemektedir."
+    },
+    "ATIF:KANUN:5018:15": {
+      "id": "ATIF:KANUN:5018:15",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili kanunlarında ifadesi genel bir mevzuat göndermesidir."
+    },
+    "ATIF:KANUN:5018:18": {
+      "id": "ATIF:KANUN:5018:18",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili kanunlarında ifadesi belirli bir kanun veya maddeyi göstermemektedir."
+    },
+    "ATIF:KANUN:5018:19": {
+      "id": "ATIF:KANUN:5018:19",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili kanun ifadesi genel nitelikte olup belirli bir hükme yönelmemektedir."
+    },
+    "ATIF:KANUN:5018:20": {
+      "id": "ATIF:KANUN:5018:20",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Belirli bir kanuna işaret etmeyen genel 'ilgili kanunlar' ifadesidir."
+    },
+    "ATIF:KANUN:5018:21": {
+      "id": "ATIF:KANUN:5018:21",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Belirli bir kanuna işaret etmeyen genel 'ilgili kanunlar' ifadesidir."
+    },
+    "ATIF:KANUN:5018:22": {
+      "id": "ATIF:KANUN:5018:22",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Belirli bir kanuna işaret etmeyen genel 'ilgili kanunlarında' ifadesidir."
+    },
+    "ATIF:KANUN:5018:24": {
+      "id": "ATIF:KANUN:5018:24",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Belirli bir kanuna işaret etmeyen genel 'ilgili kanunlarındaki' ifadesidir."
+    },
+    "ATIF:KANUN:5018:5": {
+      "id": "ATIF:KANUN:5018:5",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili mevzuat ifadesi belirli bir kanun veya maddeye işaret etmiyor."
+    },
+    "ATIF:KANUN:5018:6": {
+      "id": "ATIF:KANUN:5018:6",
+      "resolution": "EXTERNAL_STUB",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.7,
+      "gerekce": "Anılan Kanun, merkezî yönetim bütçe kanununa dış atıf niteliğindedir."
+    },
+    "ATIF:KANUN:5018:7": {
+      "id": "ATIF:KANUN:5018:7",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili mevzuat hükümleri genel bir ifade olup belirli hedef göstermiyor."
+    },
+    "ATIF:KANUN:5018:13": {
+      "id": "ATIF:KANUN:5018:13",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili kanunlarda ifadesi belirli bir kanuna veya maddeye işaret etmiyor."
+    },
+    "ATIF:KANUN:5018:25": {
+      "id": "ATIF:KANUN:5018:25",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel 'ilgili kanunlarında' ifadesidir."
+    },
+    "ATIF:KANUN:5018:37": {
+      "id": "ATIF:KANUN:5018:37",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel 'ilgili kanununda' ifadesidir."
+    },
+    "ATIF:KANUN:5018:39": {
+      "id": "ATIF:KANUN:5018:39",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel 'ilgili kanunları' ifadesidir."
+    },
+    "ATIF:KANUN:5018:40": {
+      "id": "ATIF:KANUN:5018:40",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel 'ilgili kanunlarındaki' ifadesidir."
+    },
+    "ATIF:KANUN:5018:46": {
+      "id": "ATIF:KANUN:5018:46",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "Belirli bir kanuna işaret etmeyen genel ilgili kanunlar ifadesidir."
+    },
+    "ATIF:KANUN:5018:49": {
+      "id": "ATIF:KANUN:5018:49",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili kanunlarındaki hükümlere yapılan genel gönderme belirli bir normu göstermez."
+    },
+    "ATIF:KANUN:5018:54": {
+      "id": "ATIF:KANUN:5018:54",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:5018:GECICI_MADDE:5",
+      "target_norm_id": "KANUN:5018",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "Anılan madde, aynı Kanunun Geçici 5 inci maddesine açıkça gönderme yapmaktadır."
+    },
+    "ATIF:KANUN:5018:61": {
+      "id": "ATIF:KANUN:5018:61",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili kanunlarında veya Cumhurbaşkanlığı kararnamelerinde ifadesi belirli bir norma işaret etmez."
+    },
+    "ATIF:KANUN:657:73": {
+      "id": "ATIF:KANUN:657:73",
+      "resolution": "EXTERNAL_STUB",
+      "target_id": null,
+      "target_norm_id": "KHK:375",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "Mezkûr maddeler, 375 sayılı KHK'nin ek 18, ek 35 ve ek 37 nci maddelerine gönderme yapmaktadır."
+    },
+    "ATIF:KANUN:657:74": {
+      "id": "ATIF:KANUN:657:74",
+      "resolution": "EXTERNAL_STUB",
+      "target_id": null,
+      "target_norm_id": "KHK:375",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "Anılan Kanun Hükmünde Kararname, 375 sayılı KHK'yi ifade etmektedir."
+    },
+    "ATIF:KANUN:657:140": {
+      "id": "ATIF:KANUN:657:140",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "İlgili kanunlarına ifadesi belirli tek bir kanun veya maddeye işaret etmemektedir."
+    },
+    "ATIF:KANUN:657:145": {
+      "id": "ATIF:KANUN:657:145",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Diğer kanun hükümleri ifadesi genel nitelikte olup belirli bir norma yönlendirme yapmamaktadır."
+    },
+    "ATIF:KANUN:5202:3": {
+      "id": "ATIF:KANUN:5202:3",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:5202:MADDE:11:FIKRA:1",
+      "target_norm_id": "KANUN:5202",
+      "atif_turu": "ISTISNA",
+      "guven": 0.82,
+      "gerekce": "Askeri tesislerdeki denetleme, aynı maddenin önceki fıkrasındaki esasların dışında tutulmuştur."
+    },
+    "ATIF:KANUN:6136:56": {
+      "id": "ATIF:KANUN:6136:56",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.9,
+      "gerekce": "İlgili kanunlarda belli edilen cezalar ifadesi belirli tek bir kanun veya maddeye işaret etmemektedir."
+    },
+    "ATIF:KANUN:6136:59": {
+      "id": "ATIF:KANUN:6136:59",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:6136:MADDE:12",
+      "target_norm_id": "KANUN:6136",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.78,
+      "gerekce": "Aynı Kanunun 12 ve 13. maddelerine yollama yapılarak cezaların artırılacağı belirtilmiştir."
+    },
+    "ATIF:KANUN:6136:82": {
+      "id": "ATIF:KANUN:6136:82",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:6136:MADDE:7",
+      "target_norm_id": "KANUN:6136",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Söz konusu madde, metinde açıkça 7 nci maddeye gönderme yapmaktadır."
+    },
+    "ATIF:KANUN:657:160": {
+      "id": "ATIF:KANUN:657:160",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili mevzuat ifadesi belirli bir kanun veya maddeye işaret etmemektedir."
+    },
+    "ATIF:KANUN:657:168": {
+      "id": "ATIF:KANUN:657:168",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:657:MADDE:78",
+      "target_norm_id": "KANUN:657",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Anılan madde, aynı Kanunun 78 inci maddesine gönderme yapmaktadır."
+    },
+    "ATIF:KANUN:657:219": {
+      "id": "ATIF:KANUN:657:219",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:657:MADDE:4:FIKRA:B",
+      "target_norm_id": "KANUN:657",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "Anılan maddenin (B) fıkrası, aynı Kanunun 4 üncü maddesinin (B) fıkrasına gönderme yapmaktadır."
+    },
+    "ATIF:KANUN:657:222": {
+      "id": "ATIF:KANUN:657:222",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili mevzuat ifadesi belirli bir kanun veya maddeye işaret etmemektedir."
+    },
+    "ATIF:KANUN:657:278": {
+      "id": "ATIF:KANUN:657:278",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:657:EK_GECICI_MADDE:12",
+      "target_norm_id": "KANUN:657",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8,
+      "gerekce": "Aynı Kanunun ek geçici 12, 13, 14 ve 17 nci maddelerine yollama yapılmaktadır."
+    },
+    "ATIF:KANUN:657:290": {
+      "id": "ATIF:KANUN:657:290",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:657:EK_GECICI_MADDE:12",
+      "target_norm_id": "KANUN:657",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85,
+      "gerekce": "Aynı Kanunun ek geçici 12, 13 ve 14 üncü maddelerinin mali hükümlerine yollama yapılmaktadır."
+    },
+    "ATIF:KANUN:657:352": {
+      "id": "ATIF:KANUN:657:352",
+      "resolution": "EXTERNAL_STUB",
+      "target_id": null,
+      "target_norm_id": "KANUN:2377",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "2377 sayılı Kanunun 1 inci maddesine dış atıf yapılmaktadır."
+    },
+    "ATIF:KANUN:657:375": {
+      "id": "ATIF:KANUN:657:375",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:657:MADDE:43",
+      "target_norm_id": "KANUN:657",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85,
+      "gerekce": "657 sayılı Kanunun 43 üncü maddesinin (j) ve (k) fıkralarına yollama yapılmaktadır."
+    },
+    "ATIF:KANUN:657:235": {
+      "id": "ATIF:KANUN:657:235",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "İlgili mevzuat ifadesi belirli bir kanun veya maddeye işaret etmiyor."
+    },
+    "ATIF:KANUN:657:251": {
+      "id": "ATIF:KANUN:657:251",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:657:EK_MADDE:41:FIKRA:5",
+      "target_norm_id": "KANUN:657",
+      "atif_turu": "GECICI_UYGULAMA",
+      "guven": 0.9,
+      "gerekce": "Anılan fıkra, Ek 41 inci maddenin beşinci fıkrasına açıkça yollama yapıyor."
+    },
+    "ATIF:KANUN:657:252": {
+      "id": "ATIF:KANUN:657:252",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:657:EK_MADDE:41:FIKRA:5",
+      "target_norm_id": "KANUN:657",
+      "atif_turu": "GECICI_UYGULAMA",
+      "guven": 0.9,
+      "gerekce": "Anılan fıkrada ifadesi Ek 41 inci maddenin beşinci fıkrasını kastetmektedir."
+    },
+    "ATIF:KANUN:657:263": {
+      "id": "ATIF:KANUN:657:263",
+      "resolution": "EXTERNAL_STUB",
+      "target_id": null,
+      "target_norm_id": "KANUN:3659",
+      "atif_turu": "GECICI_UYGULAMA",
+      "guven": 0.8,
+      "gerekce": "Söz konusu kanunlar ifadesi 3659 ve 2847 sayılı dış kanunlara geçici uygulama yollamasıdır."
+    },
+    "ATIF:KANUN:657:426": {
+      "id": "ATIF:KANUN:657:426",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:657:MADDE:EK:34:FIKRA:2",
+      "target_norm_id": "KANUN:657",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "Metin, 657 sayılı Kanunun ek 34 üncü maddesinin ikinci fıkrasına açıkça atıf yapmaktadır."
+    },
+    "ATIF:KANUN:657:466": {
+      "id": "ATIF:KANUN:657:466",
+      "resolution": "RESOLVED",
+      "target_id": "KANUN:3238:MADDE:EK:2:FIKRA:1",
+      "target_norm_id": "KANUN:3238",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.97,
+      "gerekce": "Metin, 3238 sayılı Kanunun ek 2 nci maddesinin birinci fıkrasına açıkça atıf yapmaktadır."
+    },
+    "ATIF:KANUN:657:376": {
+      "id": "ATIF:KANUN:657:376",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9,
+      "gerekce": "“İlgili Kanunlarında” belirli bir kanun veya maddeye işaret etmeyen genel ifadedir."
+    },
+    "ATIF:KANUN:657:382": {
+      "id": "ATIF:KANUN:657:382",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "“ilgili kanun, tüzük ve yönetmelik” genel mevzuat göndermesi olup belirli norm hedefi yoktur."
+    },
+    "ATIF:KANUN:657:386": {
+      "id": "ATIF:KANUN:657:386",
+      "resolution": "GENERAL_NON_SPECIFIC",
+      "target_id": null,
+      "target_norm_id": null,
+      "atif_turu": "GECICI_UYGULAMA",
+      "guven": 0.85,
+      "gerekce": "Geçici madde, ilgili kanunlarda değişiklik yapılıncaya kadar uygulama öngörüyor; belirli norm hedefi yoktur."
+    },
+    "ATIF:KANUN:657:390": {
+      "id": "ATIF:KANUN:657:390",
+      "resolution": "EXTERNAL_STUB",
+      "target_id": null,
+      "target_norm_id": "KHK:241",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95,
+      "gerekce": "“mezkur fıkra” 241 sayılı KHK’nin 39 uncu maddesinin (b) fıkrasına açıkça gönderme yapmaktadır."
+    }
+  },
+  "types": {
+    "ATIF:KANUN:2886:48": {
+      "id": "ATIF:KANUN:2886:48",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:2886:49": {
+      "id": "ATIF:KANUN:2886:49",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:2886:66": {
+      "id": "ATIF:KANUN:2886:66",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:2886:67": {
+      "id": "ATIF:KANUN:2886:67",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:2920:13": {
+      "id": "ATIF:KANUN:2920:13",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:2920:16": {
+      "id": "ATIF:KANUN:2920:16",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:2920:20": {
+      "id": "ATIF:KANUN:2920:20",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.97
+    },
+    "ATIF:KANUN:2920:25": {
+      "id": "ATIF:KANUN:2920:25",
+      "atif_turu": "YETKI",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:2920:39": {
+      "id": "ATIF:KANUN:2920:39",
+      "atif_turu": "ISTISNA",
+      "guven": 0.99
+    },
+    "ATIF:KANUN:2920:40": {
+      "id": "ATIF:KANUN:2920:40",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:2920:41": {
+      "id": "ATIF:KANUN:2920:41",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:2920:47": {
+      "id": "ATIF:KANUN:2920:47",
+      "atif_turu": "ISTISNA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:2920:51": {
+      "id": "ATIF:KANUN:2920:51",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:2920:52": {
+      "id": "ATIF:KANUN:2920:52",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:2920:53": {
+      "id": "ATIF:KANUN:2920:53",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:2920:59": {
+      "id": "ATIF:KANUN:2920:59",
+      "atif_turu": "YETKI",
+      "guven": 0.97
+    },
+    "ATIF:KANUN:2920:61": {
+      "id": "ATIF:KANUN:2920:61",
+      "atif_turu": "ISTISNA",
+      "guven": 0.96
+    },
+    "ATIF:KANUN:2920:62": {
+      "id": "ATIF:KANUN:2920:62",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.78
+    },
+    "ATIF:KANUN:2920:63": {
+      "id": "ATIF:KANUN:2920:63",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:2920:70": {
+      "id": "ATIF:KANUN:2920:70",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:2920:74": {
+      "id": "ATIF:KANUN:2920:74",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:2920:84": {
+      "id": "ATIF:KANUN:2920:84",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.84
+    },
+    "ATIF:KANUN:3212:1": {
+      "id": "ATIF:KANUN:3212:1",
+      "atif_turu": "ISTISNA",
+      "guven": 0.97
+    },
+    "ATIF:KANUN:3212:5": {
+      "id": "ATIF:KANUN:3212:5",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:3212:6": {
+      "id": "ATIF:KANUN:3212:6",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:3238:1": {
+      "id": "ATIF:KANUN:3238:1",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:3238:2": {
+      "id": "ATIF:KANUN:3238:2",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:3238:3": {
+      "id": "ATIF:KANUN:3238:3",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:3238:17": {
+      "id": "ATIF:KANUN:3238:17",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.93
+    },
+    "ATIF:KANUN:3833:1": {
+      "id": "ATIF:KANUN:3833:1",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:CBK:7:5": {
+      "id": "ATIF:CBK:7:5",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.95
+    },
+    "ATIF:CBK:7:8": {
+      "id": "ATIF:CBK:7:8",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:244:1": {
+      "id": "ATIF:KANUN:244:1",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.75
+    },
+    "ATIF:KANUN:244:2": {
+      "id": "ATIF:KANUN:244:2",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:2886:11": {
+      "id": "ATIF:KANUN:2886:11",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:2886:12": {
+      "id": "ATIF:KANUN:2886:12",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:2886:13": {
+      "id": "ATIF:KANUN:2886:13",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:2886:14": {
+      "id": "ATIF:KANUN:2886:14",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:2886:21": {
+      "id": "ATIF:KANUN:2886:21",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:2886:42": {
+      "id": "ATIF:KANUN:2886:42",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:2886:43": {
+      "id": "ATIF:KANUN:2886:43",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:2886:44": {
+      "id": "ATIF:KANUN:2886:44",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:2886:45": {
+      "id": "ATIF:KANUN:2886:45",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:2886:46": {
+      "id": "ATIF:KANUN:2886:46",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:2886:47": {
+      "id": "ATIF:KANUN:2886:47",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:3833:3": {
+      "id": "ATIF:KANUN:3833:3",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:4734:1": {
+      "id": "ATIF:KANUN:4734:1",
+      "atif_turu": "ISTISNA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4734:2": {
+      "id": "ATIF:KANUN:4734:2",
+      "atif_turu": "ISTISNA",
+      "guven": 0.75
+    },
+    "ATIF:KANUN:4734:9": {
+      "id": "ATIF:KANUN:4734:9",
+      "atif_turu": "YETKI",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:10": {
+      "id": "ATIF:KANUN:4734:10",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4734:21": {
+      "id": "ATIF:KANUN:4734:21",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4734:22": {
+      "id": "ATIF:KANUN:4734:22",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4734:23": {
+      "id": "ATIF:KANUN:4734:23",
+      "atif_turu": "ISTISNA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4734:40": {
+      "id": "ATIF:KANUN:4734:40",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4734:44": {
+      "id": "ATIF:KANUN:4734:44",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:45": {
+      "id": "ATIF:KANUN:4734:45",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4734:52": {
+      "id": "ATIF:KANUN:4734:52",
+      "atif_turu": "YETKI",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:55": {
+      "id": "ATIF:KANUN:4734:55",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4734:57": {
+      "id": "ATIF:KANUN:4734:57",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.7
+    },
+    "ATIF:KANUN:4734:64": {
+      "id": "ATIF:KANUN:4734:64",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4734:96": {
+      "id": "ATIF:KANUN:4734:96",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:4734:97": {
+      "id": "ATIF:KANUN:4734:97",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:4734:98": {
+      "id": "ATIF:KANUN:4734:98",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:4734:99": {
+      "id": "ATIF:KANUN:4734:99",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:4734:100": {
+      "id": "ATIF:KANUN:4734:100",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:4734:101": {
+      "id": "ATIF:KANUN:4734:101",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:4734:102": {
+      "id": "ATIF:KANUN:4734:102",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:4734:107": {
+      "id": "ATIF:KANUN:4734:107",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.86
+    },
+    "ATIF:KANUN:4734:108": {
+      "id": "ATIF:KANUN:4734:108",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4734:112": {
+      "id": "ATIF:KANUN:4734:112",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.86
+    },
+    "ATIF:KANUN:4734:113": {
+      "id": "ATIF:KANUN:4734:113",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4734:114": {
+      "id": "ATIF:KANUN:4734:114",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4734:119": {
+      "id": "ATIF:KANUN:4734:119",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:120": {
+      "id": "ATIF:KANUN:4734:120",
+      "atif_turu": "YETKI",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:4734:139": {
+      "id": "ATIF:KANUN:4734:139",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:69": {
+      "id": "ATIF:KANUN:4734:69",
+      "atif_turu": "ISTISNA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4734:70": {
+      "id": "ATIF:KANUN:4734:70",
+      "atif_turu": "ISTISNA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4734:73": {
+      "id": "ATIF:KANUN:4734:73",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:74": {
+      "id": "ATIF:KANUN:4734:74",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:77": {
+      "id": "ATIF:KANUN:4734:77",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:78": {
+      "id": "ATIF:KANUN:4734:78",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:83": {
+      "id": "ATIF:KANUN:4734:83",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:84": {
+      "id": "ATIF:KANUN:4734:84",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:86": {
+      "id": "ATIF:KANUN:4734:86",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:87": {
+      "id": "ATIF:KANUN:4734:87",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:4734:91": {
+      "id": "ATIF:KANUN:4734:91",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:92": {
+      "id": "ATIF:KANUN:4734:92",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:93": {
+      "id": "ATIF:KANUN:4734:93",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:94": {
+      "id": "ATIF:KANUN:4734:94",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:95": {
+      "id": "ATIF:KANUN:4734:95",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4735:40": {
+      "id": "ATIF:KANUN:4735:40",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.97
+    },
+    "ATIF:KANUN:4735:50": {
+      "id": "ATIF:KANUN:4735:50",
+      "atif_turu": "TANIM",
+      "guven": 0.86
+    },
+    "ATIF:KANUN:4735:51": {
+      "id": "ATIF:KANUN:4735:51",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.92
+    },
+    "ATIF:KANUN:4735:56": {
+      "id": "ATIF:KANUN:4735:56",
+      "atif_turu": "ISTISNA",
+      "guven": 0.96
+    },
+    "ATIF:KANUN:4735:74": {
+      "id": "ATIF:KANUN:4735:74",
+      "atif_turu": "ISTISNA",
+      "guven": 0.96
+    },
+    "ATIF:KANUN:4735:75": {
+      "id": "ATIF:KANUN:4735:75",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4735:76": {
+      "id": "ATIF:KANUN:4735:76",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4735:77": {
+      "id": "ATIF:KANUN:4735:77",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4735:78": {
+      "id": "ATIF:KANUN:4735:78",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4735:82": {
+      "id": "ATIF:KANUN:4735:82",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4735:83": {
+      "id": "ATIF:KANUN:4735:83",
+      "atif_turu": "ISTISNA",
+      "guven": 0.96
+    },
+    "ATIF:KANUN:4735:84": {
+      "id": "ATIF:KANUN:4735:84",
+      "atif_turu": "ISTISNA",
+      "guven": 0.96
+    },
+    "ATIF:KANUN:4735:85": {
+      "id": "ATIF:KANUN:4735:85",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.84
+    },
+    "ATIF:KANUN:4749:8": {
+      "id": "ATIF:KANUN:4749:8",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4749:11": {
+      "id": "ATIF:KANUN:4749:11",
+      "atif_turu": "ISTISNA",
+      "guven": 0.91
+    },
+    "ATIF:KANUN:4749:17": {
+      "id": "ATIF:KANUN:4749:17",
+      "atif_turu": "ISTISNA",
+      "guven": 0.96
+    },
+    "ATIF:KANUN:4749:20": {
+      "id": "ATIF:KANUN:4749:20",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4749:21": {
+      "id": "ATIF:KANUN:4749:21",
+      "atif_turu": "ISTISNA",
+      "guven": 0.96
+    },
+    "ATIF:KANUN:4749:22": {
+      "id": "ATIF:KANUN:4749:22",
+      "atif_turu": "ISTISNA",
+      "guven": 0.97
+    },
+    "ATIF:KANUN:4749:23": {
+      "id": "ATIF:KANUN:4749:23",
+      "atif_turu": "ISTISNA",
+      "guven": 0.97
+    },
+    "ATIF:KANUN:4749:24": {
+      "id": "ATIF:KANUN:4749:24",
+      "atif_turu": "ISTISNA",
+      "guven": 0.97
+    },
+    "ATIF:KANUN:4749:30": {
+      "id": "ATIF:KANUN:4749:30",
+      "atif_turu": "ISTISNA",
+      "guven": 0.84
+    },
+    "ATIF:KANUN:4749:32": {
+      "id": "ATIF:KANUN:4749:32",
+      "atif_turu": "YETKI",
+      "guven": 0.91
+    },
+    "ATIF:KANUN:4749:36": {
+      "id": "ATIF:KANUN:4749:36",
+      "atif_turu": "YETKI",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4749:37": {
+      "id": "ATIF:KANUN:4749:37",
+      "atif_turu": "YETKI",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4749:39": {
+      "id": "ATIF:KANUN:4749:39",
+      "atif_turu": "ISTISNA",
+      "guven": 0.97
+    },
+    "ATIF:KANUN:4749:41": {
+      "id": "ATIF:KANUN:4749:41",
+      "atif_turu": "ISTISNA",
+      "guven": 0.97
+    },
+    "ATIF:KANUN:4749:53": {
+      "id": "ATIF:KANUN:4749:53",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4749:54": {
+      "id": "ATIF:KANUN:4749:54",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4749:57": {
+      "id": "ATIF:KANUN:4749:57",
+      "atif_turu": "ISTISNA",
+      "guven": 0.97
+    },
+    "ATIF:KANUN:4734:146": {
+      "id": "ATIF:KANUN:4734:146",
+      "atif_turu": "GECICI_UYGULAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4734:176": {
+      "id": "ATIF:KANUN:4734:176",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4734:177": {
+      "id": "ATIF:KANUN:4734:177",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4734:182": {
+      "id": "ATIF:KANUN:4734:182",
+      "atif_turu": "ISTISNA",
+      "guven": 0.99
+    },
+    "ATIF:KANUN:4734:183": {
+      "id": "ATIF:KANUN:4734:183",
+      "atif_turu": "ISTISNA",
+      "guven": 0.99
+    },
+    "ATIF:KANUN:4735:6": {
+      "id": "ATIF:KANUN:4735:6",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4735:7": {
+      "id": "ATIF:KANUN:4735:7",
+      "atif_turu": "TANIM",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:4735:15": {
+      "id": "ATIF:KANUN:4735:15",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4735:16": {
+      "id": "ATIF:KANUN:4735:16",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4735:18": {
+      "id": "ATIF:KANUN:4735:18",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4735:31": {
+      "id": "ATIF:KANUN:4735:31",
+      "atif_turu": "ISTISNA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4735:32": {
+      "id": "ATIF:KANUN:4735:32",
+      "atif_turu": "ISTISNA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4735:33": {
+      "id": "ATIF:KANUN:4735:33",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:4735:36": {
+      "id": "ATIF:KANUN:4735:36",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:4735:37": {
+      "id": "ATIF:KANUN:4735:37",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:4749:62": {
+      "id": "ATIF:KANUN:4749:62",
+      "atif_turu": "ISTISNA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4749:63": {
+      "id": "ATIF:KANUN:4749:63",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4749:64": {
+      "id": "ATIF:KANUN:4749:64",
+      "atif_turu": "ISTISNA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4749:65": {
+      "id": "ATIF:KANUN:4749:65",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:4749:75": {
+      "id": "ATIF:KANUN:4749:75",
+      "atif_turu": "YETKI",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:4749:82": {
+      "id": "ATIF:KANUN:4749:82",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4749:86": {
+      "id": "ATIF:KANUN:4749:86",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4749:90": {
+      "id": "ATIF:KANUN:4749:90",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4749:94": {
+      "id": "ATIF:KANUN:4749:94",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4749:100": {
+      "id": "ATIF:KANUN:4749:100",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:4749:103": {
+      "id": "ATIF:KANUN:4749:103",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4749:106": {
+      "id": "ATIF:KANUN:4749:106",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:4749:108": {
+      "id": "ATIF:KANUN:4749:108",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4749:139": {
+      "id": "ATIF:KANUN:4749:139",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:4749:150": {
+      "id": "ATIF:KANUN:4749:150",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:6136:4": {
+      "id": "ATIF:KANUN:6136:4",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:6136:6": {
+      "id": "ATIF:KANUN:6136:6",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:6136:7": {
+      "id": "ATIF:KANUN:6136:7",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:6136:8": {
+      "id": "ATIF:KANUN:6136:8",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:6136:9": {
+      "id": "ATIF:KANUN:6136:9",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:6136:10": {
+      "id": "ATIF:KANUN:6136:10",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:6136:11": {
+      "id": "ATIF:KANUN:6136:11",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:6136:12": {
+      "id": "ATIF:KANUN:6136:12",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:6136:13": {
+      "id": "ATIF:KANUN:6136:13",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:6136:14": {
+      "id": "ATIF:KANUN:6136:14",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.75
+    },
+    "ATIF:KANUN:6136:27": {
+      "id": "ATIF:KANUN:6136:27",
+      "atif_turu": "TANIM",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:6136:28": {
+      "id": "ATIF:KANUN:6136:28",
+      "atif_turu": "TANIM",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:6136:39": {
+      "id": "ATIF:KANUN:6136:39",
+      "atif_turu": "ISTISNA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:6136:41": {
+      "id": "ATIF:KANUN:6136:41",
+      "atif_turu": "ISTISNA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:6136:53": {
+      "id": "ATIF:KANUN:6136:53",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:4749:153": {
+      "id": "ATIF:KANUN:4749:153",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.86
+    },
+    "ATIF:KANUN:4749:160": {
+      "id": "ATIF:KANUN:4749:160",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.97
+    },
+    "ATIF:KANUN:5018:8": {
+      "id": "ATIF:KANUN:5018:8",
+      "atif_turu": "YETKI",
+      "guven": 0.78
+    },
+    "ATIF:KANUN:5018:9": {
+      "id": "ATIF:KANUN:5018:9",
+      "atif_turu": "ISTISNA",
+      "guven": 0.75
+    },
+    "ATIF:KANUN:5018:23": {
+      "id": "ATIF:KANUN:5018:23",
+      "atif_turu": "ISTISNA",
+      "guven": 0.96
+    },
+    "ATIF:KANUN:5018:34": {
+      "id": "ATIF:KANUN:5018:34",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.88
+    },
+    "ATIF:KANUN:5018:43": {
+      "id": "ATIF:KANUN:5018:43",
+      "atif_turu": "ISTISNA",
+      "guven": 0.91
+    },
+    "ATIF:KANUN:5018:44": {
+      "id": "ATIF:KANUN:5018:44",
+      "atif_turu": "ISTISNA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:5018:64": {
+      "id": "ATIF:KANUN:5018:64",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:5018:65": {
+      "id": "ATIF:KANUN:5018:65",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:5018:66": {
+      "id": "ATIF:KANUN:5018:66",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:5018:67": {
+      "id": "ATIF:KANUN:5018:67",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:5202:5": {
+      "id": "ATIF:KANUN:5202:5",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:5202:6": {
+      "id": "ATIF:KANUN:5202:6",
+      "atif_turu": "YAPTIRIM",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:5202:7": {
+      "id": "ATIF:KANUN:5202:7",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:79": {
+      "id": "ATIF:KANUN:657:79",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:80": {
+      "id": "ATIF:KANUN:657:80",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:81": {
+      "id": "ATIF:KANUN:657:81",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:86": {
+      "id": "ATIF:KANUN:657:86",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:89": {
+      "id": "ATIF:KANUN:657:89",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:97": {
+      "id": "ATIF:KANUN:657:97",
+      "atif_turu": "TANIM",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:99": {
+      "id": "ATIF:KANUN:657:99",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:110": {
+      "id": "ATIF:KANUN:657:110",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:112": {
+      "id": "ATIF:KANUN:657:112",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:121": {
+      "id": "ATIF:KANUN:657:121",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:126": {
+      "id": "ATIF:KANUN:657:126",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:131": {
+      "id": "ATIF:KANUN:657:131",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:657:139": {
+      "id": "ATIF:KANUN:657:139",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:156": {
+      "id": "ATIF:KANUN:657:156",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:162": {
+      "id": "ATIF:KANUN:657:162",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:6136:54": {
+      "id": "ATIF:KANUN:6136:54",
+      "atif_turu": "TANIM",
+      "guven": 0.78
+    },
+    "ATIF:KANUN:6136:55": {
+      "id": "ATIF:KANUN:6136:55",
+      "atif_turu": "TANIM",
+      "guven": 0.78
+    },
+    "ATIF:KANUN:6136:61": {
+      "id": "ATIF:KANUN:6136:61",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:6136:62": {
+      "id": "ATIF:KANUN:6136:62",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:6136:75": {
+      "id": "ATIF:KANUN:6136:75",
+      "atif_turu": "TANIM",
+      "guven": 0.75
+    },
+    "ATIF:KANUN:6136:88": {
+      "id": "ATIF:KANUN:6136:88",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:3": {
+      "id": "ATIF:KANUN:657:3",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:8": {
+      "id": "ATIF:KANUN:657:8",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:657:37": {
+      "id": "ATIF:KANUN:657:37",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:38": {
+      "id": "ATIF:KANUN:657:38",
+      "atif_turu": "ISTISNA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:60": {
+      "id": "ATIF:KANUN:657:60",
+      "atif_turu": "ISTISNA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:657:61": {
+      "id": "ATIF:KANUN:657:61",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:64": {
+      "id": "ATIF:KANUN:657:64",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:65": {
+      "id": "ATIF:KANUN:657:65",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:66": {
+      "id": "ATIF:KANUN:657:66",
+      "atif_turu": "YETKI",
+      "guven": 0.95
+    },
+    "ATIF:KANUN:657:163": {
+      "id": "ATIF:KANUN:657:163",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.86
+    },
+    "ATIF:KANUN:657:164": {
+      "id": "ATIF:KANUN:657:164",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.86
+    },
+    "ATIF:KANUN:657:166": {
+      "id": "ATIF:KANUN:657:166",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:174": {
+      "id": "ATIF:KANUN:657:174",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:657:175": {
+      "id": "ATIF:KANUN:657:175",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:657:184": {
+      "id": "ATIF:KANUN:657:184",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:202": {
+      "id": "ATIF:KANUN:657:202",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:206": {
+      "id": "ATIF:KANUN:657:206",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:657:226": {
+      "id": "ATIF:KANUN:657:226",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:237": {
+      "id": "ATIF:KANUN:657:237",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:269": {
+      "id": "ATIF:KANUN:657:269",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.82
+    },
+    "ATIF:KANUN:657:279": {
+      "id": "ATIF:KANUN:657:279",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:304": {
+      "id": "ATIF:KANUN:657:304",
+      "atif_turu": "ISTISNA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:305": {
+      "id": "ATIF:KANUN:657:305",
+      "atif_turu": "ISTISNA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:329": {
+      "id": "ATIF:KANUN:657:329",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:333": {
+      "id": "ATIF:KANUN:657:333",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.75
+    },
+    "ATIF:KANUN:657:360": {
+      "id": "ATIF:KANUN:657:360",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:361": {
+      "id": "ATIF:KANUN:657:361",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:657:373": {
+      "id": "ATIF:KANUN:657:373",
+      "atif_turu": "ISTISNA",
+      "guven": 0.99
+    },
+    "ATIF:KANUN:657:377": {
+      "id": "ATIF:KANUN:657:377",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:657:401": {
+      "id": "ATIF:KANUN:657:401",
+      "atif_turu": "ISTISNA",
+      "guven": 0.98
+    },
+    "ATIF:KANUN:657:411": {
+      "id": "ATIF:KANUN:657:411",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:417": {
+      "id": "ATIF:KANUN:657:417",
+      "atif_turu": "ISTISNA",
+      "guven": 0.99
+    },
+    "ATIF:KANUN:657:503": {
+      "id": "ATIF:KANUN:657:503",
+      "atif_turu": "ISTISNA",
+      "guven": 0.85
+    },
+    "ATIF:KANUN:657:508": {
+      "id": "ATIF:KANUN:657:508",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.8
+    },
+    "ATIF:KANUN:657:509": {
+      "id": "ATIF:KANUN:657:509",
+      "atif_turu": "ISTISNA",
+      "guven": 0.99
+    },
+    "ATIF:KANUN:657:511": {
+      "id": "ATIF:KANUN:657:511",
+      "atif_turu": "ISTISNA",
+      "guven": 0.9
+    },
+    "ATIF:KANUN:657:513": {
+      "id": "ATIF:KANUN:657:513",
+      "atif_turu": "YOLLAMA",
+      "guven": 0.98
+    }
+  }
+}

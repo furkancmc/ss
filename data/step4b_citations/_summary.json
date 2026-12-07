@@ -1,0 +1,332 @@
+[
+  {
+    "norm_id": "CBK:7",
+    "file_id": "cbk_7",
+    "total_citations": 8,
+    "internal_same_norm": 0,
+    "cross_among_16_norms": 4,
+    "external_stub_citations": 4,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 6,
+      "YAPTIRIM": 1,
+      "ISTISNA": 1
+    },
+    "by_status": {
+      "RESOLVED": 4,
+      "RESOLVED_STUB": 4
+    },
+    "llm_updated_count": 2
+  },
+  {
+    "norm_id": "KANUN:244",
+    "file_id": "kanun_244",
+    "total_citations": 9,
+    "internal_same_norm": 2,
+    "cross_among_16_norms": 0,
+    "external_stub_citations": 7,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 9
+    },
+    "by_status": {
+      "PARTIAL_MADDE_FALLBACK": 1,
+      "RESOLVED": 1,
+      "RESOLVED_STUB": 7
+    },
+    "llm_updated_count": 2
+  },
+  {
+    "norm_id": "KANUN:2531",
+    "file_id": "kanun_2531",
+    "total_citations": 4,
+    "internal_same_norm": 0,
+    "cross_among_16_norms": 0,
+    "external_stub_citations": 4,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 4
+    },
+    "by_status": {
+      "RESOLVED": 4
+    },
+    "llm_updated_count": 0
+  },
+  {
+    "norm_id": "KANUN:2886",
+    "file_id": "kanun_2886",
+    "total_citations": 67,
+    "internal_same_norm": 45,
+    "cross_among_16_norms": 0,
+    "external_stub_citations": 22,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 61,
+      "ISTISNA": 3,
+      "GECICI_UYGULAMA": 3
+    },
+    "by_status": {
+      "RESOLVED": 53,
+      "RESOLVED_STUB": 13,
+      "PARTIAL_FIKRA_FALLBACK": 1
+    },
+    "llm_updated_count": 15
+  },
+  {
+    "norm_id": "KANUN:2920",
+    "file_id": "kanun_2920",
+    "total_citations": 102,
+    "internal_same_norm": 62,
+    "cross_among_16_norms": 6,
+    "external_stub_citations": 32,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 94,
+      "YAPTIRIM": 3,
+      "YETKI": 2,
+      "ISTISNA": 3
+    },
+    "by_status": {
+      "RESOLVED": 84,
+      "RESOLVED_STUB": 16,
+      "GENERAL_NON_SPECIFIC": 2
+    },
+    "llm_updated_count": 20
+  },
+  {
+    "norm_id": "KANUN:3212",
+    "file_id": "kanun_3212",
+    "total_citations": 7,
+    "internal_same_norm": 4,
+    "cross_among_16_norms": 1,
+    "external_stub_citations": 2,
+    "needs_llm_review": 0,
+    "by_type": {
+      "ISTISNA": 3,
+      "YOLLAMA": 4
+    },
+    "by_status": {
+      "RESOLVED": 7
+    },
+    "llm_updated_count": 3
+  },
+  {
+    "norm_id": "KANUN:3238",
+    "file_id": "kanun_3238",
+    "total_citations": 24,
+    "internal_same_norm": 1,
+    "cross_among_16_norms": 3,
+    "external_stub_citations": 19,
+    "needs_llm_review": 0,
+    "by_type": {
+      "ISTISNA": 3,
+      "YOLLAMA": 20,
+      "YAPTIRIM": 1
+    },
+    "by_status": {
+      "RESOLVED": 17,
+      "RESOLVED_STUB": 6,
+      "GENERAL_NON_SPECIFIC": 1
+    },
+    "llm_updated_count": 5
+  },
+  {
+    "norm_id": "KANUN:3833",
+    "file_id": "kanun_3833",
+    "total_citations": 6,
+    "internal_same_norm": 2,
+    "cross_among_16_norms": 0,
+    "external_stub_citations": 4,
+    "needs_llm_review": 0,
+    "by_type": {
+      "ISTISNA": 1,
+      "YOLLAMA": 5
+    },
+    "by_status": {
+      "RESOLVED": 6
+    },
+    "llm_updated_count": 2
+  },
+  {
+    "norm_id": "KANUN:4734",
+    "file_id": "kanun_4734",
+    "total_citations": 189,
+    "internal_same_norm": 139,
+    "cross_among_16_norms": 10,
+    "external_stub_citations": 36,
+    "needs_llm_review": 0,
+    "by_type": {
+      "ISTISNA": 23,
+      "YOLLAMA": 137,
+      "YETKI": 3,
+      "YAPTIRIM": 2,
+      "GECICI_UYGULAMA": 24
+    },
+    "by_status": {
+      "RESOLVED": 160,
+      "RESOLVED_STUB": 19,
+      "PARTIAL_FIKRA_FALLBACK": 1,
+      "PARTIAL_MADDE_FALLBACK": 5,
+      "RESOLVED_LLM": 1,
+      "GENERAL_NON_SPECIFIC": 3
+    },
+    "llm_updated_count": 53
+  },
+  {
+    "norm_id": "KANUN:4735",
+    "file_id": "kanun_4735",
+    "total_citations": 86,
+    "internal_same_norm": 47,
+    "cross_among_16_norms": 29,
+    "external_stub_citations": 8,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 70,
+      "TANIM": 2,
+      "ISTISNA": 6,
+      "YAPTIRIM": 2,
+      "GECICI_UYGULAMA": 6
+    },
+    "by_status": {
+      "RESOLVED": 80,
+      "RESOLVED_LLM": 1,
+      "RESOLVED_STUB": 3,
+      "GENERAL_NON_SPECIFIC": 1,
+      "PARTIAL_MADDE_FALLBACK": 1
+    },
+    "llm_updated_count": 25
+  },
+  {
+    "norm_id": "KANUN:4749",
+    "file_id": "kanun_4749",
+    "total_citations": 172,
+    "internal_same_norm": 93,
+    "cross_among_16_norms": 22,
+    "external_stub_citations": 48,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 98,
+      "ISTISNA": 21,
+      "YETKI": 4,
+      "GECICI_UYGULAMA": 48,
+      "YAPTIRIM": 1
+    },
+    "by_status": {
+      "RESOLVED": 139,
+      "GENERAL_NON_SPECIFIC": 8,
+      "RESOLVED_STUB": 14,
+      "RESOLVED_LLM": 1,
+      "PARTIAL_MADDE_FALLBACK": 10
+    },
+    "llm_updated_count": 43
+  },
+  {
+    "norm_id": "KANUN:5018",
+    "file_id": "kanun_5018",
+    "total_citations": 78,
+    "internal_same_norm": 24,
+    "cross_among_16_norms": 11,
+    "external_stub_citations": 21,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 62,
+      "ISTISNA": 9,
+      "YETKI": 1,
+      "GECICI_UYGULAMA": 6
+    },
+    "by_status": {
+      "RESOLVED": 50,
+      "GENERAL_NON_SPECIFIC": 21,
+      "RESOLVED_LLM": 1,
+      "RESOLVED_STUB": 6
+    },
+    "llm_updated_count": 32
+  },
+  {
+    "norm_id": "KANUN:5201",
+    "file_id": "kanun_5201",
+    "total_citations": 8,
+    "internal_same_norm": 8,
+    "cross_among_16_norms": 0,
+    "external_stub_citations": 0,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 4,
+      "GECICI_UYGULAMA": 4
+    },
+    "by_status": {
+      "RESOLVED": 8
+    },
+    "llm_updated_count": 0
+  },
+  {
+    "norm_id": "KANUN:5202",
+    "file_id": "kanun_5202",
+    "total_citations": 10,
+    "internal_same_norm": 4,
+    "cross_among_16_norms": 0,
+    "external_stub_citations": 5,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 7,
+      "ISTISNA": 1,
+      "YAPTIRIM": 2
+    },
+    "by_status": {
+      "RESOLVED": 7,
+      "RESOLVED_LLM": 1,
+      "RESOLVED_STUB": 2
+    },
+    "llm_updated_count": 4
+  },
+  {
+    "norm_id": "KANUN:6136",
+    "file_id": "kanun_6136",
+    "total_citations": 90,
+    "internal_same_norm": 48,
+    "cross_among_16_norms": 3,
+    "external_stub_citations": 36,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 60,
+      "YAPTIRIM": 4,
+      "TANIM": 5,
+      "ISTISNA": 6,
+      "GECICI_UYGULAMA": 15
+    },
+    "by_status": {
+      "RESOLVED": 73,
+      "RESOLVED_STUB": 14,
+      "GENERAL_NON_SPECIFIC": 1,
+      "RESOLVED_LLM": 2
+    },
+    "llm_updated_count": 24
+  },
+  {
+    "norm_id": "KANUN:657",
+    "file_id": "kanun_657",
+    "total_citations": 529,
+    "internal_same_norm": 293,
+    "cross_among_16_norms": 4,
+    "external_stub_citations": 211,
+    "needs_llm_review": 0,
+    "by_type": {
+      "YOLLAMA": 403,
+      "ISTISNA": 13,
+      "YETKI": 1,
+      "TANIM": 1,
+      "GECICI_UYGULAMA": 111
+    },
+    "by_status": {
+      "RESOLVED": 375,
+      "RESOLVED_STUB": 117,
+      "PARTIAL_MADDE_FALLBACK": 13,
+      "GENERAL_NON_SPECIFIC": 13,
+      "RESOLVED_LLM": 6,
+      "PARTIAL_FIKRA_FALLBACK": 2,
+      "RESOLVED_LLM_PARENT": 1,
+      "RESOLVED_LLM_NORM": 2
+    },
+    "llm_updated_count": 74
+  }
+]
