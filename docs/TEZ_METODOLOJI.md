@@ -252,6 +252,38 @@ Her yürürlükteki düğüm (çift sayımı önlemek için `Bent`, `Fıkra` ve 
 | Geçersiz kaynak / hedef / öz-döngü hatası | **0 / 0 / 0** |
 | Altın kontrol (`CBK:7`: 8/8 atıf, `KANUN:5202`: 10 atıf) | **%100 geçti** |
 
+### 7.1. Adım 4B – LLM (`deepseek-v4.1-flash`) ile Belirsiz Atıf Çözümleme ve Tür Doğrulaması (Ablation Study)
+
+- **Kodlar:** `src/llm_client.py`, `src/step4b_llm_citations.py`, `src/verify_step4b.py`
+- **Çıktılar:** `data/step4b_citations/*.json`, `_llm_metrics.json`, `_llm_cache.json`, `data/step4b_stub_norms.json`
+
+#### Ne yaptık ve nasıl yaptık?
+Evren OpenAI-uyumlu API üzerinde muhakeme (reasoning) destekli **`deepseek-v4.1-flash`** modelini `stream=True` + disk checkpoint (`_llm_cache.json`) + `workers=2` eşzamanlılık ile yalnızca iki dar, yüksek değerli görevde çalıştırdık:
+1. **Görev A (66 belirsiz atıf çözümleme):** Adım 4A'da `needs_llm_review: true` olarak ayrılan tüm 66 belirsiz göreli ifadeyi, içinde geçtikleri **tam madde metni** ve **geçerli kanonik düğüm ID listesi** ile modele verdik. Modelin önerdiği her hedef ID, 16 gerçek normun düğüm havuzuna karşı halüsinasyon kontrolünden geçirildi; *"ilgili mevzuat"* gibi tek bir kanuna işaret etmeyen genel ifadeler için modele açık **`GENERAL_NON_SPECIFIC`** seçeneği verildi.
+2. **Görev B (238 nüanslı atıf türü doğrulaması):** Kural motorunun ürettiği tüm `ISTISNA / YETKI / YAPTIRIM / TANIM` adayları ile cümlesinde şart/istisna/yaptırım ipucu taşıyan `YOLLAMA` kayıtlarının hukuki atıf türü few-shot LLM sınıflandırmasıyla doğrulandı.
+
+#### Gerçek Çözümleme Örnekleri (LLM Katkısı)
+- `KANUN:4735:MADDE:2:FIKRA:1` (`"söz konusu Kanun"`) → **`KANUN:4734`** `[YOLLAMA]`
+- `KANUN:4749:MADDE:14:FIKRA:1` (`"söz konusu maddede"`) → **`KANUN:4749:MADDE:7/A`** `[YOLLAMA]`
+- `KANUN:5018:GECICI_MADDE:16:FIKRA:1` (`"anılan madde"`) → **`KANUN:5018:GECICI_MADDE:5`** `[YOLLAMA]`
+- `KANUN:5202:MADDE:11:FIKRA:3` (`"yukarıda belirtilen esasların"`) → **`KANUN:5202:MADDE:11:FIKRA:1`** `[ISTISNA]`
+- `KANUN:6136:EK_MADDE:5:FIKRA:1` (`"anılan maddelere"`) → **`KANUN:6136:MADDE:12`** `[YAPTIRIM]`
+- `KANUN:657:GECICI_MADDE:34:FIKRA:2` (`"anılan madde"`) → **`KANUN:657:MADDE:78`** `[YOLLAMA]`
+
+#### Adım 4A (Sadece Kural) vs. Adım 4B (Kural + LLM Hibrit) Karşılaştırma Tablosu
+| Metrik | Adım 4A (Sadece Kural) | Adım 4B (Hibrit + DeepSeek) | Fark / Katkı |
+|---|---:|---:|---|
+| Toplam atıf | 1.389 | 1.389 | Aynı havuz |
+| Belirsiz / çözülemeyen (`UNRESOLVED`) | 66 (%4,8) | **0 (%0,0)** | **16** gerçek hedefe çözüldü + **50** genel ifade ayrıştırıldı |
+| Halüsinasyon / geçersiz hedef ID | 0 | **0** | Sıkı şema + ID doğrulama sayesinde %0 halüsinasyon |
+| `YOLLAMA` | 1.032 | **1.044** | +12 *(yanlış `ISTISNA`/`YETKI` düzeltildi)* |
+| `ISTISNA` | 108 | **93** | 27 yanlış `ISTISNA→YOLLAMA` temizlendi, 12 gerçek `YOLLAMA→ISTISNA` yakalandı |
+| `GECICI_UYGULAMA` | 212 | **217** | +5 |
+| `YAPTIRIM` | 7 | **16** | +9 *(kuralın kaçırdığı ceza/yaptırım atıfları 2,3× arttı)* |
+| `YETKI` | 25 | **11** | -14 *(dar/gerçek yetki devirleri ayrıştı)* |
+| `TANIM` | 5 | **8** | +3 |
+| Toplam LLM tüketimi (33 çağrı) | 0 | **193.840 token** *(82.669 reasoning)* | Toplam maliyet: **0,2633 kredi** |
+
 ---
 
 ## 8. Adım 5A – Kanonik Kurumlar, Kanuni Kavramlar ve Deontik Görev/Yetki (`ASSIGNS`)
@@ -286,7 +318,7 @@ Mevzuat metinlerinde aynı kurum onlarca farklı çekim ve tarihsel adla geçer 
 ### Ne yaptık?
 - Neo4j 5.x için tüm 12 düğüm tipinin benzersizlik kısıtlarını (`CREATE CONSTRAINT ... IS UNIQUE`), sorgu indekslerini, hibrit arama için **Full-Text (BM25) indeksini** (`mevzuat_fulltext_idx`) ve Adım 7 vektör indeksi şablonunu içeren `cypher/schema.cypher` dosyasını yazdık.
 - Tüm çıkarım katmanlarını tek seferde idempotent `UNWIND + MERGE` toplu sorgularıyla yükleyen ve Neo4j sunucusu olmadan da tüm düğüm/kenar uçlarını doğrulayabilen (`--dry-run`) `src/step6_neo4j_load.py` modülünü geliştirdik.
-- Çevrimdışı bütünlük doğrulaması (`--dry-run`) sonucu: **10.948 düğüm** (16 gerçek + 640 dış stub `Norm`, 1.399 `Madde`, 2.923 `Fikra`, 1.349 `Bent`, 2.880 `Degisiklik`, 1.389 `Atif`, 91 `Tablo`, 34 `Kurum`, 120 `Kavram`...) ve **19.126 kenar** üzerinde **0 kırık/eksik uçlu kenar** doğrulandı. *(Adım 4B tamamlandığında envanter 4B sonuçlarıyla güncellenecektir.)*
+- Çevrimdışı bütünlük doğrulaması (`--dry-run`, Adım 4B çıktılarıyla güncellenmiş nihai sürüm) sonucu: **10.948 düğüm** (16 gerçek + 640 dış stub `Norm`, 1.399 `Madde`, 2.923 `Fikra`, 1.349 `Bent`, 2.880 `Degisiklik`, 1.389 `Atif`, 91 `Tablo`, 34 `Kurum`, 120 `Kavram`...) ve **19.156 kenar** üzerinde **0 kırık/eksik uçlu kenar** doğrulandı.
 
 
 
