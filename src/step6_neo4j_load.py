@@ -1,0 +1,502 @@
+"""Adım 6 – Neo4j Bilgi Grafı Yükleyici (`UNWIND + MERGE`) ve Çevrimdışı Bütünlük Doğrulayıcı.
+
+Tüm çıkarım katmanlarını (Adım 0 tablolar, Adım 1 normlar, Adım 2 hiyerarşi,
+Adım 3 değişiklikler, Adım 4B/4A atıflar + dış stub normlar, Adım 5A kurum/kavram/ASSIGNS)
+tek bir tutarlı Bilgi Grafı paketinde birleştirir.
+
+Kullanım:
+  - Çevrimdışı bütünlük denetimi ve envanter raporu:
+      python -m src.step6_neo4j_load --dry-run
+  - Canlı Neo4j veritabanına yükleme (`.env` içinde NEO4J_URI, NEO4J_USER, NEO4J_PASSWORD):
+      python -m src.step6_neo4j_load --load
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+from pathlib import Path
+from typing import Any
+
+from dotenv import load_dotenv
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+load_dotenv(ROOT_DIR / ".env")
+
+SCHEMA_PATH = ROOT_DIR / "cypher" / "schema.cypher"
+STEP0_DIR = ROOT_DIR / "data" / "step0_parsed"
+STEP1_PATH = ROOT_DIR / "data" / "step1_norms.json"
+STEP2_DIR = ROOT_DIR / "data" / "step2_hierarchy"
+STEP3_DIR = ROOT_DIR / "data" / "step3_amendments"
+STEP4B_DIR = ROOT_DIR / "data" / "step4b_citations"
+STEP4A_DIR = ROOT_DIR / "data" / "step4a_citations"
+STUB4B_PATH = ROOT_DIR / "data" / "step4b_stub_norms.json"
+STUB4A_PATH = ROOT_DIR / "data" / "step4a_stub_norms.json"
+STEP5_DIR = ROOT_DIR / "data" / "step5_entities"
+OUT_SUMMARY = ROOT_DIR / "data" / "step6_graph_inventory.json"
+
+
+def build_graph_payload() -> dict[str, Any]:
+    """Tüm ara JSON dosyalarından Neo4j'ye yüklenecek düğüm ve kenar listelerini hazırlar."""
+    norms_real = json.loads(STEP1_PATH.read_text(encoding="utf-8"))
+    use_4b = (STEP4B_DIR / "_summary.json").exists()
+    cite_dir = STEP4B_DIR if use_4b else STEP4A_DIR
+    stub_path = STUB4B_PATH if (use_4b and STUB4B_PATH.exists()) else STUB4A_PATH
+
+    stubs = json.loads(stub_path.read_text(encoding="utf-8")) if stub_path.exists() else []
+
+    nodes: dict[str, list[dict[str, Any]]] = {
+        "Norm": [],
+        "Kisim": [],
+        "Bolum": [],
+        "Madde": [],
+        "Fikra": [],
+        "Bent": [],
+        "Tablo": [],
+        "Degisiklik": [],
+        "Atif": [],
+        "Kurum": [],
+        "Kavram": [],
+    }
+    edges: dict[str, list[dict[str, Any]]] = {
+        "CONTAINS": [],
+        "HAS_TABLE": [],
+        "AMENDED_BY": [],
+        "ADDED_BY": [],
+        "REPEALED_BY": [],
+        "ANNULLED_BY": [],
+        "RATIFIED_BY": [],
+        "HAS_FOOTNOTE": [],
+        "HAS_CITATION": [],
+        "TARGETS": [],
+        "REFERS_TO": [],
+        "EXCEPTS": [],
+        "DELEGATES_TO": [],
+        "DEFINES_BY": [],
+        "SANCTIONS_BY": [],
+        "TRANSITIONAL_FOR": [],
+        "ASSIGNS": [],
+        "DEFINES": [],
+        "MENTIONS": [],
+        "SUCCEEDED_BY": [],
+    }
+
+    all_norm_ids: set[str] = set()
+    all_node_ids: set[str] = set()
+
+    def ensure_stub_norm(norm_id: str, observed_name: str = "") -> None:
+        if norm_id in all_norm_ids or not norm_id or norm_id in ("UNRESOLVED", "GENERAL_NON_SPECIFIC"):
+            return
+        parts = norm_id.split(":")
+        tur = parts[0]
+        no = parts[1] if len(parts) > 1 else ""
+        nodes["Norm"].append(
+            {
+                "id": norm_id,
+                "tur": tur,
+                "no": no,
+                "ad": observed_name or f"{no} sayılı {tur}",
+                "kabul_tarihi": None,
+                "rg_tarih": None,
+                "rg_sayi": None,
+                "is_stub": True,
+            }
+        )
+        all_norm_ids.add(norm_id)
+        all_node_ids.add(norm_id)
+
+    def ensure_stub_target_node(target_id: str, target_norm_id: str) -> None:
+        """Dış kanunun belirli bir maddesine/fıkrasına giden stub hedef düğümünü açar."""
+        if target_id in all_node_ids or target_id in ("UNRESOLVED", "GENERAL_NON_SPECIFIC"):
+            return
+        ensure_stub_norm(target_norm_id)
+        if target_id == target_norm_id:
+            return
+        # Dış madde/fıkra/bent stub'ı -> Madde etiketiyle hafif stub düğüm oluşturup Norm'a bağla
+        parts = target_id.split(":")
+        madde_no = parts[3] if len(parts) >= 4 else ""
+        nodes["Madde"].append(
+            {
+                "id": target_id,
+                "norm_id": target_norm_id,
+                "madde_turu": parts[2] if len(parts) >= 3 else "MADDE",
+                "no": madde_no,
+                "baslik": None,
+                "metin": "",
+                "durum": "STUB",
+                "kaynak_sayfa": None,
+                "is_stub": True,
+            }
+        )
+        all_node_ids.add(target_id)
+        edges["CONTAINS"].append({"src": target_norm_id, "dst": target_id})
+
+    # 1. Gerçek 16 Norm
+    for n in norms_real:
+        nodes["Norm"].append(
+            {
+                "id": n["norm_id"],
+                "tur": n["tur"],
+                "no": n["no"],
+                "ad": n["ad"],
+                "kabul_tarihi": n["kabul_tarihi"],
+                "rg_tarih": n["rg_tarih"],
+                "rg_sayi": n["rg_sayi"],
+                "is_stub": False,
+            }
+        )
+        all_norm_ids.add(n["norm_id"])
+        all_node_ids.add(n["norm_id"])
+
+    # Dış stub normları (Adım 4)
+    for s in stubs:
+        ensure_stub_norm(s["norm_id"], s.get("ad_observed", ""))
+
+    # 2. Hiyerarşi (Adım 2) + Tablolar (Adım 0) + Değişiklikler (Adım 3) + Atıflar (Adım 4)
+    for n in norms_real:
+        fid = n["file_id"]
+        nid = n["norm_id"]
+
+        d0 = json.loads((STEP0_DIR / f"{fid}.json").read_text(encoding="utf-8"))
+        d2 = json.loads((STEP2_DIR / f"{fid}.json").read_text(encoding="utf-8"))
+        d3 = json.loads((STEP3_DIR / f"{fid}.json").read_text(encoding="utf-8"))
+        d4 = json.loads((cite_dir / f"{fid}.json").read_text(encoding="utf-8"))
+        clean_texts = d3.get("clean_texts", {})
+
+        # Tablolar (içerik tabloları)
+        for t in d0.get("tables", []):
+            tid = f"{nid}:TABLO:{t['table_id']}"
+            nodes["Tablo"].append(
+                {
+                    "id": tid,
+                    "norm_id": nid,
+                    "table_id": t["table_id"],
+                    "page": t["page"],
+                    "row_count": t["row_count"],
+                    "col_count": t["col_count"],
+                    "is_amendment_table": bool(t.get("is_amendment_table")),
+                    "markdown": t["markdown"][:12000],
+                }
+            )
+            all_node_ids.add(tid)
+            edges["HAS_TABLE"].append({"src": nid, "dst": tid})
+
+        for k in d2["kisims"]:
+            nodes["Kisim"].append(
+                {
+                    "id": k["id"],
+                    "norm_id": nid,
+                    "no": k["no"],
+                    "baslik": k.get("baslik"),
+                    "sira": k["sira"],
+                    "kaynak_sayfa": k["kaynak_sayfa"],
+                }
+            )
+            all_node_ids.add(k["id"])
+            edges["CONTAINS"].append({"src": k["parent_id"], "dst": k["id"]})
+
+        for b in d2["bolums"]:
+            nodes["Bolum"].append(
+                {
+                    "id": b["id"],
+                    "norm_id": nid,
+                    "no": b["no"],
+                    "baslik": b.get("baslik"),
+                    "sira": b["sira"],
+                    "kaynak_sayfa": b["kaynak_sayfa"],
+                }
+            )
+            all_node_ids.add(b["id"])
+            edges["CONTAINS"].append({"src": b["parent_id"], "dst": b["id"]})
+
+        for m in d2["maddes"]:
+            nodes["Madde"].append(
+                {
+                    "id": m["id"],
+                    "norm_id": nid,
+                    "madde_turu": m["madde_turu"],
+                    "no": m["no"],
+                    "baslik": m.get("baslik"),
+                    "metin": clean_texts.get(m["id"], m["metin"]),
+                    "durum": m["durum"],
+                    "kaynak_sayfa": m["kaynak_sayfa"],
+                    "bitis_sayfa": m["bitis_sayfa"],
+                    "is_stub": False,
+                }
+            )
+            all_node_ids.add(m["id"])
+            edges["CONTAINS"].append({"src": m["parent_id"], "dst": m["id"]})
+
+        for f in d2["fikras"]:
+            nodes["Fikra"].append(
+                {
+                    "id": f["id"],
+                    "norm_id": nid,
+                    "no": f["no"],
+                    "sira": f["sira"],
+                    "numarali": f["numarali"],
+                    "metin": clean_texts.get(f["id"], f["metin"]),
+                    "durum": f["durum"],
+                    "kaynak_sayfa": f["kaynak_sayfa"],
+                }
+            )
+            all_node_ids.add(f["id"])
+            edges["CONTAINS"].append({"src": f["parent_id"], "dst": f["id"]})
+
+        for bt in d2["bents"]:
+            nodes["Bent"].append(
+                {
+                    "id": bt["id"],
+                    "norm_id": nid,
+                    "no": bt["no"],
+                    "sira": bt["sira"],
+                    "metin": clean_texts.get(bt["id"], bt["metin"]),
+                    "durum": bt["durum"],
+                    "kaynak_sayfa": bt["kaynak_sayfa"],
+                }
+            )
+            all_node_ids.add(bt["id"])
+            edges["CONTAINS"].append({"src": bt["parent_id"], "dst": bt["id"]})
+
+        # Adım 3: Degisiklik düğümleri ve kenarları
+        for ev in d3.get("events", []):
+            deg_id = ev["id"]
+            deg_norm = ev.get("degistiren_norm_id")
+            if deg_norm:
+                ensure_stub_norm(deg_norm)
+            nodes["Degisiklik"].append(
+                {
+                    "id": deg_id,
+                    "norm_id": nid,
+                    "source_channel": ev["source_channel"],
+                    "islem_turu": ev["islem_turu"],
+                    "degistiren_norm_id": deg_norm,
+                    "degistiren_madde": ev.get("degistiren_madde"),
+                    "tarih": ev.get("tarih"),
+                    "kaynak_sayfa": ev["kaynak_sayfa"],
+                    "raw_text": ev["raw_text"][:500],
+                }
+            )
+            all_node_ids.add(deg_id)
+            etype = ev["edge_type"]
+            if etype in edges:
+                edges[etype].append({"src": ev["target_node_id"], "dst": deg_id})
+            if deg_norm:
+                edges["TARGETS"].append({"src": deg_id, "dst": deg_norm})
+
+        # Adım 4: Atif düğümleri + kısayol kenarları
+        for c in d4.get("citations", []):
+            aid = c["id"]
+            tgt = c["target_id"]
+            tnid = c["target_norm_id"]
+            if tgt in ("UNRESOLVED", "GENERAL_NON_SPECIFIC"):
+                # Atif düğümü olarak saklanır ama hedef kenarı kurulmaz
+                nodes["Atif"].append(
+                    {
+                        "id": aid,
+                        "source_norm_id": nid,
+                        "atif_turu": c["atif_turu"],
+                        "resolution_status": c["resolution_status"],
+                        "guven": c["guven"],
+                        "raw_match": c["raw_match"],
+                        "context_sentence": c["context_sentence"],
+                    }
+                )
+                all_node_ids.add(aid)
+                edges["HAS_CITATION"].append({"src": c["source_node_id"], "dst": aid})
+                continue
+
+            if c.get("target_is_stub") or tgt not in all_node_ids:
+                ensure_stub_target_node(tgt, tnid)
+
+            nodes["Atif"].append(
+                {
+                    "id": aid,
+                    "source_norm_id": nid,
+                    "atif_turu": c["atif_turu"],
+                    "resolution_status": c["resolution_status"],
+                    "guven": c["guven"],
+                    "raw_match": c["raw_match"],
+                    "context_sentence": c["context_sentence"],
+                }
+            )
+            all_node_ids.add(aid)
+            edges["HAS_CITATION"].append({"src": c["source_node_id"], "dst": aid})
+            edges["TARGETS"].append({"src": aid, "dst": tgt})
+
+            shortcut = c["edge_type"]
+            if shortcut in edges:
+                edges[shortcut].append(
+                    {
+                        "src": c["source_node_id"],
+                        "dst": tgt,
+                        "atif_id": aid,
+                        "atif_turu": c["atif_turu"],
+                        "guven": c["guven"],
+                    }
+                )
+
+    # 3. Adım 5A: Kurumlar, Kavramlar ve İlişkiler
+    if (STEP5_DIR / "kurumlar.json").exists():
+        for k in json.loads((STEP5_DIR / "kurumlar.json").read_text(encoding="utf-8")):
+            nodes["Kurum"].append(
+                {
+                    "id": k["id"],
+                    "ad": k["ad"],
+                    "kategori": k["kategori"],
+                    "eski_adlar": k.get("eski_adlar", []),
+                    "mention_count": k["mention_count"],
+                }
+            )
+            all_node_ids.add(k["id"])
+
+        for kv in json.loads((STEP5_DIR / "kavramlar.json").read_text(encoding="utf-8")):
+            first_def = kv["tanimlar"][0]["tanim"] if kv.get("tanimlar") else ""
+            nodes["Kavram"].append(
+                {
+                    "id": kv["id"],
+                    "ad": kv["ad"],
+                    "tanim": first_def,
+                    "defined_in_norms": kv.get("defined_in_norms", []),
+                    "mention_count": kv["mention_count"],
+                }
+            )
+            all_node_ids.add(kv["id"])
+
+        rels = json.loads((STEP5_DIR / "relations.json").read_text(encoding="utf-8"))
+        for e in rels.get("ASSIGNS", []):
+            edges["ASSIGNS"].append(
+                {"src": e["source_id"], "dst": e["target_id"], "tur": e["tur"]}
+            )
+        for e in rels.get("DEFINES", []):
+            edges["DEFINES"].append({"src": e["source_id"], "dst": e["target_id"]})
+        for e in rels.get("MENTIONS_KURUM", []) + rels.get("MENTIONS_KAVRAM", []):
+            edges["MENTIONS"].append({"src": e["source_id"], "dst": e["target_id"]})
+        for e in rels.get("SUCCEEDED_BY", []):
+            edges["SUCCEEDED_BY"].append(
+                {"src": e["source_id"], "dst": e["target_id"], "via": e.get("via_norm_id")}
+            )
+
+    # Çevrimdışı bütünlük kontrolü: her kenarın src ve dst ucu all_node_ids içinde olmalı!
+    broken_edges: list[tuple[str, str, str]] = []
+    for etype, elist in edges.items():
+        for e in elist:
+            if e["src"] not in all_node_ids or e["dst"] not in all_node_ids:
+                broken_edges.append((etype, e["src"], e["dst"]))
+
+    return {
+        "citation_source": "step4b" if use_4b else "step4a",
+        "nodes": nodes,
+        "edges": edges,
+        "broken_edges": broken_edges,
+    }
+
+
+def load_into_neo4j(payload: dict[str, Any], batch_size: int = 500) -> None:
+    """Hazırlanan grafı UNWIND + MERGE ile idempotent olarak Neo4j'ye yükler."""
+    try:
+        from neo4j import GraphDatabase
+    except ImportError:
+        print("Hata: `neo4j` Python sürücüsü kurulu değil (`pip install neo4j`).", file=sys.stderr)
+        sys.exit(1)
+
+    uri = os.environ.get("NEO4J_URI", "bolt://localhost:7687")
+    user = os.environ.get("NEO4J_USER", "neo4j")
+    password = os.environ.get("NEO4J_PASSWORD")
+    if not password:
+        print("Hata: NEO4J_PASSWORD .env içinde tanımlı değil.", file=sys.stderr)
+        sys.exit(1)
+
+    driver = GraphDatabase.driver(uri, auth=(user, password))
+    try:
+        with driver.session() as session:
+            # 1. schema.cypher çalıştır
+            schema_sql = SCHEMA_PATH.read_text(encoding="utf-8")
+            for stmt in [s.strip() for s in schema_sql.split(";") if s.strip()]:
+                clean_lines = [l for l in stmt.splitlines() if not l.strip().startswith("//")]
+                q = "\n".join(clean_lines).strip()
+                if q:
+                    session.run(q)
+            print("[OK] schema.cypher kısıt ve indeksleri uygulandı.")
+
+            # 2. Düğümleri UNWIND + MERGE ile yükle
+            for label, rows in payload["nodes"].items():
+                if not rows:
+                    continue
+                cypher = f"UNWIND $rows AS row MERGE (n:{label} {{id: row.id}}) SET n += row"
+                for i in range(0, len(rows), batch_size):
+                    session.run(cypher, rows=rows[i : i + batch_size])
+                print(f"[OK] Düğüm {label:12}: {len(rows):5} yüklendi")
+
+            # 3. Kenarları UNWIND + MERGE ile yükle
+            for etype, rows in payload["edges"].items():
+                if not rows:
+                    continue
+                cypher = (
+                    f"UNWIND $rows AS row "
+                    f"MATCH (a {{id: row.src}}), (b {{id: row.dst}}) "
+                    f"MERGE (a)-[r:{etype}]->(b) "
+                    f"SET r += apoc.map.removeKeys(row, ['src', 'dst'])"
+                )
+                # APOC gereksiz kılsın diye sade Cypher kullan:
+                cypher_plain = (
+                    f"UNWIND $rows AS row "
+                    f"MATCH (a {{id: row.src}}), (b {{id: row.dst}}) "
+                    f"MERGE (a)-[r:{etype}]->(b)"
+                )
+                if etype == "ASSIGNS":
+                    cypher_plain += " SET r.tur = row.tur"
+                elif etype in ("REFERS_TO", "EXCEPTS", "DELEGATES_TO", "DEFINES_BY", "SANCTIONS_BY", "TRANSITIONAL_FOR"):
+                    cypher_plain += " SET r.atif_id = row.atif_id, r.atif_turu = row.atif_turu, r.guven = row.guven"
+                elif etype == "SUCCEEDED_BY":
+                    cypher_plain += " SET r.via = row.via"
+
+                for i in range(0, len(rows), batch_size):
+                    session.run(cypher_plain, rows=rows[i : i + batch_size])
+                print(f"[OK] Kenar {etype:18}: {len(rows):5} yüklendi")
+    finally:
+        driver.close()
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Neo4j Bilgi Grafı Yükleyici & Bütünlük Denetleyici")
+    parser.add_argument("--dry-run", action="store_true", help="Neo4j bağlantısı olmadan tam bütünlük kontrolü")
+    parser.add_argument("--load", action="store_true", help="Canlı Neo4j veritabanına yükle")
+    args = parser.parse_args()
+
+    payload = build_graph_payload()
+    node_counts = {k: len(v) for k, v in payload["nodes"].items()}
+    edge_counts = {k: len(v) for k, v in payload["edges"].items() if len(v) > 0}
+    tot_nodes = sum(node_counts.values())
+    tot_edges = sum(edge_counts.values())
+
+    inventory = {
+        "citation_source": payload["citation_source"],
+        "total_nodes": tot_nodes,
+        "total_edges": tot_edges,
+        "nodes": node_counts,
+        "edges": edge_counts,
+        "broken_edges_count": len(payload["broken_edges"]),
+    }
+    OUT_SUMMARY.write_text(
+        json.dumps(inventory, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+
+    print(f"=== GRAF ENVANTERİ (kaynak: {payload['citation_source']}) ===")
+    print(f"  Toplam Düğüm: {tot_nodes} -> {node_counts}")
+    print(f"  Toplam Kenar: {tot_edges} -> {edge_counts}")
+    print(f"  Kırık/eksik uçlu kenar: {len(payload['broken_edges'])}")
+    if payload["broken_edges"]:
+        print("  Örnek kırık kenarlar:", payload["broken_edges"][:5])
+        sys.exit(1)
+
+    if args.load:
+        load_into_neo4j(payload)
+    else:
+        print("\n[OK] Çevrimdışı graf bütünlüğü %100 doğrulandı (0 kırık kenar).")
+
+
+if __name__ == "__main__":
+    main()
