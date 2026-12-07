@@ -318,7 +318,22 @@ Mevzuat metinlerinde aynı kurum onlarca farklı çekim ve tarihsel adla geçer 
 ### Ne yaptık?
 - Neo4j 5.x için tüm 12 düğüm tipinin benzersizlik kısıtlarını (`CREATE CONSTRAINT ... IS UNIQUE`), sorgu indekslerini, hibrit arama için **Full-Text (BM25) indeksini** (`mevzuat_fulltext_idx`) ve Adım 7 vektör indeksi şablonunu içeren `cypher/schema.cypher` dosyasını yazdık.
 - Tüm çıkarım katmanlarını tek seferde idempotent `UNWIND + MERGE` toplu sorgularıyla yükleyen ve Neo4j sunucusu olmadan da tüm düğüm/kenar uçlarını doğrulayabilen (`--dry-run`) `src/step6_neo4j_load.py` modülünü geliştirdik.
-- Çevrimdışı bütünlük doğrulaması (`--dry-run`, Adım 4B çıktılarıyla güncellenmiş nihai sürüm) sonucu: **10.948 düğüm** (16 gerçek + 640 dış stub `Norm`, 1.399 `Madde`, 2.923 `Fikra`, 1.349 `Bent`, 2.880 `Degisiklik`, 1.389 `Atif`, 91 `Tablo`, 34 `Kurum`, 120 `Kavram`...) ve **19.156 kenar** üzerinde **0 kırık/eksik uçlu kenar** doğrulandı.
+- Çevrimdışı bütünlük doğrulaması (`--dry-run`, Adım 4B çıktılarıyla güncellenmiş nihai sürüm) sonucu: **10.940 düğüm** (16 gerçek + 640 dış stub `Norm`, 1.391 `Madde`, 2.923 `Fikra`, 1.349 `Bent`, 2.880 `Degisiklik`, 1.389 `Atif`, 91 `Tablo`, 34 `Kurum`, 120 `Kavram`...) ve **19.148 kenar** üzerinde **0 kırık/eksik uçlu kenar** doğrulandı.
+
+### 9.1. Adım 6B – Docker Neo4j 5.26 + GDS Canlı Yükleme ve Cypher Doğrulaması
+
+- **Dosyalar:** `docker-compose.yml`, `requirements.txt`, `src/verify_step6_neo4j.py`
+- **Altyapı:** `neo4j:5.26-community` + `APOC` + `Graph Data Science (GDS 2.13.15)` eklentileri, kalıcı yerel disk volume (`neo4j_data/`, git dışında) ve proje içi `.venv`.
+
+#### Yakalanan ve Düzeltilen 2 Gerçek Mühendislik Sorunu
+1. **Çapraz-norm yükleme sırası (4 hayalet stub):** İlk canlı doğrulamada `cbk_7` alfabetik olarak `kanun_657`'den önce işlendiği için 4 gerçek madde (`657 Ek Madde 41`, `657 Madde 48`, `657 Madde 152`, `5018 Madde 27`) önce geçici stub olarak açılmıştı. Yükleyici **2 geçişli** (Pass 1: tüm 16 gerçek normun hiyerarşisi → Pass 2: değişiklikler ve atıflar) yapılarak canlı/beklenen düğüm sayısı birebir **10.940 / 10.940** eşitlendi.
+2. **Kenar yükleme performansı (`:Entity` indeksi):** Etiketsiz `MATCH (a {id: ...})` yerine tüm düğümlere ortak `:Entity` etiketi + `UNIQUE` kısıtı eklenerek 19.128 kenarın yüklenme süresi ~2,5 dakikadan **~12 saniyeye** (~12× hızlanma) indirildi.
+
+#### Canlı Neo4j Doğrulama Sonuçları (`verify_step6_neo4j.py`)
+- **Canlı Düğüm / Kenar:** **10.940 düğüm** (16 gerçek + 640 dış stub `Norm`), **19.128 kenar**, **0 yetim düğüm**.
+- **En çok atıf alan (merkezi) maddeler:** `657 Madde 36` (29 atıf), `657 Madde 4` (23 atıf), `657 Madde 68` (13 atıf), `4749 Madde 14` (10 atıf), `4734 Madde 13` (10 atıf).
+- **Hibrit Full-Text (BM25) arama testi:** `"gizlilik dereceli proje"` sorgusu doğrudan `KANUN:5202:MADDE:6` ve `KANUN:5202:MADDE:3:FIKRA:1:BENT:C` (kanuni tanım) düğümlerini ilk sırada getirdi.
+
 
 
 
