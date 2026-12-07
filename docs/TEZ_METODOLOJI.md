@@ -177,3 +177,37 @@ Her düğüme benzersiz ve okunabilir bir **kanonik ID**, yürürlük durumu (`Y
 | Yürürlükte olup metni boş düğüm | **0** |
 | Altın örnek kontrolü (`5202`: 15 Ana + 1 Geçici, `CBK:7`: 14 Ana) | **%100 geçerli** |
 
+---
+
+## 6. Adım 3 – Dipnot ve Değişiklik Tarihçesi (`Degisiklik` Düğümleri)
+
+- **Kodlar:** `src/step3_amendments.py`, `src/verify_step3.py`
+- **Çıktılar:** `data/step3_amendments/*.json` (16 belge + `_summary.json`)
+
+### Ne yaptık?
+16 mevzuatın tamamında bir hükmün zaman içinde **hangi Kanun, KHK, CBK, Bakanlar Kurulu Kararı veya Anayasa Mahkemesi (AYM) kararıyla** değiştirildiğini, eklendiğini, ilga edildiğini veya iptal edildiğini 3 farklı kanaldan yapısal olarak çıkardık ve her olayı tam ilgili olduğu `Norm / Madde / Fıkra / Bent` düğümüne bağladık.
+
+### Neden atıflardan (Adım 4) hemen önce bu adımı yaptık?
+1. **Değişiklik tarihçesiyle hukuki atıfı ayırmak için:** Kanun metinlerinin içinde yüzlerce `(Değişik: 2/7/2018 - KHK/703/121 md.)` gibi parantez notu bulunur. Bunlar maddenin yürürlükteki kuralının parçası değil, *"bu maddeyi kim değiştirdi?"* tarihçesidir. Bu adımda hem bunları yapısal `AMENDED_BY / REPEALED_BY / ANNULLED_BY / ADDED_BY` ilişkisine çevirdik, hem de Adım 4 için parantezlerden arındırılmış temiz metin (`clean_texts`) ürettik.
+2. **Eski tam metin kazımadan zamansal izlenebilirlik sağlamak için:** PDF'lerde eski sürümlerin tam metni olmasa da satır içi etiketler, 746 dipnot ve 42 yürürlük tablosu üzerinden tüm değişiklik tarihçesi eksiksiz olarak grafa kazandırıldı.
+
+### Nasıl yaptık? (3 Kanal Mimarisi)
+- **Kanal A – Satır içi parantez etiketleri (`inline`, 1.481 olay):** Çift sayımı önlemek için her etiket en özgül düğüm katmanında (`Bent > Fıkra > Madde`) işlendi; noktalı virgülle birleşik `(Değişik: ...; Aynen kabul: ...)` kayıtları ayrı olaylara bölündü.
+- **Kanal B – Dipnotlar (`footnote`, 746 olay):** Adım 0'da ayırdığımız dipnotlar, `[FN:n]` üst simge işaretçileri, sayfa 1 başlık dipnotları, bitişik çok basamaklı üst simgeler (`1011` → `10, 11`; `202122` → `20, 21, 22`) ve tek maddeli sayfa bağlamı kullanılarak en özgül hedef düğüme eşlendi.
+- **Kanal C – Arka Yürürlüğe Giriş Tabloları (`amendment_table`, 653 olay):** Adım 0'da `is_amendment_table: true` olarak ayrılan 42 tablonun veri satırları (çok sayfalı tablolardaki tekrar başlıkları elenerek) ayrıştırıldı; değiştiren norm kimliği ve yürürlüğe giriş tarihi ISO formatına çevrildi.
+
+### Doğrulama Sırasında Yakalanan Hatalar ve Çözümleri
+1. **AYM kararlarında `E.; K.` bölünme hatası:** İlk çalıştırmada `4734` içindeki `(İptal: Anayasa Mahkemesinin 25/12/2024 tarihli ve E.: 2024/85; K.: 2024/229 sayılı Kararı ile)` ifadelerinde noktalı virgül yüzünden Esas ve Karar numaraları iki ayrı olay gibi bölünmüştü. Bölme kuralı `K.` öncesindeki noktalı virgülü ayırmayacak şekilde düzeltildi → **0 bölünmüş AYM kararı**.
+2. **4+ basamaklı bitişik üst simge dipnotları:** `3212` (Sayfa 5) ve `2920` (Sayfa 35) gibi belgelerde ardışık dipnot numaralarının (`1011`, `202122`, `242526`) tek üst simge bloğu halinde yapıştığı görüldü. Ardışık sayı ayrıştırma fonksiyonu (`split_sequential_fn_digits`) eklendi ve dipnotun özgül düğüme eşlenme oranı **%71,7'den %88,1'e** yükseldi (15 kanunun 12'sinde **%96–%100**; kalanların çoğu `657`'deki cetvel/tablo hücrelerinin içindeki dipnotlardır).
+
+### Adım 3 Sayısal Çıktıları ve Doğrulama (`verify_step3.py`)
+| Metrik | Değer |
+|---|---:|
+| Toplam çıkarılan değişiklik/dipnot olayı | **2.880** |
+| Kanal dağılımı | Satır içi: **1.481**, Dipnot: **746**, Tablo: **653** |
+| İşlem türü dağılımı | Değişiklik: **1.789**, Ekleme: **596**, İlga: **277**, İptal: **94**, Aynen Kabul: **57**, Açıklama: **67** |
+| Değiştiren mevzuat kimliği çözümlenme (`ACIKLAMA` hariç) | **2.719 / 2.813 (%96,7)** |
+| Dipnotun özgül `Madde/Fıkra/Bent` düğümüne eşlenmesi | **657 / 746 (%88,1)** |
+| Geçersiz hedef düğüm / Bölünmüş AYM hatası | **0 / 0** |
+
+
