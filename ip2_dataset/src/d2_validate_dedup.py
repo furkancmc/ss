@@ -34,20 +34,14 @@ FINAL_QA_PATH = DATA_DIR / "dataset_qa_5000.jsonl"
 D2_REPORT_PATH = DATA_DIR / "d2_validation_report.json"
 
 SYSTEM_PROMPT_JUDGE = """Sen Türkiye Savunma Sanayii mevzuatı veri seti kalite denetçisisin.
-Sana üretilmiş soru-cevap adayları ve dayandıkları mevzuat düğümü özetleri verilecek.
-
 Her soru için 1-5 arası puanla (5=mükemmel, 1=hatalı/uydurma):
-- `faithfulness` (1-5): Cevap tamamen verilen mevzuat metnine dayanıyor mu? (Abstention sorusunda soru gerçekten doğal/kapsam-dışı veya geçerli test sorusu mu?)
-- `naturalness` (1-5): Soru gerçek bir kullanıcının soracağı gibi doğal ve bağımsız mı ("yukarıdaki metne göre" gibi yapay değil mi)?
-- `overall_score` (1-5): Genel kalite puanı.
-- `verdict`: "PASS" (overall_score >= 4 ve faithfulness >= 4) veya "FAIL".
+- f: faithfulness (cevap verilen metne dayanıyor mu? Abstention sorusunda soru doğal/geçerli mi?)
+- n: naturalness (soru doğal ve bağımsız mı, "yukarıdaki metne göre" gibi yapay değil mi?)
+- o: overall_score (1-5)
+- v: "P" (PASS: o>=4 ve f>=4) veya "F" (FAIL)
 
-SADECE şu formatta geçerli bir JSON nesnesi döndür:
-{
-  "results": [
-    {"id": "Q_...", "faithfulness": 5, "naturalness": 5, "overall_score": 5, "verdict": "PASS"}
-  ]
-}"""
+SADECE şu kompakt JSON nesnesini döndür:
+{"r":[{"id":"Q_...","f":5,"n":5,"o":5,"v":"P"}]}"""
 
 TARGET_SPLIT_CAT: dict[str, dict[str, int]] = {
     "train": {
@@ -107,7 +101,7 @@ def run_judge_stream(
 ) -> dict[str, dict[str, Any]]:
     existing = read_jsonl_map(out_path)
     pending = [it for it in items if it["id"] not in existing]
-    batch_size = 8
+    batch_size = 12
     batches = [pending[i : i + batch_size] for i in range(0, len(pending), batch_size)]
     lock = threading.Lock()
 
@@ -115,27 +109,26 @@ def run_judge_stream(
         payload = [
             {
                 "id": it["id"],
-                "category": it["category"],
-                "must_abstain": it["must_abstain"],
-                "question": it["question"],
-                "expected_answer": it["expected_answer"][:450],
-                "evidence_quote": it.get("evidence_quote", "")[:180],
-                "context_snippet": task_ctx.get(it["task_id"], "")[:700],
+                "cat": it["category"],
+                "abs": it["must_abstain"],
+                "q": it["question"],
+                "a": it["expected_answer"][:380],
+                "ctx": task_ctx.get(it["task_id"], "")[:550],
             }
             for it in batch
         ]
-        user_p = f"Denetlenecek {len(payload)} soru:\n" + json.dumps(payload, ensure_ascii=False)
+        user_p = f"Denetle ({len(payload)} soru):\n" + json.dumps(payload, ensure_ascii=False)
         try:
             res = client.chat_json(
                 model=model,
                 system_prompt=SYSTEM_PROMPT_JUDGE,
                 user_prompt=user_p,
-                max_tokens=2048,
+                max_tokens=1024,
                 temperature=0.0,
                 thinking=False,
                 seed=2026,
             )
-            rlist = res.get("results") or res.get("items") or []
+            rlist = res.get("r") or res.get("results") or res.get("items") or []
             parsed_map = {str(r.get("id")): r for r in rlist if isinstance(r, dict) and r.get("id")}
             with lock:
                 with out_path.open("a", encoding="utf-8") as f:
@@ -143,13 +136,14 @@ def run_judge_stream(
                         r = parsed_map.get(it["id"])
                         if not r:
                             continue
+                        raw_v = str(r.get("v") or r.get("verdict") or "P").upper()
                         rec = {
                             "id": it["id"],
                             "model": model,
-                            "faithfulness": int(r.get("faithfulness", 4)),
-                            "naturalness": int(r.get("naturalness", 4)),
-                            "overall_score": int(r.get("overall_score", 4)),
-                            "verdict": str(r.get("verdict", "PASS")).upper(),
+                            "faithfulness": int(r.get("f", r.get("faithfulness", 4))),
+                            "naturalness": int(r.get("n", r.get("naturalness", 4))),
+                            "overall_score": int(r.get("o", r.get("overall_score", 4))),
+                            "verdict": "PASS" if raw_v.startswith("P") else "FAIL",
                         }
                         existing[rec["id"]] = rec
                         f.write(json.dumps(rec, ensure_ascii=False) + "\n")
@@ -235,10 +229,10 @@ def main() -> None:
     total_both = 2 * len(raw_items)
     tracker.set_phase("D2", "running", f"D2 Çift-Aile Doğrulama başlıyor ({shared['done']}/{total_both})", 5.0)
 
-    # Gemma-4-31b (4 worker) + Qwen3.8-flash-next (2 worker) aynı anda paralel çalışır!
+    # Gemma-4-31b (5 worker) + Qwen3.8-flash-next (2 worker) aynı anda paralel çalışır!
     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as top_ex:
         f_g = top_ex.submit(
-            run_judge_stream, "gemma-4-31b", VAL_GEMMA_PATH, raw_items, task_ctx, client, tracker, shared, total_both, 4
+            run_judge_stream, "gemma-4-31b", VAL_GEMMA_PATH, raw_items, task_ctx, client, tracker, shared, total_both, 5
         )
         f_q = top_ex.submit(
             run_judge_stream, "qwen3.8-flash-next", VAL_QWEN_PATH, raw_items, task_ctx, client, tracker, shared, total_both, 2

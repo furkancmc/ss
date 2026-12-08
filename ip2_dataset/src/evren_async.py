@@ -29,10 +29,19 @@ STATE_PATH = DATA_DIR / "pipeline_state.json"
 
 DEFAULT_MODEL_CONCURRENCY: dict[str, int] = {
     "glm-5.3": 2,
-    "deepseek-v4.1-flash": 4,
-    "gemma-4-31b": 4,
+    "deepseek-v4.1-flash": 7,
+    "gemma-4-31b": 6,
     "qwen3.8-flash-next": 2,
     "qwen3-embedding-8b": 4,
+}
+
+# Resmi EVREN normal saat (1M token başı CR) fiyat tablosu — yanıt başlığı yoksa canlı maliyet tahmini için
+MODEL_PRICING_PER_1M: dict[str, tuple[float, float, float]] = {
+    "deepseek-v4.1-flash": (0.567, 0.011, 2.268),
+    "glm-5.3": (5.293, 0.982, 16.635),
+    "gemma-4-31b": (0.378, 0.045, 1.285),
+    "qwen3.8-flash-next": (0.567, 0.060, 1.776),
+    "qwen3-embedding-8b": (0.037, 0.037, 0.0),
 }
 
 
@@ -145,6 +154,12 @@ class MultiModelEvrenClient:
                     credits = float(ev.get("credits_charged") or 0.0)
                 except (TypeError, ValueError):
                     credits = 0.0
+            if credits == 0.0 and model in MODEL_PRICING_PER_1M:
+                p_in, p_cache, p_out = MODEL_PRICING_PER_1M[model]
+                pt = getattr(usage, "prompt_tokens", 0) or 0
+                ct = getattr(usage, "completion_tokens", 0) or 0
+                uncached = max(0, pt - cached)
+                credits = (uncached * p_in + cached * p_cache + ct * p_out) / 1_000_000.0
         with self._lock:
             st = self.stats.setdefault(model, {"calls": 0, "total_tokens": 0, "cached_tokens": 0, "credits": 0.0})
             st["calls"] += 1

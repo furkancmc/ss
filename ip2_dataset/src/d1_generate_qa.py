@@ -44,7 +44,7 @@ KESİN KURALLAR:
 2. YASAKLI YAPAY KALIPLAR: "Yukarıdaki metne göre", "Verilen parçada", "Aşağıdaki hükümde", "Bu metinde" gibi yapay ifadeleri ASLA kullanma! Soruyu gerçek bir savunma sanayii mühendisinin, sözleşme yöneticisinin veya kalite uzmanının kurumsal bir yapay zekâ asistanına soracağı gibi kendi başına tam ve doğal Türkçe ile yaz (ilgili kanun/yönetmelik adını veya somut konuyu sorunun içine doğalca yerleştir).
 3. ÇOK-SEKMELİ (`multi_hop`) VE KANUN+YÖNETMELİK (`law_regulation`) GÖREVLERİNDE: Verilen TÜM düğümleri (hem kaynak hem hedef maddeyi / hem üst kanunu hem alt yönetmeliği) birlikte okumadan tam yanıtlanamayacak bütüncül, sentez gerektiren sorular kur!
 4. ÇEŞİTLİLİK: Aynı pakette ürettiğin 4 soru farklı boyutlara odaklanmalı (ör. (1) uygulama/şart senaryosu, (2) yetkili kurum/usul/süre, (3) istisna/sınır/yaptırım veya kapsam, (4) somut vaka/karşılaştırma sorusu). Birbirinin tekrarı soru üretme.
-5. KANIT VE DAYANAK: Her cevap net, eksiksiz, 2-5 cümle uzunluğunda olmalı; kullanılan kanonik düğüm ID'lerini `gold_node_ids` listesinde ve metinden birebir alınmış 6-25 kelimelik kısa kanıt parçasını `evidence_quote` alanında eksiksiz döndür.
+5. KANIT VE DAYANAK: Her cevap özlü, net, eksiksiz ve 2-3 cümle uzunluğunda olmalı; kullanılan kanonik düğüm ID'lerini `gold_node_ids` listesinde ve metinden birebir alınmış 6-20 kelimelik kısa kanıt parçasını `evidence_quote` alanında eksiksiz döndür.
 
 ÇIKTI BİÇİMİ: Yalnızca şu yapıda geçerli bir JSON nesnesi döndür (ek açıklama yazma):
 {
@@ -206,7 +206,8 @@ def main() -> None:
 
     def process_task(task: dict[str, Any]) -> None:
         tid = task["task_id"]
-        model = task["model"]
+        # glm-5.3 EVREN tarafında 503 dolu döndüğünden 763B deepseek-v4.1-flash (7 paralel worker) ile kesintisiz üret
+        model = "deepseek-v4.1-flash"
         sys_p, user_p = build_user_prompt(task)
         valid_ids = {nd["id"] for nd in task["nodes"]}
         node_texts = [nd["metin"] for nd in task["nodes"]]
@@ -217,7 +218,7 @@ def main() -> None:
                 model=model,
                 system_prompt=sys_p,
                 user_prompt=user_p,
-                max_tokens=3072,
+                max_tokens=2048,
                 temperature=0.45,
                 thinking=False,
                 seed=2026,
@@ -309,7 +310,7 @@ def main() -> None:
                 interleaved.append(ds_tasks[di])
                 di += 1
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=7) as ex:
         futs = [ex.submit(process_task, t) for t in interleaved]
         for fut in concurrent.futures.as_completed(futs):
             fut.result()
