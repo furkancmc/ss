@@ -204,10 +204,22 @@ def main() -> None:
     progress = {"done_tasks": len(done_ids), "total_qs": existing_q_count, "failed": 0}
     t_start = time.time()
 
+    # EVREN model başı fair_share=2 sınırına hiç takılmamak için 3 farklı model ailesini
+    # 2'şer paralel worker (toplam 6 eşzamanlı akış) ile eşzamanlı çalıştır:
+    #   - multi_hop + law_regulation (zor çaprazlar) -> deepseek-v4.1-flash (763B, 2w)
+    #   - single_article + definition + authority_temporal -> gemma-4-31b (31B Google, 2w)
+    #   - abstention + ek dengeli görevler -> qwen3.8-flash-next (180B Qwen, 2w)
+    def assign_fast_model(task: dict[str, Any]) -> str:
+        cat = task["category"]
+        if cat in ("multi_hop", "law_regulation"):
+            return "deepseek-v4.1-flash"
+        if cat in ("single_article", "definition", "authority_temporal"):
+            return "gemma-4-31b"
+        return "qwen3.8-flash-next"
+
     def process_task(task: dict[str, Any]) -> None:
         tid = task["task_id"]
-        # glm-5.3 EVREN tarafında 503 dolu döndüğünden 763B deepseek-v4.1-flash (7 paralel worker) ile kesintisiz üret
-        model = "deepseek-v4.1-flash"
+        model = assign_fast_model(task)
         sys_p, user_p = build_user_prompt(task)
         valid_ids = {nd["id"] for nd in task["nodes"]}
         node_texts = [nd["metin"] for nd in task["nodes"]]
@@ -296,21 +308,18 @@ def main() -> None:
                 progress["failed"] += 1
                 print(f"  [D1 HATA] {tid} ({model}): {e}", flush=True)
 
-    # glm-5.3 ve deepseek-v4.1-flash görevlerini harmanlayarak iki modeli aynı anda tam kapasite çalıştır
-    glm_tasks = [t for t in pending if t["model"] == "glm-5.3"]
-    ds_tasks = [t for t in pending if t["model"] != "glm-5.3"]
+    # 3 modeli (deepseek 2w + gemma 2w + qwen 2w = 6 paralel akış, 0 429!) dengeli harmanla
+    buckets_m: dict[str, list[dict[str, Any]]] = {"deepseek-v4.1-flash": [], "gemma-4-31b": [], "qwen3.8-flash-next": []}
+    for t in pending:
+        buckets_m[assign_fast_model(t)].append(t)
     interleaved: list[dict[str, Any]] = []
-    gi, di = 0, 0
-    while gi < len(glm_tasks) or di < len(ds_tasks):
-        if gi < len(glm_tasks):
-            interleaved.append(glm_tasks[gi])
-            gi += 1
-        for _ in range(2):
-            if di < len(ds_tasks):
-                interleaved.append(ds_tasks[di])
-                di += 1
+    max_len = max((len(v) for v in buckets_m.values()), default=0)
+    for i in range(max_len):
+        for mname in ("deepseek-v4.1-flash", "gemma-4-31b", "qwen3.8-flash-next"):
+            if i < len(buckets_m[mname]):
+                interleaved.append(buckets_m[mname][i])
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=7) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
         futs = [ex.submit(process_task, t) for t in interleaved]
         for fut in concurrent.futures.as_completed(futs):
             fut.result()
