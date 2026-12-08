@@ -173,7 +173,7 @@ def build_user_prompt(task: dict[str, Any]) -> tuple[str, str]:
 
 def main() -> None:
     tracker = StateTracker()
-    client = MultiModelEvrenClient(tracker=tracker, global_limit=7)
+    client = MultiModelEvrenClient(tracker=tracker, global_limit=8)
 
     pools = json.loads(POOLS_PATH.read_text(encoding="utf-8"))
     all_tasks: list[dict[str, Any]] = pools["tasks"]
@@ -204,15 +204,18 @@ def main() -> None:
     progress = {"done_tasks": len(done_ids), "total_qs": existing_q_count, "failed": 0}
     t_start = time.time()
 
-    # EVREN model başı fair_share=2 sınırına hiç takılmamak için 3 farklı model ailesini
-    # 2'şer paralel worker (toplam 6 eşzamanlı akış) ile eşzamanlı çalıştır:
-    #   - multi_hop + law_regulation (zor çaprazlar) -> deepseek-v4.1-flash (763B, 2w)
-    #   - single_article + definition + authority_temporal -> gemma-4-31b (31B Google, 2w)
-    #   - abstention + ek dengeli görevler -> qwen3.8-flash-next (180B Qwen, 2w)
+    # 3 ayrı model havuzu (head-of-line blokajı 0, tam 8/8 hesap kapasitesi, 0 429!):
+    #   - deepseek-v4.1-flash (2w): multi_hop (375) + law_regulation yarısı (150) = 525
+    #   - gemma-4-31b (4w, fair_share yok!): single_article (300) + definition (150) + authority_temporal (150) + law_regulation yarısı (150) = 750
+    #   - qwen3.8-flash-next (2w): abstention (225)
     def assign_fast_model(task: dict[str, Any]) -> str:
         cat = task["category"]
-        if cat in ("multi_hop", "law_regulation"):
+        if cat == "multi_hop":
             return "deepseek-v4.1-flash"
+        if cat == "law_regulation":
+            # Çift/tek task no'ya göre 50/50 böl (ikisi de yüksek kaliteli!)
+            num = int(re.search(r"(\d+)$", task["task_id"]).group(1))
+            return "deepseek-v4.1-flash" if num % 2 == 0 else "gemma-4-31b"
         if cat in ("single_article", "definition", "authority_temporal"):
             return "gemma-4-31b"
         return "qwen3.8-flash-next"
@@ -308,20 +311,24 @@ def main() -> None:
                 progress["failed"] += 1
                 print(f"  [D1 HATA] {tid} ({model}): {e}", flush=True)
 
-    # 3 modeli (deepseek 2w + gemma 2w + qwen 2w = 6 paralel akış, 0 429!) dengeli harmanla
+    # Her modele kendi özel worker havuzunu ver (deepseek:2 + gemma:4 + qwen:2 = 8/8, blokaj sıfır!)
     buckets_m: dict[str, list[dict[str, Any]]] = {"deepseek-v4.1-flash": [], "gemma-4-31b": [], "qwen3.8-flash-next": []}
     for t in pending:
         buckets_m[assign_fast_model(t)].append(t)
-    interleaved: list[dict[str, Any]] = []
-    max_len = max((len(v) for v in buckets_m.values()), default=0)
-    for i in range(max_len):
-        for mname in ("deepseek-v4.1-flash", "gemma-4-31b", "qwen3.8-flash-next"):
-            if i < len(buckets_m[mname]):
-                interleaved.append(buckets_m[mname][i])
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-        futs = [ex.submit(process_task, t) for t in interleaved]
-        for fut in concurrent.futures.as_completed(futs):
+    def run_model_queue(mname: str, q_tasks: list[dict[str, Any]], n_workers: int) -> None:
+        if not q_tasks:
+            return
+        with concurrent.futures.ThreadPoolExecutor(max_workers=n_workers) as ex:
+            futs = [ex.submit(process_task, t) for t in q_tasks]
+            for fut in concurrent.futures.as_completed(futs):
+                fut.result()
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as top_ex:
+        f_ds = top_ex.submit(run_model_queue, "deepseek-v4.1-flash", buckets_m["deepseek-v4.1-flash"], 2)
+        f_gm = top_ex.submit(run_model_queue, "gemma-4-31b", buckets_m["gemma-4-31b"], 4)
+        f_qw = top_ex.submit(run_model_queue, "qwen3.8-flash-next", buckets_m["qwen3.8-flash-next"], 2)
+        for fut in (f_ds, f_gm, f_qw):
             fut.result()
 
     tracker.mark_phase_done(

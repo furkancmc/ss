@@ -30,7 +30,7 @@ STATE_PATH = DATA_DIR / "pipeline_state.json"
 DEFAULT_MODEL_CONCURRENCY: dict[str, int] = {
     "glm-5.3": 2,
     "deepseek-v4.1-flash": 2,
-    "gemma-4-31b": 2,
+    "gemma-4-31b": 4,
     "qwen3.8-flash-next": 2,
     "qwen3-embedding-8b": 4,
 }
