@@ -113,13 +113,15 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
     driver = GraphDatabase.driver(uri, auth=(user, password))
     try:
         with driver.session() as s:
-            # 1) Tüm aktif tam metinli maddeleri çek ve sızıntısız Train/Val/Test'e ayır
+            # 1) Yalnızca Çekirdek 16 SS Kanun/CBK + 8 SS Yönetmeliği yürürlükteki maddeleri (anchor havuzu -> %100 SS alan odağı!)
             maddes = [
                 dict(r)
                 for r in s.run(
                     """
                     MATCH (n:Norm {is_stub: false})-[:CONTAINS*1..3]->(m:Madde {is_stub: false})
-                    WHERE m.durum = 'YURURLUKTE' AND size(coalesce(m.metin,'')) >= 100
+                    WHERE m.durum = 'YURURLUKTE'
+                      AND coalesce(m.source_layer, 'core') IN ['core', 'regulation']
+                      AND size(coalesce(m.metin,'')) >= 100
                     RETURN m.id AS id, m.name AS name, m.norm_id AS norm_id,
                            n.ad AS norm_ad, n.tur AS norm_tur, coalesce(n.norm_seviyesi, 2) AS sev,
                            coalesce(m.source_layer, 'core') AS layer,
@@ -160,14 +162,15 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
                 mid = node_to_madde_id(nid)
                 return madde_split.get(mid, "train")
 
-            # 2) Kategori 2: Tanımlar (DEFINES)
+            # 2) Kategori 2: Tanımlar (DEFINES — çekirdek 16 + 8 yönetmelik)
             defs_raw = [
                 dict(r)
                 for r in s.run(
                     """
                     MATCH (src {is_stub: false})-[:DEFINES]->(k:Kavram)
                     MATCH (n:Norm {id: src.norm_id})
-                    WHERE size(coalesce(src.metin,'')) >= 25
+                    WHERE coalesce(src.source_layer, 'core') IN ['core', 'regulation']
+                      AND size(coalesce(src.metin,'')) >= 25
                     RETURN src.id AS src_id, src.name AS src_name, src.norm_id AS norm_id,
                            n.ad AS norm_ad, src.metin AS metin, k.id AS kavram_id, k.ad AS kavram_ad
                     """
@@ -187,13 +190,14 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
                     return "val"
                 return "train"
 
-            # 3) Kategori 3: Çok-sekmeli atıf zincirleri (1-hop & 2-hop, her iki uç tam metinli!)
+            # 3) Kategori 3: Çok-sekmeli atıf zincirleri (başlangıç %100 çekirdek/yönetmelik, hedef iç veya external_hydrated!)
             hop1_raw = [
                 dict(r)
                 for r in s.run(
                     """
                     MATCH (a {is_stub: false})-[r:REFERS_TO|EXCEPTS|SANCTIONS_BY|DELEGATES_TO|DEFINES_BY]->(b {is_stub: false})
-                    WHERE a.norm_id IS NOT NULL AND b.norm_id IS NOT NULL
+                    WHERE coalesce(a.source_layer, 'core') IN ['core', 'regulation']
+                      AND a.norm_id IS NOT NULL AND b.norm_id IS NOT NULL
                       AND a.id <> b.id
                       AND size(coalesce(a.metin,'')) >= 60
                       AND size(coalesce(b.metin,'')) >= 60
@@ -211,7 +215,8 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
                     """
                     MATCH (a {is_stub: false})-[r1:REFERS_TO|EXCEPTS|SANCTIONS_BY|DELEGATES_TO]->(b {is_stub: false})
                           -[r2:REFERS_TO|EXCEPTS|SANCTIONS_BY|DELEGATES_TO]->(c {is_stub: false})
-                    WHERE a.id <> b.id AND b.id <> c.id AND a.id <> c.id
+                    WHERE coalesce(a.source_layer, 'core') IN ['core', 'regulation']
+                      AND a.id <> b.id AND b.id <> c.id AND a.id <> c.id
                       AND size(coalesce(a.metin,'')) >= 50
                       AND size(coalesce(b.metin,'')) >= 50
                       AND size(coalesce(c.metin,'')) >= 50
@@ -259,13 +264,14 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
                 )
             ]
 
-            # 5) Kategori 5: Kurum Yetkisi (ASSIGNS), Halefiyet (SUCCEEDED_BY), Mülga/İptal/Değişiklik
+            # 5) Kategori 5: Kurum Yetkisi (ASSIGNS), Halefiyet (SUCCEEDED_BY), Mülga/İptal/Değişiklik (çekirdek+yönetmelik)
             auth_assigns = [
                 dict(r)
                 for r in s.run(
                     """
                     MATCH (src {is_stub: false})-[r:ASSIGNS]->(k:Kurum)
-                    WHERE size(coalesce(src.metin,'')) >= 50
+                    WHERE coalesce(src.source_layer, 'core') IN ['core', 'regulation']
+                      AND size(coalesce(src.metin,'')) >= 50
                     OPTIONAL MATCH (k)-[sb:SUCCEEDED_BY]->(k2:Kurum)
                     RETURN src.id AS src_id, src.name AS src_name, src.norm_id AS norm_id, src.metin AS metin,
                            r.tur AS deontic, k.id AS kurum_id, k.ad AS kurum_ad,
@@ -278,7 +284,8 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
                 for r in s.run(
                     """
                     MATCH (m:Madde {is_stub: false})-[r:REPEALED_BY|ANNULLED_BY|AMENDED_BY]->(d:Degisiklik)
-                    WHERE m.durum IN ['MULGA', 'IPTAL'] OR size(coalesce(m.metin,'')) >= 80
+                    WHERE coalesce(m.source_layer, 'core') IN ['core', 'regulation']
+                      AND (m.durum IN ['MULGA', 'IPTAL'] OR size(coalesce(m.metin,'')) >= 80)
                     RETURN m.id AS src_id, m.name AS src_name, m.norm_id AS norm_id, m.durum AS durum,
                            coalesce(m.baslik, '') AS baslik, left(coalesce(m.metin,''), 600) AS metin,
                            type(r) AS deg_edge, d.islem_turu AS islem, coalesce(d.degistiren_norm_id,'') AS deg_norm,

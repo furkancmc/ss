@@ -42,7 +42,12 @@ GÖREVİN: Verilen düğüm metinlerine dayanarak istenen sayıda (genellikle 4)
 KESİN KURALLAR:
 1. SADECE verilen düğüm metinlerindeki bilgilere dayan. Metinde açıkça yer almayan süre, oran, kurum, istisna veya ceza ASLA uydurma.
 2. YASAKLI YAPAY KALIPLAR: "Yukarıdaki metne göre", "Verilen parçada", "Aşağıdaki hükümde", "Bu metinde" gibi yapay ifadeleri ASLA kullanma! Soruyu gerçek bir savunma sanayii mühendisinin, sözleşme yöneticisinin veya kalite uzmanının kurumsal bir yapay zekâ asistanına soracağı gibi kendi başına tam ve doğal Türkçe ile yaz (ilgili kanun/yönetmelik adını veya somut konuyu sorunun içine doğalca yerleştir).
-3. ÇOK-SEKMELİ (`multi_hop`) VE KANUN+YÖNETMELİK (`law_regulation`) GÖREVLERİNDE: Verilen TÜM düğümleri (hem kaynak hem hedef maddeyi / hem üst kanunu hem alt yönetmeliği) birlikte okumadan tam yanıtlanamayacak bütüncül, sentez gerektiren sorular kur!
+3. ÇOK-SEKMELİ (`multi_hop`) VE KANUN+YÖNETMELİK (`law_regulation`) GÖREVLERİNDE — HEDEF MADDE SPOILER YASAĞI:
+   - Verilen TÜM düğümleri (hem kaynak hem hedef / hem üst kanun hem alt yönetmelik) birlikte okumadan tam yanıtlanamayacak bütüncül sorular kur!
+   - SORUDA ASLA HEDEF/İKİNCİ KANUN VEYA MADDE NUMARASINI (ya da alt yönetmelik madde numarasını) AÇIKÇA YAZMA! Gerçek bir mühendis veya sözleşme yöneticisi hangi maddeye atıf yapıldığını bilmeden sadece somut iş/hukuk senaryosunu sorar; sistemin atıf zincirinden hedef maddeyi kendisinin bulması gerekir.
+   - KÖTÜ ÖRNEK (YASAK): "CBK:7 Md.8'in atıf yaptığı 375 KHK Ek Md.26 şartı nedir?"
+   - İYİ ÖRNEK (HEDEF): "Savunma Sanayii Başkanlığında sözleşmeli olarak istihdam edilecek uzman personelin sigortalılık statüsü ve tabi olacağı sözleşmeli personel istihdam şartları nelerdir?"
+   - (Not: `expected_answer` içinde her iki kanun/yönetmelik ve madde adını açıkça yazarak tam kaynak göster!)
 4. ÇEŞİTLİLİK: Aynı pakette ürettiğin 4 soru farklı boyutlara odaklanmalı (ör. (1) uygulama/şart senaryosu, (2) yetkili kurum/usul/süre, (3) istisna/sınır/yaptırım veya kapsam, (4) somut vaka/karşılaştırma sorusu). Birbirinin tekrarı soru üretme.
 5. KANIT VE DAYANAK: Her cevap özlü, net, eksiksiz ve 2-3 cümle uzunluğunda olmalı; kullanılan kanonik düğüm ID'lerini `gold_node_ids` listesinde ve metinden birebir alınmış 6-20 kelimelik kısa kanıt parçasını `evidence_quote` alanında eksiksiz döndür.
 
@@ -148,8 +153,8 @@ def build_user_prompt(task: dict[str, Any]) -> tuple[str, str]:
     cat_hint = {
         "single_article": "Tek bir maddenin somut kuralları, şartları, süreleri veya istisnaları üzerine 4 farklı doğal soru üret.",
         "definition": "Verilen kanuni/yönetmelik tanımlarının kapsamını, sınırlarını ve somut uygulama senaryolarını ölçen 4 farklı doğal soru üret.",
-        "multi_hop": f"Verilen {len(task['nodes'])} bağlı mevzuat düğümünü (ilişki zinciri: {task.get('relation_chain')}) BİRLİKTE okumadan tam yanıtlanamayacak 4 farklı çok-sekmeli sentez sorusu üret! `gold_node_ids` içinde kullanılan tüm düğüm ID'lerini listele.",
-        "law_regulation": "Verilen ÜST KANUN hükmü ile ALT YÖNETMELİK hükmünü BİRLİKTE okumayı gerektiren (kanunun ilkesi + yönetmeliğin uygulama/belge/süre detayı) 4 farklı bütüncül soru üret! `gold_node_ids` içinde hem kanun hem yönetmelik düğüm ID'sini ver.",
+        "multi_hop": f"Verilen {len(task['nodes'])} bağlı mevzuat düğümünü (ilişki zinciri: {task.get('relation_chain')}) BİRLİKTE okumadan tam yanıtlanamayacak 4 farklı çok-sekmeli senaryo sorusu üret! SORUDA ikinci/hedef madde veya hedef kanun numarasını ASLA açıkça yazma (kopya verme); gerçek kullanıcı gibi konuyu/senaryoyu sor. `expected_answer` ve `gold_node_ids` içinde tüm dayanakları eksiksiz göster.",
+        "law_regulation": "Verilen ÜST KANUN hükmü ile ALT YÖNETMELİK hükmünü BİRLİKTE okumayı gerektiren (kanunun ilkesi + yönetmeliğin belge/süre/usul detayı) 4 farklı bütüncül senaryo sorusu üret! SORUDA her iki madde numarasını birden açıkça yazma; gerçek bir SS mühendisi/sözleşme yöneticisi gibi somut durumu sor. `expected_answer` ve `gold_node_ids` içinde hem kanun hem yönetmelik düğüm ID'sini ver.",
         "authority_temporal": "Verilen hükümdeki yetkili/sorumlu kurumu (ve varsa 703 KHK halefiyetini) veya mülga/iptal/değişiklik durumunu açıkça sorgulayan 4 farklı doğal soru üret.",
     }[cat]
 

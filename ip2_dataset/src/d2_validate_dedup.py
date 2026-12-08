@@ -30,6 +30,7 @@ POOLS_PATH = DATA_DIR / "d0_pools.json"
 RAW_QA_PATH = DATA_DIR / "d1_raw_qa.jsonl"
 VAL_GEMMA_PATH = DATA_DIR / "d2_val_gemma.jsonl"
 VAL_QWEN_PATH = DATA_DIR / "d2_val_qwen.jsonl"
+VAL_DEEPSEEK_PATH = DATA_DIR / "d2_val_deepseek.jsonl"
 FINAL_QA_PATH = DATA_DIR / "dataset_qa_5000.jsonl"
 D2_REPORT_PATH = DATA_DIR / "d2_validation_report.json"
 
@@ -223,44 +224,58 @@ def main() -> None:
             raw_items.append(obj)
 
     print(f"[D2 BAŞLIYOR] Toplam benzersiz ham soru={len(raw_items)}", flush=True)
+    # Gerçek Çapraz-Aile Jüri: hiçbir model kendi ürettiği soruyu puanlamaz!
+    # Her soru kendisini üretmeyen DİĞER İKİ model ailesi tarafından puanlanır (3 model × 2w = 6/8, 0 429!)
+    gemma_targets = [it for it in raw_items if it.get("generator_model") != "gemma-4-31b"]
+    qwen_targets = [it for it in raw_items if it.get("generator_model") != "qwen3.8-flash-next"]
+    ds_targets = [it for it in raw_items if it.get("generator_model") != "deepseek-v4.1-flash"]
+
     g_exist = read_jsonl_map(VAL_GEMMA_PATH)
     q_exist = read_jsonl_map(VAL_QWEN_PATH)
-    shared = {"done": len(g_exist) + len(q_exist)}
-    total_both = 2 * len(raw_items)
-    tracker.set_phase("D2", "running", f"D2 Çift-Aile Doğrulama başlıyor ({shared['done']}/{total_both})", 5.0)
+    d_exist = read_jsonl_map(VAL_DEEPSEEK_PATH)
+    shared = {"done": len(g_exist) + len(q_exist) + len(d_exist)}
+    total_all = len(gemma_targets) + len(qwen_targets) + len(ds_targets)
+    tracker.set_phase("D2", "running", f"D2 Çapraz-Aile Jüri Doğrulaması başlıyor ({shared['done']}/{total_all})", 5.0)
 
-    # Gemma-4-31b (5 worker) + Qwen3.8-flash-next (2 worker) aynı anda paralel çalışır!
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as top_ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as top_ex:
         f_g = top_ex.submit(
-            run_judge_stream, "gemma-4-31b", VAL_GEMMA_PATH, raw_items, task_ctx, client, tracker, shared, total_both, 5
+            run_judge_stream, "gemma-4-31b", VAL_GEMMA_PATH, gemma_targets, task_ctx, client, tracker, shared, total_all, 3
         )
         f_q = top_ex.submit(
-            run_judge_stream, "qwen3.8-flash-next", VAL_QWEN_PATH, raw_items, task_ctx, client, tracker, shared, total_both, 2
+            run_judge_stream, "qwen3.8-flash-next", VAL_QWEN_PATH, qwen_targets, task_ctx, client, tracker, shared, total_all, 2
+        )
+        f_d = top_ex.submit(
+            run_judge_stream, "deepseek-v4.1-flash", VAL_DEEPSEEK_PATH, ds_targets, task_ctx, client, tracker, shared, total_all, 2
         )
         g_map = f_g.result()
         q_map = f_q.result()
+        d_map = f_d.result()
 
-    # Birleştir ve kalite sırasına diz (çift-aile uzlaşı + quote_verified öncelikli)
+    # Birleştir ve kalite sırasına diz (çapraz çift-aile uzlaşı + quote_verified öncelikli)
     scored: list[dict[str, Any]] = []
     dual_pass = 0
     for it in raw_items:
-        gm = g_map.get(it["id"], {})
-        qw = q_map.get(it["id"], {})
-        gs = int(gm.get("overall_score", 0))
-        qs = int(qw.get("overall_score", 0))
-        gv = gm.get("verdict", "FAIL")
-        qv = qw.get("verdict", "FAIL")
-        consensus = (gv == "PASS" and qv == "PASS" and gs >= 4 and qs >= 4)
+        gen = it.get("generator_model", "")
+        judges = []
+        if gen != "gemma-4-31b" and it["id"] in g_map:
+            judges.append(g_map[it["id"]])
+        if gen != "qwen3.8-flash-next" and it["id"] in q_map:
+            judges.append(q_map[it["id"]])
+        if gen != "deepseek-v4.1-flash" and it["id"] in d_map:
+            judges.append(d_map[it["id"]])
+        # Herhangi bir jüri eksik kaldıysa mevcut olanları al
+        scores = [int(j.get("overall_score", 0)) for j in judges]
+        verdicts = [j.get("verdict", "FAIL") for j in judges]
+        consensus = len(judges) >= 2 and all(v == "PASS" and sc >= 4 for v, sc in zip(verdicts, scores))
         if consensus:
             dual_pass += 1
-        avg_score = round((gs + qs) / 2.0, 2)
+        avg_score = round(sum(scores) / max(1, len(scores)), 2)
         scored.append(
             {
                 **it,
-                "gemma_score": gs,
-                "qwen_score": qs,
-                "gemma_verdict": gv,
-                "qwen_verdict": qv,
+                "gemma_score": g_map[it["id"]].get("overall_score") if it["id"] in g_map else None,
+                "qwen_score": q_map[it["id"]].get("overall_score") if it["id"] in q_map else None,
+                "deepseek_score": d_map[it["id"]].get("overall_score") if it["id"] in d_map else None,
                 "dual_consensus_pass": consensus,
                 "consensus_score": avg_score,
             }
@@ -272,7 +287,6 @@ def main() -> None:
             1 if x["dual_consensus_pass"] else 0,
             1 if x.get("quote_verified", True) else 0,
             x["consensus_score"],
-            x["gemma_score"] + x["qwen_score"],
         ),
         reverse=True,
     )
