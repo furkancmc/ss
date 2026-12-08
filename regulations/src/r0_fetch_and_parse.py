@@ -196,7 +196,7 @@ class MevzuatHTMLParser(HTMLParser):
             if self.in_cell:
                 self.cur_cell.append(" ")
             elif self.in_p:
-                self.cur_p.append("\n")
+                self.cur_p.append("__BR__")
         elif t == "sup":
             self.in_sup = True
 
@@ -226,7 +226,10 @@ class MevzuatHTMLParser(HTMLParser):
         elif t in ("p", "h1", "h2", "h3", "h4") and self.in_p:
             self.in_p = False
             raw = html_lib.unescape("".join(self.cur_p)).replace("\xa0", " ")
-            lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in raw.splitlines()]
+            # Word HTML kaynak dosyasında 80 karakterde bir yapay \r\n satır kırılımı olur;
+            # gerçek <br> etiketleri __BR__ işaretiyle korunur, yapay satır kırılımları boşluğa indirilir.
+            raw = raw.replace("\r\n", " ").replace("\n", " ").replace("\r", " ")
+            lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in raw.split("__BR__")]
             txt = "\n".join(ln for ln in lines if ln).strip()
             if txt:
                 self.paragraphs.append(txt)

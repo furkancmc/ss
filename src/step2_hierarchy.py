@@ -166,11 +166,11 @@ AMENDMENT_LIST_RE = re.compile(
     re.IGNORECASE,
 )
 ISLENEMEYEN_RE = re.compile(
-    r"KANUNA\s+İŞLENEM[EY]YEN",
+    r"(?:KANUNA|YÖNETMELİĞE)\s+İŞLENEM[EY]YEN",
     re.IGNORECASE,
 )
 ISLENEMEYEN_SUBHEADER_RE = re.compile(
-    r"^\d+[.)\-]\s*.*?(\d{1,4})\s+sayılı\s+(?:Kanun|KHK|Kanun\s+Hükmünde)",
+    r"^(?:\d+[.)\-]\s*)?.*?(\d{1,4}(?:/\d{3,6})?)\s+(?:sayılı\s+)?(?:Kanun|KHK|Kanun\s+Hükmünde|Yönetmeliğ)",
     re.IGNORECASE | re.DOTALL,
 )
 
@@ -578,8 +578,9 @@ def parse_norm_hierarchy(
             if sub_m:
                 flush_madde()
                 is_khk = bool(re.search(r"KHK|Kanun\s+Hükmünde", text, re.IGNORECASE))
-                prefix = "KHK_" if (is_khk or isl_kind_tag == "KHK") else ""
-                current_isl_source = f"{prefix}{sub_m.group(1)}"
+                is_yon = bool(re.search(r"Yönetmeliğ", text, re.IGNORECASE))
+                prefix = "KHK_" if (is_khk or isl_kind_tag == "KHK") else ("YON_" if is_yon else "")
+                current_isl_source = f"{prefix}{sub_m.group(1).replace('/', '_')}"
                 pending_heading = None
                 i += 1
                 continue

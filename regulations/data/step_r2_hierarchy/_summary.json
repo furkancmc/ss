@@ -1,0 +1,154 @@
+[
+  {
+    "norm_id": "YONETMELIK:2007_11994",
+    "file_id": "yonetmelik_2007_11994",
+    "rg_tarih": "2007-05-06",
+    "rg_sayi": null,
+    "dayanak_targets": [
+      "KANUN:5201",
+      "KANUN:5201:MADDE:9"
+    ],
+    "kisim_count": 0,
+    "bolum_count": 3,
+    "madde_count": 28,
+    "madde_mulga": 0,
+    "madde_iptal": 0,
+    "fikra_count": 120,
+    "bent_count": 71,
+    "id_collisions": 0,
+    "collision_samples": []
+  },
+  {
+    "norm_id": "YONETMELIK:27601",
+    "file_id": "yonetmelik_27601",
+    "rg_tarih": "2010-06-04",
+    "rg_sayi": "27601",
+    "dayanak_targets": [
+      "KANUN:5202",
+      "KANUN:5202:MADDE:13"
+    ],
+    "kisim_count": 0,
+    "bolum_count": 7,
+    "madde_count": 25,
+    "madde_mulga": 0,
+    "madde_iptal": 0,
+    "fikra_count": 81,
+    "bent_count": 118,
+    "id_collisions": 0,
+    "collision_samples": []
+  },
+  {
+    "norm_id": "YONETMELIK:9014",
+    "file_id": "yonetmelik_9014",
+    "rg_tarih": "2024-10-10",
+    "rg_sayi": "32688",
+    "dayanak_targets": [
+      "KANUN:5018",
+      "KANUN:5018:MADDE:44"
+    ],
+    "kisim_count": 0,
+    "bolum_count": 9,
+    "madde_count": 44,
+    "madde_mulga": 0,
+    "madde_iptal": 0,
+    "fikra_count": 146,
+    "bent_count": 103,
+    "id_collisions": 0,
+    "collision_samples": []
+  },
+  {
+    "norm_id": "YONETMELIK:91_1779",
+    "file_id": "yonetmelik_91_1779",
+    "rg_tarih": "1991-06-01",
+    "rg_sayi": null,
+    "dayanak_targets": [
+      "KANUN:6136",
+      "KANUN:3684",
+      "KANUN:3684:GECICI_MADDE:1"
+    ],
+    "kisim_count": 0,
+    "bolum_count": 12,
+    "madde_count": 90,
+    "madde_mulga": 7,
+    "madde_iptal": 0,
+    "fikra_count": 271,
+    "bent_count": 198,
+    "id_collisions": 0,
+    "collision_samples": []
+  },
+  {
+    "norm_id": "YONETMELIK:9600",
+    "file_id": "yonetmelik_9600",
+    "rg_tarih": "2025-03-15",
+    "rg_sayi": "32842",
+    "dayanak_targets": [
+      "KANUN:5018",
+      "KANUN:5018:MADDE:35"
+    ],
+    "kisim_count": 0,
+    "bolum_count": 7,
+    "madde_count": 21,
+    "madde_mulga": 0,
+    "madde_iptal": 0,
+    "fikra_count": 74,
+    "bent_count": 27,
+    "id_collisions": 0,
+    "collision_samples": []
+  },
+  {
+    "norm_id": "YONETMELIK:21549",
+    "file_id": "yonetmelik_21549",
+    "rg_tarih": "1993-04-11",
+    "rg_sayi": "21549",
+    "dayanak_targets": [
+      "KANUN:3833"
+    ],
+    "kisim_count": 0,
+    "bolum_count": 4,
+    "madde_count": 15,
+    "madde_mulga": 1,
+    "madde_iptal": 0,
+    "fikra_count": 35,
+    "bent_count": 7,
+    "id_collisions": 0,
+    "collision_samples": []
+  },
+  {
+    "norm_id": "YONETMELIK:26315",
+    "file_id": "yonetmelik_26315",
+    "rg_tarih": "2006-10-10",
+    "rg_sayi": "26315",
+    "dayanak_targets": [
+      "KANUN:5018",
+      "KANUN:178"
+    ],
+    "kisim_count": 0,
+    "bolum_count": 6,
+    "madde_count": 32,
+    "madde_mulga": 0,
+    "madde_iptal": 0,
+    "fikra_count": 74,
+    "bent_count": 235,
+    "id_collisions": 0,
+    "collision_samples": []
+  },
+  {
+    "norm_id": "YONETMELIK:2008_14174",
+    "file_id": "yonetmelik_2008_14174",
+    "rg_tarih": "2008-09-29",
+    "rg_sayi": null,
+    "dayanak_targets": [
+      "KANUN:5510",
+      "KANUN:5510:MADDE:90"
+    ],
+    "kisim_count": 0,
+    "bolum_count": 2,
+    "madde_count": 14,
+    "madde_mulga": 0,
+    "madde_iptal": 0,
+    "fikra_count": 32,
+    "bent_count": 12,
+    "id_collisions": 0,
+    "collision_samples": []
+  }
+]
