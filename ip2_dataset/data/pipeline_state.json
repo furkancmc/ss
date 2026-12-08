@@ -1,0 +1,17 @@
+{
+  "completed_phases": [
+    "D0"
+  ],
+  "metrics": {
+    "calls": 289,
+    "total_tokens": 1368656,
+    "cached_tokens": 0,
+    "credits": 0.0,
+    "retries": 0
+  },
+  "current_phase": "D0",
+  "status": "done",
+  "message": "D0 tamamlandı: 1.500 sızıntısız görev paketi + Neo4j düğüm embeddingleri hazır.",
+  "progress_pct": 100.0,
+  "updated_at": "2026-12-08 21:07:26"
+}

@@ -28,3 +28,4 @@ neo4j_data/
 external_hydration/pdfs/
 external_hydration/data/step_e0_parsed/
 regulations/raw/
+ip2_dataset/data/*.npy
