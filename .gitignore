@@ -27,3 +27,4 @@ neo4j_data/
 # External hydration temporary full-PDF & raw-parse cache (sliced outputs stay in git!)
 external_hydration/pdfs/
 external_hydration/data/step_e0_parsed/
+regulations/raw/

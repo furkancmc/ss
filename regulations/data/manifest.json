@@ -1,0 +1,205 @@
+[
+  {
+    "file_id": "yonetmelik_2007_11994",
+    "norm_id": "YONETMELIK:2007_11994",
+    "no": "2007/11994",
+    "ad": "Harp Araç ve Gereçleri ile Silah, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Yönetmelik",
+    "format": "pdf",
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.200711994.pdf",
+    "dayanak_norms": [
+      "KANUN:5201"
+    ],
+    "aliases": [
+      "2007/11994 sayılı Yönetmelik",
+      "Harp Araç ve Gereçleri ile Silah, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Yönetmelik"
+    ],
+    "raw_bytes": 346238,
+    "page_count": 16,
+    "body_font_size": 12.0,
+    "total_body_chars": 41970,
+    "footnote_count": 0,
+    "table_count": 1,
+    "amendment_table_count": 0,
+    "superscript_count": 0,
+    "first_lines": "HARP ARAÇ VE GEREÇLERİ İLE SİLAH, MÜHİMMAT VE PATLAYICI MADDE  ÜRETEN SANAYİ KURULUŞLARININ DENETİMİ "
+  },
+  {
+    "file_id": "yonetmelik_27601",
+    "norm_id": "YONETMELIK:27601",
+    "no": "27601",
+    "ad": "Savunma Sanayii Güvenliği Yönetmeliği",
+    "format": "htm",
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.14009.htm",
+    "dayanak_norms": [
+      "KANUN:5202"
+    ],
+    "rg_tarih_hint": "2010-06-04",
+    "rg_sayi_hint": "27601",
+    "aliases": [
+      "Savunma Sanayii Güvenliği Yönetmeliği",
+      "27601 sayılı Savunma Sanayii Güvenliği Yönetmeliği",
+      "Mevzuat No 14009"
+    ],
+    "raw_bytes": 115910,
+    "page_count": 1,
+    "body_font_size": 12.0,
+    "total_body_chars": 66534,
+    "footnote_count": 0,
+    "table_count": 1,
+    "amendment_table_count": 1,
+    "superscript_count": 0,
+    "first_lines": "SAVUNMA SANAYİİ GÜVENLİĞİ YÖNETMELİĞİ  BİRİNCİ BÖLÜM"
+  },
+  {
+    "file_id": "yonetmelik_9014",
+    "norm_id": "YONETMELIK:9014",
+    "no": "9014",
+    "ad": "Taşınır Mal Yönetmeliği",
+    "format": "pdf",
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf",
+    "dayanak_norms": [
+      "KANUN:5018"
+    ],
+    "aliases": [
+      "Taşınır Mal Yönetmeliği",
+      "2006/11545 sayılı Taşınır Mal Yönetmeliği",
+      "9014 sayılı Taşınır Mal Yönetmeliği"
+    ],
+    "raw_bytes": 240025,
+    "page_count": 25,
+    "body_font_size": 12.0,
+    "total_body_chars": 63880,
+    "footnote_count": 0,
+    "table_count": 0,
+    "amendment_table_count": 0,
+    "superscript_count": 0,
+    "first_lines": "TAŞINIR MAL YÖNETMELİĞİ  Cumhurbaşkanı Kararının Tarihi : 9/10/2024 Sayısı : 9014 "
+  },
+  {
+    "file_id": "yonetmelik_91_1779",
+    "norm_id": "YONETMELIK:91_1779",
+    "no": "91/1779",
+    "ad": "Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelik",
+    "format": "pdf",
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.911779.pdf",
+    "dayanak_norms": [
+      "KANUN:6136"
+    ],
+    "aliases": [
+      "Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelik",
+      "91/1779 sayılı Yönetmelik"
+    ],
+    "raw_bytes": 809995,
+    "page_count": 65,
+    "body_font_size": 12.0,
+    "total_body_chars": 117228,
+    "footnote_count": 44,
+    "table_count": 5,
+    "amendment_table_count": 1,
+    "superscript_count": 46,
+    "first_lines": "ATEŞLİ SİLAHLAR VE BIÇAKLAR İLE DİĞER ALETLER HAKKINDA  YÖNETMELİK "
+  },
+  {
+    "file_id": "yonetmelik_9600",
+    "norm_id": "YONETMELIK:9600",
+    "no": "9600",
+    "ad": "Ön Ödeme Usul ve Esasları Hakkında Yönetmelik",
+    "format": "pdf",
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9600.pdf",
+    "dayanak_norms": [
+      "KANUN:5018"
+    ],
+    "aliases": [
+      "Ön Ödeme Usul ve Esasları Hakkında Yönetmelik",
+      "2005/9913 sayılı Ön Ödeme Usul ve Esasları Hakkında Yönetmelik",
+      "9600 sayılı Ön Ödeme Usul ve Esasları Hakkında Yönetmelik"
+    ],
+    "raw_bytes": 153015,
+    "page_count": 10,
+    "body_font_size": 12.0,
+    "total_body_chars": 23186,
+    "footnote_count": 0,
+    "table_count": 0,
+    "amendment_table_count": 0,
+    "superscript_count": 0,
+    "first_lines": "ÖN ÖDEME USUL VE ESASLARI HAKKINDA YÖNETMELİK  Cumhurbaşkanı Kararının Tarihi : 14/3/2025 Sayısı : 9600 "
+  },
+  {
+    "file_id": "yonetmelik_21549",
+    "norm_id": "YONETMELIK:21549",
+    "no": "21549",
+    "ad": "Türk Silahlı Kuvvetleri Stratejik Hedef Planının Gerçekleştirilmesi Maksadıyla Yapılacak Harcamalar İçin Verilen Avans ve Kredi İşlemlerine İlişkin Yönetmelik",
+    "format": "htm",
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.5914.htm",
+    "dayanak_norms": [
+      "KANUN:3833"
+    ],
+    "rg_tarih_hint": "1993-04-11",
+    "rg_sayi_hint": "21549",
+    "aliases": [
+      "21549 sayılı Yönetmelik",
+      "Türk Silahlı Kuvvetleri Stratejik Hedef Planının Gerçekleştirilmesi Maksadıyla Yapılacak Harcamalar İçin Verilen Avans ve Kredi İşlemlerine İlişkin Yönetmelik",
+      "Mevzuat No 5914"
+    ],
+    "raw_bytes": 29653,
+    "page_count": 1,
+    "body_font_size": 12.0,
+    "total_body_chars": 13231,
+    "footnote_count": 0,
+    "table_count": 0,
+    "amendment_table_count": 0,
+    "superscript_count": 0,
+    "first_lines": "TÜRK SİLÂHLI KUVVETLERİ STRATEJİK HEDEF PLANININ GERÇEKLEŞTİRİLMESİ MAKSADIYLA YAPILACAK HARCAMALAR İÇİN VERİLEN AVANS V"
+  },
+  {
+    "file_id": "yonetmelik_26315",
+    "norm_id": "YONETMELIK:26315",
+    "no": "26315",
+    "ad": "Kamu İdarelerine Ait Taşınmazların Tahsis ve Devri Hakkında Yönetmelik",
+    "format": "htm",
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.10691.htm",
+    "dayanak_norms": [
+      "KANUN:5018"
+    ],
+    "rg_tarih_hint": "2006-10-10",
+    "rg_sayi_hint": "26315",
+    "aliases": [
+      "Kamu İdarelerine Ait Taşınmazların Tahsis ve Devri Hakkında Yönetmelik",
+      "26315 sayılı Yönetmelik",
+      "Mevzuat No 10691"
+    ],
+    "raw_bytes": 95439,
+    "page_count": 1,
+    "body_font_size": 12.0,
+    "total_body_chars": 32081,
+    "footnote_count": 0,
+    "table_count": 1,
+    "amendment_table_count": 1,
+    "superscript_count": 0,
+    "first_lines": "KAMU İDARELERİNE AİT TAŞINMAZLARIN TAHSİS VE DEVRİ HAKKINDA  YÖNETMELİK"
+  },
+  {
+    "file_id": "yonetmelik_2008_14174",
+    "norm_id": "YONETMELIK:2008_14174",
+    "no": "2008/14174",
+    "ad": "Sosyal Güvenlik Kurumu Prim ve İdari Para Cezası Borçlarının Hakedişlerden Mahsubu, Ödenmesi ve İlişiksizlik Belgesinin Aranması Hakkında Yönetmelik",
+    "format": "pdf",
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.200814174.pdf",
+    "dayanak_norms": [
+      "KANUN:5510"
+    ],
+    "aliases": [
+      "2008/14174 sayılı Yönetmelik",
+      "Sosyal Güvenlik Kurumu Prim ve İdari Para Cezası Borçlarının Hakedişlerden Mahsubu, Ödenmesi ve İlişiksizlik Belgesinin Aranması Hakkında Yönetmelik"
+    ],
+    "raw_bytes": 255806,
+    "page_count": 7,
+    "body_font_size": 12.0,
+    "total_body_chars": 15112,
+    "footnote_count": 0,
+    "table_count": 2,
+    "amendment_table_count": 0,
+    "superscript_count": 0,
+    "first_lines": "SOSYAL GÜVENLİK KURUMU PRİM VE İDARİ PARA CEZASI  BORÇLARININ HAKEDİŞLERDEN MAHSUBU, ÖDENMESİ VE "
+  }
+]
