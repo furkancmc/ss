@@ -204,7 +204,7 @@ def deduplicate_by_embedding(items: list[dict[str, Any]], client: MultiModelEvre
 
 def main() -> None:
     tracker = StateTracker()
-    client = MultiModelEvrenClient(tracker=tracker, global_limit=7)
+    client = MultiModelEvrenClient(tracker=tracker, global_limit=4)
 
     pools = json.loads(POOLS_PATH.read_text(encoding="utf-8"))
     task_ctx = {
@@ -239,13 +239,13 @@ def main() -> None:
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as top_ex:
         f_g = top_ex.submit(
-            run_judge_stream, "gemma-4-31b", VAL_GEMMA_PATH, gemma_targets, task_ctx, client, tracker, shared, total_all, 3
+            run_judge_stream, "gemma-4-31b", VAL_GEMMA_PATH, gemma_targets, task_ctx, client, tracker, shared, total_all, 2
         )
         f_q = top_ex.submit(
-            run_judge_stream, "qwen3.8-flash-next", VAL_QWEN_PATH, qwen_targets, task_ctx, client, tracker, shared, total_all, 2
+            run_judge_stream, "qwen3.8-flash-next", VAL_QWEN_PATH, qwen_targets, task_ctx, client, tracker, shared, total_all, 1
         )
         f_d = top_ex.submit(
-            run_judge_stream, "deepseek-v4.1-flash", VAL_DEEPSEEK_PATH, ds_targets, task_ctx, client, tracker, shared, total_all, 2
+            run_judge_stream, "deepseek-v4.1-flash", VAL_DEEPSEEK_PATH, ds_targets, task_ctx, client, tracker, shared, total_all, 1
         )
         g_map = f_g.result()
         q_map = f_q.result()

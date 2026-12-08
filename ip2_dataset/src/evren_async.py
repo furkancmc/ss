@@ -30,7 +30,7 @@ STATE_PATH = DATA_DIR / "pipeline_state.json"
 DEFAULT_MODEL_CONCURRENCY: dict[str, int] = {
     "glm-5.3": 2,
     "deepseek-v4.1-flash": 2,
-    "gemma-4-31b": 4,
+    "gemma-4-31b": 2,
     "qwen3.8-flash-next": 2,
     "qwen3-embedding-8b": 4,
 }
@@ -123,7 +123,7 @@ def extract_json_object(raw_text: str) -> Any:
 class MultiModelEvrenClient:
     """Semaforlu, `Retry-After` uyumlu çoklu-model EVREN istemcisi."""
 
-    def __init__(self, tracker: StateTracker | None = None, global_limit: int = 7) -> None:
+    def __init__(self, tracker: StateTracker | None = None, global_limit: int = 4) -> None:
         base_url = os.environ.get("LLM_BASE_URL", "https://evren-llmapi.ssyz.org.tr/v1")
         api_key = os.environ["LLM_API_KEY"]
         self.client = OpenAI(base_url=base_url, api_key=api_key, timeout=180.0, max_retries=0)
@@ -178,7 +178,7 @@ class MultiModelEvrenClient:
         temperature: float = 0.4,
         thinking: bool = False,
         seed: int | None = None,
-        max_attempts: int = 6,
+        max_attempts: int = 10,
     ) -> dict[str, Any]:
         m_sem = self._get_sem(model)
         last_err: Exception | None = None

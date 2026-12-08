@@ -178,7 +178,7 @@ def build_user_prompt(task: dict[str, Any]) -> tuple[str, str]:
 
 def main() -> None:
     tracker = StateTracker()
-    client = MultiModelEvrenClient(tracker=tracker, global_limit=8)
+    client = MultiModelEvrenClient(tracker=tracker, global_limit=4)
 
     pools = json.loads(POOLS_PATH.read_text(encoding="utf-8"))
     all_tasks: list[dict[str, Any]] = pools["tasks"]
@@ -316,25 +316,32 @@ def main() -> None:
                 progress["failed"] += 1
                 print(f"  [D1 HATA] {tid} ({model}): {e}", flush=True)
 
-    # Her modele kendi özel worker havuzunu ver (deepseek:2 + gemma:4 + qwen:2 = 8/8, blokaj sıfır!)
+    # EVREN yoğunluk limiti toplam 4 eşzamanlı istek (model başı <= 2):
+    # 3 modeli harmanlayıp tek 4-worker havuzda çalıştır -> 0 429, 0 tıkanma, 4/4 tam doluluk!
     buckets_m: dict[str, list[dict[str, Any]]] = {"deepseek-v4.1-flash": [], "gemma-4-31b": [], "qwen3.8-flash-next": []}
     for t in pending:
         buckets_m[assign_fast_model(t)].append(t)
+    interleaved: list[dict[str, Any]] = []
+    max_len = max((len(v) for v in buckets_m.values()), default=0)
+    for i in range(max_len):
+        for mname in ("gemma-4-31b", "deepseek-v4.1-flash", "qwen3.8-flash-next"):
+            if i < len(buckets_m[mname]):
+                interleaved.append(buckets_m[mname][i])
 
-    def run_model_queue(mname: str, q_tasks: list[dict[str, Any]], n_workers: int) -> None:
-        if not q_tasks:
-            return
-        with concurrent.futures.ThreadPoolExecutor(max_workers=n_workers) as ex:
-            futs = [ex.submit(process_task, t) for t in q_tasks]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+        futs = [ex.submit(process_task, t) for t in interleaved]
+        for fut in concurrent.futures.as_completed(futs):
+            fut.result()
+
+    # Hata alan tekil görev kaldıysa son bir temiz kurtarma geçişi yap (kayıpsız!)
+    done_after = load_done_tasks()
+    retry_left = [t for t in all_tasks if t["task_id"] not in done_after]
+    if retry_left:
+        print(f"  [D1 KURTARMA] {len(retry_left)} başarısız görev yeniden deneniyor...", flush=True)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
+            futs = [ex.submit(process_task, t) for t in retry_left]
             for fut in concurrent.futures.as_completed(futs):
                 fut.result()
-
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as top_ex:
-        f_ds = top_ex.submit(run_model_queue, "deepseek-v4.1-flash", buckets_m["deepseek-v4.1-flash"], 2)
-        f_gm = top_ex.submit(run_model_queue, "gemma-4-31b", buckets_m["gemma-4-31b"], 4)
-        f_qw = top_ex.submit(run_model_queue, "qwen3.8-flash-next", buckets_m["qwen3.8-flash-next"], 2)
-        for fut in (f_ds, f_gm, f_qw):
-            fut.result()
 
     tracker.mark_phase_done(
         "D1",
