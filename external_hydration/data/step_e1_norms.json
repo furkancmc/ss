@@ -854,6 +854,39 @@
     "source_layer": "external_hydrated"
   },
   {
+    "norm_id": "KANUN:3194",
+    "file_id": "kanun_3194",
+    "source_file": "kanun_3194.pdf",
+    "tur": "KANUN",
+    "no": "3194",
+    "ad": "İmar Kanunu",
+    "ad_raw": "İMAR KANUNU[FN:123]",
+    "ad_uzun": null,
+    "kabul_tarihi": "1985-05-03",
+    "rg_tarih": "1985-05-09",
+    "rg_sayi": "18749",
+    "dustur": {
+      "tertip": "5",
+      "cilt": "24",
+      "sayfa": "378"
+    },
+    "title_footnotes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "aliases": [
+      "3194 sayılı Kanun",
+      "3194 sayılı İmar Kanunu",
+      "İmar Kanunu"
+    ],
+    "header_end_char": 183,
+    "body_preview_after_header": "BİRİNCİ BÖLÜM |  | Genel Hükümler |  | Amaç: |  | Madde 1 – Bu Kanun, yerleşme yerleri ile b",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
     "norm_id": "KANUN:3201",
     "file_id": "kanun_3201",
     "source_file": "kanun_3201.pdf",
@@ -882,6 +915,37 @@
     "body_preview_after_header": "Amaç ve kapsam |  | Madde 1 – (Değişik: 10/9/2014-6552/28 md.) |  | Türk vatandaşları il",
     "is_stub": false,
     "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3201.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
+    "norm_id": "KANUN:3202",
+    "file_id": "kanun_3202",
+    "source_file": "kanun_3202.pdf",
+    "tur": "KANUN",
+    "no": "3202",
+    "ad": "Köye Yönelik Hizmetler Hakkında Kanun",
+    "ad_raw": "KÖYE YÖNELİK HİZMETLER HAKKINDA KANUN[FN:1]",
+    "ad_uzun": null,
+    "kabul_tarihi": "1985-05-09",
+    "rg_tarih": "1985-05-22",
+    "rg_sayi": "18761",
+    "dustur": {
+      "tertip": "5",
+      "cilt": "24",
+      "sayfa": "405"
+    },
+    "title_footnotes": [
+      "1"
+    ],
+    "aliases": [
+      "3202 sayılı Kanun",
+      "3202 sayılı Köye Yönelik Hizmetler Hakkında Kanun",
+      "Köye Yönelik Hizmetler Hakkında Kanun"
+    ],
+    "header_end_char": 209,
+    "body_preview_after_header": "BİRİNCİ KISIM[FN:1] |  | Amaç ve Hizmetler |  | Amaç |  | Madde 1 – (Değişik: 13/1/2005-5286",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3202.pdf",
     "source_layer": "external_hydrated"
   },
   {
@@ -976,6 +1040,35 @@
     "source_layer": "external_hydrated"
   },
   {
+    "norm_id": "KANUN:3402",
+    "file_id": "kanun_3402",
+    "source_file": "kanun_3402.pdf",
+    "tur": "KANUN",
+    "no": "3402",
+    "ad": "Kadastro Kanunu",
+    "ad_raw": "KADASTRO KANUNU",
+    "ad_uzun": null,
+    "kabul_tarihi": "1987-06-21",
+    "rg_tarih": "1987-07-09",
+    "rg_sayi": "19512",
+    "dustur": {
+      "tertip": "5",
+      "cilt": "26",
+      "sayfa": "229"
+    },
+    "title_footnotes": [],
+    "aliases": [
+      "3402 sayılı Kanun",
+      "3402 sayılı Kadastro Kanunu",
+      "Kadastro Kanunu"
+    ],
+    "header_end_char": 181,
+    "body_preview_after_header": "BİRİNCİ BÖLÜM |  | Genel İlke |  | Amaç: |  | Madde 1 – (Değişik: 22/2/2005 – 5304/1 md.) |  | B",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3402.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
     "norm_id": "KANUN:3466",
     "file_id": "kanun_3466",
     "source_file": "kanun_3466.pdf",
@@ -1007,6 +1100,38 @@
     "source_layer": "external_hydrated"
   },
   {
+    "norm_id": "KANUN:3653",
+    "file_id": "kanun_3653",
+    "source_file": "kanun_3653.pdf",
+    "tur": "KANUN",
+    "no": "3653",
+    "ad": "Yalova Termal Kaplıcalarının İdaresi ve İşletilmesi Hakkında Kanun",
+    "ad_raw": "YALOVA TERMAL KAPLICALARININ İDARESİ VE İŞLETİLMESİ HAKKINDA KANUN[FN:12]",
+    "ad_uzun": null,
+    "kabul_tarihi": "1939-06-26",
+    "rg_tarih": "1939-07-04",
+    "rg_sayi": "4249",
+    "dustur": {
+      "tertip": "3",
+      "cilt": "20",
+      "sayfa": "652"
+    },
+    "title_footnotes": [
+      "1",
+      "2"
+    ],
+    "aliases": [
+      "3653 sayılı Kanun",
+      "3653 sayılı Yalova Termal Kaplıcalarının İdaresi ve İşletilmesi Hakkında Kanun",
+      "Yalova Termal Kaplıcalarının İdaresi ve İşletilmesi Hakkında Kanun"
+    ],
+    "header_end_char": 239,
+    "body_preview_after_header": "Madde 1 – (Değişik birinci fıkra: 3/6/2004-5185/2 md.) Yalova İli dahilinde olup",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.3653.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
     "norm_id": "KANUN:37",
     "file_id": "kanun_37",
     "source_file": "kanun_37.pdf",
@@ -1035,6 +1160,35 @@
     "body_preview_after_header": "Madde 1 – Belediye Opera ve Tiyatroları Sanatkar, mütehassıs hizmetli ve | stajyer",
     "is_stub": false,
     "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.37.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
+    "norm_id": "KANUN:3796",
+    "file_id": "kanun_3796",
+    "source_file": "kanun_3796.pdf",
+    "tur": "KANUN",
+    "no": "3796",
+    "ad": "İstanbul Kentinde Yapılacak Olimpiyat Oyunları Kanunu",
+    "ad_raw": "İSTANBUL KENTİNDE YAPILACAK OLİMPİYAT OYUNLARI KANUNU",
+    "ad_uzun": null,
+    "kabul_tarihi": "1992-04-30",
+    "rg_tarih": "1992-05-05",
+    "rg_sayi": "21219",
+    "dustur": {
+      "tertip": "5",
+      "cilt": "31",
+      "sayfa": "107"
+    },
+    "title_footnotes": [],
+    "aliases": [
+      "3796 sayılı Kanun",
+      "3796 sayılı İstanbul Kentinde Yapılacak Olimpiyat Oyunları Kanunu",
+      "İstanbul Kentinde Yapılacak Olimpiyat Oyunları Kanunu"
+    ],
+    "header_end_char": 215,
+    "body_preview_after_header": "Amaç ve Kapsam |  | Madde 1 – Bu Kanun, İstanbul Kentinin uluslararası olimpik anlaş",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3796.pdf",
     "source_layer": "external_hydrated"
   },
   {
@@ -1098,6 +1252,35 @@
     "source_layer": "external_hydrated"
   },
   {
+    "norm_id": "KANUN:4342",
+    "file_id": "kanun_4342",
+    "source_file": "kanun_4342.pdf",
+    "tur": "KANUN",
+    "no": "4342",
+    "ad": "Mera Kanunu",
+    "ad_raw": "MERA KANUNU",
+    "ad_uzun": null,
+    "kabul_tarihi": "1998-02-25",
+    "rg_tarih": "1998-02-28",
+    "rg_sayi": "23272",
+    "dustur": {
+      "tertip": "5",
+      "cilt": "38",
+      "sayfa": null
+    },
+    "title_footnotes": [],
+    "aliases": [
+      "4342 sayılı Kanun",
+      "4342 sayılı Mera Kanunu",
+      "Mera Kanunu"
+    ],
+    "header_end_char": 166,
+    "body_preview_after_header": "BİRİNCİ BÖLÜM |  | Amaç, Kapsam ve Tanımlar |  | Amaç |  | Madde 1 – Bu Kanunun amacı; daha ",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4342.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
     "norm_id": "KANUN:442",
     "file_id": "kanun_442",
     "source_file": "kanun_442.pdf",
@@ -1156,6 +1339,38 @@
     "body_preview_after_header": "Madde 1 – 17 (17/7/1964 tarih ve 506 sayılı Kanunun çeşitli maddelerinde değişik",
     "is_stub": false,
     "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4447.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
+    "norm_id": "KANUN:4458",
+    "file_id": "kanun_4458",
+    "source_file": "kanun_4458.pdf",
+    "tur": "KANUN",
+    "no": "4458",
+    "ad": "Gümrük Kanunu",
+    "ad_raw": "GÜMRÜK KANUNU[FN:12]",
+    "ad_uzun": null,
+    "kabul_tarihi": "1999-10-27",
+    "rg_tarih": "1999-11-04",
+    "rg_sayi": "23866",
+    "dustur": {
+      "tertip": "5",
+      "cilt": "39",
+      "sayfa": null
+    },
+    "title_footnotes": [
+      "1",
+      "2"
+    ],
+    "aliases": [
+      "4458 sayılı Kanun",
+      "4458 sayılı Gümrük Kanunu",
+      "Gümrük Kanunu"
+    ],
+    "header_end_char": 172,
+    "body_preview_after_header": "BİRİNCİ KISIM |  | Genel Hükümler |  | BİRİNCİ BÖLÜM |  | Amaç, Kapsam ve Temel Tanımlar |  | Ma",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4458.pdf",
     "source_layer": "external_hydrated"
   },
   {
@@ -1655,6 +1870,35 @@
     "source_layer": "external_hydrated"
   },
   {
+    "norm_id": "KANUN:5302",
+    "file_id": "kanun_5302",
+    "source_file": "kanun_5302.pdf",
+    "tur": "KANUN",
+    "no": "5302",
+    "ad": "İl Özel İdaresi Kanunu",
+    "ad_raw": "İL ÖZEL İDARESİ KANUNU",
+    "ad_uzun": null,
+    "kabul_tarihi": "2005-02-22",
+    "rg_tarih": "2005-03-04",
+    "rg_sayi": "25745",
+    "dustur": {
+      "tertip": "5",
+      "cilt": "44",
+      "sayfa": null
+    },
+    "title_footnotes": [],
+    "aliases": [
+      "5302 sayılı Kanun",
+      "5302 sayılı İl Özel İdaresi Kanunu",
+      "İl Özel İdaresi Kanunu"
+    ],
+    "header_end_char": 172,
+    "body_preview_after_header": "BİRİNCİ KISIM |  | Genel Hükümler |  | BİRİNCİ BÖLÜM |  | Amaç, Kapsam ve Tanımlar |  | Amaç |  | Ma",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5302.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
     "norm_id": "KANUN:5326",
     "file_id": "kanun_5326",
     "source_file": "kanun_5326.pdf",
@@ -2102,6 +2346,35 @@
     "body_preview_after_header": "BİRİNCİ KISIM |  | Amaç, Kapsam ve Tanımlar |  | Amaç |  | MADDE 1 – Bu Kanun; vakıfların yö",
     "is_stub": false,
     "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5737.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
+    "norm_id": "KANUN:5901",
+    "file_id": "kanun_5901",
+    "source_file": "kanun_5901.pdf",
+    "tur": "KANUN",
+    "no": "5901",
+    "ad": "Türk Vatandaşlığı Kanunu",
+    "ad_raw": "TÜRK VATANDAŞLIĞI KANUNU",
+    "ad_uzun": null,
+    "kabul_tarihi": "2009-05-29",
+    "rg_tarih": "2009-06-12",
+    "rg_sayi": "27256",
+    "dustur": {
+      "tertip": "5",
+      "cilt": "48",
+      "sayfa": null
+    },
+    "title_footnotes": [],
+    "aliases": [
+      "5901 sayılı Kanun",
+      "5901 sayılı Türk Vatandaşlığı Kanunu",
+      "Türk Vatandaşlığı Kanunu"
+    ],
+    "header_end_char": 179,
+    "body_preview_after_header": "BİRİNCİ BÖLÜM |  | Amaç, Kapsam, Tanımlar ve |  | Vatandaşlık Hizmetlerinin Yürütülmesi | ",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5901.pdf",
     "source_layer": "external_hydrated"
   },
   {
@@ -2882,6 +3155,37 @@
     "source_layer": "external_hydrated"
   },
   {
+    "norm_id": "KANUN:6831",
+    "file_id": "kanun_6831",
+    "source_file": "kanun_6831.pdf",
+    "tur": "KANUN",
+    "no": "6831",
+    "ad": "Orman Kanunu",
+    "ad_raw": "ORMAN KANUNU[FN:1]",
+    "ad_uzun": null,
+    "kabul_tarihi": "1956-08-31",
+    "rg_tarih": "1956-09-08",
+    "rg_sayi": "9402",
+    "dustur": {
+      "tertip": "3",
+      "cilt": "37",
+      "sayfa": "2457"
+    },
+    "title_footnotes": [
+      "1"
+    ],
+    "aliases": [
+      "6831 sayılı Kanun",
+      "6831 sayılı Orman Kanunu",
+      "Orman Kanunu"
+    ],
+    "header_end_char": 179,
+    "body_preview_after_header": "BİRİNCİ FASIL |  | Ormanların Tarifi, Taksimi, İdare ve Murakabesi |  | Madde 1 – Tabii ",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6831.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
     "norm_id": "KANUN:7062",
     "file_id": "kanun_7062",
     "source_file": "kanun_7062.pdf",
@@ -3016,6 +3320,60 @@
     "body_preview_after_header": "Mükerrer |  | MADDE 1- (10/6/1949 tarihli ve 5442 sayılı İl İdaresi Kanunu ile ilgil",
     "is_stub": false,
     "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7226.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
+    "norm_id": "KANUN:7269",
+    "file_id": "kanun_7269",
+    "source_file": "kanun_7269.pdf",
+    "tur": "KANUN",
+    "no": "7269",
+    "ad": "Umumi Hayata Müessir Afetler Dolayısiyle Alınacak Tedbirlerle Yapılacak Yardımlara Dair Kanun",
+    "ad_raw": "UMUMİ HAYATA MÜESSİR AFETLER DOLAYISİYLE ALINACAK TEDBİRLERLE YAPILACAK YARDIMLARA DAİR KANUN",
+    "ad_uzun": null,
+    "kabul_tarihi": "1959-05-15",
+    "rg_tarih": "1959-05-25",
+    "rg_sayi": "10213",
+    "dustur": {
+      "tertip": "3",
+      "cilt": "40",
+      "sayfa": "1046"
+    },
+    "title_footnotes": [],
+    "aliases": [
+      "7269 sayılı Kanun",
+      "7269 sayılı Umumi Hayata Müessir Afetler Dolayısiyle Alınacak Tedbirlerle Yapılacak Yardımlara Dair Kanun",
+      "Umumi Hayata Müessir Afetler Dolayısiyle Alınacak Tedbirlerle Yapılacak Yardımlara Dair Kanun"
+    ],
+    "header_end_char": 257,
+    "body_preview_after_header": "GENEL HÜKÜMLER[FN:1] |  | Madde 1 – (Değişik: 2/7/1968-1051/1 md.) |  | (Değişik birinci",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7269.pdf",
+    "source_layer": "external_hydrated"
+  },
+  {
+    "norm_id": "KANUN:7315",
+    "file_id": "kanun_7315",
+    "source_file": "kanun_7315.pdf",
+    "tur": "KANUN",
+    "no": "7315",
+    "ad": "Güvenlik Soruşturması ve Arşiv Araştırması Kanunu",
+    "ad_raw": "GÜVENLİK SORUŞTURMASI VE ARŞİV ARAŞTIRMASI KANUNU",
+    "ad_uzun": null,
+    "kabul_tarihi": "2021-04-07",
+    "rg_tarih": "2021-04-17",
+    "rg_sayi": "31457",
+    "dustur": null,
+    "title_footnotes": [],
+    "aliases": [
+      "7315 sayılı Kanun",
+      "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu",
+      "Güvenlik Soruşturması ve Arşiv Araştırması Kanunu"
+    ],
+    "header_end_char": 160,
+    "body_preview_after_header": "BİRİNCİ BÖLÜM |  | Amaç, Kapsam ve Tanımlar |  | Amaç ve kapsam |  | MADDE 1- (1) Bu Kanun, ",
+    "is_stub": false,
+    "source_url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7315.pdf",
     "source_layer": "external_hydrated"
   },
   {

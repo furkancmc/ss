@@ -1,0 +1,26 @@
+[
+  {
+    "hop": 1,
+    "requested_maddes": 23,
+    "requested_norms": 22,
+    "newly_hydrated_maddes": 18,
+    "missed_this_hop": 5,
+    "status": "expanded"
+  },
+  {
+    "hop": 2,
+    "requested_maddes": 12,
+    "requested_norms": 7,
+    "newly_hydrated_maddes": 11,
+    "missed_this_hop": 1,
+    "status": "expanded"
+  },
+  {
+    "hop": 3,
+    "requested_maddes": 21,
+    "requested_norms": 3,
+    "newly_hydrated_maddes": 19,
+    "missed_this_hop": 2,
+    "status": "expanded"
+  }
+]
