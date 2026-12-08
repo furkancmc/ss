@@ -1,0 +1,31 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "base_url": "https://evren-llmapi.ssyz.org.tr/v1",
+  "calls": 13,
+  "failed_calls": 0,
+  "prompt_tokens": 37687,
+  "completion_tokens": 28342,
+  "reasoning_tokens": 23425,
+  "total_tokens": 66029,
+  "total_latency_sec": 1539.55,
+  "credits_charged": 0.0836,
+  "wall_clock_sec": 836.31,
+  "ablation": {
+    "ambiguous_total": 22,
+    "ambiguous_resolved_to_target": 5,
+    "ambiguous_general_non_specific": 17,
+    "ambiguous_still_unresolved": 0,
+    "llm_hallucination_rejected": 0,
+    "type_reviewed_count": 82,
+    "type_changed_count": 27,
+    "type_changes_matrix": {
+      "YOLLAMA->YETKI": 8,
+      "YETKI->YOLLAMA": 8,
+      "YOLLAMA->YAPTIRIM": 3,
+      "ISTISNA->YOLLAMA": 1,
+      "YOLLAMA->ISTISNA": 2,
+      "ISTISNA->TANIM": 1,
+      "YAPTIRIM->YOLLAMA": 4
+    }
+  }
+}
