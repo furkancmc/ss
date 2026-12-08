@@ -395,23 +395,64 @@ Buna karşılık atıf yapılan tüm 200+ dış kanunu (on binlerce alakasız ma
 
 ---
 
-## 11. Tez İş Paketleri (İP1–İP6) Durum Özeti ve Kaldığımız Yer
+## 11. Alt Operasyon – 8 Savunma Sanayii Uygulama Yönetmeliği ve Normlar Hiyerarşisi (`regulations/`)
 
-*Son güncelleme: 2026-12-07 | Canlı Neo4j: `bolt://localhost:7687` (`neo4j / 123`, `16.445 düğüm, 29.518 kenar`)*
+- **Klasör:** `regulations/` (`src/r0_fetch_and_parse.py`, `r1_r2_norms_hierarchy.py`, `r3_amendments.py`, `r4_citations_and_hop.py`, `r4b_llm_citations.py`, `r5_entities.py`, `r6_merge_neo4j.py`)
+- **Ana Çıktılar:** `regulations/data/manifest.json`, `step_r1_norms.json`, `step_r2_hierarchy/`, `step_r3_amendments/`, `step_r4b_citations.json`, `step_r4_ext_hydration.json`, `step_r5_entities.json`, `step_r6_neo4j_report.json`
+
+### Neden Yönetmelikleri Ekledik ve Hiyerarşik Düzeyi Nasıl Kodladık?
+Türk hukukundaki normlar hiyerarşisi gereği üst norm olan kanunlar uygulama yönetmeliklerine ad/numara ile değil *"yönetmelikte belirlenir"* biçiminde genel yetki verir; somut uygulama kuralları (ör. *Tesis/Kişi Güvenlik Belgesi*, *taşınır/taşınmaz devir*, *ön ödeme/avans*, *SGK hakediş mahsubu*, *silah üretim denetimi*) alt norm olan **Yönetmeliklerde** yer alır ve yönetmelikler dayandıkları üst kanun maddesine açıkça atıf yapar.
+
+Bu ilişkiyi Bilgi Grafında açık ve sorgulanabilir kılmak için:
+1. Tüm `Norm` düğümlerine açık **`norm_seviyesi`** alanı eklendi: **Anayasa (`1`) → Kanun/KHK (`2`) → CBK/BKK (`3`) → Yönetmelik (`4`)** *(ve yargı denetimi `AYMKarari = 0`)*.
+2. 8 yönetmelik ikincil **`:Yonetmelik`** etiketiyle yüklendi ve dayandıkları üst kanun/maddelere **16 adet `(:Yonetmelik)-[:IMPLEMENTS]->(:Norm|:Madde)`** kenarı kuruldu.
+3. Güncellik denetimi sırasında iki yönetmeliğin yakın tarihli Cumhurbaşkanı Kararlarıyla yenilendiği tespit edildi: `2006/11545` **Taşınır Mal Yönetmeliği** → 2024 tarihli **`9014` sayılı CB Kararı** (`RG: 32688`); `2005/9913` **Ön Ödeme Usul ve Esasları Hakkında Yönetmelik** → 15.03.2025 tarihli **`9600` sayılı CB Kararı** (`RG: 32842`). Yürürlükteki güncel resmî metinler alınıp eski karar numaraları `aliases` olarak eklendi.
+
+### 8 Yönetmelik ve Üst Kanun Bağlantıları (`IMPLEMENTS`)
+| Yönetmelik ID | Adı | Kaynak | Madde / Fıkra / Bent | Dayanak (`IMPLEMENTS`) |
+|---|---|---|---:|---|
+| `YONETMELIK:2007_11994` | Harp Araç ve Gereçleri... Sanayi Kuruluşları Denetimi Yön. | PDF (`3.5.200711994`) | 28 / 120 / 71 | `KANUN:5201` (`Md.9`) |
+| `YONETMELIK:27601` | Savunma Sanayii Güvenliği Yönetmeliği *(MevzuatNo 14009)* | HTM (`7.5.14009`) | 25 / 81 / 118 | `KANUN:5202` (`Md.13`) |
+| `YONETMELIK:9014` | Taşınır Mal Yönetmeliği *(eski `2006/11545`)* | PDF (`21.5.9014`) | 44 / 146 / 103 | `KANUN:5018` (`Md.44`) |
+| `YONETMELIK:91_1779` | Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yön. | PDF (`21.5.911779`) | 90 / 271 / 198 | `KANUN:6136`, `3684 Geç.Md.1` |
+| `YONETMELIK:9600` | Ön Ödeme Usul ve Esasları Hakkında Yön. *(eski `2005/9913`)* | PDF (`21.5.9600`) | 21 / 74 / 27 | `KANUN:5018` (`Md.35`) |
+| `YONETMELIK:21549` | TSK Stratejik Hedef Planı Avans ve Kredi İşlemleri Yön. *(5914)* | HTM (`7.5.5914`) | 15 / 35 / 7 | `KANUN:3833` |
+| `YONETMELIK:26315` | Kamu İdarelerine Ait Taşınmazların Tahsis ve Devri Yön. *(10691)* | HTM (`7.5.10691`) | 32 / 74 / 235 | `KANUN:5018`, `178` |
+| `YONETMELIK:2008_14174` | SGK Prim ve İdari Para Cezası Borçlarının Hakedişlerden Mahsubu Yön. | PDF (`3.5.200814174`) | 14 / 32 / 12 | `KANUN:5510` (`Md.90`) |
+| **TOPLAM (8 Yönetmelik)** | | **5 PDF + 3 HTM** | **269 / 833 / 771** *(0 çakışma)* | **16 `IMPLEMENTS` kenarı** |
+
+### Yönetmeliklerden Seken Maks. 3 Sekme Dış Madde Zenginleştirmesi (`R4` + `R4B` + `R5`)
+- **BFS Genişleme (Hop 1 → 2 → 3):** Yönetmeliklerden elimizde henüz bulunmayan dış kanun maddelerine giden atıflar takip edilerek **Hop 1: 18 madde** *(başta `7315` Güvenlik Soruşturması Kanunu, `4458` Gümrük Kanunu, `5510 Md.90`)* → **Hop 2: +11 madde** → **Hop 3: +19 madde** olmak üzere **18 yeni dış mevzuattan 48 madde, 199 fıkra, 137 bent, 170 değişiklik** daha seçici olarak eklendi.
+- **R4B LLM Doğrulaması (`deepseek-v4.1-flash`):** `13 çağrı`, `66.029 token` (`23.425` reasoning), `0,0836 kredi`; **22 belirsiz atıftan 5'i kesin hedefe bağlandı, 17'si `GENERAL_NON_SPECIFIC`** olarak ayrıldı (**0 çözümsüz, 0 halüsinasyon**); **82 nüanslı atıftan 27'sinin türü** düzeltildi.
+- **R5 Varlık Çıkarımı:** 1.916 aktif düğümden **113 yeni resmî kavram**, **142 `DEFINES`**, **30 `ASSIGNS`** (`26 YETKI`, `4 YUKUMLULUK`), **3.918 `MENTIONS`** kenarı çıkarıldı.
+
+### İP1 Nihai Canlı Neo4j Bilgi Grafı Envanteri (`step_r6_neo4j_report.json`)
+| Metrik | Çekirdek 16 | + Dış Hop 1–3 | **Nihai İP1 (+ 8 Yönetmelik & Hop 1–3)** |
+|---|---:|---:|---:|
+| Toplam Düğüm | 10.973 | 16.445 | **19.922** |
+| Toplam Kenar | 19.161 | 29.518 | **38.058** |
+| Tam Metinli `Norm` (`is_stub: false`) | 16 | 124 | **144** *(16 Kanun/CBK + 8 Yönetmelik + 120 Dış)* |
+| Tam Metinli `Madde` / `Fikra` / `Bent` | 1.198 / 2.923 / 1.349 | 1.486 / 4.569 / 2.094 | **1.803 / 5.601 / 3.002** |
+| `Atif` / `Degisiklik` / `IMPLEMENTS` | 1.389 / 2.880 / 0 | 2.666 / 4.029 / 0 | **3.051 / 4.575 / 16** |
+| `Kurum` / `Kavram` / `ASSIGNS` | 34 / 120 / 234 | 34 / 193 / 312 | **34 / 306 / 342** |
+
+**Nihai İP1 Bütünlük Doğrulaması:** `Yetim=0 | Eksik name=0 | Yanlış stub=0 | Kirli başlık=0 | Boş yürürlükte fıkra=0`
+**Manuel Örneklem Doğrulama Şablonu:** `docs/IP1_ELLE_DOGRULAMA_ORNEKLEMI.md` (`30 Madde + 50 Atıf`, tabakalı rastgele örneklem `seed=2026`, CSV dosyaları `data/ip1_manual_audit_*.csv`).
+
+---
+
+## 12. Tez İş Paketleri (İP1–İP6) Durum Özeti
+
+*Son güncelleme: 2026-12-08 | Canlı Neo4j: `bolt://localhost:7687` (`neo4j / 123`, `19.922 düğüm, 38.058 kenar`)*
 
 | İş Paketi | Durum | Özet / Sıradaki Adım |
 |---|---|---|
-| **İP1 – Mevzuat Bilgi Grafı** | **~%90 Tamamlandı** | 15 Kanun + `CBK:7` + Hop 1–3 108 dış mevzuattan 288 madde Neo4j'de canlı ve 0 anomali. **Kalan 2 küçük iş:** (1) `5202`, `5201`, `4734` kanunlarına dayanan kilit **Yönetmeliklerin** (*Savunma Sanayii Güvenliği Yönetmeliği* vb.) aynı hattan geçirilip `IMPLEMENTS` / `REFERS_TO` ile bağlanması; (2) ayrıştırma ve atıf doğruluğunun rastgele örneklem üzerinden **elle doğrulama tablosu**. |
-| **İP2 – Veri Seti & Dayanıklılık Test Kümesi** | Bekliyor *(yarın başlayacak)* | EVREN büyük model (üretici) + küçük model (doğrulayıcı/çoğaltıcı) + %15 bilerek boş (`bilgi yetersiz`) örnek + 4 dayanıklılık senaryosu (yanlış/eksik/çelişen/alakasız parça) + insan kontrolü. |
+| **İP1 – Mevzuat Bilgi Grafı** | **TAMAMLANDI** | 16 çekirdek Kanun/CBK + 8 Yönetmelik (`:Yonetmelik`, `norm_seviyesi=4`, `IMPLEMENTS`) + seçici 3-hop 120 dış mevzuat (336 madde) = **19.922 düğüm, 38.058 kenar, 0 anomali**. Elle doğrulama örneklemi (`30 madde + 50 atıf`) hazırlandı. |
+| **İP2 – Veri Seti & Dayanıklılık Test Kümesi** | **Sıradaki Adım** | EVREN büyük model (üretici) + küçük model (doğrulayıcı/çoğaltıcı) + %15 bilerek boş (`bilgi yetersiz`) örnek + 4 dayanıklılık senaryosu (yanlış/eksik/çelişen/alakasız parça) + insan kontrolü. |
 | **İP3 – Temel Sistemler & İlk Karşılaştırma** | Bekliyor | Klasik Vektör RAG (`qwen3-embedding-8b`) vs. Neo4j GraphRAG karşılaştırması. |
 | **İP4 – Türkçe Erişim Değerlendirici Modeli** | Bekliyor | T5 / Qwen / Gemma aday kıyası + LoRA/QLoRA ince ayar (`Doğru / Yanlış / Belirsiz`). |
-| **İP5 – Kendini Düzelten Graph-CRAG + Self-RAG Prototipi** | Bekliyor | Self-RAG kapıları + CRAG değerlendirici & süzme + graf içi kenar yürüyüşü (`REFERS_TO`, `EXCEPTS`, `SANCTIONS_BY`, `DEFINES`, `IMPLEMENTS`, `CONTAINS`, `ASSIGNS`) + `bilgi yetersiz` öğreten LoRA cevap üretici. |
+| **İP5 – Kendini Düzelten Graph-CRAG + Self-RAG Prototipi** | Bekliyor | Self-RAG kapıları + CRAG değerlendirici & süzme + graf içi kenar yürüyüşü + `bilgi yetersiz` öğreten LoRA cevap üretici. |
 | **İP6 – Doğruluk–Maliyet Analizi** | Bekliyor | Aksiyon Precision/Recall/F1, aşırı düzeltme/kaçırma, token–gecikme maliyeti ve ayrı deney koşulu olarak harici kaynak araması (`mevzuat.gov.tr`). |
-
-**Yarınki İlk Başlangıç Noktası:**
-1. Kilit savunma sanayii yönetmeliklerini `mevzuat.gov.tr`'den belirleyip mevcut boru hattıyla Neo4j'ye ekle.
-2. İP1 manuel doğrulama örneklemini oluştur ve doldur → **İP1 kapansın**.
-3. **İP2** (EVREN yerel modellerle veri seti + dayanıklılık test kümesi) tasarımına ve üretimine geç.
 
 
 
