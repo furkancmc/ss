@@ -1,0 +1,140 @@
+{
+  "citation_source": "step_r4b_citations.json",
+  "before": {
+    "total_nodes": 16445,
+    "total_edges": 29518,
+    "real_norms": 124,
+    "yonetmelik_norms": 0,
+    "stub_norms": 803,
+    "real_maddes": 1486,
+    "stub_maddes": 190,
+    "real_fikras": 4569,
+    "real_bents": 2094,
+    "atif_nodes": 2666,
+    "degisiklik_nodes": 4029,
+    "implements_edges": 0,
+    "kavram_nodes": 193,
+    "assigns_edges": 312
+  },
+  "after": {
+    "total_nodes": 19922,
+    "total_edges": 38058,
+    "real_norms": 144,
+    "yonetmelik_norms": 8,
+    "stub_norms": 882,
+    "real_maddes": 1803,
+    "stub_maddes": 205,
+    "real_fikras": 5601,
+    "real_bents": 3002,
+    "atif_nodes": 3051,
+    "degisiklik_nodes": 4575,
+    "implements_edges": 16,
+    "kavram_nodes": 306,
+    "assigns_edges": 342
+  },
+  "invariants": {
+    "orphans": 0,
+    "missing_name": 0,
+    "bad_stubs": 0,
+    "dirty_baslik": 0,
+    "empty_active_fikra": 0
+  },
+  "implements_links": [
+    {
+      "yonetmelik": "Yön.2007/11994 Harp Araç ve Gereçleri ile Silah…",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "5201 Harp Araç ve Gereçleri ile Silâh…",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.2007/11994 Harp Araç ve Gereçleri ile Silah…",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "5201 Md.9",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.2008/14174 Sosyal Güvenlik Kurumu Prim ve İ…",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "5510 Sosyal Sigortalar ve Genel Sağlı…",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.2008/14174 Sosyal Güvenlik Kurumu Prim ve İ…",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "5510 Md.90",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.21549 Türk Silahlı Kuvvetleri Strateji…",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "3833 Türk Silahlı Kuvvetleri Strateji…",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.26315 Kamu İdarelerine Ait Taşınmazlar…",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "KANUN 178 (Dış)",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.26315 Kamu İdarelerine Ait Taşınmazlar…",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "5018 Kamu Malî Yönetimi ve Kontrol Ka…",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.27601 Savunma Sanayii Güvenliği Yönetm…",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "5202 Savunma Sanayii Güvenliği Kanunu",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.27601 Savunma Sanayii Güvenliği Yönetm…",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "5202 Md.13",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.9014 Taşınır Mal Yönetmeliği",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "5018 Kamu Malî Yönetimi ve Kontrol Ka…",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.9014 Taşınır Mal Yönetmeliği",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "5018 Md.44",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.91/1779 Ateşli Silahlar ve Bıçaklar ile …",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "KANUN 3684 (Dış)",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.91/1779 Ateşli Silahlar ve Bıçaklar ile …",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "3684 Geç.Md.1 (Dış)",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.91/1779 Ateşli Silahlar ve Bıçaklar ile …",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "6136 Ateşli Silahlar ve Bıçaklar ile …",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.9600 Ön Ödeme Usul ve Esasları Hakkın…",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "5018 Kamu Malî Yönetimi ve Kontrol Ka…",
+      "u_seviye": 2
+    },
+    {
+      "yonetmelik": "Yön.9600 Ön Ödeme Usul ve Esasları Hakkın…",
+      "y_seviye": 4,
+      "ust_norm_veya_madde": "5018 Md.35",
+      "u_seviye": 2
+    }
+  ]
+}
