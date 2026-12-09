@@ -66,9 +66,19 @@ class StateTracker:
         self._flush()
 
     def _flush(self) -> None:
+        raw = json.dumps(self.state, ensure_ascii=False, indent=2)
         tmp = STATE_PATH.with_suffix(".tmp")
-        tmp.write_text(json.dumps(self.state, ensure_ascii=False, indent=2), encoding="utf-8")
-        tmp.replace(STATE_PATH)
+        for _ in range(6):
+            try:
+                tmp.write_text(raw, encoding="utf-8")
+                tmp.replace(STATE_PATH)
+                return
+            except PermissionError:
+                time.sleep(0.06)
+        try:
+            STATE_PATH.write_text(raw, encoding="utf-8")
+        except OSError:
+            pass
 
     def set_phase(self, phase: str, status: str, message: str, progress_pct: float = 0.0) -> None:
         with self._lock:
