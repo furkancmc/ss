@@ -1,17 +1,22 @@
 {
   "completed_phases": [
-    "D0"
+    "D0",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5"
   ],
   "metrics": {
-    "calls": 0,
-    "total_tokens": 0,
-    "cached_tokens": 0,
-    "credits": 0.0,
-    "retries": 0
+    "calls": 2982,
+    "total_tokens": 10633587,
+    "cached_tokens": 1407168,
+    "credits": 7.834937,
+    "retries": 566
   },
-  "current_phase": "D0",
+  "current_phase": "D5",
   "status": "done",
-  "message": "D0 tamamlandı: 1.500 sızıntısız görev paketi + Neo4j düğüm embeddingleri hazır.",
+  "message": "İP2 %100 TAMAMLANDI: 5.000 QA + 500 Dayanıklılık Gold Test + 13.500 İP4 LoRA üçlüsü + Tez Bölüm 12 pushlandı!",
   "progress_pct": 100.0,
-  "updated_at": "2026-12-08 21:57:46"
+  "updated_at": "2026-12-09 09:24:46"
 }

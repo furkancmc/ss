@@ -1,0 +1,30 @@
+{
+  "robustness_test_total": 500,
+  "robustness_by_scenario": {
+    "wrong_chunk": 125,
+    "missing_chunk": 125,
+    "conflicting_chunk": 125,
+    "irrelevant_result": 125
+  },
+  "robustness_by_label": {
+    "YANLIS": 250,
+    "BELIRSIZ": 250
+  },
+  "robustness_by_action": {
+    "GRAPH_RE_RETRIEVE": 313,
+    "REFINE_AND_ANSWER": 125,
+    "ABSTAIN": 62
+  },
+  "ip4_lora_train_total": 12000,
+  "ip4_lora_train_by_label": {
+    "DOGRU": 3400,
+    "BELIRSIZ": 4000,
+    "YANLIS": 4600
+  },
+  "ip4_lora_val_total": 1500,
+  "ip4_lora_val_by_label": {
+    "DOGRU": 425,
+    "BELIRSIZ": 500,
+    "YANLIS": 575
+  }
+}
