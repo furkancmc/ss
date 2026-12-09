@@ -1,0 +1,88 @@
+{
+  "dataset_version": "ip2_v1.1_clean",
+  "qa_total": 5000,
+  "qa_by_split": {
+    "test": 500,
+    "val": 500,
+    "train": 4000
+  },
+  "qa_by_category": {
+    "single_article": 977,
+    "definition": 500,
+    "multi_hop": 1288,
+    "law_regulation": 999,
+    "authority_temporal": 486,
+    "abstention": 750
+  },
+  "layer1_summary": {
+    "exact_split_overlap": {
+      "train_test": 0,
+      "train_val": 0,
+      "val_test": 0
+    },
+    "conflicting_chunk_fixed": 35,
+    "initial_flags": {
+      "multi_node_under_2": 373,
+      "target_norm_spoiler": 95,
+      "single_or_low_jury_consensus": 431,
+      "quote_not_verified": 57
+    }
+  },
+  "layer2_discriminative": {
+    "rerank_scored": 4250,
+    "gold_score_mean": 0.6891,
+    "gold_score_median": 0.7781,
+    "gold_score_p10": 0.3139,
+    "neg_score_mean": 0.1292,
+    "neg_score_median": 0.0048,
+    "gold_vs_neg_roc_auc": 0.9313,
+    "laya_destekli_pct": 93.88,
+    "clef_gold_test_destekli_pct": 90.59
+  },
+  "layer3_repair": {
+    "total_reviewed": 693,
+    "actions": {
+      "KEEP": 392,
+      "REPAIR": 220,
+      "DROP": 81
+    },
+    "replaced_from_reserve": 81,
+    "robustness_false_negatives_cleaned": 3,
+    "lora_triples_cleaned": {
+      "train_fn_fixed": 72,
+      "train_short_fixed": 280,
+      "val_fn_fixed": 11,
+      "val_short_fixed": 19
+    }
+  },
+  "layer4_inter_annotator_agreement": {
+    "pairwise_cohen_kappa_and_gwet_ac1": {
+      "gemma_vs_qwen": {
+        "n": 2092,
+        "observed_agreement": 0.8136,
+        "cohen_kappa": 0.2044,
+        "gwet_ac1": 0.7577
+      },
+      "gemma_vs_deepseek": {
+        "n": 900,
+        "observed_agreement": 0.9178,
+        "cohen_kappa": 0.572,
+        "gwet_ac1": 0.8984
+      },
+      "qwen_vs_deepseek": {
+        "n": 3000,
+        "observed_agreement": 0.8833,
+        "cohen_kappa": 0.4454,
+        "gwet_ac1": 0.8527
+      },
+      "laya_vs_clef_gold_test": {
+        "n": 425,
+        "observed_agreement": 0.8776,
+        "cohen_kappa": 0.0187,
+        "gwet_ac1": 0.8605
+      }
+    },
+    "krippendorff_alpha_nominal_3llm_juries": 0.3637,
+    "krippendorff_alpha_nominal_4judges": 0.3145
+  }
+}
