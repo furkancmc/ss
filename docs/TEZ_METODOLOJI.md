@@ -441,16 +441,42 @@ Bu ilişkiyi Bilgi Grafında açık ve sorgulanabilir kılmak için:
 
 ---
 
-## 12. Tez İş Paketleri (İP1–İP6) Durum Özeti
+## 12. İş Paketi 2 (İP2) – 5.000 Soruluk Veri Seti, 4 Senaryolu Dayanıklılık Kümesi ve İP4 LoRA Üçlüleri (`ip2_dataset/`)
 
-*Son güncelleme: 2026-12-08 | Canlı Neo4j: `bolt://localhost:7687` (`neo4j / 123`, `19.922 düğüm, 38.058 kenar`)*
+- **Klasör:** `ip2_dataset/` (`src/evren_async.py`, `dashboard_server.py`, `d0_pools_and_embed.py`, `d1_generate_qa.py`, `d2_validate_dedup.py`, `d3_robustness.py`, `d4_human_export.py`, `run_ip2.py`)
+- **Ana Çıktılar:** `dataset_qa_5000.jsonl`, `dataset_robustness_test_500.jsonl`, `dataset_ip4_lora_train_12000.jsonl`, `dataset_ip4_lora_val_1500.jsonl`, `d4_human_audit_gold_test_500.csv`, `d4_human_audit_train_spot_200.csv`, `_ip2_summary.json`
+- **Canlı İzleme & İnsan Onay Paneli:** `http://localhost:8765` (`dashboard_server.py`, sıfır dış bağımlılık) ve kesintisiz kaldığı yerden devam eden `run_ip2.py --resume` orkestratörü.
+
+### Metodolojik Tasarım ve Sıfır Veri Sızıntısı İlkeleri
+1. **Madde-Grubu Bazlı Sızıntısız Bölünme (`D0`):** Yalnızca çekirdek 16 SS Kanun/CBK + 8 SS Yönetmeliğindeki **1.249 yürürlükteki aktif madde** (`source_layer IN ['core', 'regulation']`) tabakalı rastgele (`seed=2026`) biçimde ayrık `Train (%80) / Val (%10) / Test (%10)` kümelerine ayrıldı. Dış zenginleştirilmiş maddeler (`KHK:375`, `5510`, `7315`, `4458` vb.) yalnızca **atıf hedefi** olarak yer aldı; böylece tüm veri seti %100 savunma sanayii ve kamu tedarik odağında tutuldu.
+2. **Hedef Madde Spoiler Yasağı ve Birebir Kanıt Doğrulaması (`D1`):** `multi_hop` ve `law_regulation` sorularında atıf yapılan hedef madde/yönetmelik numarasının soruda kopya verilmesi yasaklandı; her cevap için metinden birebir `evidence_quote` ve kanonik `gold_node_ids` zorunlu tutuldu. EVREN yoğunluk limitine (`4` global eşzamanlı istek) tam uyumlu 3 model ailesi (`deepseek-v4.1-flash`, `gemma-4-31b`, `qwen3.8-flash-next`, `thinking: False` + prefix caching) ile **5.992 ham soru adayı** kayıpsız JSONL checkpoint üzerinden üretildi.
+3. **3-Aile Çapraz Jüri Uzlaşısı ve Embedding Dedup (`D2`):** Aile yanlılığını sıfırlamak için **hiçbir model kendi ürettiği soruyu puanlamadı** — her soru kendisini üretmeyen **diğer iki farklı model ailesi** tarafından bağımsız değerlendirildi (**11.984 puanlama**, `4.857` ham çift-aile uzlaşı). Ardından `qwen3-embedding-8b` (`1024-dim`) ile `>0,92` kosinüs benzerlikli **663 yakın kopya** elendi (`5.329` benzersiz soru) ve en yüksek puanlı **net 5.000 soru** seçildi (**%90,92 çift-aile uzlaşı**).
+4. **4 Senaryolu Dayanıklılık Test Kümesi + İP4 LoRA Üçlüleri (`D3`):** Neo4j'deki 9.222 aktif düğümün `qwen3-embedding-8b` vektörleri ve `EXCEPTS`/`MULGA` kenarları kullanılarak, yalnızca `test` split sorularından **500 Dayanıklılık Gold Test (`4 × 125`)** ve `train`/`val` sorularından İP4 LoRA/QLoRA ince ayarı için **12.000 Train + 1.500 Val** dengeli `(soru, parça, DOGRU|BELIRSIZ|YANLIS)` üçlüsü üretildi.
+
+### İP2 Sayısal Özeti (`_ip2_summary.json`)
+| Veri Seti / Metrik | Değer | Kırılım / Detay |
+|---|---:|---|
+| **Ana QA Veri Seti (`dataset_qa_5000.jsonl`)** | **5.000** | `Train: 4.000` · `Val: 500` · `Gold Test: 500` |
+| **Kategori Dağılımı (6 Kategori)** | **5.000** | `multi_hop: 1.249` · `single_article: 1.015` · `law_regulation: 999` · `abstention: 750 (%15,0)` · `definition: 500` · `authority_temporal: 487` |
+| **Çapraz-Aile Jüri Uzlaşısı (`D2`)** | **%90,92** | `11.984` bağımsız puanlama · `663` kopya temizlendi (`>0,92` kosinüs) |
+| **Üretici Model Dağılımı** | **3 Aile** | `gemma-4-31b: 2.509` · `deepseek-v4.1-flash: 1.741` · `qwen3.8-flash-next: 750` |
+| **Dayanıklılık `Gold Test` (`dataset_robustness_test_500.jsonl`)** | **500** | `wrong_chunk: 125` · `missing_chunk: 125` · `conflicting_chunk: 125` · `irrelevant_result: 125` (`YANLIS: 250`, `BELIRSIZ: 250` \| `GRAPH_RE_RETRIEVE: 313`, `REFINE_AND_ANSWER: 125`, `ABSTAIN: 62`) |
+| **İP4 LoRA Eğitim / Doğrulama Üçlüleri** | **12.000 / 1.500** | Train: `DOGRU 3.400`, `BELIRSIZ 4.000`, `YANLIS 4.600` · Val: `DOGRU 425`, `BELIRSIZ 500`, `YANLIS 575` |
+| **İnsan Kontrol Paketleri (`D4`)** | **700** | `d4_human_audit_gold_test_500.csv` (%100 Gold Test) + `d4_human_audit_train_spot_200.csv` (%5 Train spot) + canlı panel onayı |
+| **Toplam EVREN Tüketimi (`D0 + D1 + D2 + D3`)** | **7,83 CR** | `2.982 çağrı` · `10.633.587 token` *(1.407.168 önbellek)* · `0` veri kaybı |
+
+---
+
+## 13. Tez İş Paketleri (İP1–İP6) Durum Özeti
+
+*Son güncelleme: 2026-12-09 | Canlı Neo4j: `bolt://localhost:7687` (`neo4j / 123`, `19.922 düğüm, 38.058 kenar`)*
 
 | İş Paketi | Durum | Özet / Sıradaki Adım |
 |---|---|---|
-| **İP1 – Mevzuat Bilgi Grafı** | **TAMAMLANDI** | 16 çekirdek Kanun/CBK + 8 Yönetmelik (`:Yonetmelik`, `norm_seviyesi=4`, `IMPLEMENTS`) + seçici 3-hop 120 dış mevzuat (336 madde) = **19.922 düğüm, 38.058 kenar, 0 anomali**. Elle doğrulama örneklemi (`30 madde + 50 atıf`) hazırlandı. |
-| **İP2 – Veri Seti & Dayanıklılık Test Kümesi** | **Sıradaki Adım** | EVREN büyük model (üretici) + küçük model (doğrulayıcı/çoğaltıcı) + %15 bilerek boş (`bilgi yetersiz`) örnek + 4 dayanıklılık senaryosu (yanlış/eksik/çelişen/alakasız parça) + insan kontrolü. |
-| **İP3 – Temel Sistemler & İlk Karşılaştırma** | Bekliyor | Klasik Vektör RAG (`qwen3-embedding-8b`) vs. Neo4j GraphRAG karşılaştırması. |
-| **İP4 – Türkçe Erişim Değerlendirici Modeli** | Bekliyor | T5 / Qwen / Gemma aday kıyası + LoRA/QLoRA ince ayar (`Doğru / Yanlış / Belirsiz`). |
+| **İP1 – Mevzuat Bilgi Grafı** | **TAMAMLANDI** | 16 çekirdek Kanun/CBK + 8 Yönetmelik (`:Yonetmelik`, `norm_seviyesi=4`, `IMPLEMENTS`) + seçici 3-hop 120 dış mevzuat (336 madde) = **19.922 düğüm, 38.058 kenar, 0 anomali**. |
+| **İP2 – Veri Seti & Dayanıklılık Test Kümesi** | **TAMAMLANDI** | **5.000 doğrulanmış QA** (`%15` bilgi yetersiz, `%90,92` 3-aile çapraz uzlaşı) + **500 Dayanıklılık Gold Test (`4×125`)** + **12.000/1.500 İP4 LoRA üçlüsü** + insan doğrulama CSV & canlı panel (`7,83 CR`). |
+| **İP3 – Temel Sistemler & İlk Karşılaştırma** | **Sıradaki Adım** | Çoklu embedding adaylarıyla Klasik Vektör RAG vs. Neo4j GraphRAG (`GDS Leiden` + atıf/hiyerarşi yürüyüşü) karşılaştırması (`500 Gold Test` üzerinde). |
+| **İP4 – Türkçe Erişim Değerlendirici Modeli** | Bekliyor | EVREN `laya`/`clef` + sıfır-atış LLM'ler vs. `12.000` üçlüyle LoRA/QLoRA ince ayarlı değerlendirici (`DOGRU / BELIRSIZ / YANLIS`). |
 | **İP5 – Kendini Düzelten Graph-CRAG + Self-RAG Prototipi** | Bekliyor | Self-RAG kapıları + CRAG değerlendirici & süzme + graf içi kenar yürüyüşü + `bilgi yetersiz` öğreten LoRA cevap üretici. |
 | **İP6 – Doğruluk–Maliyet Analizi** | Bekliyor | Aksiyon Precision/Recall/F1, aşırı düzeltme/kaçırma, token–gecikme maliyeti ve ayrı deney koşulu olarak harici kaynak araması (`mevzuat.gov.tr`). |
 
