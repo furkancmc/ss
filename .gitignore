@@ -29,3 +29,6 @@ external_hydration/pdfs/
 external_hydration/data/step_e0_parsed/
 regulations/raw/
 ip2_dataset/data/*.npy
+
+# Local-only thesis methodology document (never push to GitHub)
+docs/TEZ_METODOLOJI.md
