@@ -72,6 +72,7 @@ def build_graph_payload() -> dict[str, Any]:
         "HAS_FOOTNOTE": [],
         "HAS_CITATION": [],
         "TARGETS": [],
+        "ENACTED_BY": [],
         "REFERS_TO": [],
         "EXCEPTS": [],
         "DELEGATES_TO": [],
@@ -492,7 +493,7 @@ def build_graph_payload() -> dict[str, Any]:
             if etype in edges:
                 edges[etype].append({"src": ev["target_node_id"], "dst": deg_id})
             if deg_norm:
-                edges["TARGETS"].append({"src": deg_id, "dst": deg_norm})
+                edges["ENACTED_BY"].append({"src": deg_id, "dst": deg_norm})
 
         # Adım 4: Atif düğümleri + kısayol kenarları
         for c in d4.get("citations", []):
@@ -563,14 +564,22 @@ def build_graph_payload() -> dict[str, Any]:
             )
             all_node_ids.add(k["id"])
 
+        def_by_pair: dict[tuple[str, str], dict[str, str]] = {}
         for kv in json.loads((STEP5_DIR / "kavramlar.json").read_text(encoding="utf-8")):
-            first_def = kv["tanimlar"][0]["tanim"] if kv.get("tanimlar") else ""
+            tanimlar = kv.get("tanimlar", [])
+            for t in tanimlar:
+                def_by_pair[(t["node_id"], kv["id"])] = {
+                    "tanim": t.get("tanim", ""),
+                    "norm_id": t.get("norm_id", ""),
+                }
+            first_def = tanimlar[0]["tanim"] if tanimlar else ""
             nodes["Kavram"].append(
                 {
                     "id": kv["id"],
                     "name": kv["ad"],
                     "ad": kv["ad"],
                     "tanim": first_def,
+                    "tanimlar_json": json.dumps(tanimlar, ensure_ascii=False),
                     "defined_in_norms": kv.get("defined_in_norms", []),
                     "mention_count": kv["mention_count"],
                 }
@@ -583,7 +592,15 @@ def build_graph_payload() -> dict[str, Any]:
                 {"src": e["source_id"], "dst": e["target_id"], "tur": e["tur"]}
             )
         for e in rels.get("DEFINES", []):
-            edges["DEFINES"].append({"src": e["source_id"], "dst": e["target_id"]})
+            dinfo = def_by_pair.get((e["source_id"], e["target_id"]), {})
+            edges["DEFINES"].append(
+                {
+                    "src": e["source_id"],
+                    "dst": e["target_id"],
+                    "norm_id": e.get("norm_id") or dinfo.get("norm_id", ""),
+                    "tanim": dinfo.get("tanim", ""),
+                }
+            )
         for e in rels.get("MENTIONS_KURUM", []) + rels.get("MENTIONS_KAVRAM", []):
             edges["MENTIONS"].append({"src": e["source_id"], "dst": e["target_id"]})
         for e in rels.get("SUCCEEDED_BY", []):
@@ -650,21 +667,35 @@ def load_into_neo4j(payload: dict[str, Any], batch_size: int = 500) -> None:
             for etype, rows in payload["edges"].items():
                 if not rows:
                     continue
-                cypher_plain = (
-                    f"UNWIND $rows AS row "
-                    f"MATCH (a:Entity {{id: row.src}}), (b:Entity {{id: row.dst}}) "
-                    f"MERGE (a)-[r:{etype}]->(b)"
-                )
-                if etype == "ASSIGNS":
-                    cypher_plain += " SET r.tur = row.tur"
-                elif etype in ("REFERS_TO", "EXCEPTS", "DELEGATES_TO", "DEFINES_BY", "SANCTIONS_BY", "TRANSITIONAL_FOR"):
-                    cypher_plain += " SET r.atif_id = row.atif_id, r.atif_turu = row.atif_turu, r.guven = row.guven"
-                elif etype == "SUCCEEDED_BY":
-                    cypher_plain += " SET r.via = row.via"
+                if etype in ("REFERS_TO", "EXCEPTS", "DELEGATES_TO", "DEFINES_BY", "SANCTIONS_BY", "TRANSITIONAL_FOR"):
+                    cypher_plain = (
+                        f"UNWIND $rows AS row "
+                        f"MATCH (a:Entity {{id: row.src}}), (b:Entity {{id: row.dst}}) "
+                        f"MERGE (a)-[r:{etype} {{atif_id: row.atif_id}}]->(b) "
+                        f"SET r.atif_turu = row.atif_turu, r.guven = row.guven"
+                    )
+                elif etype == "ASSIGNS":
+                    cypher_plain = (
+                        "UNWIND $rows AS row "
+                        "MATCH (a:Entity {id: row.src}), (b:Entity {id: row.dst}) "
+                        "MERGE (a)-[r:ASSIGNS {tur: row.tur}]->(b)"
+                    )
+                else:
+                    cypher_plain = (
+                        f"UNWIND $rows AS row "
+                        f"MATCH (a:Entity {{id: row.src}}), (b:Entity {{id: row.dst}}) "
+                        f"MERGE (a)-[r:{etype}]->(b)"
+                    )
+                    if etype == "DEFINES":
+                        cypher_plain += " SET r.tanim = row.tanim, r.norm_id = row.norm_id"
+                    elif etype == "SUCCEEDED_BY":
+                        cypher_plain += " SET r.via = row.via"
 
+                created = 0
                 for i in range(0, len(rows), batch_size):
-                    session.run(cypher_plain, rows=rows[i : i + batch_size])
-                print(f"[OK] Kenar {etype:18}: {len(rows):5} yüklendi")
+                    res = session.run(cypher_plain, rows=rows[i : i + batch_size])
+                    created += res.consume().counters.relationships_created
+                print(f"[OK] Kenar {etype:18}: {len(rows):5} işlendi (yeni: {created})")
     finally:
         driver.close()
 

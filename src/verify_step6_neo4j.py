@@ -43,6 +43,7 @@ def main() -> None:
                   f"{orphans} / {missing_name} / {bad_stubs} / {dirty_baslik} / {empty_f}")
 
             assert live_nodes == inv["total_nodes"], f"Düğüm sayısı tutmuyor: {live_nodes} != {inv['total_nodes']}"
+            assert live_edges == inv["total_edges"], f"Kenar sayısı tutmuyor: {live_edges} != {inv['total_edges']}"
             assert real_norms == 16, f"Gerçek norm sayısı 16 olmalı, bulunan: {real_norms}"
             assert orphans == 0, f"Yetim düğüm var: {orphans}"
             assert missing_name == 0, f"Eksik name var: {missing_name}"
