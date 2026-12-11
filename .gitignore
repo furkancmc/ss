@@ -32,3 +32,7 @@ ip2_dataset/data/*.npy
 
 # Local-only thesis methodology document (never push to GitHub)
 docs/TEZ_METODOLOJI.md
+
+# Audit agent scratch files (prompts / stderr); reports (*.md) are tracked
+audit/raw/*.prompt.txt
+audit/raw/*.err.txt
