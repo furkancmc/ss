@@ -4,11 +4,11 @@
 5.000 QA + 500 Dayanıklılık + 13.500 İP4 LoRA üçlüsünü denetler:
 
 1. `qwen3-reranker-8b` (`POST /v1/rerank`):
-   - Tüm 4.250 cevaplanabilir QA için `[gold_chunk, hard_negative_chunk, irrelevant_chunk]`
-     alaka skorlarını tek çağrıda ölçer -> Gold vs. Hard-Negative ROC-AUC, düşük alaka
-     bayraklama (`gold_score < 0.35`) ve Sahte Negatif (False Negative: `hard_neg > 0.85`)
-     tespiti!
-   - Ayrıca 500 Dayanıklılık Gold Test parçalarının tamamını rerank eder.
+   - Tüm 4.250 cevaplanabilir QA için `[gold_chunk, hard_negative_chunk?, irrelevant_chunk?]`
+     alaka skorlarını tek çağrıda ayrı ayrı ölçer -> Gold vs. Hard-Negative ve Gold vs.
+     Irrelevant ROC-AUC, düşük alaka bayraklama (`gold_score < 0.35`) ve Sahte Negatif
+     (False Negative: `hard_neg_score >= 0.85`) tespiti!
+   - Ayrıca Dayanıklılık Gold Test `wrong_chunk` ve `irrelevant_result` parçalarını da ayrı slotlarda rerank eder.
 2. `laya` (`evren/laya-tr-v5`, EVREN Türkçe karar motoru, `POST /v1/systemone`):
    - Tüm 4.250 cevaplanabilir QA üzerinde tek geçişte NLI Desteklenme (`DESTEKLI / KISMEN / DESTEKSIZ`)
      ve Kalite (`0..2`) olasılıklarını hesaplar.
@@ -93,6 +93,60 @@ def read_jsonl_map(path: Path) -> dict[str, dict[str, Any]]:
     return out
 
 
+def _load_full_nodes_from_neo4j(node_ids: set[str]) -> dict[str, dict[str, Any]]:
+    """Canlı Neo4j mevcutsa düğümlerin kesintisiz tam metinlerini çeker; yoksa boş döner."""
+    password = os.environ.get("NEO4J_PASSWORD")
+    if not password or not node_ids:
+        return {}
+    uri = os.environ.get("NEO4J_URI", "bolt://localhost:7687")
+    user = os.environ.get("NEO4J_USER", "neo4j")
+    out: dict[str, dict[str, Any]] = {}
+    try:
+        from neo4j import GraphDatabase
+
+        driver = GraphDatabase.driver(uri, auth=(user, password))
+        try:
+            id_list = sorted(node_ids)
+            with driver.session() as s:
+                for i in range(0, len(id_list), 1000):
+                    chunk = id_list[i : i + 1000]
+                    for r in s.run(
+                        """
+                        MATCH (n:Entity)
+                        WHERE n.id IN $ids
+                        RETURN n.id AS id, n.name AS name, n.norm_id AS norm_id, coalesce(n.metin, '') AS metin
+                        """,
+                        ids=chunk,
+                    ):
+                        out[r["id"]] = dict(r)
+        finally:
+            driver.close()
+    except Exception as e:
+        print(f"  [L2 WARN] Neo4j tam metin yüklenemedi, d0_node_index fallback kullanılıyor: {e}", flush=True)
+    return out
+
+
+def _slice_node_text(text: str, evidence_quote: str, budget: int) -> str:
+    """Metin bütçeye sığıyorsa kesmeden döndürür; aşıyorsa evidence_quote penceresini korur."""
+    if len(text) <= budget:
+        return text
+    eq = (evidence_quote or "").strip()
+    if eq:
+        anchor = eq.split("...")[0].strip()[:48]
+        if len(anchor) >= 12:
+            pos = text.lower().find(anchor.lower())
+            if pos >= 0:
+                if pos + len(anchor) <= budget:
+                    return text[:budget]
+                head_len = min(400, budget // 4)
+                win_budget = max(200, budget - head_len - 7)
+                start = max(head_len, pos - win_budget // 3)
+                end = min(len(text), start + win_budget)
+                start = max(head_len, end - win_budget)
+                return text[:head_len] + " [...] " + text[start:end]
+    return text[:budget]
+
+
 def main() -> None:
     base_url = os.environ.get("LLM_BASE_URL", "https://evren-llmapi.ssyz.org.tr/v1")
     api_key = os.environ["LLM_API_KEY"]
@@ -103,29 +157,48 @@ def main() -> None:
     node_index = json.loads(NODE_INDEX_PATH.read_text(encoding="utf-8"))
     node_by_id = {n["id"]: n for n in node_index}
 
-    # LoRA üçlülerinden her soru için seçilmiş negatif parçayı haritala (False-Negative tespiti için!)
-    neg_by_qa: dict[str, dict[str, Any]] = {}
+    needed_gold_ids = {gid for it in qa for gid in (it.get("gold_node_ids") or [])}
+    neo4j_nodes = _load_full_nodes_from_neo4j(needed_gold_ids)
+
+    # LoRA üçlülerinden ve dayanıklılık testinden hard_negative ile irrelevant parçaları ayrı slotlarda haritala
+    hard_neg_by_qa: dict[str, dict[str, Any]] = {}
+    irrel_neg_by_qa: dict[str, dict[str, Any]] = {}
     for p in (LORA_TRAIN_PATH, LORA_VAL_PATH):
         for ln in p.read_text(encoding="utf-8").splitlines():
             if not ln.strip():
                 continue
             r = json.loads(ln)
             if r["label"] == "YANLIS":
-                neg_by_qa[r["source_qa_id"]] = {"node_id": r["chunk_node_id"], "text": r["chunk_text"][:900], "kind": r.get("negative_kind")}
+                nk = r.get("negative_kind") or ""
+                entry = {"node_id": r["chunk_node_id"], "text": r["chunk_text"][:1500], "kind": nk}
+                if nk == "irrelevant":
+                    irrel_neg_by_qa.setdefault(r["source_qa_id"], entry)
+                else:
+                    hard_neg_by_qa.setdefault(r["source_qa_id"], entry)
     for r in rob:
         if r["robustness_scenario"] in ("wrong_chunk", "irrelevant_result") and r.get("injected_chunks"):
             ch = r["injected_chunks"][0]
-            neg_by_qa[r["source_qa_id"]] = {"node_id": ch["node_id"], "text": ch["text"][:900], "kind": r["robustness_scenario"]}
+            entry = {"node_id": ch["node_id"], "text": ch["text"][:1500], "kind": r["robustness_scenario"]}
+            if r["robustness_scenario"] == "irrelevant_result":
+                irrel_neg_by_qa[r["source_qa_id"]] = entry
+            else:
+                hard_neg_by_qa[r["source_qa_id"]] = entry
 
-    def gold_text_for(it: dict[str, Any]) -> str:
+    def gold_text_for(it: dict[str, Any], max_chars: int = 6000) -> str:
+        gids = it.get("gold_node_ids", [])
+        per_node_budget = max(2500, max_chars // max(1, len(gids)))
+        eq = it.get("evidence_quote") or ""
         parts = []
-        for gid in it.get("gold_node_ids", []):
-            nd = node_by_id.get(gid)
+        for gid in gids:
+            nd = neo4j_nodes.get(gid)
+            if not nd or not nd.get("metin"):
+                nd = node_by_id.get(gid)
             if nd and nd.get("metin"):
-                parts.append(f"[{nd['name']}] {nd['metin'][:900]}")
-        if not parts and it.get("evidence_quote"):
-            parts.append(it["evidence_quote"])
-        return "\n".join(parts)[:1800]
+                txt = _slice_node_text(nd["metin"], eq, per_node_budget)
+                parts.append(f"[{nd.get('name') or gid}] {txt}")
+        if not parts and eq:
+            parts.append(eq)
+        return "\n".join(parts)[:max_chars]
 
     answerable = [it for it in qa if not it["must_abstain"]]
     gold_test_ans = [it for it in answerable if it["split"] == "test"]
@@ -134,12 +207,27 @@ def main() -> None:
     laya_exist = read_jsonl_map(OUT_LAYA)
     clef_exist = read_jsonl_map(OUT_CLEF)
 
-    rr_pending = [it for it in answerable if it["id"] not in rr_exist]
-    laya_pending = [it for it in answerable if it["id"] not in laya_exist]
-    clef_pending = [it for it in gold_test_ans if it["id"] not in clef_exist]
+    rr_pending = [
+        it
+        for it in answerable
+        if it["id"] not in rr_exist
+        or (it.get("audit_status") == "repaired" and it.get("rerank_gold_score") is None)
+    ]
+    laya_pending = [
+        it
+        for it in answerable
+        if it["id"] not in laya_exist
+        or (it.get("audit_status") == "repaired" and it.get("laya_destek") is None)
+    ]
+    clef_pending = [
+        it
+        for it in gold_test_ans
+        if it["id"] not in clef_exist
+        or (it.get("audit_status") == "repaired" and it.get("clef_destek") is None)
+    ]
 
     total_ops = len(answerable) * 2 + len(gold_test_ans)
-    done_ops = {"n": len(rr_exist) + len(laya_exist) + len(clef_exist)}
+    done_ops = {"n": max(0, total_ops - (len(rr_pending) + len(laya_pending) + len(clef_pending)))}
     lock = threading.Lock()
     print(
         f"[KATMAN 2 BAŞLIYOR] Rerank kalan={len(rr_pending)} | Laya kalan={len(laya_pending)} | Clef (Gold Test) kalan={len(clef_pending)}",
@@ -159,10 +247,17 @@ def main() -> None:
     # 1) Reranker worker
     def run_rerank(it: dict[str, Any]) -> None:
         g_txt = gold_text_for(it)
-        neg = neg_by_qa.get(it["id"])
-        docs = [g_txt or it["expected_answer"][:400]]
-        if neg and neg.get("text"):
-            docs.append(neg["text"])
+        h_neg = hard_neg_by_qa.get(it["id"])
+        i_neg = irrel_neg_by_qa.get(it["id"])
+        docs = [g_txt or it["expected_answer"][:600]]
+        h_idx: int | None = None
+        i_idx: int | None = None
+        if h_neg and h_neg.get("text"):
+            h_idx = len(docs)
+            docs.append(h_neg["text"])
+        if i_neg and i_neg.get("text"):
+            i_idx = len(docs)
+            docs.append(i_neg["text"])
         try:
             resp = post_evren(
                 "/rerank",
@@ -171,14 +266,24 @@ def main() -> None:
                 api_key,
             )
             scores = {r["index"]: float(r["relevance_score"]) for r in resp.get("results", [])}
+            hard_score = round(scores.get(h_idx, -1.0), 4) if h_idx is not None else None
+            irrel_score = round(scores.get(i_idx, -1.0), 4) if i_idx is not None else None
+            primary_neg = h_neg if h_idx is not None else i_neg
+            primary_score = hard_score if h_idx is not None else irrel_score
             rec = {
                 "id": it["id"],
                 "split": it["split"],
                 "category": it["category"],
                 "gold_score": round(scores.get(0, 0.0), 4),
-                "neg_score": round(scores.get(1, -1.0), 4) if len(docs) > 1 else None,
-                "neg_kind": neg.get("kind") if neg else None,
-                "neg_node_id": neg.get("node_id") if neg else None,
+                "neg_score": primary_score,
+                "neg_kind": primary_neg.get("kind") if primary_neg else None,
+                "neg_node_id": primary_neg.get("node_id") if primary_neg else None,
+                "hard_neg_score": hard_score,
+                "hard_neg_kind": h_neg.get("kind") if h_idx is not None and h_neg else None,
+                "hard_neg_node_id": h_neg.get("node_id") if h_idx is not None and h_neg else None,
+                "irrel_neg_score": irrel_score,
+                "irrel_neg_kind": i_neg.get("kind") if i_idx is not None and i_neg else None,
+                "irrel_neg_node_id": i_neg.get("node_id") if i_idx is not None and i_neg else None,
             }
             with lock:
                 with OUT_RERANK.open("a", encoding="utf-8") as f:
@@ -212,8 +317,8 @@ def main() -> None:
             "model": model,
             "state": {
                 "soru": it["question"],
-                "kanit": g_txt[:1500],
-                "cevap": it["expected_answer"][:800],
+                "kanit": g_txt[:6000],
+                "cevap": it["expected_answer"][:1500],
             },
             "questions": SYS1_QUESTIONS,
         }
@@ -260,7 +365,23 @@ def main() -> None:
     cl_vals = list(clef_exist.values())
 
     low_gold = [r["id"] for r in rr_vals if r["gold_score"] < 0.35]
-    false_negs = [r["id"] for r in rr_vals if r.get("neg_score") is not None and r["neg_score"] >= 0.85]
+    hard_neg_scores: list[float] = []
+    irrel_neg_scores: list[float] = []
+    false_negs: list[str] = []
+    for r in rr_vals:
+        hs = r.get("hard_neg_score")
+        if hs is None and r.get("neg_score") is not None and r.get("neg_kind") in ("hard_negative", "wrong_chunk"):
+            hs = r["neg_score"]
+        if hs is not None:
+            hard_neg_scores.append(hs)
+        isr = r.get("irrel_neg_score")
+        if isr is None and r.get("neg_score") is not None and r.get("neg_kind") in ("irrelevant", "irrelevant_result"):
+            isr = r["neg_score"]
+        if isr is not None:
+            irrel_neg_scores.append(isr)
+        cand_fn = [s for s in (hs, isr, r.get("neg_score")) if s is not None]
+        if cand_fn and max(cand_fn) >= 0.85:
+            false_negs.append(r["id"])
     laya_unsupported = [r["id"] for r in ly_vals if r.get("choice") == "DESTEKSIZ"]
     clef_unsupported = [r["id"] for r in cl_vals if r.get("choice") == "DESTEKSIZ"]
 
@@ -272,6 +393,10 @@ def main() -> None:
             / max(1, sum(1 for r in rr_vals if r.get("neg_score") is not None)),
             4,
         ),
+        "hard_neg_scored": len(hard_neg_scores),
+        "avg_hard_neg_score": round(sum(hard_neg_scores) / max(1, len(hard_neg_scores)), 4),
+        "irrel_neg_scored": len(irrel_neg_scores),
+        "avg_irrel_neg_score": round(sum(irrel_neg_scores) / max(1, len(irrel_neg_scores)), 4),
         "low_gold_relevance_lt_035": len(low_gold),
         "false_negative_candidates_ge_085": len(false_negs),
         "laya_scored": len(ly_vals),
