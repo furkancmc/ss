@@ -94,6 +94,35 @@ def rect_overlaps(a: tuple[float, float, float, float], b: tuple[float, float, f
     )
 
 
+def line_in_tables(
+    line_bbox: tuple[float, float, float, float],
+    table_bboxes: list[list[float]],
+    margin: float = 1.0,
+) -> bool:
+    """Satır merkez noktasının herhangi bir tablo dikdörtgeni içinde kalıp kalmadığını kontrol eder."""
+    cx = (line_bbox[0] + line_bbox[2]) / 2.0
+    cy = (line_bbox[1] + line_bbox[3]) / 2.0
+    return any(
+        tb[0] - margin <= cx <= tb[2] + margin
+        and tb[1] - margin <= cy <= tb[3] + margin
+        for tb in table_bboxes
+    )
+
+
+def _line_starts_with_fn_marker(line: dict[str, Any], body_font_size: float) -> bool:
+    """Satırın başında üst simge/küçük punto dipnot numarası veya dipnot başlangıcı olup olmadığını kontrol eder."""
+    for s in line["spans"]:
+        t = s["text"].strip()
+        if not t:
+            continue
+        sz = round(s["size"], 1)
+        is_sup = bool(s["flags"] & 1)
+        if re.fullmatch(r"(?:\(\d{1,3}\)|\d{1,3})", t) and (is_sup or sz <= body_font_size - 2.5):
+            return True
+        return bool(FOOTNOTE_START_RE.match(t))
+    return False
+
+
 def format_table_markdown(rows: list[list[str]]) -> str:
     """Satır-sütun matrisini temiz Markdown tablosuna çevirir."""
     if not rows:
@@ -124,7 +153,7 @@ def is_amendment_table(rows: list[list[str]]) -> bool:
 
 
 def extract_page_tables(page: pymupdf.Page, page_num: int) -> list[dict[str, Any]]:
-    """PyMuPDF find_tables() ile gerçek vektörel tabloları (en az 2x2) çıkarır."""
+    """PyMuPDF find_tables() ile gerçek vektörel tabloları (en az 1x2) çıkarır."""
     tables_out: list[dict[str, Any]] = []
     try:
         found = page.find_tables()
@@ -133,16 +162,17 @@ def extract_page_tables(page: pymupdf.Page, page_num: int) -> list[dict[str, Any
 
     for idx, tbl in enumerate(found.tables, start=1):
         rows = tbl.extract()
-        if not rows or len(rows) < 2:
+        if not rows:
             continue
         max_cols = max(len(r) for r in rows)
         if max_cols < 2:
             continue
-        # En az 2 dolu hücre içermeyen sahte çerçeveleri ele
+        # Tek satırlı (1x2+) tablolar için en az 2, çok satırlı tablolar için en az 4 dolu hücre ara
         non_empty_cells = sum(
             1 for r in rows for c in r if c and c.strip()
         )
-        if non_empty_cells < 4:
+        min_cells = 2 if len(rows) == 1 else 4
+        if non_empty_cells < min_cells:
             continue
 
         clean_rows = [
@@ -268,16 +298,41 @@ def extract_digital_pdf(
 
     # 3238'de dipnot bir sayfanın sonunda açık kalıp sonraki sayfanın başında devam edebiliyor
     carry_over_footnote = False
+    prev_page_had_fn = False
 
     for page_idx, page in enumerate(doc, start=1):
         tables = extract_page_tables(page, page_idx)
         table_bboxes = [t["bbox"] for t in tables]
         short_hlines, wide_hlines = find_footnote_hlines(page, table_bboxes)
 
-        # Standart 12pt şablonda sayfadaki dipnot ayırıcı Y eşiği (en alttaki sol-hizalı ayırıcı çizgi)
-        fn_line_y = short_hlines[-1] if (short_hlines and not is_compact_template) else None
-
         pdict = page.get_text("dict")
+
+        # Standart 12pt şablonda sayfadaki dipnot ayırıcı Y eşiği:
+        # Öncelik sol-hizalı kısa çizgi; yoksa altında yalnızca dipnot puntosunda satır bulunan wide_hline
+        fn_line_y: float | None = None
+        if not is_compact_template:
+            if short_hlines:
+                fn_line_y = short_hlines[-1]
+            elif wide_hlines:
+                non_table_lines = [
+                    line
+                    for b in pdict["blocks"]
+                    if b["type"] == 0
+                    for line in b["lines"]
+                    if not line_in_tables(line["bbox"], table_bboxes)
+                ]
+                for wy in wide_hlines:
+                    below_sizes = [
+                        round(s["size"], 1)
+                        for line in non_table_lines
+                        if line["bbox"][1] >= wy - 2.0
+                        for s in line["spans"]
+                        if s["text"].strip()
+                    ]
+                    if below_sizes and max(below_sizes) <= body_font_size - 0.5:
+                        fn_line_y = wy
+                        break
+
         # Gövde satırlarını (y0, x0, is_new_para, text) olarak topla
         body_lines: list[tuple[float, float, bool, str]] = []
         footnote_lines: list[str] = []
@@ -291,60 +346,70 @@ def extract_digital_pdf(
         text_blocks.sort(key=lambda b: (b["bbox"][1], b["bbox"][0]))
 
         in_compact_fn = carry_over_footnote if is_compact_template else False
+        in_fallback_fn = False
 
         for block in text_blocks:
-            bb = block["bbox"]
-            # Tablo bbox'ı içindeki metinleri gövdeden çıkar (zaten tables içinde yapısal var)
-            if any(rect_overlaps(bb, tuple(tb), margin=1.0) for tb in table_bboxes):
-                continue
-
-            # Bloktaki anlamlı font boyutları
-            block_sizes = [
-                round(s["size"], 1)
-                for l in block["lines"]
-                for s in l["spans"]
-                if s["text"].strip()
-            ]
-            if not block_sizes:
-                continue
-            block_max_sz = max(block_sizes)
-
-            # Blok satırlarını tek tek işle
+            # Blok satırlarını tek tek işle (tablo çakışması ve dipnot ayrımı satır düzeyinde)
             if not is_compact_template:
-                # 14 standart 12pt kanun:
-                # 1) Vektörel dipnot çizgisinin altındaysa ve gövde puntosunda değilse (<= body - 0.5) kesin dipnot
-                # 2) Çizgi yoksa bile sayfanın alt kısmında (y0 > 380) ve baskın punto <= body - 0.8 (10pt/11pt) ise dipnot
-                is_fn_block = False
-                if (
-                    fn_line_y is not None
-                    and bb[1] >= fn_line_y - 2.0
-                    and block_max_sz <= body_font_size - 0.5
-                ):
-                    is_fn_block = True
-                elif bb[1] > 380.0 and block_max_sz <= body_font_size - 0.8:
-                    is_fn_block = True
-
                 block_fn_lines: list[str] = []
                 for line in block["lines"]:
+                    if line_in_tables(line["bbox"], table_bboxes):
+                        continue
+                    line_sizes = [
+                        round(s["size"], 1)
+                        for s in line["spans"]
+                        if s["text"].strip()
+                    ]
+                    if not line_sizes:
+                        continue
+                    line_max_sz = max(line_sizes)
+                    ly0 = line["bbox"][1]
+
+                    # 14 standart 12pt kanun:
+                    # 1) Vektörel dipnot çizgisinin altındaysa ve gövde puntosunda değilse (<= body - 0.5) kesin dipnot
+                    # 2) Çizgi yoksa bile sayfanın alt kısmında (y0 > 380), tablo üstünde değil ve dipnot bağlamındaysa (<= body - 0.8) dipnot
+                    is_fn_line = False
+                    if (
+                        fn_line_y is not None
+                        and ly0 >= fn_line_y - 2.0
+                        and line_max_sz <= body_font_size - 0.5
+                    ):
+                        is_fn_line = True
+                    elif (
+                        fn_line_y is None
+                        and ly0 > 380.0
+                        and line_max_sz <= body_font_size - 0.8
+                        and not any(tb[1] > ly0 for tb in table_bboxes)
+                        and (
+                            in_fallback_fn
+                            or prev_page_had_fn
+                            or _line_starts_with_fn_marker(line, body_font_size)
+                        )
+                    ):
+                        is_fn_line = True
+
+                    in_fallback_fn = is_fn_line
+
                     txt, sc = render_line_with_superscripts(
-                        line, body_font_size, in_footnote=is_fn_block
+                        line, body_font_size, in_footnote=is_fn_line
                     )
                     page_sups += sc
                     if not txt:
                         continue
-                    if is_fn_block:
+                    if is_fn_line:
                         block_fn_lines.append(txt)
                     else:
                         lx0 = line["bbox"][0]
-                        ly0 = line["bbox"][1]
                         is_indented = lx0 >= indent_threshold
                         body_lines.append((ly0, lx0, is_indented, txt))
 
-                if is_fn_block and block_fn_lines:
+                if block_fn_lines:
                     footnote_lines.append("\n".join(block_fn_lines))
             else:
                 # 3238 kompakt 9pt şablon: satır bazlı dipnot durum makinesi
                 for line in block["lines"]:
+                    if line_in_tables(line["bbox"], table_bboxes):
+                        continue
                     ly0 = line["bbox"][1]
                     lx0 = line["bbox"][0]
                     raw_line_text = "".join(s["text"] for s in line["spans"]).strip()
@@ -360,11 +425,17 @@ def extract_digital_pdf(
                             in_compact_fn = False
 
                     if DASH_SEP_RE.match(raw_line_text):
-                        in_compact_fn = True
                         cleaned_after_dash = DASH_SEP_RE.sub("", raw_line_text).strip()
-                        if cleaned_after_dash:
-                            footnote_lines.append(cleaned_after_dash)
-                        continue
+                        # Sütunlu tablo alt çizgilerini (ör. "____   ____") dipnot ayırıcı sanma
+                        is_multi_col_rule = bool(
+                            cleaned_after_dash
+                            and re.fullmatch(r"[–—\-_\s]+", cleaned_after_dash)
+                        )
+                        if not is_multi_col_rule:
+                            in_compact_fn = True
+                            if cleaned_after_dash:
+                                footnote_lines.append(cleaned_after_dash)
+                            continue
 
                     line_sizes = [
                         round(s["size"], 1) for s in line["spans"] if s["text"].strip()
@@ -393,6 +464,7 @@ def extract_digital_pdf(
                         body_lines.append((ly0, lx0, is_indented, txt))
 
         carry_over_footnote = in_compact_fn if is_compact_template else False
+        prev_page_had_fn = bool(footnote_lines)
 
         # Gövde satırlarını dikey sıraya koy ve x0 girintisine göre paragrafları (\n\n) koru
         body_lines.sort(key=lambda x: (x[0], x[1]))
@@ -436,6 +508,7 @@ def parse_structured_footnotes(pages: list[dict[str, Any]]) -> list[dict[str, An
     """Sayfalardaki ham dipnot satırlarını numaralı yapısal dipnot listesine dönüştürür."""
     footnotes: list[dict[str, Any]] = []
     current: dict[str, Any] | None = None
+    last_page = 0
 
     fn_entry_re = re.compile(r"^(?:\[(\d{1,3})\]|\((\d{1,3})\))\s*(.*)$")
 
@@ -460,16 +533,22 @@ def parse_structured_footnotes(pages: list[dict[str, Any]]) -> list[dict[str, An
                         "page": pnum,
                         "text": rest,
                     }
+                    last_page = pnum
                 else:
-                    if current is None:
+                    # Ardışık olmayan sayfalardaki etiketsiz satırları önceki dipnota yapıştırma
+                    if current is None or pnum > last_page + 1:
+                        if current is not None:
+                            footnotes.append(current)
                         current = {
                             "id": f"FN_{len(footnotes) + 1}",
                             "label": "?",
                             "page": pnum,
                             "text": line,
                         }
+                        last_page = pnum
                     else:
                         current["text"] = (current["text"] + " " + line).strip()
+                        last_page = pnum
 
     if current is not None:
         footnotes.append(current)
