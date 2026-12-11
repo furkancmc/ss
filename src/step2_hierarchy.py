@@ -89,15 +89,25 @@ def parse_ordinal_or_num(token: str) -> str:
 
 
 # Bölüm / Kısım başlık kalıpları
+_TR_ORDINAL_PAT = (
+    r"BİRİNCİ|İKİNCİ|ÜÇÜNCÜ|DÖRDÜNCÜ|BEŞİNCİ|ALTINCI|YEDİNCİ|SEKİZİNCİ|"
+    r"DOKUZUNCU|ONUNCU|ON\s*BİRİNCİ|ON\s*İKİNCİ|ON\s*ÜÇÜNCÜ|ON\s*DÖRDÜNCÜ|ON\s*BEŞİNCİ"
+)
 KISIM_RE = re.compile(
-    r"^(?:(BİRİNCİ|İKİNCİ|ÜÇÜNCÜ|DÖRDÜNCÜ|BEŞİNCİ|ALTINCI|YEDİNCİ|SEKİZİNCİ|DOKUZUNCU|ONUNCU)\s+KISIM"
-    r"|KISIM\s*[-–:]?\s*([IVXLCDM]+|\d+))\s*$",
+    rf"^(?:({_TR_ORDINAL_PAT})\s+KISIM"
+    r"|KISIM\s*[-–:]?\s*([IVXLCDM]+|\d+))(?:\s*\[FN:\d+\])*\s*$",
     re.IGNORECASE,
 )
 BOLUM_RE = re.compile(
-    r"^(?:(BİRİNCİ|İKİNCİ|ÜÇÜNCÜ|DÖRDÜNCÜ|BEŞİNCİ|ALTINCI|YEDİNCİ|SEKİZİNCİ|DOKUZUNCU|ONUNCU|ON\s*BİRİNCİ|ON\s*İKİNCİ|ON\s*ÜÇÜNCÜ|ON\s*DÖRDÜNCÜ|ON\s*BEŞİNCİ)\s+BÖLÜM"
-    r"|BÖLÜM\s*[-–:]?\s*([IVXLCDM]+|\d+))\s*$",
+    rf"^(?:({_TR_ORDINAL_PAT})\s+BÖLÜM"
+    r"|BÖLÜM\s*[-–:]?\s*([IVXLCDM]+|\d+))(?:\s*\[FN:\d+\])*\s*$",
     re.IGNORECASE,
+)
+
+# Madde numarası ile içerik arasındaki ayırıcı: opsiyonel [FN:n] + tire/iki nokta veya doğrudan "(Ek:/Değişik:/Mülga:...)"
+_MADDE_SEP_PAT = (
+    r"(?:\s*\[FN:\d+\])*\s*"
+    r"(?:[–—\-:]\s*|(?=\(\s*(?:Ek|Değişik|Mülga|İptal|Iptal|Yeniden|Başlığı)\b))"
 )
 
 # 5 madde tipi (en özgül olandan en genele)
@@ -106,7 +116,7 @@ MADDE_PATTERNS: list[tuple[str, str, re.Pattern[str]]] = [
         "EK_GECICI",
         "EK_GECICI_MADDE",
         re.compile(
-            r"^Ek\s+Geçici\s+Madde\s*(\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?)?\s*[–—\-:]\s*(.*)$",
+            rf"^Ek\s+Geçici\s+Madde\s*(\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?)?{_MADDE_SEP_PAT}(.*)$",
             re.IGNORECASE | re.DOTALL,
         ),
     ),
@@ -114,7 +124,7 @@ MADDE_PATTERNS: list[tuple[str, str, re.Pattern[str]]] = [
         "EK",
         "EK_MADDE",
         re.compile(
-            r"^Ek\s+Madde\s*(\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?)?\s*[–—\-:]\s*(.*)$",
+            rf"^Ek\s+Madde\s*(\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?)?{_MADDE_SEP_PAT}(.*)$",
             re.IGNORECASE | re.DOTALL,
         ),
     ),
@@ -122,7 +132,7 @@ MADDE_PATTERNS: list[tuple[str, str, re.Pattern[str]]] = [
         "GECICI",
         "GECICI_MADDE",
         re.compile(
-            r"^Geçici\s+Madde\s*(\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?)?\s*[–—\-:]\s*(.*)$",
+            rf"^Geçici\s+Madde\s*(\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?)?{_MADDE_SEP_PAT}(.*)$",
             re.IGNORECASE | re.DOTALL,
         ),
     ),
@@ -130,7 +140,7 @@ MADDE_PATTERNS: list[tuple[str, str, re.Pattern[str]]] = [
         "MUKERRER",
         "MUKERRER_MADDE",
         re.compile(
-            r"^Mükerrer\s+Madde\s*(\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?)?\s*[–—\-:]\s*(.*)$",
+            rf"^Mükerrer\s+Madde\s*(\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?)?{_MADDE_SEP_PAT}(.*)$",
             re.IGNORECASE | re.DOTALL,
         ),
     ),
@@ -138,7 +148,7 @@ MADDE_PATTERNS: list[tuple[str, str, re.Pattern[str]]] = [
         "ANA",
         "MADDE",
         re.compile(
-            r"^Madde\s+(\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?)\s*[–—\-:]\s*(.*)$",
+            rf"^Madde\s+(\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?){_MADDE_SEP_PAT}(.*)$",
             re.IGNORECASE | re.DOTALL,
         ),
     ),
@@ -147,11 +157,11 @@ MADDE_PATTERNS: list[tuple[str, str, re.Pattern[str]]] = [
 # Satır başı yeni madde tespiti (bir blok içinde birden fazla madde bitişik kalmışsa bölmek için)
 LINE_STARTS_STRUCTURE_RE = re.compile(
     r"^(?:"
-    r"(?:Ek\s+Geçici|Ek|Geçici|Mükerrer)\s+Madde\s*(?:\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?)?\s*[–—\-:]"
-    r"|Madde\s+\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?\s*[–—\-:]"
-    r"|(?:BİRİNCİ|İKİNCİ|ÜÇÜNCÜ|DÖRDÜNCÜ|BEŞİNCİ|ALTINCI|YEDİNCİ|SEKİZİNCİ|DOKUZUNCU|ONUNCU)\s+(?:KISIM|BÖLÜM)\s*$"
-    r"|(?:KISIM|BÖLÜM)\s*[-–:]?\s*(?:[IVXLCDM]+|\d+)\s*$"
-    r"|\d+[.)\-]\s*\d{1,2}[./]\d{1,2}[./]\d{4}\s+tarih"
+    rf"(?:Ek\s+Geçici|Ek|Geçici|Mükerrer)\s+Madde\s*(?:\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?)?{_MADDE_SEP_PAT}"
+    rf"|Madde\s+\d+(?:\s*/\s*[A-ZÇĞİÖŞÜ])?{_MADDE_SEP_PAT}"
+    rf"|(?:{_TR_ORDINAL_PAT})\s+(?:KISIM|BÖLÜM)(?:\s*\[FN:\d+\])*\s*$"
+    r"|(?:KISIM|BÖLÜM)\s*[-–:]?\s*(?:[IVXLCDM]+|\d+)(?:\s*\[FN:\d+\])*\s*$"
+    r"|(?:(?:\d{1,2}|[IVX]+)[.)\-]\s*\d{1,2}[./]\d{1,2}[./]\d{4}\s+tarih)"
     r")",
     re.IGNORECASE,
 )
@@ -165,13 +175,33 @@ AMENDMENT_LIST_RE = re.compile(
     r")",
     re.IGNORECASE,
 )
+# Büyük harfli ek eşik değer / para cezası karşılaştırma tabloları (vücut metnindeki küçük harfli atıflarla çakışmaması için büyük-küçük harfe duyarlı)
+ANNEX_TABLE_CUT_RE = re.compile(
+    r"(?:"
+    r"\d{3,4}\s+SAYILI\s+[\s\S]{0,80}?EŞİK\s+DEĞERLER\s+VE\s+[\s\S]{0,40}?PARASAL\s+LİMİTLER"
+    r"|\d{3,4}\s+SAYILI\s+[\s\S]{0,80}?PARA\s+CEZASI\s+MİKTARLARI\s+İLE\s+İLGİLİ\s+TABLO"
+    r")"
+)
+AMENDMENT_TABLE_HEADER_RE = re.compile(
+    r"(?:YÜRÜRLÜKTEN\s+KALDIRDIĞI|DEĞİŞİKLİK\s+(?:GETİREN|YAPAN)\s+MEVZUAT|"
+    r"YÜRÜRLÜĞE\s+GİRİŞ\s+TARİHİNİ\s+GÖSTERİR\s+LİSTE)",
+    re.IGNORECASE,
+)
+CETVEL_START_RE = re.compile(
+    r"^(?:\([IVX]+\)|[IVX]+)\s+SAYILI\s+(?:[A-ZÇĞİÖŞÜ\s]{0,50})?CETVELİ?(?:\s*\[FN:\d+\])*\s*:?\s*$"
+)
+SIGNATURE_BLOCK_RE = re.compile(
+    r"\n\s*\n[^\n]{3,80}\n\s*\n\s*CUMHURBAŞKANI\s*$"
+)
 ISLENEMEYEN_RE = re.compile(
     r"(?:KANUNA|YÖNETMELİĞE)\s+İŞLENEM[EY]YEN",
     re.IGNORECASE,
 )
 ISLENEMEYEN_SUBHEADER_RE = re.compile(
-    r"^(?:\d+[.)\-]\s*)?.*?(\d{1,4}(?:/\d{3,6})?)\s+(?:sayılı\s+)?(?:Kanun|KHK|Kanun\s+Hükmünde|Yönetmeliğ)",
-    re.IGNORECASE | re.DOTALL,
+    r"^(?:\d{1,2}|[IVX]+)[.)\-]\s*[^\n]{0,220}?"
+    r"(\d{1,4}(?:/\d{3,6})?)\s+(?:sayılı\s+)?(?:Kanun|KHK|Kanun\s+Hükmünde|Yönetmeliğ)"
+    r"[^\n]{0,160}:\s*$",
+    re.IGNORECASE,
 )
 
 # Fıkra ve Bent kalıpları
@@ -245,10 +275,46 @@ def detect_status(text: str) -> str:
     return "YURURLUKTE"
 
 
+def _line_starts_inline_item(ln_stripped: str, prev_ln_stripped: str) -> bool:
+    """Tek '\\n' ile bitişik kalmış bent / numaralı fıkra satırı başlangıcını güvenli biçimde sezer."""
+    prev_clean = re.sub(r"\[FN:\d+\]", "", prev_ln_stripped).strip()
+    if not prev_clean:
+        return False
+    # 1) Parantezsiz bent: a) ..., A) ..., 1) ...
+    if prev_clean.endswith((";", ",", ":", ".", ")")) and re.match(
+        r"^(?:[a-zçğıöşü]{1,2}|[A-ZÇĞİÖŞÜ]|\d{1,2})\)\s+\S", ln_stripped
+    ):
+        return True
+    # 2) Parantezli bent: (a) ... ("(a) bendinde" gibi cümle içi sarılmaları hariç tut)
+    bm_p = re.match(r"^\([a-zçğıöşü]{1,2}\)\s+(.*)$", ln_stripped)
+    if (
+        bm_p
+        and prev_clean.endswith((";", ",", ":", ".", ")"))
+        and not re.match(r"^(?:bend|fıkra|alt|ve\b|ile\b)", bm_p.group(1), re.IGNORECASE)
+    ):
+        return True
+    # 3) Numaralı fıkra: (1) ...
+    nf = NUMBERED_FIKRA_RE.match(ln_stripped)
+    if (
+        nf
+        and prev_clean.endswith((".", ")", ":"))
+        and not re.match(
+            r"^(?:numaralı|fıkra|inci|nci|üncü|uncu|ıncı)\b", nf.group(2), re.IGNORECASE
+        )
+    ):
+        return True
+    # 4) Noktalı fıkra/bent: 2. Bu Kanun..., 3. (Mülga:...), 4. 12/3/1982...
+    if prev_clean.endswith((".", ")")) and re.match(
+        r"^\d{1,2}\.\s+(?:[A-ZÇĞİÖŞÜ(]|\d{1,2}[./]\d)", ln_stripped
+    ):
+        return True
+    return False
+
+
 def split_body_into_blocks(
     body: str, base_offset: int
 ) -> list[dict[str, Any]]:
-    """Metni paragraf bloklarına ayırır; blok içi gizli madde başlarını da böler."""
+    """Metni paragraf bloklarına ayırır; blok içi gizli madde başlarını ve bitişik başlıkları da böler."""
     raw_blocks: list[dict[str, Any]] = []
     pos = 0
     for part in re.split(r"(\n\s*\n+)", body):
@@ -257,14 +323,18 @@ def split_body_into_blocks(
             pos = end
             continue
         # Blok içinde birden fazla satır varsa ve ara bir satır doğrudan Madde/Kısım/Bölüm
-        # başlatıyorsa (örn. 3238 kompakt şablon) alt bloklara ayır
+        # veya tek '\n' ile ayrılmış bent/fıkra başlatıyorsa (örn. 3238 kompakt şablon) alt bloklara ayır
         lines = part.splitlines(keepends=True)
         sub_buf: list[str] = []
         sub_start = pos
         cur = pos
         for ln in lines:
             ln_stripped = ln.strip()
-            if sub_buf and LINE_STARTS_STRUCTURE_RE.match(ln_stripped):
+            prev_ln_stripped = sub_buf[-1].strip() if sub_buf else ""
+            if sub_buf and (
+                LINE_STARTS_STRUCTURE_RE.match(ln_stripped)
+                or _line_starts_inline_item(ln_stripped, prev_ln_stripped)
+            ):
                 sub_text = "".join(sub_buf).strip()
                 if sub_text:
                     raw_blocks.append(
@@ -290,7 +360,50 @@ def split_body_into_blocks(
                 }
             )
         pos = end
-    return raw_blocks
+
+    # Son geçiş: kompakt şablonlarda (örn. 3238) bir bloğun son satırı sonraki Madde/Kısım/Bölüm'ün
+    # başlığı olarak tek '\n' ile bitişik kalmışsa (örn. "...md.)\nTanımlar:"), son satırı ayır.
+    final_blocks: list[dict[str, Any]] = []
+    for idx, blk in enumerate(raw_blocks):
+        if (
+            idx + 1 < len(raw_blocks)
+            and "\n" in blk["text"]
+            and (
+                match_madde(raw_blocks[idx + 1]["text"].strip()) is not None
+                or KISIM_RE.match(normalize_inline_text(raw_blocks[idx + 1]["text"])) is not None
+                or BOLUM_RE.match(normalize_inline_text(raw_blocks[idx + 1]["text"])) is not None
+            )
+        ):
+            blk_lines = blk["text"].splitlines()
+            if len(blk_lines) >= 2:
+                last_ln = blk_lines[-1].strip()
+                last_ln_clean = re.sub(r"\[FN:\d+\]", "", last_ln).strip()
+                prev_ln_clean = re.sub(r"\[FN:\d+\]", "", blk_lines[-2].strip()).strip()
+                if (
+                    looks_like_heading(last_ln)
+                    and last_ln_clean.endswith(":")
+                    and prev_ln_clean.endswith((".", ")", ";"))
+                ):
+                    prefix_text = "\n".join(blk_lines[:-1]).strip()
+                    if prefix_text:
+                        mid_pos = max(blk["start"], blk["end"] - len(last_ln) - 1)
+                        final_blocks.append(
+                            {
+                                "text": prefix_text,
+                                "start": blk["start"],
+                                "end": mid_pos,
+                            }
+                        )
+                        final_blocks.append(
+                            {
+                                "text": last_ln,
+                                "start": min(blk["end"], mid_pos + 1),
+                                "end": blk["end"],
+                            }
+                        )
+                        continue
+        final_blocks.append(blk)
+    return final_blocks
 
 
 def match_madde(text: str) -> tuple[str, str, str, str] | None:
@@ -314,6 +427,10 @@ def looks_like_heading(text: str) -> bool:
         return False
     if BENT_RE.match(t) or NUMBERED_FIKRA_RE.match(t):
         return False
+    if match_madde(t) is not None or re.match(
+        r"^(?:(?:Ek\s+Geçici|Ek|Geçici|Mükerrer)\s+)?Madde\s+\d+", t, re.IGNORECASE
+    ):
+        return False
     # Cümle sonu nokta/noktalı virgülle biten uzun yapılar başlık değildir
     cleaned = re.sub(r"\[FN:\d+\]", "", t).strip()
     if cleaned.endswith((".", ";", ",")):
@@ -322,6 +439,31 @@ def looks_like_heading(text: str) -> bool:
     if ". " in cleaned:
         return False
     return True
+
+
+def find_amendment_table_cutoff(
+    sliced: str, tables: list[dict[str, Any]]
+) -> int | None:
+    """Metindeki en erken değişiklik/yürürlükten kaldırma tablosunun konumunu döndürür."""
+    earliest: int | None = None
+    for tbl in tables:
+        tid = tbl.get("table_id")
+        if not tid:
+            continue
+        is_amend = bool(tbl.get("is_amendment_table"))
+        if not is_amend:
+            head_rows = tbl.get("rows") or []
+            head_text = " ".join(
+                str(cell or "") for row in head_rows[:2] for cell in (row or [])
+            )
+            if AMENDMENT_TABLE_HEADER_RE.search(head_text):
+                is_amend = True
+        if not is_amend:
+            continue
+        idx = sliced.find(f"[TABLE:{tid}]")
+        if idx != -1 and (earliest is None or idx < earliest):
+            earliest = idx
+    return earliest
 
 
 def parse_fikras_and_bents(
@@ -500,6 +642,17 @@ def parse_norm_hierarchy(
     current_madde_end_char = body_start
 
     seen_ids: dict[str, int] = {}
+    skipping_tail = False
+    amend_table_ids: set[str] = set()
+    for _tbl in step0_doc.get("tables") or []:
+        _tid = _tbl.get("table_id")
+        if not _tid:
+            continue
+        _head = " ".join(
+            str(c or "") for row in (_tbl.get("rows") or [])[:2] for c in (row or [])
+        )
+        if _tbl.get("is_amendment_table") or AMENDMENT_TABLE_HEADER_RE.search(_head):
+            amend_table_ids.add(_tid)
     collision_ids: list[str] = []
 
     def unique_id(base_id: str) -> str:
@@ -573,7 +726,7 @@ def parse_norm_hierarchy(
             continue
 
         # İşlenemeyen hükümler alt başlığı: "1) 20/3/1991 tarih ve 3704 sayılı Kanunun Geçici Maddeleri:"
-        if in_islenemeyen:
+        if in_islenemeyen and not match_madde(text) and len(text) < 260:
             sub_m = ISLENEMEYEN_SUBHEADER_RE.match(text)
             if sub_m:
                 flush_madde()
@@ -587,11 +740,46 @@ def parse_norm_hierarchy(
             elif re.match(r"^\d+[.)\-]\s+.*?(?:KHK|Kanun|Kararname)", text, re.IGNORECASE) and len(text) < 260:
                 flush_madde()
                 isl_source_seq += 1
-                num_m = re.search(r"\b(\d{1,4})\b", text[2:])
+                num_m = re.search(r"\b(\d{1,4})\s+sayılı\b", text, re.IGNORECASE) or re.search(
+                    r"\b(\d{1,4})\b", text[2:]
+                )
                 is_khk = bool(re.search(r"KHK|Kanun\s+Hükmünde", text, re.IGNORECASE))
                 prefix = "KHK_" if (is_khk or isl_kind_tag == "KHK") else ""
                 current_isl_source = f"{prefix}{num_m.group(1)}" if num_m else f"KAYNAK_{isl_source_seq}"
                 pending_heading = None
+                i += 1
+                continue
+
+        # 1b) Cetvel / değişiklik tablosu / imza bloğu kuyruğu: sonraki yapısal başlığa kadar atla
+        norm_text = normalize_inline_text(text)
+        is_struct = (
+            KISIM_RE.match(norm_text) is not None
+            or BOLUM_RE.match(norm_text) is not None
+            or match_madde(text) is not None
+        )
+        if is_struct:
+            skipping_tail = False
+        elif skipping_tail:
+            i += 1
+            continue
+        else:
+            nxt_txt = normalize_inline_text(blocks[i + 1]["text"]) if i + 1 < len(blocks) else ""
+            tbl_m = re.fullmatch(r"\[TABLE:(T\d+_\d+)\]", norm_text)
+            if tbl_m is not None and tbl_m.group(1) in amend_table_ids:
+                # Değişiklik tablosu yer tutucusu: yalnızca kendi bloğunu at, kuyruğu açma
+                i += 1
+                continue
+            if not in_islenemeyen and (
+                CETVEL_START_RE.match(norm_text)
+                or (len(norm_text) < 300 and ANNEX_TABLE_CUT_RE.search(norm_text))
+                or (
+                    nxt_txt == "CUMHURBAŞKANI"
+                    and len(norm_text) < 80
+                    and current_madde is not None
+                )
+                or norm_text == "CUMHURBAŞKANI"
+            ):
+                skipping_tail = True
                 i += 1
                 continue
 
