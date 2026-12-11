@@ -42,7 +42,7 @@ LORA_VAL_PATH = DATA_DIR / "dataset_ip4_lora_val_1500.jsonl"
 D3_REPORT_PATH = DATA_DIR / "d3_robustness_report.json"
 
 
-def embed_questions(questions: list[str], client: MultiModelEvrenClient, tracker: StateTracker) -> np.ndarray:
+def embed_questions(questions: list[str], client: MultiModelEvrenClient, tracker: StateTracker | None) -> np.ndarray:
     batch_size = 64
     batches = [(i, questions[i : i + batch_size]) for i in range(0, len(questions), batch_size)]
     vecs_by_st: dict[int, list[list[float]]] = {}
@@ -55,7 +55,7 @@ def embed_questions(questions: list[str], client: MultiModelEvrenClient, tracker
             vecs = fut.result()
             vecs_by_st[st] = vecs
             done += len(vecs)
-            if done % 640 < batch_size or done == len(questions):
+            if tracker is not None and (done % 640 < batch_size or done == len(questions)):
                 tracker.set_phase("D3", "running", f"Soru embeddingleri (hard-negative seçimi): {done}/{len(questions)}", 45.0 * done / len(questions))
                 print(f"  [D3 Q-Embed] {done}/{len(questions)}", flush=True)
 
@@ -68,6 +68,47 @@ def embed_questions(questions: list[str], client: MultiModelEvrenClient, tracker
     return mat / norms
 
 
+def is_lineage(cid: str, forbid: set[str]) -> bool:
+    """Düğümün yasaklı düğümlerden biriyle aynı veya üst/alt soy-ağacında olup olmadığını kontrol eder."""
+    return any(cid == g or cid.startswith(g + ":") or g.startswith(cid + ":") for g in forbid)
+
+
+def _is_substantive_mulga(metin: str) -> bool:
+    """Yalnızca '(Mülga: ...)' taslağı olmayan, gerçek hüküm metni taşıyan mülga/iptal maddeleri ayırır."""
+    s = (metin or "").strip()
+    if len(s) < 120:
+        return False
+    low = s.lower().lstrip("(").strip()
+    return not low.startswith(("mülga", "mulga", "iptal", "i\u0307ptal"))
+
+
+def _format_mulga_name(name: str, durum: str) -> str:
+    """Zaten '(MULGA)'/'(IPTAL)' etiketi taşıyan ada ikinci kez etiket eklenmesini önler."""
+    tag = f"({durum})"
+    return name if tag.upper() in name.upper() else f"{name} {tag}"
+
+
+def _truncate_partial(text: str) -> str:
+    """Metni yapay '[...]' eki olmadan cümle veya sözcük sınırında yaklaşık yarıya kırpar."""
+    s = text.strip()
+    n = len(s)
+    if n < 120:
+        return s
+    target = n // 2
+    lo, hi = int(n * 0.35), int(n * 0.60)
+    best_sent = -1
+    for sep in (". ", "; ", "\n\n", "\n"):
+        pos = s.rfind(sep, lo, hi)
+        if pos > best_sent:
+            best_sent = pos + (1 if sep in (". ", "; ") else 0)
+    if best_sent >= 40:
+        return s[:best_sent].strip()
+    sp = s.rfind(" ", 40, target + 1)
+    if sp >= 40:
+        return s[:sp].strip()
+    return s[:target].strip()
+
+
 def load_mulga_and_excepts() -> tuple[list[dict[str, Any]], dict[str, list[dict[str, Any]]]]:
     uri = os.environ.get("NEO4J_URI", "bolt://localhost:7687")
     user = os.environ.get("NEO4J_USER", "neo4j")
@@ -75,22 +116,28 @@ def load_mulga_and_excepts() -> tuple[list[dict[str, Any]], dict[str, list[dict[
     driver = GraphDatabase.driver(uri, auth=(user, password))
     try:
         with driver.session() as s:
-            mulgas = [
+            mulgas_raw = [
                 dict(r)
                 for r in s.run(
                     """
                     MATCH (m:Madde {is_stub: false})
                     WHERE m.durum IN ['MULGA', 'IPTAL']
+                      AND size(coalesce(m.metin, '')) >= 120
+                      AND NOT trim(coalesce(m.metin, '')) STARTS WITH '(Mülga'
+                      AND NOT trim(coalesce(m.metin, '')) STARTS WITH '(İptal'
+                      AND NOT trim(coalesce(m.metin, '')) STARTS WITH '(MÜLGA'
+                      AND NOT trim(coalesce(m.metin, '')) STARTS WITH '(İPTAL'
                     RETURN m.id AS id, m.name AS name, m.norm_id AS norm_id, m.durum AS durum,
-                           coalesce(m.baslik, '') AS baslik, left(coalesce(m.metin,'(Mülga/İptal hüküm)'), 500) AS metin
+                           coalesce(m.baslik, '') AS baslik, left(coalesce(m.metin, ''), 700) AS metin
                     """
                 )
             ]
+            mulgas = [m for m in mulgas_raw if _is_substantive_mulga(m.get("metin", ""))]
             exc_map: dict[str, list[dict[str, Any]]] = {}
             for r in s.run(
                 """
-                MATCH (a {is_stub: false})-[:EXCEPTS]->(b {is_stub: false})
-                WHERE size(coalesce(b.metin,'')) >= 40
+                MATCH (a {is_stub: false})-[:EXCEPTS]-(b {is_stub: false})
+                WHERE a.id <> b.id AND size(coalesce(b.metin,'')) >= 60
                 RETURN a.id AS a_id, b.id AS id, b.name AS name, b.norm_id AS norm_id, left(b.metin, 600) AS metin
                 """
             ):
@@ -113,6 +160,7 @@ def main() -> None:
 
     tracker.set_phase("D3", "running", "D3 başlıyor: 5.000 soru embeddingleniyor (hard-negative seçimi)...", 5.0)
     q_mat = embed_questions([x["question"] for x in qa_items], client, tracker)
+    mulga_mat = embed_questions([m["metin"] for m in mulgas], client, None) if mulgas else None
 
     # Top-K ve düşük benzerlikli düğümleri blok matris çarpımıyla hızlı hesapla
     tracker.set_phase("D3", "running", "Hard-negative, eksik, çelişen ve alakasız parçalar üretiliyor...", 55.0)
@@ -123,33 +171,83 @@ def main() -> None:
             return {"node_id": nd["id"], "name": nd["name"], "norm_id": nd["norm_id"], "text": nd["metin"][:900]}
         return {"node_id": nid, "name": nid, "norm_id": ":".join(nid.split(":")[:2]), "text": ""}
 
-    def find_hard_and_irrelevant(q_idx: int, forbid_ids: set[str], forbid_norms: set[str]) -> tuple[dict[str, Any], dict[str, Any]]:
-        sims = node_mat @ q_mat[q_idx]
-        # En yüksek benzerlikli 40 aday içinden farklı madde/normdan hard negative seç
-        top_idx = np.argpartition(-sims, 40)[:40]
-        top_idx = top_idx[np.argsort(-sims[top_idx])]
-        hard_nd = None
-        for ni in top_idx:
-            cand = node_index[int(ni)]
-            if cand["id"] not in forbid_ids and cand["norm_id"] not in forbid_norms and len(cand["metin"]) >= 80:
-                hard_nd = cand
-                break
-        if hard_nd is None:
-            for ni in top_idx:
-                cand = node_index[int(ni)]
-                if cand["id"] not in forbid_ids and len(cand["metin"]) >= 60:
-                    hard_nd = cand
-                    break
-        if hard_nd is None:
-            hard_nd = node_index[int(top_idx[-1])]
+    def _node_to_chunk(nd: dict[str, Any]) -> dict[str, Any]:
+        return {"node_id": nd["id"], "name": nd["name"], "norm_id": nd["norm_id"], "text": nd["metin"][:900]}
 
-        # En düşük benzerlikli (alakasız) havuzdan rastgele seç
-        low_idx = np.argpartition(sims, 60)[:60]
-        pick_low = node_index[int(rng.choice(low_idx))]
-        return (
-            {"node_id": hard_nd["id"], "name": hard_nd["name"], "norm_id": hard_nd["norm_id"], "text": hard_nd["metin"][:900]},
-            {"node_id": pick_low["id"], "name": pick_low["name"], "norm_id": pick_low["norm_id"], "text": pick_low["metin"][:900]},
-        )
+    def find_negatives(
+        q_idx: int,
+        forbid_ids: set[str],
+        forbid_norms: set[str],
+        n_hard: int = 1,
+    ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+        sims = node_mat @ q_mat[q_idx]
+        n_nodes = len(node_index)
+        k_top = min(250, n_nodes)
+        if k_top < n_nodes:
+            top_idx = np.argpartition(-sims, k_top - 1)[:k_top]
+            top_idx = top_idx[np.argsort(-sims[top_idx])]
+        else:
+            top_idx = np.argsort(-sims)
+
+        def _scan_hard(
+            indices: np.ndarray,
+            picked: list[dict[str, Any]],
+            picked_ids: set[str],
+            require_diff_norm: bool,
+            min_len: int,
+        ) -> None:
+            for ni in indices:
+                if len(picked) >= n_hard:
+                    break
+                cand = node_index[int(ni)]
+                cid = cand["id"]
+                if cid in picked_ids or is_lineage(cid, forbid_ids) or is_lineage(cid, picked_ids):
+                    continue
+                if require_diff_norm and cand["norm_id"] in forbid_norms:
+                    continue
+                if len(cand.get("metin", "")) < min_len:
+                    continue
+                picked.append(cand)
+                picked_ids.add(cid)
+
+        picked_hard: list[dict[str, Any]] = []
+        picked_ids: set[str] = set()
+
+        # 1. Geçiş: top_k=250 içinde farklı norm + soy-ağacı hariç + len>=80
+        _scan_hard(top_idx, picked_hard, picked_ids, require_diff_norm=True, min_len=80)
+        # 2. Geçiş: yetmediyse tüm korpus sıralamasında farklı norm + soy-ağacı hariç
+        if len(picked_hard) < n_hard:
+            full_idx = np.argsort(-sims)
+            _scan_hard(full_idx, picked_hard, picked_ids, require_diff_norm=True, min_len=80)
+            if len(picked_hard) < n_hard:
+                _scan_hard(full_idx, picked_hard, picked_ids, require_diff_norm=False, min_len=60)
+            if len(picked_hard) < n_hard:
+                _scan_hard(full_idx, picked_hard, picked_ids, require_diff_norm=False, min_len=1)
+
+        # En düşük benzerlikli (alakasız) havuzdan soy-ağacı ve seçili hard-negative'ler hariç seç
+        k_low = min(120, n_nodes)
+        low_idx = np.argpartition(sims, k_low - 1)[:k_low] if k_low < n_nodes else np.arange(n_nodes)
+        low_cands = [
+            node_index[int(ni)]
+            for ni in low_idx
+            if not is_lineage(node_index[int(ni)]["id"], forbid_ids)
+            and not is_lineage(node_index[int(ni)]["id"], picked_ids)
+            and len(node_index[int(ni)].get("metin", "")) >= 60
+        ]
+        if not low_cands:
+            low_cands = [
+                node_index[int(ni)]
+                for ni in low_idx
+                if not is_lineage(node_index[int(ni)]["id"], forbid_ids)
+                and node_index[int(ni)]["id"] not in picked_ids
+            ]
+        pick_low = rng.choice(low_cands) if low_cands else node_index[int(rng.choice(low_idx))]
+
+        return ([_node_to_chunk(nd) for nd in picked_hard], _node_to_chunk(pick_low))
+
+    def find_hard_and_irrelevant(q_idx: int, forbid_ids: set[str], forbid_norms: set[str]) -> tuple[dict[str, Any], dict[str, Any]]:
+        hards, irrel = find_negatives(q_idx, forbid_ids, forbid_norms, n_hard=1)
+        return hards[0], irrel
 
     # 1) Dayanıklılık Gold Test (yalnızca `test` split sorularından 4 × 125 = 500)
     test_indices = [i for i, x in enumerate(qa_items) if x["split"] == "test"]
@@ -222,18 +320,48 @@ def main() -> None:
         qi = test_ans[k % len(test_ans)]
         it = qa_items[qi]
         gids = it.get("gold_node_ids") or []
+        gid_set = set(gids)
         gnorms = {":".join(g.split(":")[:2]) for g in gids}
-        gold_c = get_chunk(gids[0]) if gids else {"node_id": "NONE", "name": "-", "norm_id": "-", "text": ""}
-        # Önce EXCEPTS komşusu, yoksa aynı/farklı normdan mülga veya hard-negative çelişen hüküm
+        gold_chunks = [ch for ch in (get_chunk(g) for g in gids) if ch["text"]]
+        if not gold_chunks:
+            gold_chunks = [
+                {
+                    "node_id": gids[0] if gids else "NONE",
+                    "name": gids[0] if gids else "-",
+                    "norm_id": "-",
+                    "text": it.get("evidence_quote", ""),
+                }
+            ]
+        # Önce gerçek EXCEPTS komşusu (soy-ağacı hariç), yoksa konuca ilgili gerçek mülga/iptal hüküm, yoksa hard-negative
         conflict_c = None
-        if gids and gids[0] in exc_map:
-            ex_nd = exc_map[gids[0]][0]
-            conflict_c = {"node_id": ex_nd["id"], "name": ex_nd["name"], "norm_id": ex_nd["norm_id"], "text": ex_nd["metin"]}
-        elif k % 3 == 0 and mulgas:
-            ml = rng.choice(mulgas)
-            conflict_c = {"node_id": ml["id"], "name": f"{ml['name']} ({ml['durum']})", "norm_id": ml["norm_id"], "text": ml["metin"]}
-        else:
-            conflict_c, _ = find_hard_and_irrelevant(qi, set(gids), gnorms)
+        for g in gids:
+            for ex_nd in exc_map.get(g, []):
+                if not is_lineage(ex_nd["id"], gid_set):
+                    conflict_c = {
+                        "node_id": ex_nd["id"],
+                        "name": ex_nd["name"],
+                        "norm_id": ex_nd["norm_id"],
+                        "text": ex_nd["metin"],
+                    }
+                    break
+            if conflict_c is not None:
+                break
+        if conflict_c is None and k % 3 == 0 and mulgas and mulga_mat is not None:
+            msims = mulga_mat @ q_mat[qi]
+            for mi in np.argsort(-msims):
+                ml = mulgas[int(mi)]
+                if is_lineage(ml["id"], gid_set):
+                    continue
+                if float(msims[int(mi)]) >= 0.50:
+                    conflict_c = {
+                        "node_id": ml["id"],
+                        "name": _format_mulga_name(ml["name"], ml["durum"]),
+                        "norm_id": ml["norm_id"],
+                        "text": ml["metin"],
+                    }
+                break
+        if conflict_c is None:
+            conflict_c, _ = find_hard_and_irrelevant(qi, gid_set, gnorms)
 
         rob_records.append(
             {
@@ -245,7 +373,7 @@ def main() -> None:
                 "expected_answer": it["expected_answer"],
                 "must_abstain": False,
                 "gold_node_ids": it["gold_node_ids"],
-                "injected_chunks": [gold_c, conflict_c],
+                "injected_chunks": [*gold_chunks, conflict_c],
                 "gold_crag_label": "BELIRSIZ",
                 "gold_action": "REFINE_AND_ANSWER",
             }
@@ -308,37 +436,52 @@ def main() -> None:
             for qi in idxs:
                 it = qa_items[qi]
                 gids = it.get("gold_node_ids") or []
+                gid_set = set(gids)
                 gnorms = {":".join(g.split(":")[:2]) for g in gids}
-                hard_c, irrel_c = find_hard_and_irrelevant(qi, set(gids), gnorms)
 
                 if it["must_abstain"]:
-                    # Abstention sorusu için: hard negative (YANLIS), irrelevant (YANLIS), partial/ambiguous (BELIRSIZ)
+                    # Abstention sorusunda doğru kanıt korpusta yoktur; 3 farklı negatif parça YANLIS olarak etiketlenir
+                    hards, irrel_c = find_negatives(qi, set(), set(), n_hard=2)
+                    hard_c1 = hards[0]
+                    hard_c2 = hards[1] if len(hards) >= 2 else irrel_c
                     triples = [
-                        ("YANLIS", "hard_negative", hard_c),
+                        ("YANLIS", "hard_negative", hard_c1),
+                        ("YANLIS", "hard_negative_alt", hard_c2),
                         ("YANLIS", "irrelevant", irrel_c),
-                        ("BELIRSIZ", "borderline_topic", hard_c),
                     ]
                 else:
-                    full_text = "\n\n".join(
-                        f"[{get_chunk(g)['name']}] {get_chunk(g)['text']}" for g in gids if get_chunk(g)["text"]
-                    )
+                    hards, irrel_c = find_negatives(qi, gid_set, gnorms, n_hard=2)
+                    hard_c = hards[0]
+                    hard_c2 = hards[1] if len(hards) >= 2 else irrel_c
+
+                    gold_chunks = [ch for ch in (get_chunk(g) for g in gids) if ch["text"]]
+                    # Tüm sınıflarda tek tip düz metin biçimi (kestirme/shortcut önleme: '[Ad]' öneki yok)
+                    full_text = "\n\n".join(ch["text"] for ch in gold_chunks)
                     if not full_text:
                         full_text = it.get("evidence_quote", "")
                     pos_c = {"node_id": gids[0] if gids else "GOLD", "name": " + ".join(gids), "text": full_text[:1800]}
 
-                    # BELIRSIZ: çok düğümlüde sadece 1. düğüm, tek düğümlüde yarım kırpılmış metin + hard negative
-                    if len(gids) >= 2:
-                        c0 = get_chunk(gids[0])
+                    # BELIRSIZ: çok düğümlüde eksik hop; uzun tek düğümde '[...]' olmadan gerçek kırpma;
+                    # kısa tek düğümde (<120 krk) çelişen/karışık bağlam
+                    if len(gold_chunks) >= 2 and gold_chunks[0]["text"] != pos_c["text"]:
+                        c0 = gold_chunks[0]
                         amb_c = {"node_id": c0["node_id"], "name": c0["name"], "text": c0["text"]}
                         amb_kind = "missing_hop"
                     else:
-                        c0 = get_chunk(gids[0]) if gids else pos_c
-                        amb_c = {
-                            "node_id": c0["node_id"],
-                            "name": c0["name"],
-                            "text": (c0["text"][: max(120, len(c0["text"]) // 2)] + " [...]"),
-                        }
-                        amb_kind = "truncated_partial"
+                        c0 = gold_chunks[0] if gold_chunks else pos_c
+                        if len(c0["text"].strip()) >= 120:
+                            partial_txt = _truncate_partial(c0["text"])
+                            amb_c = {"node_id": c0["node_id"], "name": c0["name"], "text": partial_txt}
+                            amb_kind = "truncated_partial"
+                        else:
+                            conflict_alt = hard_c2 if (qi % 2 == 0) else hard_c
+                            mixed_txt = f"{c0['text']}\n\n{conflict_alt['text']}"[:1800]
+                            amb_c = {
+                                "node_id": f"{c0['node_id']}+{conflict_alt['node_id']}",
+                                "name": f"{c0['name']} + {conflict_alt['name']}",
+                                "text": mixed_txt,
+                            }
+                            amb_kind = "conflicting_partial"
 
                     neg_c = hard_c if (qi % 2 == 0) else irrel_c
                     neg_kind = "hard_negative" if (qi % 2 == 0) else "irrelevant"
