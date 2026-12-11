@@ -89,11 +89,50 @@ def read_jsonl_map(path: Path) -> dict[str, dict[str, Any]]:
     return out
 
 
+def _clip_around_quote(text: str, quote: str, limit: int) -> str:
+    """Metin siniri asiyorsa evidence_quote etrafindaki pencereyi koruyarak kirpar."""
+    if len(text) <= limit:
+        return text
+    if quote:
+        low = text.lower()
+        candidates = [s.strip() for s in quote.split("...") if len(s.strip()) >= 12]
+        if not candidates and quote.strip():
+            candidates = [quote.strip()]
+        for seg in candidates:
+            needle = seg[:60]
+            pos = low.find(needle.lower())
+            if pos == -1 and len(needle) > 25:
+                pos = low.find(needle[:25].lower())
+            if pos != -1:
+                if pos + len(needle) <= limit:
+                    return text[:limit]
+                start = max(0, pos - limit // 3)
+                end = min(len(text), start + limit)
+                start = max(0, end - limit)
+                prefix = "..." if start > 0 else ""
+                return prefix + text[start:end]
+    return text[:limit]
+
+
+def _format_judge_ctx(ctx_entry: list[dict[str, Any]] | str, quote: str, max_total: int = 3600) -> str:
+    """Juri baglamini dugum basina en az 1.200 krk ve evidence_quote korunarak olusturur."""
+    if isinstance(ctx_entry, str):
+        return _clip_around_quote(ctx_entry, quote, max_total)
+    if not ctx_entry:
+        return ""
+    per_node = max(1200, max_total // len(ctx_entry))
+    parts = [
+        f"{nd['name']}: {_clip_around_quote(nd.get('metin', ''), quote, per_node)}"
+        for nd in ctx_entry
+    ]
+    return " | ".join(parts)
+
+
 def run_judge_stream(
     model: str,
     out_path: Path,
     items: list[dict[str, Any]],
-    task_ctx: dict[str, str],
+    task_ctx: dict[str, list[dict[str, Any]]] | dict[str, str],
     client: MultiModelEvrenClient,
     tracker: StateTracker,
     shared_progress: dict[str, int],
@@ -102,7 +141,7 @@ def run_judge_stream(
 ) -> dict[str, dict[str, Any]]:
     existing = read_jsonl_map(out_path)
     pending = [it for it in items if it["id"] not in existing]
-    batch_size = 12
+    batch_size = 5
     batches = [pending[i : i + batch_size] for i in range(0, len(pending), batch_size)]
     lock = threading.Lock()
 
@@ -113,8 +152,8 @@ def run_judge_stream(
                 "cat": it["category"],
                 "abs": it["must_abstain"],
                 "q": it["question"],
-                "a": it["expected_answer"][:380],
-                "ctx": task_ctx.get(it["task_id"], "")[:550],
+                "a": it["expected_answer"][:1200],
+                "ctx": _format_judge_ctx(task_ctx.get(it["task_id"], []), it.get("evidence_quote", "")),
             }
             for it in batch
         ]
@@ -207,10 +246,7 @@ def main() -> None:
     client = MultiModelEvrenClient(tracker=tracker, global_limit=4)
 
     pools = json.loads(POOLS_PATH.read_text(encoding="utf-8"))
-    task_ctx = {
-        t["task_id"]: " | ".join(f"{nd['name']}: {nd['metin'][:320]}" for nd in t.get("nodes", []))
-        for t in pools["tasks"]
-    }
+    task_ctx = {t["task_id"]: t.get("nodes", []) for t in pools["tasks"]}
 
     raw_items: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
