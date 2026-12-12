@@ -71,7 +71,7 @@
       "atif_turu": "ISTISNA",
       "edge_type": "EXCEPTS",
       "resolution_status": "RESOLVED_LLM",
-      "guven": 0.82,
+      "guven": 0.88,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 4,
@@ -79,7 +79,7 @@
       "context_sentence": "Askeri tesislerdeki savunma sanayii güvenlik denetlemesi, yukarıda belirtilen esasların dışındadır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Askeri tesislerdeki denetleme, aynı maddenin önceki fıkrasındaki esasların dışında tutulmuştur."
+      "llm_gerekce": "Askeri tesis denetimini aynı maddenin önceki fıkralarındaki esaslardan istisna eder."
     },
     {
       "id": "ATIF:KANUN:5202:4",

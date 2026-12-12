@@ -36,7 +36,7 @@
       "context_sentence": "Ancak, Türk Silahlı Kuvvetleri tarafından yürütülen savunma ve güvenlik ile ilgili proje veya ön çalışmaları kapsamında bulunan tahsisler dışında, dost veya müttefik devletlerde bulunan özel nitelikteki kuruluşlar hakkında birinci fıkranın (5) numaralı bendindeki tahsis hükmü uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.97
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:3212:2",
@@ -117,7 +117,7 @@
       "context_sentence": "Bu Kanuna göre yapılması gereken her türlü faaliyet ve muameleler 1050 sayılı Muhasebe-i Umumiye Kanunu ve 2886 sayılı Devlet İhale Kanunu hükümlerine tabi değildir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.98
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:3212:6",
@@ -138,7 +138,7 @@
       "context_sentence": "Bu Kanuna göre yapılması gereken her türlü faaliyet ve muameleler 1050 sayılı Muhasebe-i Umumiye Kanunu ve 2886 sayılı Devlet İhale Kanunu hükümlerine tabi değildir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.98
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:3212:7",

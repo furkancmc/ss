@@ -3,10 +3,10 @@
   "file_id": "kanun_2920",
   "stats": {
     "total_citations": 102,
-    "internal_same_norm": 62,
+    "internal_same_norm": 61,
     "cross_among_16_norms": 6,
     "external_stub_citations": 32,
-    "needs_llm_review": 0,
+    "needs_llm_review": 1,
     "by_type": {
       "YOLLAMA": 94,
       "YAPTIRIM": 3,
@@ -14,9 +14,11 @@
       "ISTISNA": 3
     },
     "by_status": {
-      "RESOLVED": 84,
+      "RESOLVED": 83,
       "RESOLVED_STUB": 16,
-      "GENERAL_NON_SPECIFIC": 2
+      "UNRESOLVED": 1,
+      "GENERAL_NON_SPECIFIC": 1,
+      "RESOLVED_STUB_LLM": 1
     },
     "llm_updated_count": 20
   },
@@ -523,7 +525,7 @@
       "context_sentence": "Hava araçlarının sınıflandırılması,tescile tabi olmayanlarının belirlenmesi, uçak sicilinin tesisi ve nasıl tutulacağı, personelin nitelikleri, hukuki ilişkilerin nasıl belgeleneceği ve tescil olunacakları, kayıtların düzeltilmesi, değiştirilmesi ve silinmesine ilişkin kurallar ile 55 inci maddenin tatbiki halinde uygulanacak kurallar yönetmelik il",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.8
     },
     {
       "id": "ATIF:KANUN:2920:26",
@@ -730,20 +732,21 @@
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:90:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:90",
-      "target_id": "KANUN:2920:MADDE:3",
-      "target_norm_id": "KANUN:2920",
+      "target_id": "UNRESOLVED",
+      "target_norm_id": "UNRESOLVED",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED",
-      "guven": 0.95,
-      "needs_llm_review": false,
-      "method": "regex_single_madde",
+      "atif_turu": "ISTISNA",
+      "edge_type": "EXCEPTS",
+      "resolution_status": "UNRESOLVED",
+      "guven": 0.3,
+      "needs_llm_review": true,
+      "method": "unrecognized_external_norm_needs_llm",
       "kaynak_sayfa": 22,
       "raw_match": "3 üncü maddesi",
       "context_sentence": "Şikago Sözleşmesi 3 üncü maddesi hükümleri saklıdır",
       "rule_atif_turu": "YOLLAMA",
-      "llm_updated": false
+      "llm_updated": false,
+      "llm_rejected_proposal": "ŞİKAGO_SÖZLEŞMESİ:MADDE:3"
     },
     {
       "id": "ATIF:KANUN:2920:37",
@@ -927,7 +930,7 @@
       "context_sentence": "Sorumlu kaptan pilot Kanun, ilgili mevzuat uyarınca hava aracında uçuş sırasında tutulması veya bulundurulması gereken tüm defter, kayıt ve belgelerin bulundurulmasından ve usulü dairesinde tutulmasından sorumludur",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili mevzuat ifadesi belirli bir kanun veya maddeye işaret etmiyor."
+      "llm_gerekce": "İlgili mevzuat ifadesi belirli bir kanun veya maddeye işaret etmemektedir."
     },
     {
       "id": "ATIF:KANUN:2920:46",
@@ -957,8 +960,8 @@
       "target_id": "KANUN:2920:MADDE:109:FIKRA:2",
       "target_norm_id": "KANUN:2920",
       "target_is_stub": false,
-      "atif_turu": "ISTISNA",
-      "edge_type": "EXCEPTS",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -1049,7 +1052,7 @@
       "context_sentence": "113 üncü, 114 üncü ve 115 inci maddelerin hükümleri, ancak hava yük senedine konacak açık kayıtlar ile değiştirilebilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:2920:52",
@@ -1070,7 +1073,7 @@
       "context_sentence": "113 üncü, 114 üncü ve 115 inci maddelerin hükümleri, ancak hava yük senedine konacak açık kayıtlar ile değiştirilebilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:2920:53",
@@ -1091,7 +1094,7 @@
       "context_sentence": "113 üncü, 114 üncü ve 115 inci maddelerin hükümleri, ancak hava yük senedine konacak açık kayıtlar ile değiştirilebilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:2920:54",
@@ -1212,7 +1215,7 @@
       "context_sentence": "Para kıymetinin değişmesi halinde, birinci fıkrada öngörülen sorumluluk sınırlarının yeniden belirlenmesine Cumhurbaşkanı yetkilidir",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_type_guven": 0.97
+      "llm_type_guven": 0.8
     },
     {
       "id": "ATIF:KANUN:2920:60",
@@ -1253,7 +1256,7 @@
       "context_sentence": "Şu kadar ki, yükün niteliği, özürü veya gizli ayıbından doğacak zararları düzenleyen hükümlere birinci fıkra uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.96
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:2920:62",
@@ -1274,7 +1277,7 @@
       "context_sentence": "Ancak, taşıyıcının işçileri veya temsilcileri gibi yardımcı kişilerinin meydana getirdiği sınırsız sorumluluk talebine mevzu olan zarar hakkında Borçlar Kanununun 55 inci madde hükümleri saklıdır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.78
+      "llm_type_guven": 0.85
     },
     {
       "id": "ATIF:KANUN:2920:63",
@@ -1436,7 +1439,7 @@
       "context_sentence": "Bu Kanunun 7, 36, 91, 92 ve 94 üncü maddeleri ile 93 üncü maddenin (b), (c), (e) ve (g) bentlerine aykırı davranışta bulunanlar, altı aydan üç yıla kadar hapis cezası ile cezalandırılır",
       "rule_atif_turu": "YAPTIRIM",
       "llm_updated": true,
-      "llm_type_guven": 0.98
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:2920:71",
@@ -1517,7 +1520,7 @@
       "context_sentence": "Bu Kanunun 31 ve 32 nci maddeleri ile 9 uncu maddesinin birinci fıkrası ve 93 üncü maddesinin (a), (d), (f) ve (h) bentlerine aykırı davranışta bulunanlar, iki aydan iki yıla kadar hapis cezası ile cezalandırılır",
       "rule_atif_turu": "YAPTIRIM",
       "llm_updated": true,
-      "llm_type_guven": 0.98
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:2920:75",
@@ -1564,12 +1567,12 @@
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:146:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:146",
-      "target_id": "GENERAL_NON_SPECIFIC",
-      "target_norm_id": "GENERAL_NON_SPECIFIC",
-      "target_is_stub": false,
+      "target_id": "KANUN:2004:MADDE:26",
+      "target_norm_id": "KANUN:2004",
+      "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "GENERAL_NON_SPECIFIC",
+      "resolution_status": "RESOLVED_STUB_LLM",
       "guven": 0.98,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
@@ -1578,7 +1581,7 @@
       "context_sentence": "Sivil hava araçları cebri icra yönünden 2004 sayılı İcra ve İflas Kanununun hükümlerine tabi olup, anılan Kanunun 26 ncı maddesi, bu Kanun bakımından sivil hava araçlarını da kapsar",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Anılan Kanun, 2004 sayılı İcra ve İflas Kanunu'na açıkça gönderme yapıyor."
+      "llm_gerekce": "2004 sayılı İcra ve İflas Kanunu'nun 26. maddesine açık dış atıf vardır."
     },
     {
       "id": "ATIF:KANUN:2920:78",
@@ -1719,7 +1722,7 @@
       "context_sentence": "Gerçek kişilerin veya tüzel kişilerin kurucu ortakları ile temsile yetkili yöneticilerinin; Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, bankacılık, sermaye piyasası ve kaçakçılık mevzuatında tanımlanan ve hapis cezasını gerektiren suçlar ile hırsızlık, yağma, güveni kötüye kullanma, dolandırıcılık, hileli iflâs, para",
       "rule_atif_turu": "TANIM",
       "llm_updated": true,
-      "llm_type_guven": 0.84
+      "llm_type_guven": 0.8
     },
     {
       "id": "ATIF:KANUN:2920:85",

@@ -2,24 +2,24 @@
   "norm_id": "KANUN:4749",
   "file_id": "kanun_4749",
   "stats": {
-    "total_citations": 172,
-    "internal_same_norm": 93,
-    "cross_among_16_norms": 22,
-    "external_stub_citations": 48,
+    "total_citations": 163,
+    "internal_same_norm": 81,
+    "cross_among_16_norms": 23,
+    "external_stub_citations": 50,
     "needs_llm_review": 0,
     "by_type": {
-      "YOLLAMA": 98,
+      "YOLLAMA": 101,
       "ISTISNA": 21,
-      "YETKI": 4,
-      "GECICI_UYGULAMA": 48,
+      "GECICI_UYGULAMA": 39,
+      "YETKI": 1,
       "YAPTIRIM": 1
     },
     "by_status": {
       "RESOLVED": 139,
-      "GENERAL_NON_SPECIFIC": 8,
-      "RESOLVED_STUB": 14,
+      "GENERAL_NON_SPECIFIC": 5,
+      "RESOLVED_STUB": 15,
       "RESOLVED_LLM": 1,
-      "PARTIAL_MADDE_FALLBACK": 10
+      "RESOLVED_STUB_LLM": 3
     },
     "llm_updated_count": 43
   },
@@ -75,7 +75,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.95,
+      "guven": 0.9,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 4,
@@ -83,7 +83,7 @@
       "context_sentence": "Hazine yatırım garantisi: Yap-işlet-devret, yap-işlet ve işletme hakkı devri ve benzeri finansman modelleri kapsamında ilgili kanun hükümlerine dayanan ve bunlarla sınırlı olmak üzere verilen garantileri,",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili kanun ifadesi belirli bir kanun hükmüne yönelik değildir."
+      "llm_gerekce": "“ilgili kanun” ifadesi belirli bir kanun veya maddeye işaret etmemektedir."
     },
     {
       "id": "ATIF:KANUN:4749:4",
@@ -124,7 +124,7 @@
       "context_sentence": "Özel tertip Devlet iç borçlanma senetleri: İlgili yıl bütçe kanunu ve ilgili mevzuat çerçevesinde ihraç edilmiş olan ve karşılığında herhangi bir nakit girişi sağlanmayan Devlet iç borçlanma senetlerini,",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili mevzuat ifadesi genel nitelikte olup tek bir hedefe bağlanamaz."
+      "llm_gerekce": "“ilgili mevzuat” genel nitelikli olup belirli bir normu göstermemektedir."
     },
     {
       "id": "ATIF:KANUN:4749:6",
@@ -206,7 +206,7 @@
       "context_sentence": "İkrazen verilen senetlerden kaynaklanan Hazine alacaklarının ilgili mevzuat çerçevesinde silinmesi halinde bu tutarlar yılı bütçesine ödenek konmak kaydıyla bütçeye gider olarak kaydedilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili mevzuat çerçevesinde ifadesi belirli bir mevzuat hükmüne atıf yapmamaktadır."
+      "llm_gerekce": "“İlgili mevzuat” belirli bir kanun veya maddeye işaret etmiyor."
     },
     {
       "id": "ATIF:KANUN:4749:10",
@@ -247,7 +247,7 @@
       "context_sentence": "İkili işbirliği protokolleri çerçevesinde sağlanan dış finansman ile gerçekleştirilecek projelerin protokol ve finansman anlaşmalarında Kamu İhale Kanunu hükümleri dışında rekabet esasına dayalı olmak kaydıyla farklı ihale usul ve esaslarının uygulanacağının öngörülebilmesi için, Cumhurbaşkanı kararının alınması zorunludur",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_type_guven": 0.91
+      "llm_type_guven": 0.9
     },
     {
       "id": "ATIF:KANUN:4749:12",
@@ -368,7 +368,7 @@
       "context_sentence": "Bu şirketler, 6102 sayılı Kanun, 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanunu ve ilgili diğer mevzuat uyarınca defter tutma ve diğer yükümlülüklerden muaftır",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.96
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:4749:18",
@@ -425,7 +425,7 @@
       "needs_llm_review": false,
       "method": "regex_norm_level",
       "kaynak_sayfa": 11,
-      "raw_match": "22/1/1990 tarihli ve 399 sayılı Kamu İktisadi Teşebbüsleri Personel Rejiminin Düzenlenmesi ve 233 sayılı Kanun Hükmünde Kararnamenin",
+      "raw_match": "22/1/1990 tarihli ve 399 sayılı Kamu İktisadi Teşebbüsleri Personel Rejiminin Düzenlenmesi ve 233 sayılı Kanun Hükmünde Kararnamenin Bazı Maddelerinin Yürürlükten Kaldırılmasına Dair Kanun Hükmünde Kararname",
       "context_sentence": "Bu şirketlere, 18/5/2004 tarihli ve 5174 sayılı Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Kanunu, 8/6/1984 tarihli ve 233 sayılı Kamu İktisadi Teşebbüsleri Hakkında Kanun Hükmünde Kararname ve 22/1/1990 tarihli ve 399 sayılı Kamu İktisadi Teşebbüsleri Personel Rejiminin Düzenlenmesi ve 233 sayılı Kanun Hükmünde Kararnamenin Bazı Mad",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
@@ -450,7 +450,7 @@
       "context_sentence": "Bu madde kapsamında kurulan varlık kiralama şirketlerine ait her türlü taşınmazlar 9/5/2012 tarihli ve 6305 sayılı Afet Sigortaları Kanunu ile ihdas edilen zorunlu deprem sigortasına tabi değildir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.96
+      "llm_type_guven": 0.99
     },
     {
       "id": "ATIF:KANUN:4749:22",
@@ -471,7 +471,7 @@
       "context_sentence": "Bu madde uyarınca yapılacak kiralama işlemleri, 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanununun kira sözleşmelerine ilişkin hükümlerine tabi değildir ve söz konusu işlemler hakkında bu madde uyarınca taraflar arasında düzenlenecek sözleşme hükümleri uygulanır",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.97
+      "llm_type_guven": 0.99
     },
     {
       "id": "ATIF:KANUN:4749:23",
@@ -492,7 +492,7 @@
       "context_sentence": "Bu maddenin birinci fıkrasındaki iş ve işlemler ile Devlet iç borcu, Devlet dış borcu ve nakit yönetimi kapsamında yapılan iş ve işlemler 8/9/1983 tarihli ve 2886 sayılı Devlet İhale Kanunu ile 4734 sayılı Kamu İhale Kanunu hükümlerine tabi değildir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.97
+      "llm_type_guven": 0.99
     },
     {
       "id": "ATIF:KANUN:4749:24",
@@ -513,7 +513,7 @@
       "context_sentence": "Bu maddenin birinci fıkrasındaki iş ve işlemler ile Devlet iç borcu, Devlet dış borcu ve nakit yönetimi kapsamında yapılan iş ve işlemler 8/9/1983 tarihli ve 2886 sayılı Devlet İhale Kanunu ile 4734 sayılı Kamu İhale Kanunu hükümlerine tabi değildir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.97
+      "llm_type_guven": 0.99
     },
     {
       "id": "ATIF:KANUN:4749:25",
@@ -634,7 +634,7 @@
       "context_sentence": "Müsteşarlık tarafından gerçekleştirilen borç üstlenimi tutarları devlet dış borcu olarak kaydedilir ancak 5 inci maddenin birinci fıkrasında belirlenen limite dâhil edilmez",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.84
+      "llm_type_guven": 0.85
     },
     {
       "id": "ATIF:KANUN:4749:31",
@@ -664,8 +664,8 @@
       "target_id": "KANUN:4749:MADDE:2",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
-      "atif_turu": "YETKI",
-      "edge_type": "DELEGATES_TO",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -675,7 +675,7 @@
       "context_sentence": "Avrupa Birliğinden sağlanacak hibeler hariç olmak üzere, Türkiye Cumhuriyeti adına herhangi bir dış finansman kaynağından hibe almaya, bununla ilgili anlaşmaları yapmaya ve bu anlaşmaların esas ve şartlarını belirlemeye, sağlanan bu hibeleri bu Kanunun 2 nci Maddesinde yer alan kurum ve kuruluşlara kullandırmaya Bakan yetkilidir",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_type_guven": 0.91
+      "llm_type_guven": 0.8
     },
     {
       "id": "ATIF:KANUN:4749:33",
@@ -745,8 +745,8 @@
       "target_id": "KANUN:4749:MADDE:2",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
-      "atif_turu": "YETKI",
-      "edge_type": "DELEGATES_TO",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -756,7 +756,7 @@
       "context_sentence": "Hazine garantileri kapsamında yapılan işlemler, dış borcun ikrazı suretiyle kullandırılan kaynaklar ile bu Kanun kapsamında oluşan Hazine alacakları nedeniyle bu Kanunun 2 nci Maddesinde sayılan kuruluşların hesap, bilgi ve belgelerini denetlemeye Müsteşarlık yetkilidir",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.8
     },
     {
       "id": "ATIF:KANUN:4749:37",
@@ -766,8 +766,8 @@
       "target_id": "KANUN:4749:MADDE:2",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
-      "atif_turu": "YETKI",
-      "edge_type": "DELEGATES_TO",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -777,7 +777,7 @@
       "context_sentence": "Bu Kanun hükümlerine göre imzalanan garanti, ikraz ve hibe anlaşmaları kapsamında yapılan işlemler ile bu Kanun kapsamında oluşan Hazine alacakları nedeniyle Kanunun 2 nci maddesinde sayılan kuruluşlardan her türlü bilgi ve belge istemeye Müsteşarlık yetkilidir",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.8
     },
     {
       "id": "ATIF:KANUN:4749:38",
@@ -798,7 +798,7 @@
       "context_sentence": "Malî yıl içinde, türev ürünler dahil olmak üzere, ödenecek Devlet iç ve dış borç anapara ödemeleri ile iç ve dış borçlanma tutarlarını, Hazinenin kısa vadeli nakit ihtiyaçlarını karşılamak amacıyla para piyasalarından yapacağı borçlanma tutarları ile borç verme tutarlarını, dış borcun ikrazı ve ikrazen ihraç edilmiş olan Devlet iç borçlanma senetle",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_gerekce": "Aynı Kanunun 7/A maddesine açık gönderme yapıyor."
+      "llm_gerekce": "Metin açıkça aynı Kanunun 7/A maddesine gönderme yapıyor."
     },
     {
       "id": "ATIF:KANUN:4749:39",
@@ -819,7 +819,7 @@
       "context_sentence": "Bu ödenekler hakkında 10/12/2003 tarihli ve 5018 sayılı Kanunun 21 inci maddesinin üçüncü fıkrası hükmü uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.97
+      "llm_type_guven": 0.99
     },
     {
       "id": "ATIF:KANUN:4749:40",
@@ -860,7 +860,7 @@
       "context_sentence": "Hazine Müsteşarlığı kadrolarında Hazine Uzmanı olarak görev yapanlar, Hazine Müsteşarlığı muhasebe birimlerinde Muhasebe Yetkilisi veya Muhasebe Yetkilisi Yardımcısı olarak görevlendirilebilirler ve bu kapsamdaki görevlendirmelerde 5018 sayılı Kanunun 62 nci maddesinin birinci fıkrasının (b) ve (c) bendi hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.97
+      "llm_type_guven": 0.99
     },
     {
       "id": "ATIF:KANUN:4749:42",
@@ -947,8 +947,8 @@
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:MADDE:16:FIKRA:6",
       "source_madde_id": "KANUN:4749:MADDE:16",
-      "target_id": "KHK:3473",
-      "target_norm_id": "KHK:3473",
+      "target_id": "KANUN:3473",
+      "target_norm_id": "KANUN:3473",
       "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
@@ -957,7 +957,7 @@
       "needs_llm_review": false,
       "method": "regex_norm_level",
       "kaynak_sayfa": 29,
-      "raw_match": "28/9/1988 tarihli ve 3473 sayılı Muhafazasına Lüzum Kalmayan Evrak ve Malzemenin Yok Edilmesi Hakkında Kanun Hükmünde Kararnamenin",
+      "raw_match": "28/9/1988 tarihli ve 3473 sayılı Muhafazasına Lüzum Kalmayan Evrak ve Malzemenin Yok Edilmesi Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabulü Hakkında Kanunda",
       "context_sentence": "Hesaplardan çıkarılan menkul kıymetler, 28/9/1988 tarihli ve 3473 sayılı Muhafazasına Lüzum Kalmayan Evrak ve Malzemenin Yok Edilmesi Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabulü Hakkında Kanunda yer alan sürelere tabi olmaksızın Devlet Arşivleri Genel Müdürlüğüne gönderilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": false
@@ -1085,6 +1085,26 @@
     {
       "id": "ATIF:KANUN:4749:53",
       "source_norm_id": "KANUN:4749",
+      "source_node_id": "KANUN:4749:EK_MADDE:2:FIKRA:2",
+      "source_madde_id": "KANUN:4749:EK_MADDE:2",
+      "target_id": "KANUN:3533",
+      "target_norm_id": "KANUN:3533",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_norm_level",
+      "kaynak_sayfa": 31,
+      "raw_match": "29/6/1938 tarihli ve 3533 sayılı Umumî, Mülhak ve Hususî Bütçelerle İdare Edilen Daireler ve Belediyelerle Sermayesinin Tamamı Devlete veya Belediye veya Hususî İdarelere Aid Daire ve Müesseseler Arasındaki İhtilâfların Tahkim Yol ile Halli Hakkında Kanun",
+      "context_sentence": "Bu fıkra kapsamında yararlanıcılar adına yapılan ödemelerden doğan alacakların tahsilinde, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 3 üncü maddesinin birinci fıkrasının (b) bendi kapsamı dışında kalan kurumlar için 21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun, 5018 sayılı Kanuna ek",
+      "rule_atif_turu": "YOLLAMA",
+      "llm_updated": false
+    },
+    {
+      "id": "ATIF:KANUN:4749:54",
+      "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:EK_MADDE:2:FIKRA:4",
       "source_madde_id": "KANUN:4749:EK_MADDE:2",
       "target_id": "KANUN:5018",
@@ -1101,10 +1121,10 @@
       "context_sentence": "Birinci fıkra kapsamında, 5018 sayılı Kanuna ekli (I) sayılı cetvelde yer alan kurumlarca Ulusal Fon hesaplarına aktarılan ancak kullanılmayan tutarlar, ilgili program kapandıktan sonra genel bütçeye gelir kaydedilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4749:54",
+      "id": "ATIF:KANUN:4749:55",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:EK_MADDE:2:FIKRA:4",
       "source_madde_id": "KANUN:4749:EK_MADDE:2",
@@ -1122,10 +1142,10 @@
       "context_sentence": "Birinci fıkra kapsamında, 5018 sayılı Kanuna ekli (I) sayılı cetvelde yer alan kurumlarca Ulusal Fon hesaplarına aktarılan ancak kullanılmayan tutarlar, ilgili program kapandıktan sonra genel bütçeye gelir kaydedilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4749:55",
+      "id": "ATIF:KANUN:4749:56",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:EK_MADDE:3:FIKRA:1",
       "source_madde_id": "KANUN:4749:EK_MADDE:3",
@@ -1145,7 +1165,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:56",
+      "id": "ATIF:KANUN:4749:57",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:EK_MADDE:3:FIKRA:2",
       "source_madde_id": "KANUN:4749:EK_MADDE:3",
@@ -1165,7 +1185,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:57",
+      "id": "ATIF:KANUN:4749:58",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:EK_MADDE:3:FIKRA:3",
       "source_madde_id": "KANUN:4749:EK_MADDE:3",
@@ -1183,10 +1203,10 @@
       "context_sentence": "Bu madde kapsamında temettü ödemeleri ile kâr aktarımlarının taşınmazların mülkiyetinin Hazineye devri yoluyla yapılması hâlinde 24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanunun 9 uncu maddesi hükmü uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.97
+      "llm_type_guven": 0.99
     },
     {
-      "id": "ATIF:KANUN:4749:58",
+      "id": "ATIF:KANUN:4749:59",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:EK_MADDE:4:FIKRA:1",
       "source_madde_id": "KANUN:4749:EK_MADDE:4",
@@ -1206,7 +1226,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:59",
+      "id": "ATIF:KANUN:4749:60",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:EK_MADDE:4:FIKRA:1",
       "source_madde_id": "KANUN:4749:EK_MADDE:4",
@@ -1220,13 +1240,13 @@
       "needs_llm_review": false,
       "method": "regex_norm_level",
       "kaynak_sayfa": 32,
-      "raw_match": "19/8/2016 tarihli ve 6741 sayılı Türkiye Varlık Fonu Yönetimi Anonim Şirketi Kurulması ile Bazı Kanunlarda",
+      "raw_match": "19/8/2016 tarihli ve 6741 sayılı Türkiye Varlık Fonu Yönetimi Anonim Şirketi Kurulması ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun",
       "context_sentence": "19/8/2016 tarihli ve 6741 sayılı Türkiye Varlık Fonu Yönetimi Anonim Şirketi Kurulması ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun ile kurulmasına karar verilen Türkiye Varlık Fonu Yönetimi Anonim Şirketi, Türkiye Varlık Fonu ile sermayesinin yüzde ellisinden fazlası kamuya ait olmak kaydıyla 6741 sayılı Kanunun 4 üncü maddesi ve sair mev",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:60",
+      "id": "ATIF:KANUN:4749:61",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:EK_MADDE:4:FIKRA:2",
       "source_madde_id": "KANUN:4749:EK_MADDE:4",
@@ -1246,7 +1266,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:61",
+      "id": "ATIF:KANUN:4749:62",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:EK_MADDE:5:FIKRA:1",
       "source_madde_id": "KANUN:4749:EK_MADDE:5",
@@ -1266,7 +1286,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:62",
+      "id": "ATIF:KANUN:4749:63",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:EK_MADDE:6:FIKRA:1",
       "source_madde_id": "KANUN:4749:EK_MADDE:6",
@@ -1284,10 +1304,10 @@
       "context_sentence": "Bu madde kapsamında tahsis edilen kredilerle ilgili olarak krediyi tahsis eden kuruluş hakkında bu Kanunun 14 üncü maddesinin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.99
     },
     {
-      "id": "ATIF:KANUN:4749:63",
+      "id": "ATIF:KANUN:4749:64",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:EK_MADDE:6:FIKRA:1",
       "source_madde_id": "KANUN:4749:EK_MADDE:6",
@@ -1305,28 +1325,7 @@
       "context_sentence": "Bu madde kapsamında tahsis edilen kredilerle ilgili olarak krediyi tahsis eden kuruluş hakkında bu Kanunun 14 üncü maddesinin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
-    },
-    {
-      "id": "ATIF:KANUN:4749:64",
-      "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:EK_MADDE:6:FIKRA:1",
-      "source_madde_id": "KANUN:4749:EK_MADDE:6",
-      "target_id": "KANUN:4749:EK_MADDE:6",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
-      "atif_turu": "ISTISNA",
-      "edge_type": "EXCEPTS",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 33,
-      "raw_match": "altıncı fıkralarının",
-      "context_sentence": "Bu madde kapsamında tahsis edilen kredilerle ilgili olarak krediyi tahsis eden kuruluş hakkında bu Kanunun 14 üncü maddesinin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
-      "rule_atif_turu": "ISTISNA",
-      "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.97
     },
     {
       "id": "ATIF:KANUN:4749:65",
@@ -1548,7 +1547,7 @@
       "context_sentence": "29.3.2003 tarihli ve 4833 sayılı 2003 Mali Yılı Bütçe Kanununun 26 ncı maddesinin (h) fıkrasındaki tutarı iki katına kadar artırmaya Bakanlar Kurulu yetkilidir",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.92
     },
     {
       "id": "ATIF:KANUN:4749:76",
@@ -1593,26 +1592,6 @@
     {
       "id": "ATIF:KANUN:4749:78",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:GECICI_MADDE:8:FIKRA:3",
-      "source_madde_id": "KANUN:4749:GECICI_MADDE:8",
-      "target_id": "KANUN:4749:GECICI_MADDE:8",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 36,
-      "raw_match": "altıncı fıkralarının",
-      "context_sentence": "Bu Kanunun 14 üncü maddesinin beşinci ve altıncı fıkralarının genel bütçe kapsamındaki kamu idareleri ile Yükseköğretim Kurulu, üniversiteler ve yüksek teknoloji enstitülerine ilişkin hükümleri bu madde kapsamındaki krediler için uygulanmaz",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4749:79",
-      "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:9:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:9",
       "target_id": "KANUN:4749:MADDE:14",
@@ -1631,27 +1610,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:80",
-      "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:GECICI_MADDE:9:FIKRA:1",
-      "source_madde_id": "KANUN:4749:GECICI_MADDE:9",
-      "target_id": "KANUN:4749:GECICI_MADDE:9",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 37,
-      "raw_match": "onuncu fıkrası",
-      "context_sentence": "Bu maddenin yürürlüğe girmesinden önce, Müsteşarlıkça bu Kanun uyarınca borçlu veya garantör sıfatıyla herhangi bir dış finansman veya türev ürüne ilişkin olarak başlatılan işlemler kapsamında, ilgili anlaşmaların veya daha önce imzalanmış anlaşmaları tadil eden anlaşmaların imzalanmasından önce veya imzalanan anlaşmaların yürürlüğe girmesini sağla",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4749:81",
+      "id": "ATIF:KANUN:4749:79",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:10:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:10",
@@ -1671,7 +1630,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:82",
+      "id": "ATIF:KANUN:4749:80",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:10:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:10",
@@ -1689,30 +1648,10 @@
       "context_sentence": "Bu maddeye istinaden sağlanacak krediler hakkında, 14 üncü maddenin beşinci ve altıncı fıkralarının 10/12/2003 tarihli ve 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kamu idarelerine ilişkin hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.97
     },
     {
-      "id": "ATIF:KANUN:4749:83",
-      "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:GECICI_MADDE:10:FIKRA:1",
-      "source_madde_id": "KANUN:4749:GECICI_MADDE:10",
-      "target_id": "KANUN:4749:GECICI_MADDE:10",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 37,
-      "raw_match": "altıncı fıkralarının",
-      "context_sentence": "Bu maddeye istinaden sağlanacak krediler hakkında, 14 üncü maddenin beşinci ve altıncı fıkralarının 10/12/2003 tarihli ve 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kamu idarelerine ilişkin hükümleri uygulanmaz",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4749:84",
+      "id": "ATIF:KANUN:4749:81",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:11:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:11",
@@ -1732,7 +1671,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:85",
+      "id": "ATIF:KANUN:4749:82",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:11:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:11",
@@ -1752,7 +1691,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:86",
+      "id": "ATIF:KANUN:4749:83",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:11:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:11",
@@ -1770,30 +1709,10 @@
       "context_sentence": "Bu şekilde tahsis edilmiş kredi tutarları ile ilgili olarak krediyi tahsis eden kuruluş hakkında 14 üncü maddenin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.97
     },
     {
-      "id": "ATIF:KANUN:4749:87",
-      "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:GECICI_MADDE:11:FIKRA:1",
-      "source_madde_id": "KANUN:4749:GECICI_MADDE:11",
-      "target_id": "KANUN:4749:GECICI_MADDE:11",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 37,
-      "raw_match": "altıncı fıkralarının",
-      "context_sentence": "Bu şekilde tahsis edilmiş kredi tutarları ile ilgili olarak krediyi tahsis eden kuruluş hakkında 14 üncü maddenin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4749:88",
+      "id": "ATIF:KANUN:4749:84",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:12:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:12",
@@ -1813,7 +1732,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:89",
+      "id": "ATIF:KANUN:4749:85",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:12:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:12",
@@ -1833,7 +1752,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:90",
+      "id": "ATIF:KANUN:4749:86",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:12:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:12",
@@ -1851,30 +1770,10 @@
       "context_sentence": "Bu maddeye istinaden kullandırılacak krediler ile ilgili olarak krediyi tahsis eden kuruluş hakkında, 14 üncü maddenin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.97
     },
     {
-      "id": "ATIF:KANUN:4749:91",
-      "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:GECICI_MADDE:12:FIKRA:1",
-      "source_madde_id": "KANUN:4749:GECICI_MADDE:12",
-      "target_id": "KANUN:4749:GECICI_MADDE:12",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 38,
-      "raw_match": "altıncı fıkralarının",
-      "context_sentence": "Bu maddeye istinaden kullandırılacak krediler ile ilgili olarak krediyi tahsis eden kuruluş hakkında, 14 üncü maddenin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4749:92",
+      "id": "ATIF:KANUN:4749:87",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:12:FIKRA:2",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:12",
@@ -1894,7 +1793,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:93",
+      "id": "ATIF:KANUN:4749:88",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:13:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:13",
@@ -1914,7 +1813,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:94",
+      "id": "ATIF:KANUN:4749:89",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:13:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:13",
@@ -1932,30 +1831,10 @@
       "context_sentence": "Bu maddeye istinaden sağlanacak krediler ile ilgili olarak krediyi tahsis eden kuruluş hakkında, 14 üncü maddenin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.97
     },
     {
-      "id": "ATIF:KANUN:4749:95",
-      "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:GECICI_MADDE:13:FIKRA:1",
-      "source_madde_id": "KANUN:4749:GECICI_MADDE:13",
-      "target_id": "KANUN:4749:GECICI_MADDE:13",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 38,
-      "raw_match": "altıncı fıkralarının",
-      "context_sentence": "Bu maddeye istinaden sağlanacak krediler ile ilgili olarak krediyi tahsis eden kuruluş hakkında, 14 üncü maddenin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4749:96",
+      "id": "ATIF:KANUN:4749:90",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:14:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:14",
@@ -1975,7 +1854,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:97",
+      "id": "ATIF:KANUN:4749:91",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:15:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:15",
@@ -1995,7 +1874,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:98",
+      "id": "ATIF:KANUN:4749:92",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:15:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:15",
@@ -2015,7 +1894,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:99",
+      "id": "ATIF:KANUN:4749:93",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:15:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:15",
@@ -2035,7 +1914,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:100",
+      "id": "ATIF:KANUN:4749:94",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:17:FIKRA:2",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:17",
@@ -2053,10 +1932,10 @@
       "context_sentence": "Tasarruf Mevduatı Sigorta Fonu, 19/10/2005 tarihli ve 5411 sayılı Bankacılık Kanununun 130 uncu maddesinde sayılan gelirlerinden oluşan ve sigorta rezervi olarak tutulanlar hariç olmak üzere, faaliyet izni kaldırılan veya yönetimi ve denetimi kendisine devredilen bankaların her türlü mal, hak ve alacaklarından elde ettiği veya edeceği nakdi gelirle",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.8
+      "llm_type_guven": 0.84
     },
     {
-      "id": "ATIF:KANUN:4749:101",
+      "id": "ATIF:KANUN:4749:95",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:18:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:18",
@@ -2076,7 +1955,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:102",
+      "id": "ATIF:KANUN:4749:96",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:18:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:18",
@@ -2096,7 +1975,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:103",
+      "id": "ATIF:KANUN:4749:97",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:20:FIKRA:2",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:20",
@@ -2114,10 +1993,10 @@
       "context_sentence": "Nakit kaynak aktarılarak ve/veya özel tertip Devlet iç borçlanma senedi ihraç edilerek Müsteşarlığın destek sağladığı kredi garantisi veren kredi garanti kurumlarında bankaların sahip oldukları paylarla ilgili olarak, 19/10/2005 tarihli ve 5411 sayılı Bankacılık Kanununun 25 inci, 48 inci, 49 uncu, 50 nci, 53 üncü, 54 üncü, ve 56 ncı maddeleri uygu",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.96
     },
     {
-      "id": "ATIF:KANUN:4749:104",
+      "id": "ATIF:KANUN:4749:98",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:20:FIKRA:3",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:20",
@@ -2137,7 +2016,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:105",
+      "id": "ATIF:KANUN:4749:99",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:22:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:22",
@@ -2157,7 +2036,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:106",
+      "id": "ATIF:KANUN:4749:100",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:25:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:25",
@@ -2175,10 +2054,10 @@
       "context_sentence": "Bu madde ile geçici 24 üncü madde kapsamında tahsis edilen kredilerle ilgili olarak krediyi tahsis eden kuruluş hakkında 14 üncü maddenin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.82
     },
     {
-      "id": "ATIF:KANUN:4749:107",
+      "id": "ATIF:KANUN:4749:101",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:25:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:25",
@@ -2198,7 +2077,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:108",
+      "id": "ATIF:KANUN:4749:102",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:25:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:25",
@@ -2216,40 +2095,20 @@
       "context_sentence": "Bu madde ile geçici 24 üncü madde kapsamında tahsis edilen kredilerle ilgili olarak krediyi tahsis eden kuruluş hakkında 14 üncü maddenin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.97
     },
     {
-      "id": "ATIF:KANUN:4749:109",
-      "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:GECICI_MADDE:25:FIKRA:1",
-      "source_madde_id": "KANUN:4749:GECICI_MADDE:25",
-      "target_id": "KANUN:4749:GECICI_MADDE:25",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 42,
-      "raw_match": "altıncı fıkralarının",
-      "context_sentence": "Bu madde ile geçici 24 üncü madde kapsamında tahsis edilen kredilerle ilgili olarak krediyi tahsis eden kuruluş hakkında 14 üncü maddenin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4749:110",
+      "id": "ATIF:KANUN:4749:103",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:28:FIKRA:2",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:28",
-      "target_id": "KANUN:4749:GECICI_MADDE:3",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
+      "target_id": "KANUN:4603:GECICI_MADDE:3",
+      "target_norm_id": "KANUN:4603",
+      "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED",
-      "guven": 0.95,
+      "resolution_status": "RESOLVED_STUB",
+      "guven": 0.9,
       "needs_llm_review": false,
       "method": "regex_single_madde",
       "kaynak_sayfa": 43,
@@ -2259,27 +2118,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:111",
-      "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:GECICI_MADDE:28:FIKRA:2",
-      "source_madde_id": "KANUN:4749:GECICI_MADDE:28",
-      "target_id": "KANUN:4749:GECICI_MADDE:28:FIKRA:1",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "RESOLVED",
-      "guven": 0.95,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 43,
-      "raw_match": "birinci fıkra",
-      "context_sentence": "Müsteşarlık, Tasfiye Halinde Türkiye Emlak Bankası A.Ş.’nin 15/11/2000 tarihli ve 4603 sayılı Türkiye Cumhuriyeti Ziraat Bankası, Türkiye Halk Bankası Anonim Şirketi ve Türkiye Emlak Bankası Anonim Şirketi Hakkında Kanunun geçici 3 üncü maddesi kapsamında Müsteşarlığa olan ve diğer Hazine alacağı kapsamında izlenen borçlarını birinci fıkra çerçeves",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4749:112",
+      "id": "ATIF:KANUN:4749:104",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:28:FIKRA:3",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:28",
@@ -2299,7 +2138,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:113",
+      "id": "ATIF:KANUN:4749:105",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:29:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:29",
@@ -2319,7 +2158,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:114",
+      "id": "ATIF:KANUN:4749:106",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:30:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:30",
@@ -2339,7 +2178,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:115",
+      "id": "ATIF:KANUN:4749:107",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:30:FIKRA:2",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:30",
@@ -2359,7 +2198,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:116",
+      "id": "ATIF:KANUN:4749:108",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:30:FIKRA:2",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:30",
@@ -2379,7 +2218,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:117",
+      "id": "ATIF:KANUN:4749:109",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:31:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:31",
@@ -2399,7 +2238,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:118",
+      "id": "ATIF:KANUN:4749:110",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:32:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:32",
@@ -2419,7 +2258,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:119",
+      "id": "ATIF:KANUN:4749:111",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:32:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:32",
@@ -2439,7 +2278,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:120",
+      "id": "ATIF:KANUN:4749:112",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:33:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:33",
@@ -2449,7 +2288,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.9,
+      "guven": 0.95,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 44,
@@ -2457,10 +2296,10 @@
       "context_sentence": "Türkiye Deprem Rehabilitasyon ve Yeniden Yapılandırma Yardım Programı (TERRA) kapsamında Avrupa Yatırım Bankası ile 9/2/2000, 6/11/2000 ve 2/4/2003 tarihlerinde imzalanan dış kredi anlaşmaları çerçevesinde mahalli idarelere dış borcun ikrazı yoluyla kullandırılan kredilerden doğan vadesi geçmiş ve vadesi gelecek Hazine alacakları ile anılan kuruluş",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel ifade."
+      "llm_gerekce": "“İlgili kanunlar” ifadesi tek bir kanun veya maddeyi belirtmiyor."
     },
     {
-      "id": "ATIF:KANUN:4749:121",
+      "id": "ATIF:KANUN:4749:113",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:34:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:34",
@@ -2480,7 +2319,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:122",
+      "id": "ATIF:KANUN:4749:114",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:35:FIKRA:3",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:35",
@@ -2500,7 +2339,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:123",
+      "id": "ATIF:KANUN:4749:115",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:35:FIKRA:5",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:35",
@@ -2520,16 +2359,16 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:124",
+      "id": "ATIF:KANUN:4749:116",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:35:FIKRA:5",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:35",
-      "target_id": "GENERAL_NON_SPECIFIC",
-      "target_norm_id": "GENERAL_NON_SPECIFIC",
-      "target_is_stub": false,
+      "target_id": "KANUN:6183",
+      "target_norm_id": "KANUN:6183",
+      "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "GENERAL_NON_SPECIFIC",
+      "resolution_status": "RESOLVED_STUB_LLM",
       "guven": 0.95,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
@@ -2538,10 +2377,10 @@
       "context_sentence": "Haksız olarak verildiği tespit edilen destek tutarı, bankaya ödendiği tarihten tahsil edildiği tarihe kadar 6183 sayılı Kanunun 51 inci maddesine göre hesaplanacak gecikme zammıyla birlikte anılan Kanun hükümlerine göre tahsil edilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "6183 sayılı Kanuna dış gönderme yapıyor."
+      "llm_gerekce": "“Anılan Kanun” 6183 sayılı Kanuna gönderme yapıyor."
     },
     {
-      "id": "ATIF:KANUN:4749:125",
+      "id": "ATIF:KANUN:4749:117",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:36:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:36",
@@ -2561,7 +2400,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:126",
+      "id": "ATIF:KANUN:4749:118",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -2581,7 +2420,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:127",
+      "id": "ATIF:KANUN:4749:119",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:4",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -2601,7 +2440,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:128",
+      "id": "ATIF:KANUN:4749:120",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:4",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -2621,7 +2460,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:129",
+      "id": "ATIF:KANUN:4749:121",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:4",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -2641,17 +2480,17 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:130",
+      "id": "ATIF:KANUN:4749:122",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:4",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
-      "target_id": "GENERAL_NON_SPECIFIC",
-      "target_norm_id": "GENERAL_NON_SPECIFIC",
-      "target_is_stub": false,
+      "target_id": "KANUN:6183:MADDE:51",
+      "target_norm_id": "KANUN:6183",
+      "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.95,
+      "resolution_status": "RESOLVED_STUB_LLM",
+      "guven": 0.96,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 46,
@@ -2659,10 +2498,10 @@
       "context_sentence": "Geri ödemelerin, finansmanı sağlayan bankalarca tam ve zamanında yapılmaması durumunda, katkı geri ödemeleri, 6183 sayılı Kanunun 51 inci maddesine göre hesaplanacak gecikme zammıyla birlikte anılan Kanun hükümlerine göre finansmanı sağlayan bankadan ilgili vergi dairesince tahsil edilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "6183 sayılı Kanuna dış gönderme yapıyor."
+      "llm_gerekce": "Anılan Kanun, 6183 sayılı Kanunun 51 inci maddesine yapılan açık göndermedir."
     },
     {
-      "id": "ATIF:KANUN:4749:131",
+      "id": "ATIF:KANUN:4749:123",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:4",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -2682,7 +2521,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:132",
+      "id": "ATIF:KANUN:4749:124",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:5",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -2702,7 +2541,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:133",
+      "id": "ATIF:KANUN:4749:125",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:6",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -2722,7 +2561,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:134",
+      "id": "ATIF:KANUN:4749:126",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:6",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -2742,7 +2581,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:135",
+      "id": "ATIF:KANUN:4749:127",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:6",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -2762,7 +2601,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:136",
+      "id": "ATIF:KANUN:4749:128",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:9",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -2782,7 +2621,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:137",
+      "id": "ATIF:KANUN:4749:129",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:38:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:38",
@@ -2802,7 +2641,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:138",
+      "id": "ATIF:KANUN:4749:130",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:39:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:39",
@@ -2822,7 +2661,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:139",
+      "id": "ATIF:KANUN:4749:131",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:39:FIKRA:1",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:39",
@@ -2840,30 +2679,10 @@
       "context_sentence": "Bu madde kapsamında tahsis edilen krediyle ilgili olarak krediyi tahsis eden kuruluş hakkında 14 üncü maddenin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.97
     },
     {
-      "id": "ATIF:KANUN:4749:140",
-      "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:GECICI_MADDE:39:FIKRA:1",
-      "source_madde_id": "KANUN:4749:GECICI_MADDE:39",
-      "target_id": "KANUN:4749:GECICI_MADDE:39",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 49,
-      "raw_match": "altıncı fıkralarının",
-      "context_sentence": "Bu madde kapsamında tahsis edilen krediyle ilgili olarak krediyi tahsis eden kuruluş hakkında 14 üncü maddenin beşinci ve altıncı fıkralarının 5018 sayılı Kanunun eki (I) sayılı cetvelde yer alan kuruluşlara ilişkin hükümleri uygulanmaz",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4749:141",
+      "id": "ATIF:KANUN:4749:132",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:MADDE:13:FIKRA:2:BENT:D",
       "source_madde_id": "KANUN:4749:MADDE:13",
@@ -2883,10 +2702,10 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:142",
+      "id": "ATIF:KANUN:4749:133",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:A",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:A",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:4:FIKRA:5",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -2903,10 +2722,10 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:143",
+      "id": "ATIF:KANUN:4749:134",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:B",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:B",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:7:FIKRA:4",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -2923,10 +2742,10 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:144",
+      "id": "ATIF:KANUN:4749:135",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:C",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:C",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:8:FIKRA:3",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -2943,10 +2762,10 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:145",
+      "id": "ATIF:KANUN:4749:136",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:Ç",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:Ç",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:8:FIKRA:5",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -2963,10 +2782,10 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:146",
+      "id": "ATIF:KANUN:4749:137",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:D",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:D",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:8:FIKRA:6",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -2983,10 +2802,10 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:147",
+      "id": "ATIF:KANUN:4749:138",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:E",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:E",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:8:FIKRA:10",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -3003,10 +2822,10 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:148",
+      "id": "ATIF:KANUN:4749:139",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:F",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:F",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:11:FIKRA:4",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -3023,10 +2842,10 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:149",
+      "id": "ATIF:KANUN:4749:140",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:F",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:F",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:8:FIKRA:5",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -3043,10 +2862,10 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:150",
+      "id": "ATIF:KANUN:4749:141",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:G",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:G",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:11:FIKRA:9",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -3064,10 +2883,10 @@
       "llm_type_guven": 0.8
     },
     {
-      "id": "ATIF:KANUN:4749:151",
+      "id": "ATIF:KANUN:4749:142",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:H",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:H",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:11:FIKRA:7",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -3084,10 +2903,10 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:152",
+      "id": "ATIF:KANUN:4749:143",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:H",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:H",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "GENERAL_NON_SPECIFIC",
       "target_norm_id": "GENERAL_NON_SPECIFIC",
       "target_is_stub": false,
@@ -3102,13 +2921,13 @@
       "context_sentence": "11 inci maddesinin yedinci fıkrası gereğince oluşturulacak Dış Borç Ödeme Hesabının ihdasında ve işletilmesinde ilgili mevzuat ve anlaşmalarda belirlenen esaslara uyulmaması,",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel mevzuat ifadesidir."
+      "llm_gerekce": "İlgili mevzuat ve anlaşmalar ifadesi belirli bir kanun veya maddeye işaret etmemektedir."
     },
     {
-      "id": "ATIF:KANUN:4749:153",
+      "id": "ATIF:KANUN:4749:144",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:I",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:I",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:14:FIKRA:4",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -3123,13 +2942,13 @@
       "context_sentence": "14 üncü maddesinin dördüncü fıkrası gereğince istenecek her türlü bilgi ve belgenin belirlenen usul ve esaslar çerçevesinde verilmemesi,",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_type_guven": 0.86
+      "llm_type_guven": 0.8
     },
     {
-      "id": "ATIF:KANUN:4749:154",
+      "id": "ATIF:KANUN:4749:145",
       "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:İ",
-      "source_madde_id": "KANUN:4749:MADDE:14",
+      "source_node_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:İ",
+      "source_madde_id": "KANUN:4749:MADDE:14/A",
       "target_id": "KANUN:4749:MADDE:14:FIKRA:6",
       "target_norm_id": "KANUN:4749",
       "target_is_stub": false,
@@ -3146,7 +2965,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:155",
+      "id": "ATIF:KANUN:4749:146",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:MADDE:17:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:4749:MADDE:17",
@@ -3166,7 +2985,28 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:156",
+      "id": "ATIF:KANUN:4749:147",
+      "source_norm_id": "KANUN:4749",
+      "source_node_id": "KANUN:4749:MADDE:17:FIKRA:1:BENT:B",
+      "source_madde_id": "KANUN:4749:MADDE:17",
+      "target_id": "KANUN:244",
+      "target_norm_id": "KANUN:244",
+      "target_is_stub": false,
+      "atif_turu": "ISTISNA",
+      "edge_type": "EXCEPTS",
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
+      "needs_llm_review": false,
+      "method": "regex_norm_level",
+      "kaynak_sayfa": 29,
+      "raw_match": "31/5/1963 tarihli ve 244 sayılı Milletlerarası Andlaşmaların Yapılması, Yürürlüğü ve Yayımlanması ile Bazı Andlaşmaların Yapılması İçin Bakanlar Kuruluna Yetki Verilmesi Hakkında Kanun",
+      "context_sentence": "5.5.1969 tarihli ve 1173 sayılı Milletlerarası Münasebetlerin Yürütülmesi ve Koordinasyonu Hakkında Kanun ile 31/5/1963 tarihli ve 244 sayılı Milletlerarası Andlaşmaların Yapılması, Yürürlüğü ve Yayımlanması ile Bazı Andlaşmaların Yapılması İçin Bakanlar Kuruluna Yetki Verilmesi Hakkında Kanun ile ilgili yılı bütçe kanunlarının bu Kanuna aykırı hük",
+      "rule_atif_turu": "ISTISNA",
+      "llm_updated": true,
+      "llm_type_guven": 0.9
+    },
+    {
+      "id": "ATIF:KANUN:4749:148",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:MADDE:17:FIKRA:2:BENT:2",
       "source_madde_id": "KANUN:4749:MADDE:17",
@@ -3186,7 +3026,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:157",
+      "id": "ATIF:KANUN:4749:149",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:3:BENT:A",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -3206,7 +3046,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:158",
+      "id": "ATIF:KANUN:4749:150",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:3:BENT:C",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -3226,7 +3066,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:159",
+      "id": "ATIF:KANUN:4749:151",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:3:BENT:C",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -3246,7 +3086,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:160",
+      "id": "ATIF:KANUN:4749:152",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:8:BENT:A",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -3264,10 +3104,10 @@
       "context_sentence": "Sağlanacak finansman konusu konuta ilişkin düzenlenen değerleme raporunun yanlış veya gerçeğe aykırı olması halinde, raporu düzenleyen gayrimenkul değerleme uzmanı ve/veya gayrimenkul değerleme kuruluşu hakkında, 6/12/2012 tarihli ve 6362 sayılı Sermaye Piyasası Kanununun 76 ncı maddesinin onuncu fıkrası uyarınca verilecek idari para cezası tutarla",
       "rule_atif_turu": "YAPTIRIM",
       "llm_updated": true,
-      "llm_type_guven": 0.97
+      "llm_type_guven": 0.98
     },
     {
-      "id": "ATIF:KANUN:4749:161",
+      "id": "ATIF:KANUN:4749:153",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:8:BENT:B",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -3287,17 +3127,17 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:162",
+      "id": "ATIF:KANUN:4749:154",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:8:BENT:B",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
-      "target_id": "GENERAL_NON_SPECIFIC",
-      "target_norm_id": "GENERAL_NON_SPECIFIC",
-      "target_is_stub": false,
+      "target_id": "KANUN:6183:MADDE:51",
+      "target_norm_id": "KANUN:6183",
+      "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.95,
+      "resolution_status": "RESOLVED_STUB_LLM",
+      "guven": 0.96,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 48,
@@ -3305,10 +3145,10 @@
       "context_sentence": "Haksız olarak verildiği tespit edilen katkı tutarı 6183 sayılı Kanunun 51 inci maddesine göre hesaplanacak gecikme zammıyla birlikte anılan Kanun hükümlerine göre finansmanı sağlayan bankadan ilgili vergi dairesince tahsil edilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "6183 sayılı Kanun'a açık gönderme vardır; norm listesinde yer almadığından dış stub yapıldı."
+      "llm_gerekce": "Anılan Kanun, 6183 sayılı Kanunun 51 inci maddesine yapılan açık göndermedir."
     },
     {
-      "id": "ATIF:KANUN:4749:163",
+      "id": "ATIF:KANUN:4749:155",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:8:BENT:C",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -3328,7 +3168,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:164",
+      "id": "ATIF:KANUN:4749:156",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:GECICI_MADDE:37:FIKRA:8:BENT:C",
       "source_madde_id": "KANUN:4749:GECICI_MADDE:37",
@@ -3348,7 +3188,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:165",
+      "id": "ATIF:KANUN:4749:157",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:MADDE:18:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4749:MADDE:18",
@@ -3368,7 +3208,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:166",
+      "id": "ATIF:KANUN:4749:158",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:MADDE:18:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4749:MADDE:18",
@@ -3388,7 +3228,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:167",
+      "id": "ATIF:KANUN:4749:159",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:MADDE:18:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4749:MADDE:18",
@@ -3408,7 +3248,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:168",
+      "id": "ATIF:KANUN:4749:160",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:MADDE:18:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4749:MADDE:18",
@@ -3428,7 +3268,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:169",
+      "id": "ATIF:KANUN:4749:161",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:MADDE:18:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4749:MADDE:18",
@@ -3448,7 +3288,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:170",
+      "id": "ATIF:KANUN:4749:162",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:MADDE:18:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4749:MADDE:18",
@@ -3468,27 +3308,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4749:171",
-      "source_norm_id": "KANUN:4749",
-      "source_node_id": "KANUN:4749:MADDE:18:FIKRA:1:BENT:A",
-      "source_madde_id": "KANUN:4749:MADDE:18",
-      "target_id": "KANUN:4749:MADDE:18",
-      "target_norm_id": "KANUN:4749",
-      "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 50,
-      "raw_match": "dördüncü fıkraları",
-      "context_sentence": "5 inci Maddesi, 6 ncı Maddesinin birinci, üçüncü ve dördüncü fıkraları, 8 inci Maddenin üçüncü ve dördüncü fıkraları, 9 uncu Maddesinin ikinci fıkrası, 13 üncü Maddesi ile 14 üncü Maddesinin beşinci, altıncı, onüçüncü ve onaltıncı fıkraları1.1.2003 tarihinde,",
-      "rule_atif_turu": "YOLLAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4749:172",
+      "id": "ATIF:KANUN:4749:163",
       "source_norm_id": "KANUN:4749",
       "source_node_id": "KANUN:4749:MADDE:18:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:4749:MADDE:18",

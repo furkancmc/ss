@@ -2,27 +2,27 @@
   "norm_id": "KANUN:4734",
   "file_id": "kanun_4734",
   "stats": {
-    "total_citations": 189,
-    "internal_same_norm": 139,
+    "total_citations": 181,
+    "internal_same_norm": 137,
     "cross_among_16_norms": 10,
-    "external_stub_citations": 36,
+    "external_stub_citations": 30,
     "needs_llm_review": 0,
     "by_type": {
-      "ISTISNA": 23,
-      "YOLLAMA": 137,
-      "YETKI": 3,
-      "YAPTIRIM": 2,
-      "GECICI_UYGULAMA": 24
+      "ISTISNA": 21,
+      "YOLLAMA": 133,
+      "YETKI": 2,
+      "YAPTIRIM": 3,
+      "GECICI_UYGULAMA": 22
     },
     "by_status": {
-      "RESOLVED": 160,
-      "RESOLVED_STUB": 19,
+      "RESOLVED": 163,
       "PARTIAL_FIKRA_FALLBACK": 1,
-      "PARTIAL_MADDE_FALLBACK": 5,
+      "PARTIAL_MADDE_FALLBACK": 2,
       "RESOLVED_LLM": 1,
+      "RESOLVED_STUB": 11,
       "GENERAL_NON_SPECIFIC": 3
     },
-    "llm_updated_count": 53
+    "llm_updated_count": 52
   },
   "citations": [
     {
@@ -65,30 +65,10 @@
       "context_sentence": "Ancak, Tasarruf Mevduatı Sigorta Fonu ve bu Fonun hisselerine kısmen ya da tamamen sahip olduğu bankalar, 4603 sayılı Kanun kapsamındaki bankalar ve bu bankaların doğrudan veya dolaylı olarak birlikte ya da ayrı ayrı sermayesinin yarısından fazlasına sahip bulundukları şirketler ( (e) bendinde belirtilen yapım ihaleleri hariç) 4603 sayılı Kanun kap",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.75
+      "llm_type_guven": 0.85
     },
     {
       "id": "ATIF:KANUN:4734:3",
-      "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:MADDE:4:FIKRA:30",
-      "source_madde_id": "KANUN:4734:MADDE:4",
-      "target_id": "KANUN:5226:MADDE:22",
-      "target_norm_id": "KANUN:5226",
-      "target_is_stub": true,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED_STUB",
-      "guven": 0.9,
-      "needs_llm_review": false,
-      "method": "regex_single_madde",
-      "kaynak_sayfa": 8,
-      "raw_match": "22 nci maddesiyle",
-      "context_sentence": "Kurum: Kamu İhale Kurumunu, 14/7/2004 tarihli ve 5226 sayılı Kanunun 22 nci maddesiyle bu maddede yer alan “Röleve Projesi”, “Restorasyon projesi” ve “Restitüsyon Projesi” tanımları, madde metninden çıkartılmıştır",
-      "rule_atif_turu": "YOLLAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4734:4",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:5:FIKRA:4",
       "source_madde_id": "KANUN:4734:MADDE:5",
@@ -108,7 +88,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:5",
+      "id": "ATIF:KANUN:4734:4",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:8:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:8",
@@ -128,7 +108,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:6",
+      "id": "ATIF:KANUN:4734:5",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:8:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:8",
@@ -148,7 +128,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:7",
+      "id": "ATIF:KANUN:4734:6",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:10:FIKRA:4",
       "source_madde_id": "KANUN:4734:MADDE:10",
@@ -168,35 +148,15 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:8",
-      "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:MADDE:10:FIKRA:4",
-      "source_madde_id": "KANUN:4734:MADDE:10",
-      "target_id": "KANUN:6676:MADDE:17",
-      "target_norm_id": "KANUN:6676",
-      "target_is_stub": true,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED_STUB",
-      "guven": 0.9,
-      "needs_llm_review": false,
-      "method": "regex_single_madde",
-      "kaynak_sayfa": 13,
-      "raw_match": "17 nci maddesiyle",
-      "context_sentence": "Bu belge sahiplerinin kuracakları veya ortak olacakları tüzel kişilerin ihaleye girebilmesinde en az bir yıldır tüzel kişiliğin yarısından fazla hissesine sahip olması ve bu sürede bu Kanuna göre yapılacak ihalelere ilişkin sözleşmelerin yürütülmesi konusunda temsile ve yönetime yetkili olması, bu şartların her ihalede aranması ve 16/2/2016 tarihli",
-      "rule_atif_turu": "YOLLAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4734:9",
+      "id": "ATIF:KANUN:4734:7",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:10:FIKRA:6",
       "source_madde_id": "KANUN:4734:MADDE:10",
       "target_id": "KANUN:4734:MADDE:10:FIKRA:4",
       "target_norm_id": "KANUN:4734",
       "target_is_stub": false,
-      "atif_turu": "YETKI",
-      "edge_type": "DELEGATES_TO",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -206,10 +166,10 @@
       "context_sentence": "Kurum, dördüncü fıkranın; (c) bendi ile ilgili olarak Sosyal Güvenlik Kurumu Başkanlığının uygun görüşünü alarak sosyal güvenlik prim borcunun kapsamı ve tutarını; (d) bendi ile ilgili olarak, Gelir İdaresi Başkanlığının uygun görüşünü alarak vergi borcu kapsamına girecek vergileri; tür ve tutar itibariyle belirlemeye yetkilidir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.8
     },
     {
-      "id": "ATIF:KANUN:4734:10",
+      "id": "ATIF:KANUN:4734:8",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:13:FIKRA:5",
       "source_madde_id": "KANUN:4734:MADDE:13",
@@ -227,10 +187,10 @@
       "context_sentence": "Yaklaşık maliyeti 8 inci maddede yer alan eşik değerlerin altında kalan belli istekliler arasında yapılacak ihalelerde ön yeterlik ilânlarının son başvuru tarihinden en az yedi gün önce (b) bendindeki süre hariç diğer usullere göre yapılması ve ön yeterlik değerlendirmesi sonucunda yeterliği belirlenen adaylara ihale gününden önce (b) bendindeki sü",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:11",
+      "id": "ATIF:KANUN:4734:9",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:13:FIKRA:6",
       "source_madde_id": "KANUN:4734:MADDE:13",
@@ -250,7 +210,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:12",
+      "id": "ATIF:KANUN:4734:10",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:13:FIKRA:6",
       "source_madde_id": "KANUN:4734:MADDE:13",
@@ -270,7 +230,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:13",
+      "id": "ATIF:KANUN:4734:11",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:13:FIKRA:7",
       "source_madde_id": "KANUN:4734:MADDE:13",
@@ -290,7 +250,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:14",
+      "id": "ATIF:KANUN:4734:12",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:13:FIKRA:9",
       "source_madde_id": "KANUN:4734:MADDE:13",
@@ -310,7 +270,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:15",
+      "id": "ATIF:KANUN:4734:13",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:20:FIKRA:3",
       "source_madde_id": "KANUN:4734:MADDE:20",
@@ -330,7 +290,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:16",
+      "id": "ATIF:KANUN:4734:14",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:20:FIKRA:4",
       "source_madde_id": "KANUN:4734:MADDE:20",
@@ -350,7 +310,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:17",
+      "id": "ATIF:KANUN:4734:15",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:22:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:22",
@@ -370,11 +330,51 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:18",
+      "id": "ATIF:KANUN:4734:16",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:26:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:26",
       "target_id": "KANUN:4734:MADDE:13",
+      "target_norm_id": "KANUN:4734",
+      "target_is_stub": false,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
+      "needs_llm_review": false,
+      "method": "regex_multi_madde",
+      "kaynak_sayfa": 24,
+      "raw_match": "13, 24 ve 25 inci maddelerdeki",
+      "context_sentence": "13, 24 ve 25 inci maddelerdeki hükümlere uygun olmayan ilânlar geçersizdir",
+      "rule_atif_turu": "YOLLAMA",
+      "llm_updated": false
+    },
+    {
+      "id": "ATIF:KANUN:4734:17",
+      "source_norm_id": "KANUN:4734",
+      "source_node_id": "KANUN:4734:MADDE:26:FIKRA:1",
+      "source_madde_id": "KANUN:4734:MADDE:26",
+      "target_id": "KANUN:4734:MADDE:24",
+      "target_norm_id": "KANUN:4734",
+      "target_is_stub": false,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
+      "needs_llm_review": false,
+      "method": "regex_multi_madde",
+      "kaynak_sayfa": 24,
+      "raw_match": "13, 24 ve 25 inci maddelerdeki",
+      "context_sentence": "13, 24 ve 25 inci maddelerdeki hükümlere uygun olmayan ilânlar geçersizdir",
+      "rule_atif_turu": "YOLLAMA",
+      "llm_updated": false
+    },
+    {
+      "id": "ATIF:KANUN:4734:18",
+      "source_norm_id": "KANUN:4734",
+      "source_node_id": "KANUN:4734:MADDE:26:FIKRA:1",
+      "source_madde_id": "KANUN:4734:MADDE:26",
+      "target_id": "KANUN:4734:MADDE:25",
       "target_norm_id": "KANUN:4734",
       "target_is_stub": false,
       "atif_turu": "YOLLAMA",
@@ -392,7 +392,7 @@
     {
       "id": "ATIF:KANUN:4734:19",
       "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:MADDE:26:FIKRA:1",
+      "source_node_id": "KANUN:4734:MADDE:26:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:26",
       "target_id": "KANUN:4734:MADDE:24",
       "target_norm_id": "KANUN:4734",
@@ -404,15 +404,16 @@
       "needs_llm_review": false,
       "method": "regex_multi_madde",
       "kaynak_sayfa": 24,
-      "raw_match": "13, 24 ve 25 inci maddelerdeki",
-      "context_sentence": "13, 24 ve 25 inci maddelerdeki hükümlere uygun olmayan ilânlar geçersizdir",
-      "rule_atif_turu": "YOLLAMA",
-      "llm_updated": false
+      "raw_match": "24 ve 25 inci madde",
+      "context_sentence": "Ancak, 13 üncü maddede belirtilen ilânın yapılmaması veya ilân sürelerine uyulmaması halleri hariç, yapılan ilânlarda 24 ve 25 inci madde hükümlerine uygun olmayan hatalar bulunması durumunda, 13 üncü maddeye göre yirmibeş ve kırk günlük ilan süresi bulunan ihalelerde ilânların yayımlanmasını takip eden onbeş gün diğer ihalelerde ise on gün içinde ",
+      "rule_atif_turu": "ISTISNA",
+      "llm_updated": true,
+      "llm_type_guven": 0.9
     },
     {
       "id": "ATIF:KANUN:4734:20",
       "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:MADDE:26:FIKRA:1",
+      "source_node_id": "KANUN:4734:MADDE:26:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:26",
       "target_id": "KANUN:4734:MADDE:25",
       "target_norm_id": "KANUN:4734",
@@ -424,55 +425,14 @@
       "needs_llm_review": false,
       "method": "regex_multi_madde",
       "kaynak_sayfa": 24,
-      "raw_match": "13, 24 ve 25 inci maddelerdeki",
-      "context_sentence": "13, 24 ve 25 inci maddelerdeki hükümlere uygun olmayan ilânlar geçersizdir",
-      "rule_atif_turu": "YOLLAMA",
-      "llm_updated": false
+      "raw_match": "24 ve 25 inci madde",
+      "context_sentence": "Ancak, 13 üncü maddede belirtilen ilânın yapılmaması veya ilân sürelerine uyulmaması halleri hariç, yapılan ilânlarda 24 ve 25 inci madde hükümlerine uygun olmayan hatalar bulunması durumunda, 13 üncü maddeye göre yirmibeş ve kırk günlük ilan süresi bulunan ihalelerde ilânların yayımlanmasını takip eden onbeş gün diğer ihalelerde ise on gün içinde ",
+      "rule_atif_turu": "ISTISNA",
+      "llm_updated": true,
+      "llm_type_guven": 0.9
     },
     {
       "id": "ATIF:KANUN:4734:21",
-      "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:MADDE:26:FIKRA:2",
-      "source_madde_id": "KANUN:4734:MADDE:26",
-      "target_id": "KANUN:4734:MADDE:24",
-      "target_norm_id": "KANUN:4734",
-      "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED",
-      "guven": 0.95,
-      "needs_llm_review": false,
-      "method": "regex_multi_madde",
-      "kaynak_sayfa": 24,
-      "raw_match": "24 ve 25 inci madde",
-      "context_sentence": "Ancak, 13 üncü maddede belirtilen ilânın yapılmaması veya ilân sürelerine uyulmaması halleri hariç, yapılan ilânlarda 24 ve 25 inci madde hükümlerine uygun olmayan hatalar bulunması durumunda, 13 üncü maddeye göre yirmibeş ve kırk günlük ilan süresi bulunan ihalelerde ilânların yayımlanmasını takip eden onbeş gün diğer ihalelerde ise on gün içinde ",
-      "rule_atif_turu": "ISTISNA",
-      "llm_updated": true,
-      "llm_type_guven": 0.8
-    },
-    {
-      "id": "ATIF:KANUN:4734:22",
-      "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:MADDE:26:FIKRA:2",
-      "source_madde_id": "KANUN:4734:MADDE:26",
-      "target_id": "KANUN:4734:MADDE:25",
-      "target_norm_id": "KANUN:4734",
-      "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED",
-      "guven": 0.95,
-      "needs_llm_review": false,
-      "method": "regex_multi_madde",
-      "kaynak_sayfa": 24,
-      "raw_match": "24 ve 25 inci madde",
-      "context_sentence": "Ancak, 13 üncü maddede belirtilen ilânın yapılmaması veya ilân sürelerine uyulmaması halleri hariç, yapılan ilânlarda 24 ve 25 inci madde hükümlerine uygun olmayan hatalar bulunması durumunda, 13 üncü maddeye göre yirmibeş ve kırk günlük ilan süresi bulunan ihalelerde ilânların yayımlanmasını takip eden onbeş gün diğer ihalelerde ise on gün içinde ",
-      "rule_atif_turu": "ISTISNA",
-      "llm_updated": true,
-      "llm_type_guven": 0.8
-    },
-    {
-      "id": "ATIF:KANUN:4734:23",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:26:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:26",
@@ -490,10 +450,10 @@
       "context_sentence": "Ancak, 13 üncü maddede belirtilen ilânın yapılmaması veya ilân sürelerine uyulmaması halleri hariç, yapılan ilânlarda 24 ve 25 inci madde hükümlerine uygun olmayan hatalar bulunması durumunda, 13 üncü maddeye göre yirmibeş ve kırk günlük ilan süresi bulunan ihalelerde ilânların yayımlanmasını takip eden onbeş gün diğer ihalelerde ise on gün içinde ",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:24",
+      "id": "ATIF:KANUN:4734:22",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:31:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:31",
@@ -513,27 +473,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:25",
-      "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:MADDE:31:FIKRA:1",
-      "source_madde_id": "KANUN:4734:MADDE:31",
-      "target_id": "KANUN:4734:MADDE:31",
-      "target_norm_id": "KANUN:4734",
-      "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 27,
-      "raw_match": "üçüncü fıkralarında",
-      "context_sentence": "Ön yeterliğe katılabilme şartı olarak istenilen bütün belgeler 30 uncu maddenin birinci ve üçüncü fıkralarında belirtilen esas ve usullere uygun olarak idareye sunulur",
-      "rule_atif_turu": "YOLLAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4734:26",
+      "id": "ATIF:KANUN:4734:23",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:35:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:35",
@@ -553,7 +493,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:27",
+      "id": "ATIF:KANUN:4734:24",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:36:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:36",
@@ -573,7 +513,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:28",
+      "id": "ATIF:KANUN:4734:25",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:37:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:37",
@@ -593,7 +533,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:29",
+      "id": "ATIF:KANUN:4734:26",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:38:FIKRA:4",
       "source_madde_id": "KANUN:4734:MADDE:38",
@@ -613,7 +553,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:30",
+      "id": "ATIF:KANUN:4734:27",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:40:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:40",
@@ -633,7 +573,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:31",
+      "id": "ATIF:KANUN:4734:28",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:40:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:40",
@@ -653,7 +593,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:32",
+      "id": "ATIF:KANUN:4734:29",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:40:FIKRA:3",
       "source_madde_id": "KANUN:4734:MADDE:40",
@@ -673,7 +613,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:33",
+      "id": "ATIF:KANUN:4734:30",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:40:FIKRA:4",
       "source_madde_id": "KANUN:4734:MADDE:40",
@@ -693,7 +633,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:34",
+      "id": "ATIF:KANUN:4734:31",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:41:FIKRA:3",
       "source_madde_id": "KANUN:4734:MADDE:41",
@@ -713,7 +653,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:35",
+      "id": "ATIF:KANUN:4734:32",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:42:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:42",
@@ -733,7 +673,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:36",
+      "id": "ATIF:KANUN:4734:33",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:42:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:42",
@@ -753,7 +693,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:37",
+      "id": "ATIF:KANUN:4734:34",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:42:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:42",
@@ -773,7 +713,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:38",
+      "id": "ATIF:KANUN:4734:35",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:44:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:44",
@@ -793,7 +733,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:39",
+      "id": "ATIF:KANUN:4734:36",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:44:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:44",
@@ -813,7 +753,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:40",
+      "id": "ATIF:KANUN:4734:37",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:44:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:44",
@@ -831,10 +771,10 @@
       "context_sentence": "Ancak ekonomik açıdan en avantajlı ikinci teklif sahibi istekli ile sözleşme imzalanabilmesi için, 42 nci maddede belirtilen on günlük sürenin bitimini izleyen üç gün içinde ekonomik açıdan en avantajlı ikinci teklif sahibi istekliye 42 nci maddede belirtilen şekilde tebligat yapılır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:41",
+      "id": "ATIF:KANUN:4734:38",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:45:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:45",
@@ -854,7 +794,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:42",
+      "id": "ATIF:KANUN:4734:39",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:45:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:45",
@@ -874,7 +814,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:43",
+      "id": "ATIF:KANUN:4734:40",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:45:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:45",
@@ -894,7 +834,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:44",
+      "id": "ATIF:KANUN:4734:41",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:47:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:47",
@@ -915,7 +855,7 @@
       "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:45",
+      "id": "ATIF:KANUN:4734:42",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:48:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:48",
@@ -936,7 +876,7 @@
       "llm_type_guven": 0.9
     },
     {
-      "id": "ATIF:KANUN:4734:46",
+      "id": "ATIF:KANUN:4734:43",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:49:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:49",
@@ -956,7 +896,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:47",
+      "id": "ATIF:KANUN:4734:44",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:50:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:50",
@@ -976,7 +916,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:48",
+      "id": "ATIF:KANUN:4734:45",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:50:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:50",
@@ -996,7 +936,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:49",
+      "id": "ATIF:KANUN:4734:46",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:51:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:51",
@@ -1016,7 +956,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:50",
+      "id": "ATIF:KANUN:4734:47",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:52:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:52",
@@ -1036,7 +976,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:51",
+      "id": "ATIF:KANUN:4734:48",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:52:FIKRA:4",
       "source_madde_id": "KANUN:4734:MADDE:52",
@@ -1056,7 +996,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:52",
+      "id": "ATIF:KANUN:4734:49",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:53:FIKRA:7",
       "source_madde_id": "KANUN:4734:MADDE:53",
@@ -1077,17 +1017,17 @@
       "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:53",
+      "id": "ATIF:KANUN:4734:50",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:53:FIKRA:9",
       "source_madde_id": "KANUN:4734:MADDE:53",
-      "target_id": "KANUN:4734:MADDE:53",
+      "target_id": "KANUN:4734:MADDE:53:FIKRA:5",
       "target_norm_id": "KANUN:4734",
       "target_is_stub": false,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED_LLM",
-      "guven": 0.75,
+      "guven": 0.65,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 38,
@@ -1095,10 +1035,10 @@
       "context_sentence": "Görevden alma nedeniyle veya süresi dolmadan herhangi bir sebeple boşalan Kurul üyeliklerine bir ay içerisinde yukarıda belirtilen esaslara göre yeniden atama yapılır.4344",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Yukarıda belirtilen esaslar aynı madde içindeki önceki düzenlemelere gönderme yapıyor."
+      "llm_gerekce": "Aynı maddenin önceki fıkralarındaki atama esaslarına gönderme yapıyor."
     },
     {
-      "id": "ATIF:KANUN:4734:54",
+      "id": "ATIF:KANUN:4734:51",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:53:FIKRA:14",
       "source_madde_id": "KANUN:4734:MADDE:53",
@@ -1118,7 +1058,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:55",
+      "id": "ATIF:KANUN:4734:52",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:53:FIKRA:22",
       "source_madde_id": "KANUN:4734:MADDE:53",
@@ -1136,10 +1076,10 @@
       "context_sentence": "Kurum personeli, bu Kanunda öngörülen hükümler saklı kalmak kaydıyla 657 sayılı Devlet Memurları Kanununa tâbidir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.8
+      "llm_type_guven": 0.9
     },
     {
-      "id": "ATIF:KANUN:4734:56",
+      "id": "ATIF:KANUN:4734:53",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:53:FIKRA:24",
       "source_madde_id": "KANUN:4734:MADDE:53",
@@ -1159,28 +1099,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:57",
-      "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:MADDE:53:FIKRA:27",
-      "source_madde_id": "KANUN:4734:MADDE:53",
-      "target_id": "KANUN:7421:MADDE:11",
-      "target_norm_id": "KANUN:7421",
-      "target_is_stub": true,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED_STUB",
-      "guven": 0.9,
-      "needs_llm_review": false,
-      "method": "regex_single_madde",
-      "kaynak_sayfa": 42,
-      "raw_match": "11 inci maddesiyle",
-      "context_sentence": "16/11/2022 tarihli ve 7421 sayılı Kanunun 11 inci maddesiyle, bu paragrafta yer alan “, personelin atanma ve çalışma usul ve esasları” ibaresi madde metninden çıkarılmıştır",
-      "rule_atif_turu": "YETKI",
-      "llm_updated": true,
-      "llm_type_guven": 0.7
-    },
-    {
-      "id": "ATIF:KANUN:4734:58",
+      "id": "ATIF:KANUN:4734:54",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:53:FIKRA:28",
       "source_madde_id": "KANUN:4734:MADDE:53",
@@ -1200,7 +1119,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:59",
+      "id": "ATIF:KANUN:4734:55",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:53:FIKRA:30",
       "source_madde_id": "KANUN:4734:MADDE:53",
@@ -1220,7 +1139,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:60",
+      "id": "ATIF:KANUN:4734:56",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:54:FIKRA:6",
       "source_madde_id": "KANUN:4734:MADDE:54",
@@ -1240,7 +1159,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:61",
+      "id": "ATIF:KANUN:4734:57",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:55:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:55",
@@ -1260,7 +1179,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:62",
+      "id": "ATIF:KANUN:4734:58",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:55:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:55",
@@ -1280,7 +1199,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:63",
+      "id": "ATIF:KANUN:4734:59",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:55:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:55",
@@ -1300,7 +1219,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:64",
+      "id": "ATIF:KANUN:4734:60",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:55:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:55",
@@ -1318,30 +1237,10 @@
       "context_sentence": "Ancak belirlenen maddi veya teknik hataların veya eksikliklerin ilanda da bulunması halinde 26 ncı maddeye göre işlem tesis edilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:65",
-      "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:MADDE:55:FIKRA:5",
-      "source_madde_id": "KANUN:4734:MADDE:55",
-      "target_id": "KANUN:5812:MADDE:21",
-      "target_norm_id": "KANUN:5812",
-      "target_is_stub": true,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED_STUB",
-      "guven": 0.9,
-      "needs_llm_review": false,
-      "method": "regex_single_madde",
-      "kaynak_sayfa": 46,
-      "raw_match": "21 inci maddesiyle",
-      "context_sentence": "İdareye şikayet başvurusunda bulunulması halinde, başvuru üzerine alınan kararın son bildirim tarihini, süresi içerisinde bir karar alınmaması halinde ise bu sürenin bitimini izleyen tarihten itibaren on gün geçmeden ve itirazen şikayet başvurusunda bulunulmadığı hususuna 20/11/2008 tarihli ve 5812 sayılı Kanunun 21 inci maddesiyle bu madde başlığı",
-      "rule_atif_turu": "YOLLAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4734:66",
+      "id": "ATIF:KANUN:4734:61",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:56:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:56",
@@ -1361,7 +1260,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:67",
+      "id": "ATIF:KANUN:4734:62",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:56:FIKRA:3",
       "source_madde_id": "KANUN:4734:MADDE:56",
@@ -1381,7 +1280,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:68",
+      "id": "ATIF:KANUN:4734:63",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:56:FIKRA:5",
       "source_madde_id": "KANUN:4734:MADDE:56",
@@ -1401,15 +1300,15 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:69",
+      "id": "ATIF:KANUN:4734:64",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:58:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:58",
       "target_id": "KANUN:4734:MADDE:2",
       "target_norm_id": "KANUN:4734",
       "target_is_stub": false,
-      "atif_turu": "ISTISNA",
-      "edge_type": "EXCEPTS",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -1419,18 +1318,18 @@
       "context_sentence": "17 nci maddede belirtilen fiil veya davranışlarda bulundukları tespit edilenler hakkında fiil veya davranışlarının özelliğine göre, bir yıldan az olmamak üzere iki yıla kadar, üzerine ihale yapıldığı halde mücbir sebep halleri dışında usulüne göre sözleşme yapmayanlar hakkında ise altı aydan az olmamak üzere bir yıla kadar, 2 nci ve 3 üncü maddeler",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.8
+      "llm_type_guven": 0.7
     },
     {
-      "id": "ATIF:KANUN:4734:70",
+      "id": "ATIF:KANUN:4734:65",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:58:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:58",
       "target_id": "KANUN:4734:MADDE:3",
       "target_norm_id": "KANUN:4734",
       "target_is_stub": false,
-      "atif_turu": "ISTISNA",
-      "edge_type": "EXCEPTS",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -1440,10 +1339,10 @@
       "context_sentence": "17 nci maddede belirtilen fiil veya davranışlarda bulundukları tespit edilenler hakkında fiil veya davranışlarının özelliğine göre, bir yıldan az olmamak üzere iki yıla kadar, üzerine ihale yapıldığı halde mücbir sebep halleri dışında usulüne göre sözleşme yapmayanlar hakkında ise altı aydan az olmamak üzere bir yıla kadar, 2 nci ve 3 üncü maddeler",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.8
+      "llm_type_guven": 0.75
     },
     {
-      "id": "ATIF:KANUN:4734:71",
+      "id": "ATIF:KANUN:4734:66",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:58:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:58",
@@ -1463,7 +1362,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:72",
+      "id": "ATIF:KANUN:4734:67",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:58:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:58",
@@ -1483,7 +1382,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:73",
+      "id": "ATIF:KANUN:4734:68",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:59:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:59",
@@ -1504,15 +1403,15 @@
       "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:74",
+      "id": "ATIF:KANUN:4734:69",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:59:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:59",
       "target_id": "KANUN:5237",
       "target_norm_id": "KANUN:5237",
       "target_is_stub": true,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "YAPTIRIM",
+      "edge_type": "SANCTIONS_BY",
       "resolution_status": "RESOLVED",
       "guven": 0.9,
       "needs_llm_review": false,
@@ -1522,10 +1421,10 @@
       "context_sentence": "Taahhüt tamamlandıktan ve kabul işlemi yapıldıktan sonra tespit edilmiş olsa dahi, 17 nci maddede belirtilen fiil veya davranışlardan Türk Ceza Kanununa göre suç teşkil eden fiil veya davranışlarda bulunan gerçek veya tüzel kişiler ile o işteki ortak veya vekilleri hakkında Türk Ceza Kanunu hükümlerine göre ceza kovuşturması yapılmak üzere yetkili ",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.85
     },
     {
-      "id": "ATIF:KANUN:4734:75",
+      "id": "ATIF:KANUN:4734:70",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:59:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:59",
@@ -1545,7 +1444,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:76",
+      "id": "ATIF:KANUN:4734:71",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:59:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:59",
@@ -1565,7 +1464,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:77",
+      "id": "ATIF:KANUN:4734:72",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:59:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:59",
@@ -1586,7 +1485,7 @@
       "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:78",
+      "id": "ATIF:KANUN:4734:73",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:59:FIKRA:2",
       "source_madde_id": "KANUN:4734:MADDE:59",
@@ -1604,30 +1503,10 @@
       "context_sentence": "Bu Kanun kapsamında yapılan ihalelerden dolayı haklarında birinci fıkra gereğince ceza kovuşturması yapılarak kamu davası açılmasına karar verilenler ve 58 inci maddenin ikinci fıkrasında sayılanlar yargılama sonuna kadar Kanun kapsamında yer alan kamu kurum ve kuruluşlarının ihalelerine katılamaz",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.9
     },
     {
-      "id": "ATIF:KANUN:4734:79",
-      "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:MADDE:59:FIKRA:5",
-      "source_madde_id": "KANUN:4734:MADDE:59",
-      "target_id": "KANUN:4964:MADDE:35",
-      "target_norm_id": "KANUN:4964",
-      "target_is_stub": true,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED_STUB",
-      "guven": 0.9,
-      "needs_llm_review": false,
-      "method": "regex_single_madde",
-      "kaynak_sayfa": 49,
-      "raw_match": "35 inci maddesiyle",
-      "context_sentence": "Sürekli olarak kamu ihalelerine katılmaktan yasaklanmış olanlara ilişkin mahkeme kararları, 30/7/2003 tarihli ve 4964 sayılı Kanunun 35 inci maddesiyle bu fıkrada geçen “en geç otuz gün” ibaresi, “en geç kırkbeş gün” olarak değiştirilmiştir",
-      "rule_atif_turu": "YOLLAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4734:80",
+      "id": "ATIF:KANUN:4734:74",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:60:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:60",
@@ -1647,7 +1526,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:81",
+      "id": "ATIF:KANUN:4734:75",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:60:FIKRA:3",
       "source_madde_id": "KANUN:4734:MADDE:60",
@@ -1667,7 +1546,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:82",
+      "id": "ATIF:KANUN:4734:76",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:60:FIKRA:3",
       "source_madde_id": "KANUN:4734:MADDE:60",
@@ -1687,7 +1566,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:83",
+      "id": "ATIF:KANUN:4734:77",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:61:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:61",
@@ -1708,7 +1587,7 @@
       "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:84",
+      "id": "ATIF:KANUN:4734:78",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:61:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:61",
@@ -1729,7 +1608,7 @@
       "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:85",
+      "id": "ATIF:KANUN:4734:79",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:64:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:64",
@@ -1749,7 +1628,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:86",
+      "id": "ATIF:KANUN:4734:80",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:4734:EK_MADDE:1",
@@ -1767,10 +1646,10 @@
       "context_sentence": "Bu Kanunun 13 üncü maddesi saklı kalmak üzere bu Kanunda veya diğer kanunlarla bu Kanundan istisna edilenler ile doğrudan teminle yapılanlar da dâhil olmak üzere, her türlü mal veya hizmet alımları ile yapım işlerinin alım, ihale ve sözleşme süreçlerine ilişkin olarak; yaklaşık maliyetin ve dokümanların hazırlanması, ilanların yayımlanması, teklifl",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.98
     },
     {
-      "id": "ATIF:KANUN:4734:87",
+      "id": "ATIF:KANUN:4734:81",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:4734:EK_MADDE:1",
@@ -1788,10 +1667,10 @@
       "context_sentence": "Kurum, EKAP’ın kurulması ve işletilmesine, birinci fıkra kapsamında yapılacak işlemlere, alım, ihale ve sözleşme süreçlerinde elektronik araçların kullanımına ilişkin usul ve esaslar ile EKAP üzerinden yapılması zorunlu işlemleri belirlemeye yetkilidir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.9
     },
     {
-      "id": "ATIF:KANUN:4734:88",
+      "id": "ATIF:KANUN:4734:82",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:1:FIKRA:3",
       "source_madde_id": "KANUN:4734:EK_MADDE:1",
@@ -1811,7 +1690,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:89",
+      "id": "ATIF:KANUN:4734:83",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:2",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -1831,7 +1710,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:90",
+      "id": "ATIF:KANUN:4734:84",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:8",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -1851,7 +1730,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:91",
+      "id": "ATIF:KANUN:4734:85",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -1869,10 +1748,10 @@
       "context_sentence": "Münferit sözleşme aşamasına ilişkin olarak bu Kanunun 6, 38, 40, 41, 42, 43, 44, 45, 46, 54, 55 ve 56 ncı maddeleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.99
     },
     {
-      "id": "ATIF:KANUN:4734:92",
+      "id": "ATIF:KANUN:4734:86",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -1890,10 +1769,10 @@
       "context_sentence": "Münferit sözleşme aşamasına ilişkin olarak bu Kanunun 6, 38, 40, 41, 42, 43, 44, 45, 46, 54, 55 ve 56 ncı maddeleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.99
     },
     {
-      "id": "ATIF:KANUN:4734:93",
+      "id": "ATIF:KANUN:4734:87",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -1911,10 +1790,10 @@
       "context_sentence": "Münferit sözleşme aşamasına ilişkin olarak bu Kanunun 6, 38, 40, 41, 42, 43, 44, 45, 46, 54, 55 ve 56 ncı maddeleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.99
     },
     {
-      "id": "ATIF:KANUN:4734:94",
+      "id": "ATIF:KANUN:4734:88",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -1932,10 +1811,10 @@
       "context_sentence": "Münferit sözleşme aşamasına ilişkin olarak bu Kanunun 6, 38, 40, 41, 42, 43, 44, 45, 46, 54, 55 ve 56 ncı maddeleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.99
     },
     {
-      "id": "ATIF:KANUN:4734:95",
+      "id": "ATIF:KANUN:4734:89",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -1953,10 +1832,10 @@
       "context_sentence": "Münferit sözleşme aşamasına ilişkin olarak bu Kanunun 6, 38, 40, 41, 42, 43, 44, 45, 46, 54, 55 ve 56 ncı maddeleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.99
     },
     {
-      "id": "ATIF:KANUN:4734:96",
+      "id": "ATIF:KANUN:4734:90",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -1974,10 +1853,10 @@
       "context_sentence": "Münferit sözleşme aşamasına ilişkin olarak bu Kanunun 6, 38, 40, 41, 42, 43, 44, 45, 46, 54, 55 ve 56 ncı maddeleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.98
+      "llm_type_guven": 0.99
     },
     {
-      "id": "ATIF:KANUN:4734:97",
+      "id": "ATIF:KANUN:4734:91",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -1998,7 +1877,7 @@
       "llm_type_guven": 0.98
     },
     {
-      "id": "ATIF:KANUN:4734:98",
+      "id": "ATIF:KANUN:4734:92",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -2019,7 +1898,7 @@
       "llm_type_guven": 0.98
     },
     {
-      "id": "ATIF:KANUN:4734:99",
+      "id": "ATIF:KANUN:4734:93",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -2040,7 +1919,7 @@
       "llm_type_guven": 0.98
     },
     {
-      "id": "ATIF:KANUN:4734:100",
+      "id": "ATIF:KANUN:4734:94",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -2061,7 +1940,7 @@
       "llm_type_guven": 0.98
     },
     {
-      "id": "ATIF:KANUN:4734:101",
+      "id": "ATIF:KANUN:4734:95",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -2082,7 +1961,7 @@
       "llm_type_guven": 0.98
     },
     {
-      "id": "ATIF:KANUN:4734:102",
+      "id": "ATIF:KANUN:4734:96",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:2:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:2",
@@ -2103,7 +1982,7 @@
       "llm_type_guven": 0.98
     },
     {
-      "id": "ATIF:KANUN:4734:103",
+      "id": "ATIF:KANUN:4734:97",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:3:FIKRA:1",
       "source_madde_id": "KANUN:4734:EK_MADDE:3",
@@ -2123,7 +2002,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:104",
+      "id": "ATIF:KANUN:4734:98",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:3:FIKRA:1",
       "source_madde_id": "KANUN:4734:EK_MADDE:3",
@@ -2143,7 +2022,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:105",
+      "id": "ATIF:KANUN:4734:99",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:3:FIKRA:1",
       "source_madde_id": "KANUN:4734:EK_MADDE:3",
@@ -2161,10 +2040,10 @@
       "context_sentence": "4734 sayılı Kamu İhale Kanununun 3 üncü maddesinin (c) bendi kapsamındaki işler ile aynı kapsamda olup 2886 sayılı Devlet İhale Kanunu dışında, ihalesi ilgili mevzuat hükümlerine göre bu maddenin yürürlüğe girdiği tarihe kadar yapılmış olanlar ile bu tarihten sonra yapılacak olan ve bedeli yabancı para cinsinden sabit fiyatlarla sözleşmeye bağlanan",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "“İlgili mevzuat” tek bir kanun veya maddeyi göstermeyen genel ifadedir."
+      "llm_gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel mevzuat ifadesi."
     },
     {
-      "id": "ATIF:KANUN:4734:106",
+      "id": "ATIF:KANUN:4734:100",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:5:FIKRA:1",
       "source_madde_id": "KANUN:4734:EK_MADDE:5",
@@ -2184,7 +2063,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:107",
+      "id": "ATIF:KANUN:4734:101",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:5:FIKRA:1",
       "source_madde_id": "KANUN:4734:EK_MADDE:5",
@@ -2202,10 +2081,10 @@
       "context_sentence": "48 inci madde uyarınca yapılan danışmanlık hizmet alımı ihalelerinde ise elektronik eksiltme uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.86
+      "llm_type_guven": 0.8
     },
     {
-      "id": "ATIF:KANUN:4734:108",
+      "id": "ATIF:KANUN:4734:102",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:7:FIKRA:2",
       "source_madde_id": "KANUN:4734:EK_MADDE:7",
@@ -2223,10 +2102,10 @@
       "context_sentence": "Birinci fıkra kapsamındaki işler için idareler, düzenlenecek bir protokol ile kendi aralarından bir idareyi, kesin teminatın alınması ve sözleşmenin imzalanması hariç olmak üzere diğer ihale işlemlerini bu idareler adına gerçekleştirmek üzere görevlendirir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:109",
+      "id": "ATIF:KANUN:4734:103",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:7:FIKRA:4",
       "source_madde_id": "KANUN:4734:EK_MADDE:7",
@@ -2246,7 +2125,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:110",
+      "id": "ATIF:KANUN:4734:104",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:7:FIKRA:4",
       "source_madde_id": "KANUN:4734:EK_MADDE:7",
@@ -2266,7 +2145,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:111",
+      "id": "ATIF:KANUN:4734:105",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:7:FIKRA:4",
       "source_madde_id": "KANUN:4734:EK_MADDE:7",
@@ -2286,7 +2165,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:112",
+      "id": "ATIF:KANUN:4734:106",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:8:FIKRA:2",
       "source_madde_id": "KANUN:4734:EK_MADDE:8",
@@ -2304,10 +2183,10 @@
       "context_sentence": "62 nci maddenin birinci fıkrasının (e) bendi kapsamında personel çalıştırılmasına dayalı hizmetler (danışmanlık hizmet alımları hariç) için ihaleye çıkılmadan önce; 8/6/1984 tarihli ve 233 sayılı Kamu İktisadi Teşebbüsleri Hakkında Kanun Hükmünde Kararname uyarınca yayımlanan Genel Yatırım ve Finansman Programı Kararı çerçevesinde, 233 sayılı Kanun",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.86
+      "llm_type_guven": 0.85
     },
     {
-      "id": "ATIF:KANUN:4734:113",
+      "id": "ATIF:KANUN:4734:107",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:8:FIKRA:2",
       "source_madde_id": "KANUN:4734:EK_MADDE:8",
@@ -2328,7 +2207,7 @@
       "llm_type_guven": 0.9
     },
     {
-      "id": "ATIF:KANUN:4734:114",
+      "id": "ATIF:KANUN:4734:108",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:8:FIKRA:2",
       "source_madde_id": "KANUN:4734:EK_MADDE:8",
@@ -2349,7 +2228,7 @@
       "llm_type_guven": 0.9
     },
     {
-      "id": "ATIF:KANUN:4734:115",
+      "id": "ATIF:KANUN:4734:109",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:8:FIKRA:4",
       "source_madde_id": "KANUN:4734:EK_MADDE:8",
@@ -2369,7 +2248,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:116",
+      "id": "ATIF:KANUN:4734:110",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:8:FIKRA:4",
       "source_madde_id": "KANUN:4734:EK_MADDE:8",
@@ -2389,7 +2268,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:117",
+      "id": "ATIF:KANUN:4734:111",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:8:FIKRA:4",
       "source_madde_id": "KANUN:4734:EK_MADDE:8",
@@ -2409,7 +2288,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:118",
+      "id": "ATIF:KANUN:4734:112",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:9:FIKRA:7",
       "source_madde_id": "KANUN:4734:EK_MADDE:9",
@@ -2429,7 +2308,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:119",
+      "id": "ATIF:KANUN:4734:113",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:9:FIKRA:9",
       "source_madde_id": "KANUN:4734:EK_MADDE:9",
@@ -2447,10 +2326,10 @@
       "context_sentence": "Bu madde kapsamında yapılacak alımlarda, ceza, ihalelerden yasaklama ve sonuç bildirimine ilişkin hükümleri hariç olmak üzere bu Kanun ve 4735 sayılı Kanun hükümleri ile ilgili mevzuatında yüklenmeyle ilgili süre, konu ve diğer sınırlamalar uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.97
     },
     {
-      "id": "ATIF:KANUN:4734:120",
+      "id": "ATIF:KANUN:4734:114",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:11:FIKRA:1",
       "source_madde_id": "KANUN:4734:EK_MADDE:11",
@@ -2471,7 +2350,7 @@
       "llm_type_guven": 0.98
     },
     {
-      "id": "ATIF:KANUN:4734:121",
+      "id": "ATIF:KANUN:4734:115",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:11:FIKRA:2",
       "source_madde_id": "KANUN:4734:EK_MADDE:11",
@@ -2491,7 +2370,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:122",
+      "id": "ATIF:KANUN:4734:116",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:3:FIKRA:1",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:3",
@@ -2511,7 +2390,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:123",
+      "id": "ATIF:KANUN:4734:117",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:4:FIKRA:3",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:4",
@@ -2531,7 +2410,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:124",
+      "id": "ATIF:KANUN:4734:118",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:4:FIKRA:5",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:4",
@@ -2551,7 +2430,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:125",
+      "id": "ATIF:KANUN:4734:119",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:4:FIKRA:5",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:4",
@@ -2571,7 +2450,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:126",
+      "id": "ATIF:KANUN:4734:120",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:4:FIKRA:12",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:4",
@@ -2591,7 +2470,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:127",
+      "id": "ATIF:KANUN:4734:121",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:4:FIKRA:12",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:4",
@@ -2611,7 +2490,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:128",
+      "id": "ATIF:KANUN:4734:122",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:4:FIKRA:13",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:4",
@@ -2631,7 +2510,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:129",
+      "id": "ATIF:KANUN:4734:123",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:4:FIKRA:13",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:4",
@@ -2651,7 +2530,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:130",
+      "id": "ATIF:KANUN:4734:124",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:5:FIKRA:1",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:5",
@@ -2671,7 +2550,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:131",
+      "id": "ATIF:KANUN:4734:125",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:5:FIKRA:4",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:5",
@@ -2691,27 +2570,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:132",
-      "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:GECICI_MADDE:5:FIKRA:4",
-      "source_madde_id": "KANUN:4734:GECICI_MADDE:5",
-      "target_id": "KANUN:4734:GECICI_MADDE:5:FIKRA:3",
-      "target_norm_id": "KANUN:4734",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "RESOLVED",
-      "guven": 0.95,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 66,
-      "raw_match": "üçüncü fıkrada",
-      "context_sentence": "Bu Kanunun 53 üncü maddesinde belirtilen yönetmelikler ile üçüncü fıkrada belirtilen yönetmelik Kurumun faaliyete geçeceği tarihe kadar çıkarılır",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4734:133",
+      "id": "ATIF:KANUN:4734:126",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:8:FIKRA:2",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:8",
@@ -2731,7 +2590,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:134",
+      "id": "ATIF:KANUN:4734:127",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:8:FIKRA:2",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:8",
@@ -2749,10 +2608,10 @@
       "context_sentence": "Bu Kanunun 35 inci maddesinin (b) bendinde sayılanların yürürlüğe girdiği tarihe kadar yapılmış olan şikayet başvuruları ile bu Kanun ve ilgili mevzuat hükümlerine aykırılık iddiaları içeren başvurular, başvurunun yapıldığı tarihte yürürlükte bulunan mevzuat hükümlerine göre sonuçlandırılır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "“İlgili mevzuat” belirli bir norma işaret etmeyen genel göndermedir."
+      "llm_gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel mevzuat ifadesi."
     },
     {
-      "id": "ATIF:KANUN:4734:135",
+      "id": "ATIF:KANUN:4734:128",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:9:FIKRA:1",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:9",
@@ -2772,7 +2631,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:136",
+      "id": "ATIF:KANUN:4734:129",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:12:FIKRA:2",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:12",
@@ -2792,7 +2651,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:137",
+      "id": "ATIF:KANUN:4734:130",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:12:FIKRA:3",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:12",
@@ -2812,7 +2671,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:138",
+      "id": "ATIF:KANUN:4734:131",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:15:FIKRA:1",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:15",
@@ -2832,7 +2691,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:139",
+      "id": "ATIF:KANUN:4734:132",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:16:FIKRA:1",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:16",
@@ -2850,10 +2709,10 @@
       "context_sentence": "Türkiye’nin 2015 yılında üstleneceği Yirmiler Grubu (G-20) Dönem Başkanlığı kapsamında, 2014 ve 2015 yıllarında yapılacak mal ve hizmet alımları ile yapım işleri, ceza ve yasaklama hükümleri hariç bu Kanuna ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununa tabi değildir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.98
     },
     {
-      "id": "ATIF:KANUN:4734:140",
+      "id": "ATIF:KANUN:4734:133",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:16:FIKRA:2",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:16",
@@ -2873,7 +2732,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:141",
+      "id": "ATIF:KANUN:4734:134",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:18:FIKRA:1",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:18",
@@ -2893,12 +2752,12 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:142",
+      "id": "ATIF:KANUN:4734:135",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:18:FIKRA:1",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:18",
-      "target_id": "KHK:6758:MADDE:19",
-      "target_norm_id": "KHK:6758",
+      "target_id": "KANUN:6758:MADDE:19",
+      "target_norm_id": "KANUN:6758",
       "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
@@ -2913,7 +2772,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:143",
+      "id": "ATIF:KANUN:4734:136",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:19:FIKRA:1",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:19",
@@ -2933,27 +2792,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:144",
-      "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:GECICI_MADDE:19:FIKRA:1",
-      "source_madde_id": "KANUN:4734:GECICI_MADDE:19",
-      "target_id": "KANUN:4734:GECICI_MADDE:19",
-      "target_norm_id": "KANUN:4734",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 70,
-      "raw_match": "beşinci fıkraları",
-      "context_sentence": "Millî Eğitim Bakanlığına bağlı resmi ve özel okullarda öğrenim gören öğrencilere ücretsiz olarak dağıtılacak ders kitabı, öğrenci çalışma kitabı ve ilgili öğretmenlere ücretsiz olarak dağıtılacak kılavuz kitaplara ilişkin 31/12/2019 tarihine kadar yapılacak mal ve hizmet alımları, ceza ve ihalelerden yasaklama hükümleri hariç bu Kanunun diğer hüküm",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4734:145",
+      "id": "ATIF:KANUN:4734:137",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:20:FIKRA:1",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:20",
@@ -2973,7 +2812,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:146",
+      "id": "ATIF:KANUN:4734:138",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:20:FIKRA:1",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:20",
@@ -2994,7 +2833,7 @@
       "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4734:147",
+      "id": "ATIF:KANUN:4734:139",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:69:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:69",
@@ -3014,7 +2853,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:148",
+      "id": "ATIF:KANUN:4734:140",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:69:FIKRA:1",
       "source_madde_id": "KANUN:4734:MADDE:69",
@@ -3034,7 +2873,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:149",
+      "id": "ATIF:KANUN:4734:141",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20:FIKRA:1",
       "source_madde_id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20",
@@ -3054,7 +2893,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:150",
+      "id": "ATIF:KANUN:4734:142",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20:FIKRA:2",
       "source_madde_id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20",
@@ -3074,7 +2913,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:151",
+      "id": "ATIF:KANUN:4734:143",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -3094,7 +2933,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:152",
+      "id": "ATIF:KANUN:4734:144",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -3114,7 +2953,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:153",
+      "id": "ATIF:KANUN:4734:145",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -3134,7 +2973,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:154",
+      "id": "ATIF:KANUN:4734:146",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -3154,7 +2993,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:155",
+      "id": "ATIF:KANUN:4734:147",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:3",
       "source_madde_id": "KANUN:4734:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -3174,7 +3013,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:156",
+      "id": "ATIF:KANUN:4734:148",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2:FIKRA:2",
       "source_madde_id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2",
@@ -3194,7 +3033,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:157",
+      "id": "ATIF:KANUN:4734:149",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:2:FIKRA:1:BENT:E",
       "source_madde_id": "KANUN:4734:MADDE:2",
@@ -3214,7 +3053,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:158",
+      "id": "ATIF:KANUN:4734:150",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:3:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4734:MADDE:3",
@@ -3234,7 +3073,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:159",
+      "id": "ATIF:KANUN:4734:151",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:3:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:4734:MADDE:3",
@@ -3254,7 +3093,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:160",
+      "id": "ATIF:KANUN:4734:152",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:3:FIKRA:1:BENT:G",
       "source_madde_id": "KANUN:4734:MADDE:3",
@@ -3274,7 +3113,27 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:161",
+      "id": "ATIF:KANUN:4734:153",
+      "source_norm_id": "KANUN:4734",
+      "source_node_id": "KANUN:4734:MADDE:3:FIKRA:1:BENT:H",
+      "source_madde_id": "KANUN:4734:MADDE:3",
+      "target_id": "KANUN:984",
+      "target_norm_id": "KANUN:984",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_norm_level",
+      "kaynak_sayfa": 4,
+      "raw_match": "2/3/1927 tarihli ve 984 sayılı Ecza Ticarethaneleriyle Sanat ve Ziraat İşlerinde Kullanılan Zehirli ve Müessir Kimyevi Maddelerin Satıldığı Dükkanlara Mahsus Kanun",
+      "context_sentence": "Bu Kanun kapsamındaki idarelerin kendi özel mevzuatı uyarınca hak sahiplerine sağlayacakları teşhis ve tedaviye yönelik hizmet alımları ve 2/3/1927 tarihli ve 984 sayılı Ecza Ticarethaneleriyle Sanat ve Ziraat İşlerinde Kullanılan Zehirli ve Müessir Kimyevi Maddelerin Satıldığı Dükkanlara Mahsus Kanun ile 14/5/1928 tarihli ve 1262 sayılı İspençiyar",
+      "rule_atif_turu": "YOLLAMA",
+      "llm_updated": false
+    },
+    {
+      "id": "ATIF:KANUN:4734:154",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:3:FIKRA:1:BENT:H",
       "source_madde_id": "KANUN:4734:MADDE:3",
@@ -3294,7 +3153,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:162",
+      "id": "ATIF:KANUN:4734:155",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:3:FIKRA:1:BENT:İ",
       "source_madde_id": "KANUN:4734:MADDE:3",
@@ -3314,7 +3173,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:163",
+      "id": "ATIF:KANUN:4734:156",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:10:FIKRA:5:BENT:İ",
       "source_madde_id": "KANUN:4734:MADDE:10",
@@ -3334,7 +3193,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:164",
+      "id": "ATIF:KANUN:4734:157",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:10:FIKRA:5:BENT:J",
       "source_madde_id": "KANUN:4734:MADDE:10",
@@ -3354,7 +3213,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:165",
+      "id": "ATIF:KANUN:4734:158",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:11:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4734:MADDE:11",
@@ -3374,7 +3233,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:166",
+      "id": "ATIF:KANUN:4734:159",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:13:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4734:MADDE:13",
@@ -3394,7 +3253,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:167",
+      "id": "ATIF:KANUN:4734:160",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:13:FIKRA:3:BENT:B",
       "source_madde_id": "KANUN:4734:MADDE:13",
@@ -3414,7 +3273,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:168",
+      "id": "ATIF:KANUN:4734:161",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:17:FIKRA:1:BENT:E",
       "source_madde_id": "KANUN:4734:MADDE:17",
@@ -3434,7 +3293,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:169",
+      "id": "ATIF:KANUN:4734:162",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:22:FIKRA:1:BENT:H",
       "source_madde_id": "KANUN:4734:MADDE:22",
@@ -3454,7 +3313,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:170",
+      "id": "ATIF:KANUN:4734:163",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:22:FIKRA:1:BENT:H",
       "source_madde_id": "KANUN:4734:MADDE:22",
@@ -3474,7 +3333,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:171",
+      "id": "ATIF:KANUN:4734:164",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:22:FIKRA:1:BENT:I",
       "source_madde_id": "KANUN:4734:MADDE:22",
@@ -3494,7 +3353,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:172",
+      "id": "ATIF:KANUN:4734:165",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:22:FIKRA:1:BENT:I",
       "source_madde_id": "KANUN:4734:MADDE:22",
@@ -3514,7 +3373,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:173",
+      "id": "ATIF:KANUN:4734:166",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:22:FIKRA:1:BENT:İ",
       "source_madde_id": "KANUN:4734:MADDE:22",
@@ -3534,7 +3393,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:174",
+      "id": "ATIF:KANUN:4734:167",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:53:FIKRA:4:BENT:1",
       "source_madde_id": "KANUN:4734:MADDE:53",
@@ -3552,10 +3411,10 @@
       "context_sentence": "İhalenin başlangıcından sözleşmenin imzalanmasına kadar olan süre içerisinde idarece yapılan işlemlerde bu Kanun ve ilgili mevzuat hükümlerine uygun olmadığına ilişkin şikayetleri inceleyerek sonuçlandırmak",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "“İlgili mevzuat” ifadesi belirli bir kanun veya maddeye bağlanamaz."
+      "llm_gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel mevzuat ifadesi."
     },
     {
-      "id": "ATIF:KANUN:4734:175",
+      "id": "ATIF:KANUN:4734:168",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:53:FIKRA:4:BENT:2",
       "source_madde_id": "KANUN:4734:MADDE:53",
@@ -3575,7 +3434,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:176",
+      "id": "ATIF:KANUN:4734:169",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:62:FIKRA:1:BENT:1",
       "source_madde_id": "KANUN:4734:MADDE:62",
@@ -3593,10 +3452,10 @@
       "context_sentence": "5018 sayılı Kanuna ekli (I), (II), (III) ve (IV) sayılı cetvellerde yer alan kamu idareleri (MİT Müsteşarlığı hariç) ile bunlara bağlı döner sermayeli kuruluşlar, 375 sayılı Kanun Hükmünde Kararnameye ekli (I) sayılı listede yer alan idarelerin merkez ve taşra teşkilatları, il özel idareleri, belediyeler ile bağlı kuruluşları ve bunların üyesi oldu",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.8
+      "llm_type_guven": 0.86
     },
     {
-      "id": "ATIF:KANUN:4734:177",
+      "id": "ATIF:KANUN:4734:170",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:62:FIKRA:1:BENT:1",
       "source_madde_id": "KANUN:4734:MADDE:62",
@@ -3614,10 +3473,10 @@
       "context_sentence": "5018 sayılı Kanuna ekli (I), (II), (III) ve (IV) sayılı cetvellerde yer alan kamu idareleri (MİT Müsteşarlığı hariç) ile bunlara bağlı döner sermayeli kuruluşlar, 375 sayılı Kanun Hükmünde Kararnameye ekli (I) sayılı listede yer alan idarelerin merkez ve taşra teşkilatları, il özel idareleri, belediyeler ile bağlı kuruluşları ve bunların üyesi oldu",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.8
+      "llm_type_guven": 0.86
     },
     {
-      "id": "ATIF:KANUN:4734:178",
+      "id": "ATIF:KANUN:4734:171",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:62:FIKRA:1:BENT:F",
       "source_madde_id": "KANUN:4734:MADDE:62",
@@ -3637,7 +3496,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:179",
+      "id": "ATIF:KANUN:4734:172",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:62:FIKRA:1:BENT:H",
       "source_madde_id": "KANUN:4734:MADDE:62",
@@ -3657,7 +3516,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:180",
+      "id": "ATIF:KANUN:4734:173",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:62:FIKRA:1:BENT:I",
       "source_madde_id": "KANUN:4734:MADDE:62",
@@ -3677,7 +3536,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:181",
+      "id": "ATIF:KANUN:4734:174",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:62:FIKRA:1:BENT:I",
       "source_madde_id": "KANUN:4734:MADDE:62",
@@ -3697,7 +3556,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:182",
+      "id": "ATIF:KANUN:4734:175",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:68:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4734:MADDE:68",
@@ -3715,10 +3574,10 @@
       "context_sentence": "Bu Kanun kapsamında yer alan işlerin ihalelerinde 8.9.1983 tarihli ve 2886 sayılı Devlet İhale Kanunu hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.99
+      "llm_type_guven": 0.98
     },
     {
-      "id": "ATIF:KANUN:4734:183",
+      "id": "ATIF:KANUN:4734:176",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:68:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:4734:MADDE:68",
@@ -3736,20 +3595,20 @@
       "context_sentence": "Diğer kanunların 8.9.1983 tarihli ve 2886 sayılı Devlet İhale Kanunundan muafiyet tanıyan hükümleri ile bu Kanuna uymayan hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.99
+      "llm_type_guven": 0.96
     },
     {
-      "id": "ATIF:KANUN:4734:184",
+      "id": "ATIF:KANUN:4734:177",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:68:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:4734:MADDE:68",
-      "target_id": "KANUN:2985:MADDE:5",
-      "target_norm_id": "KANUN:2985",
-      "target_is_stub": true,
+      "target_id": "KANUN:4734:MADDE:5",
+      "target_norm_id": "KANUN:4734",
+      "target_is_stub": false,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED_STUB",
-      "guven": 0.9,
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
       "needs_llm_review": false,
       "method": "regex_single_madde",
       "kaynak_sayfa": 55,
@@ -3759,17 +3618,17 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:185",
+      "id": "ATIF:KANUN:4734:178",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:68:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:4734:MADDE:68",
-      "target_id": "KANUN:2985:MADDE:62",
-      "target_norm_id": "KANUN:2985",
-      "target_is_stub": true,
+      "target_id": "KANUN:4734:MADDE:62",
+      "target_norm_id": "KANUN:4734",
+      "target_is_stub": false,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED_STUB",
-      "guven": 0.9,
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
       "needs_llm_review": false,
       "method": "regex_single_madde",
       "kaynak_sayfa": 55,
@@ -3779,27 +3638,27 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:186",
+      "id": "ATIF:KANUN:4734:179",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:MADDE:68:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:4734:MADDE:68",
-      "target_id": "KANUN:4734:MADDE:68",
-      "target_norm_id": "KANUN:4734",
-      "target_is_stub": false,
+      "target_id": "KANUN:2985",
+      "target_norm_id": "KANUN:2985",
+      "target_is_stub": true,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
+      "resolution_status": "RESOLVED",
+      "guven": 0.9,
       "needs_llm_review": false,
-      "method": "relative_ord_fikra",
+      "method": "regex_norm_level",
       "kaynak_sayfa": 55,
-      "raw_match": "altıncı fıkraları",
+      "raw_match": "2985 sayılı Toplu Konut Kanunu",
       "context_sentence": "2985 sayılı Toplu Konut Kanunu kapsamındaki projelerde, 5 inci maddenin beşinci ve altıncı fıkraları, 62 nci maddenin (a) ve (b) bentleri ile (c) bendindeki kamulaştırma, mülkiyet, arsa temini, imar işlemleri ve uygulama projesine ilişkin şartlar aranmaksızın ihaleye çıkılabilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:187",
+      "id": "ATIF:KANUN:4734:180",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:EK_MADDE:12:FIKRA:2:BENT:A",
       "source_madde_id": "KANUN:4734:EK_MADDE:12",
@@ -3819,27 +3678,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4734:188",
-      "source_norm_id": "KANUN:4734",
-      "source_node_id": "KANUN:4734:EK_MADDE:12:FIKRA:2:BENT:B",
-      "source_madde_id": "KANUN:4734:EK_MADDE:12",
-      "target_id": "KANUN:7161:MADDE:31",
-      "target_norm_id": "KANUN:7161",
-      "target_is_stub": true,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED_STUB",
-      "guven": 0.9,
-      "needs_llm_review": false,
-      "method": "regex_single_madde",
-      "kaynak_sayfa": 63,
-      "raw_match": "31 inci maddesiyle",
-      "context_sentence": "17/1/2019 tarihli ve 7161 sayılı Kanunun 31 inci maddesiyle bu fıkrada yer alan “ve (y)” ibaresi “, (y) ve (z)” şeklinde değiştirilmiştir",
-      "rule_atif_turu": "YOLLAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4734:189",
+      "id": "ATIF:KANUN:4734:181",
       "source_norm_id": "KANUN:4734",
       "source_node_id": "KANUN:4734:GECICI_MADDE:6:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4734:GECICI_MADDE:6",

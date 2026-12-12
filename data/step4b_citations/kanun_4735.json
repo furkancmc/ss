@@ -2,8 +2,8 @@
   "norm_id": "KANUN:4735",
   "file_id": "kanun_4735",
   "stats": {
-    "total_citations": 86,
-    "internal_same_norm": 47,
+    "total_citations": 85,
+    "internal_same_norm": 46,
     "cross_among_16_norms": 29,
     "external_stub_citations": 8,
     "needs_llm_review": 0,
@@ -12,14 +12,13 @@
       "TANIM": 2,
       "ISTISNA": 6,
       "YAPTIRIM": 2,
-      "GECICI_UYGULAMA": 6
+      "GECICI_UYGULAMA": 5
     },
     "by_status": {
       "RESOLVED": 80,
       "RESOLVED_LLM": 1,
       "RESOLVED_STUB": 3,
-      "GENERAL_NON_SPECIFIC": 1,
-      "PARTIAL_MADDE_FALLBACK": 1
+      "GENERAL_NON_SPECIFIC": 1
     },
     "llm_updated_count": 25
   },
@@ -75,7 +74,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED_LLM",
-      "guven": 0.97,
+      "guven": 0.95,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 1,
@@ -83,7 +82,7 @@
       "context_sentence": "Bu Kanun, Kamu İhale Kanununa tabi kurum ve kuruluşlar tarafından söz konusu Kanun hükümlerine göre yapılan ihaleler sonucunda düzenlenen sözleşmeleri kapsar",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "“Söz konusu Kanun” ifadesi Kamu İhale Kanunu’na (4734) açıkça gönderme yapar."
+      "llm_gerekce": "“söz konusu Kanun” ifadesi Kamu İhale Kanunu’na (4734) açıkça gönderme yapmaktadır."
     },
     {
       "id": "ATIF:KANUN:4735:4",
@@ -165,7 +164,7 @@
       "context_sentence": "4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanununun 62 nci maddesinin birinci fıkrasının (e) bendi uyarınca ihale edilen işlerde, 22/5/2003 tarihli ve 4857 sayılı İş Kanununun 2 nci maddesinde tanımlanan asıl işveren-alt işveren ilişkisi çerçevesinde alt işveren tarafından münhasıran bu Kanun kapsamına giren kamu kurum ve kuruluşlarına ait işyerle",
       "rule_atif_turu": "TANIM",
       "llm_updated": true,
-      "llm_type_guven": 0.98
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:4735:8",
@@ -388,7 +387,7 @@
       "context_sentence": "Ancak bu durumda, yüklenici hakkında 26 ncı madde hükmüne göre işlem yapılır ve yükleniciden kesin teminat ve varsa ek kesin teminatların tutarı kadar ceza tahsil edilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.86
     },
     {
       "id": "ATIF:KANUN:4735:19",
@@ -691,7 +690,7 @@
       "context_sentence": "25 inci maddede belirtilen fiil veya davranışlarda bulundukları tespit edilenler hakkında fiil veya davranışlarının özelliğine göre, bir yıldan az olmamak üzere iki yıla kadar, 4734 sayılı Kanunun 2 nci ve 3 üncü maddeleri ile istisna edilenler dahil bütün kamu kurum ve kuruluşlarının ihalelerine katılmaktan yasaklama kararı verilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.9
     },
     {
       "id": "ATIF:KANUN:4735:34",
@@ -752,7 +751,7 @@
       "context_sentence": "İş tamamlandıktan ve kabul işlemi yapıldıktan sonra tespit edilmiş olsa dahi, 25 inci maddede belirtilen fiil veya davranışlardan Türk Ceza Kanununa göre suç teşkil eden fiil veya davranışlarda bulunan gerçek veya tüzel kişiler ile o işteki ortak veya vekilleri hakkında Türk Ceza Kanunu hükümlerine göre ceza kovuşturması yapılmak üzere yetkili Cumh",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.9
     },
     {
       "id": "ATIF:KANUN:4735:37",
@@ -773,7 +772,7 @@
       "context_sentence": "İş tamamlandıktan ve kabul işlemi yapıldıktan sonra tespit edilmiş olsa dahi, 25 inci maddede belirtilen fiil veya davranışlardan Türk Ceza Kanununa göre suç teşkil eden fiil veya davranışlarda bulunan gerçek veya tüzel kişiler ile o işteki ortak veya vekilleri hakkında Türk Ceza Kanunu hükümlerine göre ceza kovuşturması yapılmak üzere yetkili Cumh",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.9
     },
     {
       "id": "ATIF:KANUN:4735:38",
@@ -834,7 +833,7 @@
       "context_sentence": "Aksine hareket edenler hakkında ilgisine göre 26 veya 28 inci maddede belirtilen müeyyideler uygulanır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.97
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:4735:41",
@@ -987,7 +986,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.95,
+      "guven": 0.9,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 15,
@@ -995,7 +994,7 @@
       "context_sentence": "Yüksek Fen Kurulu, itirazları en geç altmış gün içinde bu Kanun ve ilgili mevzuat hükümlerine göre inceleyerek karara bağlar ve bu kararlar ilgili idarece uygulanır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili mevzuat ifadesi belirli bir kanun veya maddeye işaret etmemektedir."
+      "llm_gerekce": "“ilgili mevzuat” tek bir kanun veya maddeyi göstermeyen genel bir ifadedir."
     },
     {
       "id": "ATIF:KANUN:4735:49",
@@ -1036,7 +1035,7 @@
       "context_sentence": "14/3/2013 tarihli ve 6446 sayılı Elektrik Piyasası Kanununun 3 üncü maddesinde tanımlanan görevli tedarik şirketlerinin yüklenicisi olduğu sözleşmeler hariç olmak üzere, ilanı veya duyurusu 24/2/2018 tarihinden önce yapılarak 4734 sayılı Kanuna göre ihale edilen ve ihale dokümanında fiyat farkı hesaplanacağına ilişkin hüküm bulunan elektrik alım sö",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.86
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:4735:51",
@@ -1057,7 +1056,7 @@
       "context_sentence": "14/3/2013 tarihli ve 6446 sayılı Elektrik Piyasası Kanununun 3 üncü maddesinde tanımlanan görevli tedarik şirketlerinin yüklenicisi olduğu sözleşmeler hariç olmak üzere, ilanı veya duyurusu 24/2/2018 tarihinden önce yapılarak 4734 sayılı Kanuna göre ihale edilen ve ihale dokümanında fiyat farkı hesaplanacağına ilişkin hüküm bulunan elektrik alım sö",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.92
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:4735:52",
@@ -1158,7 +1157,7 @@
       "context_sentence": "4734 sayılı Kanundan istisna edilen mal ve hizmet alımları ile yapım işlerinden Türk lirası üzerinden yapılan sözleşmeler için idareler tarafından bu maddeye uygun olarak ilgili mevzuatında düzenleme yapılabilir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.96
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:4735:57",
@@ -1363,26 +1362,6 @@
     {
       "id": "ATIF:KANUN:4735:67",
       "source_norm_id": "KANUN:4735",
-      "source_node_id": "KANUN:4735:GECICI_MADDE:7:FIKRA:4",
-      "source_madde_id": "KANUN:4735:GECICI_MADDE:7",
-      "target_id": "KANUN:4735:GECICI_MADDE:7",
-      "target_norm_id": "KANUN:4735",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 20,
-      "raw_match": "yedinci fıkraları",
-      "context_sentence": "Geçici 5 inci maddenin altıncı ve yedinci fıkraları kapsamındaki yapım işleri sözleşmeleri için bu maddeye uygun olarak ilgili mevzuatında düzenleme yapılabilir",
-      "rule_atif_turu": "GECICI_UYGULAMA",
-      "llm_updated": false
-    },
-    {
-      "id": "ATIF:KANUN:4735:68",
-      "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
       "target_id": "KANUN:4734",
@@ -1401,7 +1380,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4735:69",
+      "id": "ATIF:KANUN:4735:68",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1421,7 +1400,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4735:70",
+      "id": "ATIF:KANUN:4735:69",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1441,7 +1420,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4735:71",
+      "id": "ATIF:KANUN:4735:70",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1461,7 +1440,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4735:72",
+      "id": "ATIF:KANUN:4735:71",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1481,7 +1460,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4735:73",
+      "id": "ATIF:KANUN:4735:72",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1501,7 +1480,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4735:74",
+      "id": "ATIF:KANUN:4735:73",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:3",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1519,34 +1498,34 @@
       "context_sentence": "4734 sayılı Kanunun 3 üncü maddesinin (g) bendindeki istisna hükmünden yararlanan kuruluşların sözleşme altında yüklenici oldukları yapım işi alımları da on yıl süreyle aynı bentte öngörülen istisna hükümlerine tâbidir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.96
+      "llm_type_guven": 0.95
+    },
+    {
+      "id": "ATIF:KANUN:4735:74",
+      "source_norm_id": "KANUN:4735",
+      "source_node_id": "KANUN:4735:MADDE:17:FIKRA:1:BENT:B",
+      "source_madde_id": "KANUN:4735:MADDE:17",
+      "target_id": "KANUN:4735:MADDE:20",
+      "target_norm_id": "KANUN:4735",
+      "target_is_stub": false,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
+      "needs_llm_review": false,
+      "method": "regex_multi_madde",
+      "kaynak_sayfa": 8,
+      "raw_match": "20 ve 22 nci maddeye",
+      "context_sentence": "Yüklenicinin iflas etmesi halinde, sözleşme feshedilerek yasaklama hariç hakkında 20 ve 22 nci maddeye göre işlem yapılır",
+      "rule_atif_turu": "ISTISNA",
+      "llm_updated": true,
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:4735:75",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:17:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:4735:MADDE:17",
-      "target_id": "KANUN:4735:MADDE:20",
-      "target_norm_id": "KANUN:4735",
-      "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED",
-      "guven": 0.95,
-      "needs_llm_review": false,
-      "method": "regex_multi_madde",
-      "kaynak_sayfa": 8,
-      "raw_match": "20 ve 22 nci maddeye",
-      "context_sentence": "Yüklenicinin iflas etmesi halinde, sözleşme feshedilerek yasaklama hariç hakkında 20 ve 22 nci maddeye göre işlem yapılır",
-      "rule_atif_turu": "ISTISNA",
-      "llm_updated": true,
-      "llm_type_guven": 0.9
-    },
-    {
-      "id": "ATIF:KANUN:4735:76",
-      "source_norm_id": "KANUN:4735",
-      "source_node_id": "KANUN:4735:MADDE:17:FIKRA:1:BENT:B",
-      "source_madde_id": "KANUN:4735:MADDE:17",
       "target_id": "KANUN:4735:MADDE:22",
       "target_norm_id": "KANUN:4735",
       "target_is_stub": false,
@@ -1561,34 +1540,34 @@
       "context_sentence": "Yüklenicinin iflas etmesi halinde, sözleşme feshedilerek yasaklama hariç hakkında 20 ve 22 nci maddeye göre işlem yapılır",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
+    },
+    {
+      "id": "ATIF:KANUN:4735:76",
+      "source_norm_id": "KANUN:4735",
+      "source_node_id": "KANUN:4735:MADDE:17:FIKRA:1:BENT:C",
+      "source_madde_id": "KANUN:4735:MADDE:17",
+      "target_id": "KANUN:4735:MADDE:20",
+      "target_norm_id": "KANUN:4735",
+      "target_is_stub": false,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
+      "needs_llm_review": false,
+      "method": "regex_multi_madde",
+      "kaynak_sayfa": 8,
+      "raw_match": "20 ve 22 nci maddeye",
+      "context_sentence": "Bu hükümlerin uygulanmaması halinde, sözleşme feshedilerek yasaklama hariç haklarında 20 ve 22 nci maddeye göre işlem yapılır",
+      "rule_atif_turu": "ISTISNA",
+      "llm_updated": true,
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:4735:77",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:17:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:4735:MADDE:17",
-      "target_id": "KANUN:4735:MADDE:20",
-      "target_norm_id": "KANUN:4735",
-      "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED",
-      "guven": 0.95,
-      "needs_llm_review": false,
-      "method": "regex_multi_madde",
-      "kaynak_sayfa": 8,
-      "raw_match": "20 ve 22 nci maddeye",
-      "context_sentence": "Bu hükümlerin uygulanmaması halinde, sözleşme feshedilerek yasaklama hariç haklarında 20 ve 22 nci maddeye göre işlem yapılır",
-      "rule_atif_turu": "ISTISNA",
-      "llm_updated": true,
-      "llm_type_guven": 0.9
-    },
-    {
-      "id": "ATIF:KANUN:4735:78",
-      "source_norm_id": "KANUN:4735",
-      "source_node_id": "KANUN:4735:MADDE:17:FIKRA:1:BENT:C",
-      "source_madde_id": "KANUN:4735:MADDE:17",
       "target_id": "KANUN:4735:MADDE:22",
       "target_norm_id": "KANUN:4735",
       "target_is_stub": false,
@@ -1603,10 +1582,10 @@
       "context_sentence": "Bu hükümlerin uygulanmaması halinde, sözleşme feshedilerek yasaklama hariç haklarında 20 ve 22 nci maddeye göre işlem yapılır",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4735:79",
+      "id": "ATIF:KANUN:4735:78",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:20:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:4735:MADDE:20",
@@ -1626,7 +1605,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4735:80",
+      "id": "ATIF:KANUN:4735:79",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:25:FIKRA:1:BENT:E",
       "source_madde_id": "KANUN:4735:MADDE:25",
@@ -1646,7 +1625,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4735:81",
+      "id": "ATIF:KANUN:4735:80",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:25:FIKRA:1:BENT:G",
       "source_madde_id": "KANUN:4735:MADDE:25",
@@ -1666,7 +1645,7 @@
       "llm_updated": false
     },
     {
-      "id": "ATIF:KANUN:4735:82",
+      "id": "ATIF:KANUN:4735:81",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:39:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4735:MADDE:39",
@@ -1687,7 +1666,7 @@
       "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4735:83",
+      "id": "ATIF:KANUN:4735:82",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:39:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4735:MADDE:39",
@@ -1705,10 +1684,10 @@
       "context_sentence": "Kamu İhale Kanununa göre yapılan ihalelere ilişkin düzenlenen sözleşmeler açısından 8.9.1983 tarihli ve 2886 sayılı Devlet İhale Kanunu hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.96
+      "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4735:84",
+      "id": "ATIF:KANUN:4735:83",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:39:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:4735:MADDE:39",
@@ -1726,10 +1705,10 @@
       "context_sentence": "Diğer kanunların 8.9.1983 tarihli ve 2886 sayılı Devlet İhale Kanunundan muafiyet tanıyan hükümleri ile bu Kanuna uymayan hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.96
+      "llm_type_guven": 0.95
     },
     {
-      "id": "ATIF:KANUN:4735:85",
+      "id": "ATIF:KANUN:4735:84",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:39:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:4735:MADDE:39",
@@ -1747,10 +1726,10 @@
       "context_sentence": "2985 sayılı Toplu Konut Kanunu kapsamında yapılacak sözleşmelerde, cezaî yaptırımlar ve katılma yasakları bu Kanuna tâbi olmak kaydıyla, özel sözleşme usul ve esasları belirlemeye Cumhurbaşkanı yetkilidir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.84
+      "llm_type_guven": 0.85
     },
     {
-      "id": "ATIF:KANUN:4735:86",
+      "id": "ATIF:KANUN:4735:85",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:GECICI_MADDE:7:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4735:GECICI_MADDE:7",

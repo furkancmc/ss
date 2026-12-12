@@ -37,7 +37,7 @@
       "context_sentence": "Türkiye Cumhuriyeti adına yabancı Devletlerle ve milletlerarası kurullarla veya bunlar adına hareket eden kurumlarla yapılmış olup Türkiye Cumhuriyeti bakımından yürürlükte bulunan iki veya çok taraflı andlaşmaların iktisadi, ticari, teknik, veya idari hükümlerinin taşıdığı amaçların yerine getirilmesi gayesini güden iki veya çok taraflı andlaşmala",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_type_guven": 0.75
+      "llm_type_guven": 0.7
     },
     {
       "id": "ATIF:KANUN:244:2",

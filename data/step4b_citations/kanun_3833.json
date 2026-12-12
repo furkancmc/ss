@@ -36,7 +36,7 @@
       "context_sentence": "Bu Kanun kapsamındaki işlerle ilgili avans ve kredi işlemlerinde 1050 sayılı Muhasebe-i Umumiye Kanunu hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.98
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:3833:2",
@@ -77,7 +77,7 @@
       "context_sentence": "Birinci fıkrada belirtilen maddeler, ihtiyaçları için adı geçen dairelere veya onların gerek göstermesi üzerine akaryakıt ikmalini yapan kuruluşlara bu maddede belirtilen istisna esasları çerçevesinde teslim edilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:3833:4",

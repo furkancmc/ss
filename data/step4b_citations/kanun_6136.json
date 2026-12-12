@@ -8,10 +8,10 @@
     "external_stub_citations": 36,
     "needs_llm_review": 0,
     "by_type": {
-      "YOLLAMA": 60,
-      "YAPTIRIM": 4,
-      "TANIM": 5,
+      "YOLLAMA": 65,
+      "TANIM": 2,
       "ISTISNA": 6,
+      "YAPTIRIM": 2,
       "GECICI_UYGULAMA": 15
     },
     "by_status": {
@@ -102,7 +102,7 @@
       "context_sentence": "Ancak, Cumhurbaşkanı, Başbakan, Cumhurbaşkanı yardımcıları, bakanlar, Genelkurmay Başkanı, Hükümet Üyeleri, Türkiye Büyük Millet Meclisi Üyeleri, Kuvvet Komutanları, Jandarma Genel Komutanı, Cumhurbaşkanlığı Genel Sekreteri, Türkiye Büyük Millet Meclisi Genel Sekreteri, Başbakanlık ile İçişleri Bakanlığı müsteşarları, Savunma Sanayii Geliştirme ve ",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.8
+      "llm_type_guven": 0.85
     },
     {
       "id": "ATIF:KANUN:6136:5",
@@ -143,7 +143,7 @@
       "context_sentence": "4. A) Mahkeme kararı ile ya da haklarında verilen mahkûmiyet kararının sonucu olarak Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığından tart ve ihraç edilenler, rütbesinin geri alınmasına hükmolunanlar ile 31/1/2013 tarihli ve 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu hükümleri uyarınca ayırma işlemine t",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.88
     },
     {
       "id": "ATIF:KANUN:6136:7",
@@ -164,7 +164,7 @@
       "context_sentence": "4. A) Mahkeme kararı ile ya da haklarında verilen mahkûmiyet kararının sonucu olarak Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığından tart ve ihraç edilenler, rütbesinin geri alınmasına hükmolunanlar ile 31/1/2013 tarihli ve 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu hükümleri uyarınca ayırma işlemine t",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.88
     },
     {
       "id": "ATIF:KANUN:6136:8",
@@ -185,7 +185,7 @@
       "context_sentence": "4. A) Mahkeme kararı ile ya da haklarında verilen mahkûmiyet kararının sonucu olarak Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığından tart ve ihraç edilenler, rütbesinin geri alınmasına hükmolunanlar ile 31/1/2013 tarihli ve 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu hükümleri uyarınca ayırma işlemine t",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.87
     },
     {
       "id": "ATIF:KANUN:6136:9",
@@ -206,7 +206,7 @@
       "context_sentence": "4. A) Mahkeme kararı ile ya da haklarında verilen mahkûmiyet kararının sonucu olarak Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığından tart ve ihraç edilenler, rütbesinin geri alınmasına hükmolunanlar ile 31/1/2013 tarihli ve 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu hükümleri uyarınca ayırma işlemine t",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.87
     },
     {
       "id": "ATIF:KANUN:6136:10",
@@ -227,7 +227,7 @@
       "context_sentence": "4. A) Mahkeme kararı ile ya da haklarında verilen mahkûmiyet kararının sonucu olarak Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığından tart ve ihraç edilenler, rütbesinin geri alınmasına hükmolunanlar ile 31/1/2013 tarihli ve 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu hükümleri uyarınca ayırma işlemine t",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.87
     },
     {
       "id": "ATIF:KANUN:6136:11",
@@ -248,7 +248,7 @@
       "context_sentence": "4. A) Mahkeme kararı ile ya da haklarında verilen mahkûmiyet kararının sonucu olarak Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığından tart ve ihraç edilenler, rütbesinin geri alınmasına hükmolunanlar ile 31/1/2013 tarihli ve 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu hükümleri uyarınca ayırma işlemine t",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.87
     },
     {
       "id": "ATIF:KANUN:6136:12",
@@ -269,7 +269,7 @@
       "context_sentence": "4. A) Mahkeme kararı ile ya da haklarında verilen mahkûmiyet kararının sonucu olarak Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığından tart ve ihraç edilenler, rütbesinin geri alınmasına hükmolunanlar ile 31/1/2013 tarihli ve 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu hükümleri uyarınca ayırma işlemine t",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.86
     },
     {
       "id": "ATIF:KANUN:6136:13",
@@ -279,8 +279,8 @@
       "target_id": "KANUN:6413",
       "target_norm_id": "KANUN:6413",
       "target_is_stub": true,
-      "atif_turu": "YAPTIRIM",
-      "edge_type": "SANCTIONS_BY",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.9,
       "needs_llm_review": false,
@@ -290,28 +290,28 @@
       "context_sentence": "4. A) Mahkeme kararı ile ya da haklarında verilen mahkûmiyet kararının sonucu olarak Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığından tart ve ihraç edilenler, rütbesinin geri alınmasına hükmolunanlar ile 31/1/2013 tarihli ve 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu hükümleri uyarınca ayırma işlemine t",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.85
+      "llm_type_guven": 0.86
     },
     {
       "id": "ATIF:KANUN:6136:14",
       "source_norm_id": "KANUN:6136",
       "source_node_id": "KANUN:6136:MADDE:7:FIKRA:5",
       "source_madde_id": "KANUN:6136:MADDE:7",
-      "target_id": "KHK:7068",
-      "target_norm_id": "KHK:7068",
+      "target_id": "KANUN:7068",
+      "target_norm_id": "KANUN:7068",
       "target_is_stub": true,
-      "atif_turu": "YAPTIRIM",
-      "edge_type": "SANCTIONS_BY",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.9,
       "needs_llm_review": false,
       "method": "regex_norm_level",
       "kaynak_sayfa": 4,
-      "raw_match": "31/1/2018 tarihli ve 7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun Hükmünde Kararnamenin",
+      "raw_match": "31/1/2018 tarihli ve 7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun Hükmünde Kararnamenin Kabul Edilmesine Dair Kanun",
       "context_sentence": "4. A) Mahkeme kararı ile ya da haklarında verilen mahkûmiyet kararının sonucu olarak Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığından tart ve ihraç edilenler, rütbesinin geri alınmasına hükmolunanlar ile 31/1/2013 tarihli ve 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu hükümleri uyarınca ayırma işlemine t",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.75
+      "llm_type_guven": 0.82
     },
     {
       "id": "ATIF:KANUN:6136:15",
@@ -670,7 +670,7 @@
       "needs_llm_review": false,
       "method": "regex_norm_level",
       "kaynak_sayfa": 9,
-      "raw_match": "Harp Araç ve Gereçleri ile Silâh, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Kanun",
+      "raw_match": "29/6/2004 tarihli ve 5201 sayılı Harp Araç ve Gereçleri ile Silâh, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Kanun",
       "context_sentence": "Her kim bu Kanunun kapsamına giren ateşli silahları, bunlara ait mermileri veya bunlara ait namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaları ülkeye sokar veya sokmaya kalkışır veya bunların ülkeye sokulmasına aracılık eder veya bunları 29/6/2004 tarihli ve 52",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": false
@@ -814,7 +814,7 @@
       "context_sentence": "Kurusıkı tabir edilen ses veya gaz fişeği ya da benzerlerini atabilen silahı, teknik özelliklerinde değişiklik yaparak bu Kanun hükümlerine tabi silah haline dönüştürmek eylemi, 5201 sayılı Kanun hükümleri dışında yapılmış üretim olarak kabul edilir ve bu madde hükümlerine göre cezalandırılır",
       "rule_atif_turu": "YAPTIRIM",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.78
     },
     {
       "id": "ATIF:KANUN:6136:40",
@@ -855,7 +855,7 @@
       "context_sentence": "Bu Kanunun 12 nci maddesinin dördüncü fıkrasında sayılanlar dışındaki ateşli silahın bir adet olması ve mutat sayıdaki mermilerinin veya namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaların ev veya işyerinde bulundurulması halinde verilecek ceza bir yıldan üç yı",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.9
+      "llm_type_guven": 0.92
     },
     {
       "id": "ATIF:KANUN:6136:42",
@@ -1096,7 +1096,7 @@
       "context_sentence": "Bu Kanunun kapsamına giren suçlarda Kaçakçılığın Men ve Takibine Dair 1918 Sayılı Kanun hükümleri uygulanmaz",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.98
+      "llm_type_guven": 0.99
     },
     {
       "id": "ATIF:KANUN:6136:54",
@@ -1106,8 +1106,8 @@
       "target_id": "KANUN:6136:MADDE:4",
       "target_norm_id": "KANUN:6136",
       "target_is_stub": false,
-      "atif_turu": "TANIM",
-      "edge_type": "DEFINES_BY",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -1117,7 +1117,7 @@
       "context_sentence": "Yukarıda sayılan yerlerde bu Kanuna aykırı olarak ateşli silahları veya bunların mermilerini 4 üncü maddede yazılı olan bıçakları veya sair aletleri veya benzerlerini veya Türk Ceza Kanunun 174 üncü maddesinde yazılı olanları taşıyan veya bulunduranlar hakkında ilgili kanunlarda belli edilen cezaların iki katı hükmolunur",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.78
+      "llm_type_guven": 0.86
     },
     {
       "id": "ATIF:KANUN:6136:55",
@@ -1127,8 +1127,8 @@
       "target_id": "KANUN:5237:MADDE:174",
       "target_norm_id": "KANUN:5237",
       "target_is_stub": true,
-      "atif_turu": "TANIM",
-      "edge_type": "DEFINES_BY",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED_STUB",
       "guven": 0.9,
       "needs_llm_review": false,
@@ -1151,7 +1151,7 @@
       "atif_turu": "YAPTIRIM",
       "edge_type": "SANCTIONS_BY",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.9,
+      "guven": 0.95,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 12,
@@ -1159,7 +1159,7 @@
       "context_sentence": "Yukarıda sayılan yerlerde bu Kanuna aykırı olarak ateşli silahları veya bunların mermilerini 4 üncü maddede yazılı olan bıçakları veya sair aletleri veya benzerlerini veya Türk Ceza Kanunun 174 üncü maddesinde yazılı olanları taşıyan veya bulunduranlar hakkında ilgili kanunlarda belli edilen cezaların iki katı hükmolunur",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili kanunlarda belli edilen cezalar ifadesi belirli tek bir kanun veya maddeye işaret etmemektedir."
+      "llm_gerekce": "Cezaların dayandığı kanunları genel olarak ifade eder, belirli bir normu göstermez."
     },
     {
       "id": "ATIF:KANUN:6136:57",
@@ -1212,7 +1212,7 @@
       "atif_turu": "YAPTIRIM",
       "edge_type": "SANCTIONS_BY",
       "resolution_status": "RESOLVED_LLM",
-      "guven": 0.78,
+      "guven": 0.9,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 13,
@@ -1220,7 +1220,7 @@
       "context_sentence": "Bu Kanunun 12 ve 13 ncü maddelerine aykırı eylemleri; top, havan, roketatar, uçaksavar, tanksavar, ağır ve hafif makinalı tüfekler ve benzeri askeri amaçlı savaş silahları veya mermilerine ilişkin olduğu takdirde anılan maddelere göre hükmedilecek cezalar bir kat artırılır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Aynı Kanunun 12 ve 13. maddelerine yollama yapılarak cezaların artırılacağı belirtilmiştir."
+      "llm_gerekce": "Aynı Kanunun 12 ve 13. maddelerindeki cezalara gönderme yapar."
     },
     {
       "id": "ATIF:KANUN:6136:60",
@@ -1261,7 +1261,7 @@
       "context_sentence": "Bu satışlara ait işlemler 1050 sayılı Muhasebei Umumiye Kanunu ve 2886 sayılı Devlet İhale Kanunu hükümlerine tabi değildir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.97
     },
     {
       "id": "ATIF:KANUN:6136:62",
@@ -1282,7 +1282,7 @@
       "context_sentence": "Bu satışlara ait işlemler 1050 sayılı Muhasebei Umumiye Kanunu ve 2886 sayılı Devlet İhale Kanunu hükümlerine tabi değildir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.97
     },
     {
       "id": "ATIF:KANUN:6136:63",
@@ -1532,8 +1532,8 @@
       "target_id": "KANUN:765",
       "target_norm_id": "KANUN:765",
       "target_is_stub": true,
-      "atif_turu": "TANIM",
-      "edge_type": "DEFINES_BY",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.9,
       "needs_llm_review": false,
@@ -1543,7 +1543,7 @@
       "context_sentence": "6136 sayılı Kanun kapsamına giren ruhsata bağlanmamış ateşli silahlar ve mermiler ile 765 sayılı Türk Ceza Kanununda belirtilen dinamit, bomba veya benzeri yakıcı, yıkıcı veya öldürücü alet veya her türlü patlayıcı maddeyi bulunduranlar; bunları, bu Kanunun yürürlüğe girdiği tarihten itibaren 30 gün içinde mülki makamlara teslim ettikleri takdirde,",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.75
+      "llm_type_guven": 0.76
     },
     {
       "id": "ATIF:KANUN:6136:76",
@@ -1676,7 +1676,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED_LLM",
-      "guven": 0.9,
+      "guven": 0.95,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 19,
@@ -1684,7 +1684,7 @@
       "context_sentence": "6136 sayılı Kanun hükümlerine aykırı biçimde edinildiği halde yetkili mercilerden 23/6/1981 tarihine kadar herhangi bir şekilde ruhsat veya vesika almak, kimliğe yazdırmak veya ilgisine göre Kuvvet Komutanlıkları ya da Jandarma Genel Komutanlığı silah defter ve kayıtlarına kaydettirmek suretiyle taşınan veya bulundurulan silahların kayıtlarındaki n",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Söz konusu madde, metinde açıkça 7 nci maddeye gönderme yapmaktadır."
+      "llm_gerekce": "Aynı Kanunun 7 nci maddesine gönderme yapıyor."
     },
     {
       "id": "ATIF:KANUN:6136:83",
@@ -1769,9 +1769,9 @@
     {
       "id": "ATIF:KANUN:6136:87",
       "source_norm_id": "KANUN:6136",
-      "source_node_id": "KANUN:6136:ISLENEMEYEN:GENEL:GECICI_MADDE:1:FIKRA:2",
-      "source_madde_id": "KANUN:6136:ISLENEMEYEN:GENEL:GECICI_MADDE:1",
-      "target_id": "KANUN:6136:ISLENEMEYEN:GENEL:GECICI_MADDE:1:FIKRA:1",
+      "source_node_id": "KANUN:6136:ISLENEMEYEN:3684:GECICI_MADDE:1:FIKRA:2",
+      "source_madde_id": "KANUN:6136:ISLENEMEYEN:3684:GECICI_MADDE:1",
+      "target_id": "KANUN:6136:ISLENEMEYEN:3684:GECICI_MADDE:1:FIKRA:1",
       "target_norm_id": "KANUN:6136",
       "target_is_stub": false,
       "atif_turu": "GECICI_UYGULAMA",
@@ -1805,7 +1805,7 @@
       "context_sentence": "Disiplin kurulları veya mahkeme kararıyla meslekten veya Devlet memurluğundan çıkarılanlar ya da haklarında verilen mahkûmiyet kararı sonucu memuriyetle ilişiği kesilenler veya sicilen ya da mülga 1402 sayılı Kanunun 2 nci maddesi gereğince emekli edilenler hariç olmak üzere,",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.96
     },
     {
       "id": "ATIF:KANUN:6136:89",

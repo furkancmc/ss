@@ -6,20 +6,21 @@
     "internal_same_norm": 24,
     "cross_among_16_norms": 11,
     "external_stub_citations": 21,
-    "needs_llm_review": 0,
+    "needs_llm_review": 1,
     "by_type": {
       "YOLLAMA": 62,
       "ISTISNA": 9,
-      "YETKI": 1,
+      "TANIM": 1,
       "GECICI_UYGULAMA": 6
     },
     "by_status": {
       "RESOLVED": 50,
-      "GENERAL_NON_SPECIFIC": 21,
+      "GENERAL_NON_SPECIFIC": 20,
+      "UNRESOLVED": 1,
       "RESOLVED_LLM": 1,
       "RESOLVED_STUB": 6
     },
-    "llm_updated_count": 32
+    "llm_updated_count": 31
   },
   "citations": [
     {
@@ -61,7 +62,7 @@
       "context_sentence": "Kamu idarelerinin görevleri, ilgili kanunlarında veya Cumhurbaşkanlığı kararnamelerinde açık olarak belirlenir ve kaynakların dağıtımında esas alınır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Kamu idarelerinin kendi ilgili kanunlarına genel gönderme olup tekil hedef yoktur."
+      "llm_gerekce": "İlgili kanunlarında ifadesi belirli bir kanun veya maddeye işaret etmemektedir."
     },
     {
       "id": "ATIF:KANUN:5018:3",
@@ -74,7 +75,7 @@
       "atif_turu": "ISTISNA",
       "edge_type": "EXCEPTS",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.9,
+      "guven": 0.95,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 3,
@@ -82,7 +83,7 @@
       "context_sentence": "İlgili kanunlardaki hükümler saklı kalmak kaydıyla, kamu maliyesi ilkelerinin uygulanmasına ilişkin usul ve esaslar Cumhurbaşkanı tarafından belirlenir ve izlenir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_gerekce": "Saklı kalmak kaydıyla genel ilgili kanunlara gönderme yapılmış, tekil hedef belirtilmemiştir."
+      "llm_gerekce": "İlgili kanunlardaki hükümler belirli bir kanun veya maddeyi göstermeyen genel ifadedir."
     },
     {
       "id": "ATIF:KANUN:5018:4",
@@ -123,28 +124,28 @@
       "context_sentence": "Kamu idareleri; kalkınma planları, Cumhurbaşkanı tarafından belirlenen politikalar, programlar, ilgili mevzuat ve benimsedikleri temel ilkeler çerçevesinde geleceğe ilişkin misyon ve vizyonlarını oluşturmak, stratejik amaçlar ve ölçülebilir hedefler saptamak, performanslarını önceden belirlenmiş olan göstergeler doğrultusunda ölçmek ve bu sürecin i",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili mevzuat ifadesi belirli bir kanun veya maddeye işaret etmiyor."
+      "llm_gerekce": "İlgili mevzuat ifadesi belirli bir normu göstermez."
     },
     {
       "id": "ATIF:KANUN:5018:6",
       "source_norm_id": "KANUN:5018",
       "source_node_id": "KANUN:5018:MADDE:19:FIKRA:2",
       "source_madde_id": "KANUN:5018:MADDE:19",
-      "target_id": "GENERAL_NON_SPECIFIC",
-      "target_norm_id": "GENERAL_NON_SPECIFIC",
+      "target_id": "UNRESOLVED",
+      "target_norm_id": "UNRESOLVED",
       "target_is_stub": false,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.7,
-      "needs_llm_review": false,
+      "resolution_status": "UNRESOLVED",
+      "guven": 0.3,
+      "needs_llm_review": true,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 11,
       "raw_match": "anılan Kanunun",
       "context_sentence": "Kamu yatırım programı, merkezî yönetim bütçe kanununa uygun olarak (…) anılan Kanunun yürürlüğe girdiği tarihten itibaren on beş gün içinde Cumhurbaşkanı kararıyla Resmî Gazetede yayımlanır",
       "rule_atif_turu": "YOLLAMA",
-      "llm_updated": true,
-      "llm_gerekce": "Anılan Kanun, merkezî yönetim bütçe kanununa dış atıf niteliğindedir."
+      "llm_updated": false,
+      "llm_rejected_proposal": null
     },
     {
       "id": "ATIF:KANUN:5018:7",
@@ -165,7 +166,7 @@
       "context_sentence": "Kamu yatırım projeleri ilgili mevzuat hükümleri çerçevesinde hazırlanır, uygulanır ve izlenir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili mevzuat hükümleri genel bir ifade olup belirli hedef göstermiyor."
+      "llm_gerekce": "İlgili mevzuat hükümleri belirli bir kanun veya maddeyi göstermeyen genel ifadedir."
     },
     {
       "id": "ATIF:KANUN:5018:8",
@@ -175,8 +176,8 @@
       "target_id": "KANUN:3833",
       "target_norm_id": "KANUN:3833",
       "target_is_stub": false,
-      "atif_turu": "YETKI",
-      "edge_type": "DELEGATES_TO",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -186,7 +187,7 @@
       "context_sentence": "Türk Silahlı Kuvvetleri Stratejik Hedef Planında yer alan projeler için 2.7.1992 tarihli ve 3833 sayılı Kanun çerçevesinde gelecek yıllara yaygın yüklenmelere girişmeye, (…) Milli Savunma Bakanlığı (…) yetkilidir",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_type_guven": 0.78
+      "llm_type_guven": 0.8
     },
     {
       "id": "ATIF:KANUN:5018:9",
@@ -207,7 +208,7 @@
       "context_sentence": "Yılı bütçesinde ödeneği bulunması ve merkezî yönetim kapsamındaki idareler için Cumhurbaşkanlığının onayıyla; satın alma suretiyle edinilmesi ekonomik olmayan her türlü makine-teçhizat, cihazlar ve taşıtlar ile hava ambulansı ve yangınla mücadele amacıyla hava ve deniz araçlarının kiralanması veya finansal kiralama suretiyle temini; afet ve acil du",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.75
+      "llm_type_guven": 0.85
     },
     {
       "id": "ATIF:KANUN:5018:10",
@@ -280,7 +281,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.95,
+      "guven": 0.9,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 21,
@@ -288,7 +289,7 @@
       "context_sentence": "Harcama yetkilisinin uygun görmesi ve karşılığı ödeneğin saklı tutulması kaydıyla, ilgili kanunlarda öngörülen haller ile gerçekleştirme işlemlerinin tamamlanması beklenilemeyecek ivedi veya zorunlu giderler için avans vermek veya kredi açmak suretiyle ön ödeme yapılabilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili kanunlarda ifadesi belirli bir kanuna veya maddeye işaret etmiyor."
+      "llm_gerekce": "Belirli bir kanuna işaret etmeyen genel 'ilgili kanunlar' ifadesidir."
     },
     {
       "id": "ATIF:KANUN:5018:14",
@@ -298,10 +299,10 @@
       "target_id": "GENERAL_NON_SPECIFIC",
       "target_norm_id": "GENERAL_NON_SPECIFIC",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "ISTISNA",
+      "edge_type": "EXCEPTS",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.95,
+      "guven": 0.85,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 22,
@@ -309,7 +310,7 @@
       "context_sentence": "İlgili kanunların veya Cumhurbaşkanlığı kararnamelerinin bütçe dışı avans ödenmesine ilişkin hükümleri saklıdır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili kanunlar ifadesi belirli bir kanun veya maddeye işaret etmemektedir."
+      "llm_gerekce": "Belirli kanun sayılmayan genel 'ilgili kanunların hükümleri saklıdır' ifadesidir."
     },
     {
       "id": "ATIF:KANUN:5018:15",
@@ -322,7 +323,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.95,
+      "guven": 0.9,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 22,
@@ -330,7 +331,7 @@
       "context_sentence": "Her mutemet ön ödemelerden harcadığı tutara ilişkin kanıtlayıcı belgeleri, ilgili kanunlarında belirtilmemiş olması halinde avanslarda bir ay, kredilerde üç ay içinde muhasebe yetkilisine vermek ve artan tutarı iade etmekle yükümlüdür",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili kanunlarında ifadesi genel bir mevzuat göndermesidir."
+      "llm_gerekce": "Muayyen bir kanuna gönderme yapmayan genel 'ilgili kanunlarında' ifadesidir."
     },
     {
       "id": "ATIF:KANUN:5018:16",
@@ -383,7 +384,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.95,
+      "guven": 0.9,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 23,
@@ -391,7 +392,7 @@
       "context_sentence": "Bütçelerde yer alan gelirler, ilgili kanunlarında belirtilen usullere göre tarh, tahakkuk ve tahsil edilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili kanunlarında ifadesi belirli bir kanun veya maddeyi göstermemektedir."
+      "llm_gerekce": "Belirli bir kanunu göstermeyen genel 'ilgili kanunlarında' ifadesidir."
     },
     {
       "id": "ATIF:KANUN:5018:19",
@@ -412,7 +413,7 @@
       "context_sentence": "Malî yıl içinde kullanılabilecek ödenek miktarı, ilgili kanun hükümleri uyarınca tahsil edilen miktar dikkate alınarak hesaplanacak pay miktarını geçemez",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili kanun ifadesi genel nitelikte olup belirli bir hükme yönelmemektedir."
+      "llm_gerekce": "“İlgili kanun” ifadesi belirli tek bir kanun veya maddeye işaret etmemektedir."
     },
     {
       "id": "ATIF:KANUN:5018:20",
@@ -422,8 +423,8 @@
       "target_id": "GENERAL_NON_SPECIFIC",
       "target_norm_id": "GENERAL_NON_SPECIFIC",
       "target_is_stub": false,
-      "atif_turu": "YOLLAMA",
-      "edge_type": "REFERS_TO",
+      "atif_turu": "ISTISNA",
+      "edge_type": "EXCEPTS",
       "resolution_status": "GENERAL_NON_SPECIFIC",
       "guven": 0.9,
       "needs_llm_review": false,
@@ -433,7 +434,7 @@
       "context_sentence": "Tahsili zamanaşımına uğrayan gelirlerin silinmesine ilişkin usul ve esaslar, ilgili kanunlardaki hükümler saklı kalmak üzere, Hazine ve Maliye Bakanlığınca belirlenir",
       "rule_atif_turu": "YETKI",
       "llm_updated": true,
-      "llm_gerekce": "Belirli bir kanuna işaret etmeyen genel 'ilgili kanunlar' ifadesidir."
+      "llm_gerekce": "“İlgili kanunlardaki hükümler saklı kalmak üzere” genel bir saklı tutma ifadesidir."
     },
     {
       "id": "ATIF:KANUN:5018:21",
@@ -446,7 +447,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.9,
+      "guven": 0.95,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 23,
@@ -454,7 +455,7 @@
       "context_sentence": "Kamu gelirlerinin tarh, tahakkuk, tahsiliyle yetkili ve görevli olanlar, ilgili kanunlarda öngörülen tarh, tahakkuk ve tahsil işlemlerinin zamanında ve eksiksiz olarak yapılmasından sorumludur",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Belirli bir kanuna işaret etmeyen genel 'ilgili kanunlar' ifadesidir."
+      "llm_gerekce": "“İlgili kanunlarda öngörülen” ifadesi belirli bir kanun veya maddeyi göstermemektedir."
     },
     {
       "id": "ATIF:KANUN:5018:22",
@@ -467,7 +468,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.9,
+      "guven": 0.95,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 23,
@@ -475,7 +476,7 @@
       "context_sentence": "Özel gelirlere ilişkin olarak ilgili kanunlarında veya Cumhurbaşkanlığı kararnamelerinde belirtilen fiyatlandırılabilir mal ve hizmetlerin tarifeleri ile uygulamaya yönelik usul ve esaslar, Hazine ve Maliye Bakanlığının görüşü alınarak ilgili kamu idarelerince belirlenir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Belirli bir kanuna işaret etmeyen genel 'ilgili kanunlarında' ifadesidir."
+      "llm_gerekce": "“İlgili kanunlarında veya Cumhurbaşkanlığı kararnamelerinde” ifadesi genel niteliktedir."
     },
     {
       "id": "ATIF:KANUN:5018:23",
@@ -496,7 +497,7 @@
       "context_sentence": "Kamu yararına kullanılmak üzere kamu idarelerine yapılan şartlı bağış ve yardımlar, dış finansman kaynağından sağlananlarda 28.3.2002 tarihli ve 4749 sayılı Kanun hükümleri saklı kalmak kaydıyla, hizmeti yapacak idarenin üst yöneticisi tarafından uygun görülmesi halinde, bütçede açılacak bir tertibe gelir ve şart kılındığı amaca harcanmak üzere açı",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.96
+      "llm_type_guven": 0.95
     },
     {
       "id": "ATIF:KANUN:5018:24",
@@ -509,7 +510,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.9,
+      "guven": 0.97,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 26,
@@ -517,7 +518,7 @@
       "context_sentence": "Mahallî idare bütçeleri ile sosyal güvenlik kurumları bütçelerinin uygulama sonuçlarının kesin hesaba bağlanması, ilgili kanunlarındaki hükümlere göre yapılır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Belirli bir kanuna işaret etmeyen genel 'ilgili kanunlarındaki' ifadesidir."
+      "llm_gerekce": "Belirli bir kanun veya maddeye değil, ilgili kanunlardaki hükümlere genel gönderme yapılmıştır."
     },
     {
       "id": "ATIF:KANUN:5018:25",
@@ -530,7 +531,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.95,
+      "guven": 0.97,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 27,
@@ -538,7 +539,7 @@
       "context_sentence": "Genel yönetim kapsamındaki kamu idarelerince, taşınır ve taşınmaz edinilmesi, yönetilmesi, trampası, elden çıkarılması, ecrimisilin tahsil ve takibinde izlenecek yöntem, Devletin hüküm ve tasarrufu altındaki yerlerin yönetimi ve korunması, işgalli malların tahliyesi gibi hususlar ilgili kanunlarında düzenlenir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel 'ilgili kanunlarında' ifadesidir."
+      "llm_gerekce": "Taşınır ve taşınmazlara ilişkin hususların ilgili kanunlarında düzenleneceği şeklinde genel atıf vardır."
     },
     {
       "id": "ATIF:KANUN:5018:26",
@@ -719,7 +720,7 @@
       "context_sentence": "Ancak, belde ve nüfusu 25.000'in altında olan ilçe belediyeleri ile mahalli idare birliklerinde muhasebe yetkilisi görevini yürütmek üzere atanacakların, yukarıdaki fıkranın (c), (d), (e) ve (f) bentlerinde belirtilen şartları taşımaları kaydıyla, en az lise mezunu olmaları ve kamu idarelerinin muhasebe hizmetlerinde en az dört yıl çalışmış olmalar",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.88
+      "llm_type_guven": 0.9
     },
     {
       "id": "ATIF:KANUN:5018:35",
@@ -772,7 +773,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.95,
+      "guven": 0.97,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 41,
@@ -780,7 +781,7 @@
       "context_sentence": "Dış denetim ve hesapların hükme bağlanmasına ilişkin diğer hususlar ilgili kanununda düzenlenir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel 'ilgili kanununda' ifadesidir."
+      "llm_gerekce": "Dış denetim ve hesapların hükme bağlanmasına ilişkin diğer hususlar için ilgili kanuna genel gönderme yapılmıştır."
     },
     {
       "id": "ATIF:KANUN:5018:38",
@@ -821,7 +822,7 @@
       "context_sentence": "Ayrıca, bunlar hakkında ilgili kanunları uyarınca adli ve idari yönden gerekli işlemler yapılır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel 'ilgili kanunları' ifadesidir."
+      "llm_gerekce": "Adli ve idari işlemler için belirli bir kanuna değil, ilgili kanunlara genel gönderme yapılmıştır."
     },
     {
       "id": "ATIF:KANUN:5018:40",
@@ -834,7 +835,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "GENERAL_NON_SPECIFIC",
-      "guven": 0.9,
+      "guven": 0.95,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 43,
@@ -842,7 +843,7 @@
       "context_sentence": "Sosyal güvenlik kurumları ve mahallî idare bütçelerinin hazırlanması ve uygulanması ile diğer malî işlemleri, bu Kanun hükümleri saklı kalmak kaydıyla, ilgili kanunlarındaki hükümlere tâbidir",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_gerekce": "Belirli bir kanun veya maddeye işaret etmeyen genel 'ilgili kanunlarındaki' ifadesidir."
+      "llm_gerekce": "İlgili kanunlarındaki ifadesi belirli tek bir kanun veya maddeye işaret etmez."
     },
     {
       "id": "ATIF:KANUN:5018:41",
@@ -892,8 +893,8 @@
       "target_id": "KANUN:6183",
       "target_norm_id": "KANUN:6183",
       "target_is_stub": true,
-      "atif_turu": "ISTISNA",
-      "edge_type": "EXCEPTS",
+      "atif_turu": "TANIM",
+      "edge_type": "DEFINES_BY",
       "resolution_status": "RESOLVED",
       "guven": 0.9,
       "needs_llm_review": false,
@@ -903,7 +904,7 @@
       "context_sentence": "Özel mevzuatındaki hükümler saklı kalmak üzere, idare hesaplarında kayıtlı olup 21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun kapsamında izlenen kamu alacakları dışında kalan;",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_type_guven": 0.91
+      "llm_type_guven": 0.75
     },
     {
       "id": "ATIF:KANUN:5018:44",
@@ -913,8 +914,8 @@
       "target_id": "KANUN:5018:MADDE:21",
       "target_norm_id": "KANUN:5018",
       "target_is_stub": false,
-      "atif_turu": "ISTISNA",
-      "edge_type": "EXCEPTS",
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED",
       "guven": 0.95,
       "needs_llm_review": false,
@@ -965,7 +966,7 @@
       "context_sentence": "Genel bütçe kapsamındaki idarelerin, kamu görevi ve hizmeti dışında kalan ve ilgili kanunlarında belirtilen faaliyetleri ile mal ve hizmet teslimlerinden fiyatlandırılabilir nitelikte bulunanlardan sağlayacakları gelirleri düzenleyen kanun, 31.12.2007 tarihine kadar yürürlüğe konulur",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "Belirli bir kanuna işaret etmeyen genel ilgili kanunlar ifadesidir."
+      "llm_gerekce": "İlgili kanunlarında ifadesi genel bir mevzuat göndermesidir, belirli norm yoktur."
     },
     {
       "id": "ATIF:KANUN:5018:47",
@@ -1026,7 +1027,7 @@
       "context_sentence": "İlk kez bu Kanunla Sayıştay denetimine tâbi tutulan düzenleyici ve denetleyici kurumlar ile özel bütçeli idarelerin 31.12.2005 tarihine kadar olan işlemlerinin dış denetimi ilgili kanunlarındaki hükümlere göre yapılmaya devam edilir",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili kanunlarındaki hükümlere yapılan genel gönderme belirli bir normu göstermez."
+      "llm_gerekce": "İlgili kanunlarındaki hükümlere göre ifadesi belirli bir kanun veya maddeyi göstermez."
     },
     {
       "id": "ATIF:KANUN:5018:50",
@@ -1119,7 +1120,7 @@
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
       "resolution_status": "RESOLVED_LLM",
-      "guven": 0.95,
+      "guven": 0.97,
       "needs_llm_review": false,
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 51,
@@ -1268,7 +1269,7 @@
       "context_sentence": "Özel gelir: Genel bütçe kapsamındaki idarelerin kamu görevi ve hizmeti dışında ilgili kanunlarında veya Cumhurbaşkanlığı kararnamelerinde belirtilen faaliyetlerinden ve fiyatlandırılabilir nitelikteki mal ve hizmet teslimlerinden sağlanan ve genel bütçede gösterilen gelirleri,",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
-      "llm_gerekce": "İlgili kanunlarında veya Cumhurbaşkanlığı kararnamelerinde ifadesi belirli bir norma işaret etmez."
+      "llm_gerekce": "Belirli bir kanun veya maddeyi göstermeyen genel 'ilgili kanunlar' ifadesidir."
     },
     {
       "id": "ATIF:KANUN:5018:62",
@@ -1350,7 +1351,7 @@
       "context_sentence": "Bu Kanun kapsamındaki kamu idarelerine ilişkin olarak, 4.1.1961 tarihli ve 211 sayılı Kanunun 98 - 106 ncı maddeleri hariç olmak üzere, diğer kanunlarla 1050 sayılı Muhasebei Umumiye Kanunu, 6245 sayılı Harcırah Kanunu ve 832 sayılı Sayıştay Kanununa tâbi olunmadığına dair istisna veya muafiyet getiren hükümleri,",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.9
     },
     {
       "id": "ATIF:KANUN:5018:66",
@@ -1371,7 +1372,7 @@
       "context_sentence": "Bu Kanun kapsamındaki kamu idarelerine ilişkin olarak, 4.1.1961 tarihli ve 211 sayılı Kanunun 98 - 106 ncı maddeleri hariç olmak üzere, diğer kanunlarla 1050 sayılı Muhasebei Umumiye Kanunu, 6245 sayılı Harcırah Kanunu ve 832 sayılı Sayıştay Kanununa tâbi olunmadığına dair istisna veya muafiyet getiren hükümleri,",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.9
     },
     {
       "id": "ATIF:KANUN:5018:67",
@@ -1392,7 +1393,7 @@
       "context_sentence": "Bu Kanun kapsamındaki kamu idarelerine ilişkin olarak, 4.1.1961 tarihli ve 211 sayılı Kanunun 98 - 106 ncı maddeleri hariç olmak üzere, diğer kanunlarla 1050 sayılı Muhasebei Umumiye Kanunu, 6245 sayılı Harcırah Kanunu ve 832 sayılı Sayıştay Kanununa tâbi olunmadığına dair istisna veya muafiyet getiren hükümleri,",
       "rule_atif_turu": "ISTISNA",
       "llm_updated": true,
-      "llm_type_guven": 0.95
+      "llm_type_guven": 0.9
     },
     {
       "id": "ATIF:KANUN:5018:68",

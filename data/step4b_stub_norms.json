@@ -5,25 +5,12 @@
     "no": "6183",
     "ad_observed": "6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun",
     "is_stub": true,
-    "citation_count": 22,
+    "citation_count": 24,
     "cited_by_norms": [
       "KANUN:2886",
       "KANUN:3238",
       "KANUN:4734",
       "KANUN:4749",
-      "KANUN:5018",
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "ANAYASA:1982",
-    "tur": "ANAYASA",
-    "no": "1982",
-    "ad_observed": "Anayasa",
-    "is_stub": true,
-    "citation_count": 15,
-    "cited_by_norms": [
-      "KANUN:4734",
       "KANUN:5018",
       "KANUN:657"
     ]
@@ -52,10 +39,23 @@
     "no": "5434",
     "ad_observed": "5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu",
     "is_stub": true,
-    "citation_count": 12,
+    "citation_count": 13,
     "cited_by_norms": [
       "KANUN:4734",
       "KANUN:6136",
+      "KANUN:657"
+    ]
+  },
+  {
+    "norm_id": "ANAYASA:1982",
+    "tur": "ANAYASA",
+    "no": "1982",
+    "ad_observed": "Anayasa",
+    "is_stub": true,
+    "citation_count": 11,
+    "cited_by_norms": [
+      "KANUN:4734",
+      "KANUN:5018",
       "KANUN:657"
     ]
   },
@@ -111,6 +111,19 @@
     ]
   },
   {
+    "norm_id": "KHK:375",
+    "tur": "KHK",
+    "no": "375",
+    "ad_observed": "27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararnamenin",
+    "is_stub": true,
+    "citation_count": 9,
+    "cited_by_norms": [
+      "CBK:7",
+      "KANUN:4734",
+      "KANUN:657"
+    ]
+  },
+  {
     "norm_id": "KANUN:1050",
     "tur": "KANUN",
     "no": "1050",
@@ -130,7 +143,7 @@
     "norm_id": "KANUN:4924",
     "tur": "KANUN",
     "no": "4924",
-    "ad_observed": "10/7/2003 tarihli ve 4924 sayılı Eleman Temininde Güçlük Çekilen Yerlerde Sözleşmeli Sağlık Personeli Çalıştırılması ile Bazı Kanun",
+    "ad_observed": "10/7/2003 tarihli ve 4924 sayılı Eleman Temininde Güçlük Çekilen Yerlerde Sözleşmeli Sağlık Personeli Çalıştırılması ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanun",
     "is_stub": true,
     "citation_count": 8,
     "cited_by_norms": [
@@ -144,32 +157,6 @@
     "ad_observed": "4857 sayılı Kanunun",
     "is_stub": true,
     "citation_count": 7,
-    "cited_by_norms": [
-      "KANUN:4734",
-      "KANUN:4735",
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KHK:375",
-    "tur": "KHK",
-    "no": "375",
-    "ad_observed": "27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararnamenin",
-    "is_stub": true,
-    "citation_count": 7,
-    "cited_by_norms": [
-      "CBK:7",
-      "KANUN:4734",
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KANUN:2985",
-    "tur": "KANUN",
-    "no": "2985",
-    "ad_observed": "2985 sayılı Toplu Konut Kanunu",
-    "is_stub": true,
-    "citation_count": 6,
     "cited_by_norms": [
       "KANUN:4734",
       "KANUN:4735",
@@ -216,6 +203,17 @@
     ]
   },
   {
+    "norm_id": "KANUN:1309",
+    "tur": "KANUN",
+    "no": "1309",
+    "ad_observed": "14/7/1970 tarihli ve 1309 Sayılı Kanun",
+    "is_stub": true,
+    "citation_count": 5,
+    "cited_by_norms": [
+      "KANUN:657"
+    ]
+  },
+  {
     "norm_id": "KANUN:160",
     "tur": "KANUN",
     "no": "160",
@@ -227,48 +225,27 @@
     ]
   },
   {
-    "norm_id": "KANUN:5258",
+    "norm_id": "KANUN:2985",
     "tur": "KANUN",
-    "no": "5258",
-    "ad_observed": "24/11/2004 tarihli ve 5258 sayılı Aile Hekimliği Pilot Uygulaması Hakkında Kanun",
+    "no": "2985",
+    "ad_observed": "2985 sayılı Toplu Konut Kanunu",
     "is_stub": true,
     "citation_count": 5,
     "cited_by_norms": [
+      "KANUN:4734",
+      "KANUN:4735",
       "KANUN:657"
     ]
   },
   {
-    "norm_id": "KANUN:5393",
+    "norm_id": "KANUN:1310",
     "tur": "KANUN",
-    "no": "5393",
-    "ad_observed": "5393 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 5,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KANUN:1309",
-    "tur": "KANUN",
-    "no": "1309",
-    "ad_observed": "14/7/1970 tarihli ve 1309 Sayılı Kanun",
+    "no": "1310",
+    "ad_observed": "14/7/1970 tarihli ve 1310 Sayılı Kanun",
     "is_stub": true,
     "citation_count": 4,
     "cited_by_norms": [
       "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KANUN:213",
-    "tur": "KANUN",
-    "no": "213",
-    "ad_observed": "213 ve 6183 sayılı kanunların",
-    "is_stub": true,
-    "citation_count": 4,
-    "cited_by_norms": [
-      "KANUN:3238",
-      "KANUN:4749"
     ]
   },
   {
@@ -276,17 +253,6 @@
     "tur": "KANUN",
     "no": "2914",
     "ad_observed": "2914 sayılı Yükseköğretim Personel Kanunu",
-    "is_stub": true,
-    "citation_count": 4,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KANUN:2954",
-    "tur": "KANUN",
-    "no": "2954",
-    "ad_observed": "2954 sayılı Kanunun",
     "is_stub": true,
     "citation_count": 4,
     "cited_by_norms": [
@@ -316,6 +282,29 @@
     "cited_by_norms": [
       "KANUN:2886",
       "KANUN:6136"
+    ]
+  },
+  {
+    "norm_id": "KANUN:4603",
+    "tur": "KANUN",
+    "no": "4603",
+    "ad_observed": "4603 sayılı Kanun",
+    "is_stub": true,
+    "citation_count": 4,
+    "cited_by_norms": [
+      "KANUN:4734",
+      "KANUN:4749"
+    ]
+  },
+  {
+    "norm_id": "KANUN:5258",
+    "tur": "KANUN",
+    "no": "5258",
+    "ad_observed": "24/11/2004 tarihli ve 5258 sayılı Aile Hekimliği Pilot Uygulaması Hakkında Kanun",
+    "is_stub": true,
+    "citation_count": 4,
+    "cited_by_norms": [
+      "KANUN:657"
     ]
   },
   {
@@ -356,17 +345,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:1310",
-    "tur": "KANUN",
-    "no": "1310",
-    "ad_observed": "14/7/1970 tarihli ve 1310 Sayılı Kanun",
-    "is_stub": true,
-    "citation_count": 3,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
     "norm_id": "KANUN:1632",
     "tur": "KANUN",
     "no": "1632",
@@ -375,6 +353,42 @@
     "citation_count": 3,
     "cited_by_norms": [
       "KANUN:3833"
+    ]
+  },
+  {
+    "norm_id": "KANUN:213",
+    "tur": "KANUN",
+    "no": "213",
+    "ad_observed": "Vergi Usul Kanunu",
+    "is_stub": true,
+    "citation_count": 3,
+    "cited_by_norms": [
+      "KANUN:3238",
+      "KANUN:4749"
+    ]
+  },
+  {
+    "norm_id": "KANUN:2547",
+    "tur": "KANUN",
+    "no": "2547",
+    "ad_observed": "2547 sayılı Yükseköğretim Kanunundaki",
+    "is_stub": true,
+    "citation_count": 3,
+    "cited_by_norms": [
+      "KANUN:2920",
+      "KANUN:4734",
+      "KANUN:657"
+    ]
+  },
+  {
+    "norm_id": "KANUN:2954",
+    "tur": "KANUN",
+    "no": "2954",
+    "ad_observed": "2954 sayılı Kanunun",
+    "is_stub": true,
+    "citation_count": 3,
+    "cited_by_norms": [
+      "KANUN:657"
     ]
   },
   {
@@ -425,17 +439,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:4603",
-    "tur": "KANUN",
-    "no": "4603",
-    "ad_observed": "4603 sayılı Kanun",
-    "is_stub": true,
-    "citation_count": 3,
-    "cited_by_norms": [
-      "KANUN:4734"
-    ]
-  },
-  {
     "norm_id": "KANUN:5188",
     "tur": "KANUN",
     "no": "5188",
@@ -444,6 +447,17 @@
     "citation_count": 3,
     "cited_by_norms": [
       "KANUN:5202"
+    ]
+  },
+  {
+    "norm_id": "KANUN:5393",
+    "tur": "KANUN",
+    "no": "5393",
+    "ad_observed": "5393 sayılı Kanunun",
+    "is_stub": true,
+    "citation_count": 3,
+    "cited_by_norms": [
+      "KANUN:657"
     ]
   },
   {
@@ -492,10 +506,10 @@
     ]
   },
   {
-    "norm_id": "KHK:644",
+    "norm_id": "KHK:703",
     "tur": "KHK",
-    "no": "644",
-    "ad_observed": "29/6/2011 tarihli ve 644 sayılı KHK’nin",
+    "no": "703",
+    "ad_observed": "703 sayılı Kanun Hükmünde Kararnamenin",
     "is_stub": true,
     "citation_count": 3,
     "cited_by_norms": [
@@ -594,6 +608,28 @@
     ]
   },
   {
+    "norm_id": "KANUN:2004",
+    "tur": "KANUN",
+    "no": "2004",
+    "ad_observed": "2004 sayılı İcra ve İflas Kanununun",
+    "is_stub": true,
+    "citation_count": 2,
+    "cited_by_norms": [
+      "KANUN:2920"
+    ]
+  },
+  {
+    "norm_id": "KANUN:2377",
+    "tur": "KANUN",
+    "no": "2377",
+    "ad_observed": "23/1/1981 tarih ve 2377 sayılı Öğretmenlere Eğitim ve Öğretim Tazminatı ödenmesi Hakkında Kanunda",
+    "is_stub": true,
+    "citation_count": 2,
+    "cited_by_norms": [
+      "KANUN:657"
+    ]
+  },
+  {
     "norm_id": "KANUN:2380",
     "tur": "KANUN",
     "no": "2380",
@@ -614,18 +650,6 @@
     "citation_count": 2,
     "cited_by_norms": [
       "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KANUN:2547",
-    "tur": "KANUN",
-    "no": "2547",
-    "ad_observed": "2547 sayılı Yükseköğretim Kanunundaki",
-    "is_stub": true,
-    "citation_count": 2,
-    "cited_by_norms": [
-      "KANUN:2920",
-      "KANUN:4734"
     ]
   },
   {
@@ -662,6 +686,17 @@
     ]
   },
   {
+    "norm_id": "KANUN:3056",
+    "tur": "KANUN",
+    "no": "3056",
+    "ad_observed": "10/10/1984 tarihli ve 3056 sayılı Başbakanlık Teşkilatı Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabulü Hakkında Kanunun",
+    "is_stub": true,
+    "citation_count": 2,
+    "cited_by_norms": [
+      "KANUN:657"
+    ]
+  },
+  {
     "norm_id": "KANUN:3268",
     "tur": "KANUN",
     "no": "3268",
@@ -688,6 +723,17 @@
     "tur": "KANUN",
     "no": "3289",
     "ad_observed": "21/5/1986 tarihli ve 3289 sayılı Spor Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanunun",
+    "is_stub": true,
+    "citation_count": 2,
+    "cited_by_norms": [
+      "KANUN:657"
+    ]
+  },
+  {
+    "norm_id": "KANUN:3659",
+    "tur": "KANUN",
+    "no": "3659",
+    "ad_observed": "3659 sayılı Kanunla",
     "is_stub": true,
     "citation_count": 2,
     "cited_by_norms": [
@@ -818,18 +864,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:5737",
-    "tur": "KANUN",
-    "no": "5737",
-    "ad_observed": "20/2/2008 tarihli ve 5737 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 2,
-    "cited_by_norms": [
-      "KANUN:2886",
-      "KANUN:657"
-    ]
-  },
-  {
     "norm_id": "KANUN:5952",
     "tur": "KANUN",
     "no": "5952",
@@ -845,28 +879,6 @@
     "tur": "KANUN",
     "no": "5978",
     "ad_observed": "24/4/2010 tarihli ve 5978 sayılı Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı Teşkilat ve Görevleri Hakkında Kanunun",
-    "is_stub": true,
-    "citation_count": 2,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KANUN:6009",
-    "tur": "KANUN",
-    "no": "6009",
-    "ad_observed": "23/7/2010 tarihli ve 6009 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 2,
-    "cited_by_norms": [
-      "KANUN:2886"
-    ]
-  },
-  {
-    "norm_id": "KANUN:6172",
-    "tur": "KANUN",
-    "no": "6172",
-    "ad_observed": "8/3/2011 tarihli ve 6172 sayılı Sulama Birlikleri Kanununun",
     "is_stub": true,
     "citation_count": 2,
     "cited_by_norms": [
@@ -907,29 +919,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:703",
-    "tur": "KANUN",
-    "no": "703",
-    "ad_observed": "2/7/2018 tarihli ve 703 sayılı Anayasada Yapılan Değişikliklere Uyum Sağlanması Amacıyla Bazı Kanun",
-    "is_stub": true,
-    "citation_count": 2,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KANUN:7161",
-    "tur": "KANUN",
-    "no": "7161",
-    "ad_observed": "17/1/2019 tarihli ve 7161 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 2,
-    "cited_by_norms": [
-      "KANUN:4734",
-      "KANUN:657"
-    ]
-  },
-  {
     "norm_id": "KANUN:7197",
     "tur": "KANUN",
     "no": "7197",
@@ -941,10 +930,10 @@
     ]
   },
   {
-    "norm_id": "KHK:178",
+    "norm_id": "KHK:217",
     "tur": "KHK",
-    "no": "178",
-    "ad_observed": "178 sayılı Kanun Hükmünde Kararnamenin",
+    "no": "217",
+    "ad_observed": "8/6/1984 tarihli ve 217 sayılı Kanun Hükmünde Kararnamenin",
     "is_stub": true,
     "citation_count": 2,
     "cited_by_norms": [
@@ -952,10 +941,10 @@
     ]
   },
   {
-    "norm_id": "KHK:217",
+    "norm_id": "KHK:241",
     "tur": "KHK",
-    "no": "217",
-    "ad_observed": "8/6/1984 tarihli ve 217 sayılı Kanun Hükmünde Kararnamenin",
+    "no": "241",
+    "ad_observed": "241 sayılı Kanun Hükmünde Kararnamenin",
     "is_stub": true,
     "citation_count": 2,
     "cited_by_norms": [
@@ -978,6 +967,28 @@
     "tur": "KHK",
     "no": "5",
     "ad_observed": "5 sayılı Kanun Hükmünde Kararnamenin",
+    "is_stub": true,
+    "citation_count": 2,
+    "cited_by_norms": [
+      "KANUN:657"
+    ]
+  },
+  {
+    "norm_id": "KHK:642",
+    "tur": "KHK",
+    "no": "642",
+    "ad_observed": "3/6/2011 tarihli ve 642 sayılı Doğu Anadolu Projesi, Doğu Karadeniz Projesi ve Konya Ovası Projesi Bölge Kalkınma İdaresi Başkanlıklarının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin",
+    "is_stub": true,
+    "citation_count": 2,
+    "cited_by_norms": [
+      "KANUN:657"
+    ]
+  },
+  {
+    "norm_id": "KHK:644",
+    "tur": "KHK",
+    "no": "644",
+    "ad_observed": "29/6/2011 tarihli ve 644 sayılı Çevre ve Şehircilik Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin",
     "is_stub": true,
     "citation_count": 2,
     "cited_by_norms": [
@@ -1056,6 +1067,17 @@
     "tur": "KANUN",
     "no": "1177",
     "ad_observed": "1177 sayılı Kanunlara",
+    "is_stub": true,
+    "citation_count": 1,
+    "cited_by_norms": [
+      "KANUN:657"
+    ]
+  },
+  {
+    "norm_id": "KANUN:1219",
+    "tur": "KANUN",
+    "no": "1219",
+    "ad_observed": "11/4/1928 tarihli ve 1219 sayılı Kanunun",
     "is_stub": true,
     "citation_count": 1,
     "cited_by_norms": [
@@ -1151,6 +1173,17 @@
     ]
   },
   {
+    "norm_id": "KANUN:1757",
+    "tur": "KANUN",
+    "no": "1757",
+    "ad_observed": "(LLM ile çözümlendi: 189, 191, 192, 193, 195, 197, 199 ve 200 üncü maddeleri)",
+    "is_stub": true,
+    "citation_count": 1,
+    "cited_by_norms": [
+      "KANUN:657"
+    ]
+  },
+  {
     "norm_id": "KANUN:1918",
     "tur": "KANUN",
     "no": "1918",
@@ -1159,17 +1192,6 @@
     "citation_count": 1,
     "cited_by_norms": [
       "KANUN:6136"
-    ]
-  },
-  {
-    "norm_id": "KANUN:2004",
-    "tur": "KANUN",
-    "no": "2004",
-    "ad_observed": "2004 sayılı İcra ve İflas Kanununun",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:2920"
     ]
   },
   {
@@ -1232,17 +1254,6 @@
     "tur": "KANUN",
     "no": "2368",
     "ad_observed": "31/12/1980 tarih ve 2368 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KANUN:2377",
-    "tur": "KANUN",
-    "no": "2377",
-    "ad_observed": "23/1/1981 tarih ve 2377 sayılı Öğretmenlere Eğitim ve Öğretim Tazminatı ödenmesi Hakkında Kanunda",
     "is_stub": true,
     "citation_count": 1,
     "cited_by_norms": [
@@ -1437,17 +1448,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:3056",
-    "tur": "KANUN",
-    "no": "3056",
-    "ad_observed": "3056 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
     "norm_id": "KANUN:3308",
     "tur": "KANUN",
     "no": "3308",
@@ -1456,6 +1456,28 @@
     "citation_count": 1,
     "cited_by_norms": [
       "KANUN:3238"
+    ]
+  },
+  {
+    "norm_id": "KANUN:3473",
+    "tur": "KANUN",
+    "no": "3473",
+    "ad_observed": "28/9/1988 tarihli ve 3473 sayılı Muhafazasına Lüzum Kalmayan Evrak ve Malzemenin Yok Edilmesi Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabulü Hakkında Kanunda",
+    "is_stub": true,
+    "citation_count": 1,
+    "cited_by_norms": [
+      "KANUN:4749"
+    ]
+  },
+  {
+    "norm_id": "KANUN:3533",
+    "tur": "KANUN",
+    "no": "3533",
+    "ad_observed": "29/6/1938 tarihli ve 3533 sayılı Umumî, Mülhak ve Hususî Bütçelerle İdare Edilen Daireler ve Belediyelerle Sermayesinin Tamamı Devlete veya Belediye veya Hususî İdarelere Aid Daire ve Müesseseler Arasındaki İhtilâfların Tahkim Yol ile Halli Hakkında Kanun",
+    "is_stub": true,
+    "citation_count": 1,
+    "cited_by_norms": [
+      "KANUN:4749"
     ]
   },
   {
@@ -1470,17 +1492,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:3659",
-    "tur": "KANUN",
-    "no": "3659",
-    "ad_observed": "3659 sayılı Kanunla",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
     "norm_id": "KANUN:3762",
     "tur": "KANUN",
     "no": "3762",
@@ -1489,6 +1500,17 @@
     "citation_count": 1,
     "cited_by_norms": [
       "KANUN:2531"
+    ]
+  },
+  {
+    "norm_id": "KANUN:3763",
+    "tur": "KANUN",
+    "no": "3763",
+    "ad_observed": "3.1.1940 tarihli ve 3763 sayılı Türkiye'de Harp Silâh ve Mühimmatı Yapan Hususi Sanayi Müesseselerinin Kontrolü Hakkında Kanun",
+    "is_stub": true,
+    "citation_count": 1,
+    "cited_by_norms": [
+      "KANUN:5201"
     ]
   },
   {
@@ -1613,17 +1635,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:4964",
-    "tur": "KANUN",
-    "no": "4964",
-    "ad_observed": "30/7/2003 tarihli ve 4964 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:4734"
-    ]
-  },
-  {
     "norm_id": "KANUN:500",
     "tur": "KANUN",
     "no": "500",
@@ -1643,17 +1654,6 @@
     "citation_count": 1,
     "cited_by_norms": [
       "KANUN:4749"
-    ]
-  },
-  {
-    "norm_id": "KANUN:5226",
-    "tur": "KANUN",
-    "no": "5226",
-    "ad_observed": "14/7/2004 tarihli ve 5226 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:4734"
     ]
   },
   {
@@ -1690,14 +1690,14 @@
     ]
   },
   {
-    "norm_id": "KANUN:5577",
+    "norm_id": "KANUN:5519",
     "tur": "KANUN",
-    "no": "5577",
-    "ad_observed": "25/1/2007 tarihli ve 5577 sayılı Kanunun",
+    "no": "5519",
+    "ad_observed": "5519 sayılı Bakanlar Kurulu Kararı ile tesbit olunan katsayılarında değişiklik yapılıncaya kadar, sürekli görevle yurt dışında bulunan memurların aylıklarının hesabında, 657 sayılı Devlet Memurları Kanununun",
     "is_stub": true,
     "citation_count": 1,
     "cited_by_norms": [
-      "KANUN:2886"
+      "KANUN:657"
     ]
   },
   {
@@ -1737,7 +1737,7 @@
     "norm_id": "KANUN:5673",
     "tur": "KANUN",
     "no": "5673",
-    "ad_observed": "27/5/2007 tarihli ve 5673 sayılı Köy Kanununda",
+    "ad_observed": "27/5/2007 tarihli ve 5673 sayılı Köy Kanununda ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun",
     "is_stub": true,
     "citation_count": 1,
     "cited_by_norms": [
@@ -1756,32 +1756,10 @@
     ]
   },
   {
-    "norm_id": "KANUN:5812",
-    "tur": "KANUN",
-    "no": "5812",
-    "ad_observed": "20/11/2008 tarihli ve 5812 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:4734"
-    ]
-  },
-  {
     "norm_id": "KANUN:5816",
     "tur": "KANUN",
     "no": "5816",
     "ad_observed": "5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkındaki Kanuna",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KANUN:5902",
-    "tur": "KANUN",
-    "no": "5902",
-    "ad_observed": "29/5/2009 tarihli ve 5902 sayılı Kanunun",
     "is_stub": true,
     "citation_count": 1,
     "cited_by_norms": [
@@ -1800,10 +1778,10 @@
     ]
   },
   {
-    "norm_id": "KANUN:6083",
+    "norm_id": "KANUN:6093",
     "tur": "KANUN",
-    "no": "6083",
-    "ad_observed": "25/11/2010 tarihli ve 6083 sayılı Kanunun",
+    "no": "6093",
+    "ad_observed": "28/12/2010 tarihli ve 6093 sayılı Türkiye Yazma Eserler Kurumu Başkanlığı Kuruluş ve Görevleri Hakkında Kanunun",
     "is_stub": true,
     "citation_count": 1,
     "cited_by_norms": [
@@ -1811,10 +1789,10 @@
     ]
   },
   {
-    "norm_id": "KANUN:6093",
+    "norm_id": "KANUN:6172",
     "tur": "KANUN",
-    "no": "6093",
-    "ad_observed": "28/12/2010 tarihli ve 6093 sayılı Türkiye Yazma Eserler Kurumu Başkanlığı Kuruluş ve Görevleri Hakkında Kanunun",
+    "no": "6172",
+    "ad_observed": "8/3/2011 tarihli ve 6172 sayılı Sulama Birlikleri Kanununun",
     "is_stub": true,
     "citation_count": 1,
     "cited_by_norms": [
@@ -1943,17 +1921,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:6676",
-    "tur": "KANUN",
-    "no": "6676",
-    "ad_observed": "16/2/2016 tarihli ve 6676 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:4734"
-    ]
-  },
-  {
     "norm_id": "KANUN:6698",
     "tur": "KANUN",
     "no": "6698",
@@ -1962,6 +1929,17 @@
     "citation_count": 1,
     "cited_by_norms": [
       "KANUN:2920"
+    ]
+  },
+  {
+    "norm_id": "KANUN:6758",
+    "tur": "KANUN",
+    "no": "6758",
+    "ad_observed": "10/11/2016 tarihli ve 6758 sayılı Olağanüstü Hal Kapsamında Bazı Düzenlemeler Yapılması Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabul Edilmesine Dair Kanunun",
+    "is_stub": true,
+    "citation_count": 1,
+    "cited_by_norms": [
+      "KANUN:4734"
     ]
   },
   {
@@ -1998,25 +1976,14 @@
     ]
   },
   {
-    "norm_id": "KANUN:7062",
+    "norm_id": "KANUN:7068",
     "tur": "KANUN",
-    "no": "7062",
-    "ad_observed": "30/11/2017 tarihli ve 7062 sayılı Kanunun",
+    "no": "7068",
+    "ad_observed": "31/1/2018 tarihli ve 7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun Hükmünde Kararnamenin Kabul Edilmesine Dair Kanun",
     "is_stub": true,
     "citation_count": 1,
     "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KANUN:7103",
-    "tur": "KANUN",
-    "no": "7103",
-    "ad_observed": "21/3/2018 tarihli ve 7103 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:2886"
+      "KANUN:6136"
     ]
   },
   {
@@ -2075,17 +2042,6 @@
     ]
   },
   {
-    "norm_id": "KANUN:7421",
-    "tur": "KANUN",
-    "no": "7421",
-    "ad_observed": "16/11/2022 tarihli ve 7421 sayılı Kanunun",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:4734"
-    ]
-  },
-  {
     "norm_id": "KANUN:765",
     "tur": "KANUN",
     "no": "765",
@@ -2130,6 +2086,17 @@
     ]
   },
   {
+    "norm_id": "KANUN:984",
+    "tur": "KANUN",
+    "no": "984",
+    "ad_observed": "2/3/1927 tarihli ve 984 sayılı Ecza Ticarethaneleriyle Sanat ve Ziraat İşlerinde Kullanılan Zehirli ve Müessir Kimyevi Maddelerin Satıldığı Dükkanlara Mahsus Kanun",
+    "is_stub": true,
+    "citation_count": 1,
+    "cited_by_norms": [
+      "KANUN:4734"
+    ]
+  },
+  {
     "norm_id": "KANUN:99",
     "tur": "KANUN",
     "no": "99",
@@ -2152,6 +2119,17 @@
     ]
   },
   {
+    "norm_id": "KHK:178",
+    "tur": "KHK",
+    "no": "178",
+    "ad_observed": "178 sayılı Kanun Hükmünde Kararnamenin",
+    "is_stub": true,
+    "citation_count": 1,
+    "cited_by_norms": [
+      "KANUN:657"
+    ]
+  },
+  {
     "norm_id": "KHK:203",
     "tur": "KHK",
     "no": "203",
@@ -2163,43 +2141,10 @@
     ]
   },
   {
-    "norm_id": "KHK:241",
-    "tur": "KHK",
-    "no": "241",
-    "ad_observed": "241 sayılı Kanun Hükmünde Kararnamenin",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KHK:3056",
-    "tur": "KHK",
-    "no": "3056",
-    "ad_observed": "10/10/1984 tarihli ve 3056 sayılı Başbakanlık Teşkilatı Hakkında Kanun Hükmünde Kararnamenin",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KHK:3473",
-    "tur": "KHK",
-    "no": "3473",
-    "ad_observed": "28/9/1988 tarihli ve 3473 sayılı Muhafazasına Lüzum Kalmayan Evrak ve Malzemenin Yok Edilmesi Hakkında Kanun Hükmünde Kararnamenin",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:4749"
-    ]
-  },
-  {
     "norm_id": "KHK:399",
     "tur": "KHK",
     "no": "399",
-    "ad_observed": "22/1/1990 tarihli ve 399 sayılı Kamu İktisadi Teşebbüsleri Personel Rejiminin Düzenlenmesi ve 233 sayılı Kanun Hükmünde Kararnamenin",
+    "ad_observed": "22/1/1990 tarihli ve 399 sayılı Kamu İktisadi Teşebbüsleri Personel Rejiminin Düzenlenmesi ve 233 sayılı Kanun Hükmünde Kararnamenin Bazı Maddelerinin Yürürlükten Kaldırılmasına Dair Kanun Hükmünde Kararname",
     "is_stub": true,
     "citation_count": 1,
     "cited_by_norms": [
@@ -2240,28 +2185,6 @@
     ]
   },
   {
-    "norm_id": "KHK:642",
-    "tur": "KHK",
-    "no": "642",
-    "ad_observed": "642 sayılı Kanun Hükmünde Kararnamenin",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KHK:643",
-    "tur": "KHK",
-    "no": "643",
-    "ad_observed": "3/6/2011 tarihli ve 643 sayılı KHK’nın",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
     "norm_id": "KHK:663",
     "tur": "KHK",
     "no": "663",
@@ -2270,61 +2193,6 @@
     "citation_count": 1,
     "cited_by_norms": [
       "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KHK:666",
-    "tur": "KHK",
-    "no": "666",
-    "ad_observed": "11/10/2011 tarihli ve 666 sayılı KHK’nın",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KHK:6758",
-    "tur": "KHK",
-    "no": "6758",
-    "ad_observed": "10/11/2016 tarihli ve 6758 sayılı Olağanüstü Hal Kapsamında Bazı Düzenlemeler Yapılması Hakkında Kanun Hükmünde Kararnamenin",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:4734"
-    ]
-  },
-  {
-    "norm_id": "KHK:700",
-    "tur": "KHK",
-    "no": "700",
-    "ad_observed": "2/7/2018 tarihli ve 700 sayılı KHK’nin",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:2886"
-    ]
-  },
-  {
-    "norm_id": "KHK:703",
-    "tur": "KHK",
-    "no": "703",
-    "ad_observed": "703 sayılı Kanun Hükmünde Kararnamenin",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:657"
-    ]
-  },
-  {
-    "norm_id": "KHK:7068",
-    "tur": "KHK",
-    "no": "7068",
-    "ad_observed": "31/1/2018 tarihli ve 7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun Hükmünde Kararnamenin",
-    "is_stub": true,
-    "citation_count": 1,
-    "cited_by_norms": [
-      "KANUN:6136"
     ]
   },
   {
