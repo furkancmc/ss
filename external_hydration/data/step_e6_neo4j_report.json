@@ -2,8 +2,8 @@
   "citation_source": "step_e4b_citations.json",
   "upgraded_core_stub_citations": 141,
   "before": {
-    "total_nodes": 14421,
-    "total_edges": 27190,
+    "total_nodes": 14440,
+    "total_edges": 27586,
     "real_norms": 42,
     "core_norms": 16,
     "hydrated_norms": 18,
@@ -16,14 +16,14 @@
     "real_bents": 2268,
     "stub_bents": 6,
     "atif_nodes": 1736,
-    "degisiklik_nodes": 3453,
+    "degisiklik_nodes": 3455,
     "aym_nodes": 50,
     "core_citations_pointing_to_real": 1152,
     "core_citations_pointing_to_stub_madde_or_below": 247
   },
   "after": {
-    "total_nodes": 19887,
-    "total_edges": 37552,
+    "total_nodes": 19906,
+    "total_edges": 37948,
     "real_norms": 144,
     "core_norms": 16,
     "hydrated_norms": 120,
@@ -36,7 +36,7 @@
     "real_bents": 3013,
     "stub_bents": 14,
     "atif_nodes": 3013,
-    "degisiklik_nodes": 4602,
+    "degisiklik_nodes": 4604,
     "aym_nodes": 74,
     "core_citations_pointing_to_real": 1379,
     "core_citations_pointing_to_stub_madde_or_below": 96
@@ -131,13 +131,6 @@
       "hop2": "5510 Md.4 F.1 (a)"
     },
     {
-      "hop0": "657 Geç.Md.48 F.1 (14)",
-      "r1": "REFERS_TO",
-      "hop1": "6114 Md.6 F.9",
-      "r2": "REFERS_TO",
-      "hop2": "5510 Md.4 F.1 (c)"
-    },
-    {
       "hop0": "657 Geç.Md.41 F.1 (18)",
       "r1": "REFERS_TO",
       "hop1": "6114 Md.6 F.9",
@@ -145,14 +138,21 @@
       "hop2": "5510 Md.4 F.1 (c)"
     },
     {
-      "hop0": "657 Geç.Md.41 F.1 (22)",
+      "hop0": "657 Geç.Md.48 F.1 (14)",
+      "r1": "REFERS_TO",
+      "hop1": "6114 Md.6 F.9",
+      "r2": "REFERS_TO",
+      "hop2": "5510 Md.4 F.1 (c)"
+    },
+    {
+      "hop0": "657 Geç.Md.48 F.1 (18)",
       "r1": "REFERS_TO",
       "hop1": "KHK:642 Md.5 F.3",
       "r2": "REFERS_TO",
       "hop2": "5510 Md.4 F.1 (a)"
     },
     {
-      "hop0": "657 Geç.Md.48 F.1 (18)",
+      "hop0": "657 Geç.Md.41 F.1 (22)",
       "r1": "REFERS_TO",
       "hop1": "KHK:642 Md.5 F.3",
       "r2": "REFERS_TO",

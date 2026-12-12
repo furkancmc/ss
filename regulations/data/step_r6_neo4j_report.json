@@ -1,8 +1,8 @@
 {
   "citation_source": "step_r4b_citations.json",
   "before": {
-    "total_nodes": 10930,
-    "total_edges": 18980,
+    "total_nodes": 10949,
+    "total_edges": 19376,
     "real_norms": 16,
     "yonetmelik_norms": 0,
     "stub_norms": 643,
@@ -11,14 +11,14 @@
     "real_fikras": 2901,
     "real_bents": 1360,
     "atif_nodes": 1351,
-    "degisiklik_nodes": 2907,
+    "degisiklik_nodes": 2909,
     "implements_edges": 0,
-    "kavram_nodes": 120,
+    "kavram_nodes": 137,
     "assigns_edges": 161
   },
   "after": {
-    "total_nodes": 14421,
-    "total_edges": 27190,
+    "total_nodes": 14440,
+    "total_edges": 27586,
     "real_norms": 42,
     "yonetmelik_norms": 8,
     "stub_norms": 727,
@@ -27,9 +27,9 @@
     "real_fikras": 3933,
     "real_bents": 2268,
     "atif_nodes": 1736,
-    "degisiklik_nodes": 3453,
+    "degisiklik_nodes": 3455,
     "implements_edges": 16,
-    "kavram_nodes": 233,
+    "kavram_nodes": 250,
     "assigns_edges": 191
   },
   "invariants": {
