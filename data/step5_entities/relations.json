@@ -1166,7 +1166,7 @@
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:657",
-      "context_sentence": "Bu fıkrada yer alan gösterge rakamlarını 3 katına kadar artırmaya Cumhurbaşkanı yetkilidir.278279280"
+      "context_sentence": "Bu fıkrada yer alan gösterge rakamlarını 3 katına kadar artırmaya Cumhurbaşkanı yetkilidir"
     },
     {
       "source_id": "KANUN:657:MADDE:220:FIKRA:1",
