@@ -8,7 +8,6 @@ komutuyla tamamlanan görevleri atlayıp tam kaldığı satırdan sıfır kayıp
 from __future__ import annotations
 
 import argparse
-import sys
 
 from ip2_dataset.src.evren_async import StateTracker
 from ip2_dataset.src import d0_pools_and_embed, d1_generate_qa, d2_validate_dedup, d3_robustness, d4_human_export

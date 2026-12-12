@@ -18,7 +18,6 @@ import json
 import re
 import threading
 import time
-from pathlib import Path
 from typing import Any
 
 from ip2_dataset.src.evren_async import DATA_DIR, MultiModelEvrenClient, StateTracker

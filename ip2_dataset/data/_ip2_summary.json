@@ -1,5 +1,5 @@
 {
-  "dataset_version": "ip2_v1.0",
+  "dataset_version": "ip2_v1.1_clean",
   "qa_total": 4801,
   "qa_by_split": {
     "test": 1000,

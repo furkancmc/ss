@@ -86,7 +86,7 @@ def main() -> None:
     d3_rep = json.loads(D3_REPORT_PATH.read_text(encoding="utf-8")) if D3_REPORT_PATH.exists() else {}
 
     summary = {
-        "dataset_version": "ip2_v1.0",
+        "dataset_version": "ip2_v1.1_clean",
         "qa_total": len(qa),
         "qa_by_split": dict(Counter(r["split"] for r in qa)),
         "qa_by_category": dict(Counter(r["category"] for r in qa)),
