@@ -5,18 +5,28 @@
     "D2",
     "D3",
     "D4",
-    "D5"
+    "D5",
+    "D5_L2",
+    "D5_L4"
   ],
   "metrics": {
-    "calls": 2982,
-    "total_tokens": 10633587,
-    "cached_tokens": 1407168,
-    "credits": 7.834937,
-    "retries": 566
+    "calls": 3410,
+    "total_tokens": 12585379,
+    "cached_tokens": 1453632,
+    "credits": 8.391659,
+    "retries": 601
   },
-  "current_phase": "D5",
+  "current_phase": "D0",
   "status": "done",
-  "message": "İP2 %100 TAMAMLANDI: 5.000 QA + 500 Dayanıklılık Gold Test + 13.500 İP4 LoRA üçlüsü + Tez Bölüm 12 pushlandı!",
+  "message": "D0 tamamlandı: görev havuzları + Neo4j düğüm embeddingleri hazır.",
   "progress_pct": 100.0,
-  "updated_at": "2026-12-09 09:24:46"
+  "updated_at": "2026-12-12 16:29:24",
+  "models": {
+    "qwen3-embedding-8b": {
+      "calls": 289,
+      "total_tokens": 1368031,
+      "cached_tokens": 0,
+      "credits": 0.050615
+    }
+  }
 }

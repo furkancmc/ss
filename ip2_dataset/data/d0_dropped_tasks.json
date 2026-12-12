@@ -1,0 +1,1868 @@
+[
+  {
+    "task_id": "T_SING_TR_0050",
+    "reason": "dayanak_dugum_kayip",
+    "category": "single_article",
+    "split": "train"
+  },
+  {
+    "task_id": "T_SING_TR_0080",
+    "reason": "dayanak_dugum_kayip",
+    "category": "single_article",
+    "split": "train"
+  },
+  {
+    "task_id": "T_SING_TR_0116",
+    "reason": "dayanak_dugum_kayip",
+    "category": "single_article",
+    "split": "train"
+  },
+  {
+    "task_id": "T_SING_TR_0221",
+    "reason": "dayanak_dugum_kayip",
+    "category": "single_article",
+    "split": "train"
+  },
+  {
+    "task_id": "T_SING_TR_0227",
+    "reason": "dayanak_dugum_kayip",
+    "category": "single_article",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0301",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0304",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0306",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0316",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0317",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0319",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0320",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0323",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0325",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0328",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0329",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0330",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0335",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0336",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0338",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0341",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0352",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0353",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0356",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0358",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0361",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0363",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0368",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0369",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0372",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0373",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0374",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0382",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0385",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0386",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0388",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0395",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0396",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0398",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0400",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0401",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0404",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0406",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0416",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0417",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0419",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_TR_0420",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "train"
+  },
+  {
+    "task_id": "T_DEFI_VA_0421",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0422",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0423",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0424",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0425",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0426",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0427",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0428",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0429",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0430",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0431",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0432",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0433",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0434",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_VA_0435",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "val"
+  },
+  {
+    "task_id": "T_DEFI_TE_0436",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0437",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0438",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0439",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0440",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0441",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0442",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0443",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0444",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0446",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0447",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0448",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_DEFI_TE_0450",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "definition",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TR_0460",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0462",
+    "reason": "dayanak_dugum_kayip",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0463",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0477",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0479",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0489",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0496",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0498",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0507",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0527",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0536",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0539",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0547",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0551",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0560",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0582",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0589",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0603",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0638",
+    "reason": "dayanak_dugum_kayip",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0655",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0656",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0662",
+    "reason": "dayanak_dugum_kayip",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0686",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0687",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0712",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0723",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0732",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_TR_0746",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "train"
+  },
+  {
+    "task_id": "T_MULT_VA_0751",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0752",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0753",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0755",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0757",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0758",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0759",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0762",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0763",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0764",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0766",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0767",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0772",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0773",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0775",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0776",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0778",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0779",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0780",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0782",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0784",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0785",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_VA_0786",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "val"
+  },
+  {
+    "task_id": "T_MULT_TE_0788",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0790",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0791",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0792",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0793",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0794",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0795",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0796",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0797",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0798",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0799",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0800",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0802",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0803",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0804",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0805",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0806",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0807",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0808",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0811",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0812",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0813",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0814",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0815",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0817",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0818",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0819",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0820",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0821",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0822",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0824",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_MULT_TE_0825",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "multi_hop",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TR_0828",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0836",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0845",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0875",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0879",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0893",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0894",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0896",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0899",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0908",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0922",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0927",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0936",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0937",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0944",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0949",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0957",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0971",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0989",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_0996",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_1003",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_1010",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_1015",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_1036",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_1040",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__TR_1041",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "train"
+  },
+  {
+    "task_id": "T_LAW__VA_1066",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1067",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1069",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1071",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1072",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1073",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1074",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1075",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1076",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1078",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1080",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1081",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1082",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1083",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1085",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1087",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1088",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1089",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1090",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1091",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1092",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1093",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1094",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__VA_1095",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "val"
+  },
+  {
+    "task_id": "T_LAW__TE_1096",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1097",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1098",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1099",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1100",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1101",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1103",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1104",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1105",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1106",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1107",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1108",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1109",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1110",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1111",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1112",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1113",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1115",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1116",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1117",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1118",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1119",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1120",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1121",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1122",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1123",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1124",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_LAW__TE_1125",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "law_regulation",
+    "split": "test"
+  },
+  {
+    "task_id": "T_AUTH_TR_1147",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "authority_temporal",
+    "split": "train"
+  },
+  {
+    "task_id": "T_AUTH_TR_1152",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "authority_temporal",
+    "split": "train"
+  },
+  {
+    "task_id": "T_AUTH_TR_1164",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "authority_temporal",
+    "split": "train"
+  },
+  {
+    "task_id": "T_AUTH_TR_1174",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "authority_temporal",
+    "split": "train"
+  },
+  {
+    "task_id": "T_AUTH_TR_1181",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "authority_temporal",
+    "split": "train"
+  },
+  {
+    "task_id": "T_AUTH_TR_1208",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "authority_temporal",
+    "split": "train"
+  },
+  {
+    "task_id": "T_AUTH_TR_1214",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "authority_temporal",
+    "split": "train"
+  },
+  {
+    "task_id": "T_AUTH_TR_1224",
+    "reason": "bolunme_uyumsuz_sizinti",
+    "category": "authority_temporal",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1277",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1281",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1284",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1286",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1287",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1288",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1289",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1290",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1291",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1292",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1293",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1294",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1295",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1296",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1297",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1298",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1299",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1300",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1301",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1302",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1303",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1304",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1305",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1306",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1307",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1308",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1314",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1317",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1321",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1324",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1326",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1327",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1328",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1329",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1330",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1331",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1332",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1333",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1334",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1335",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1336",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1337",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1338",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1339",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1340",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1341",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1342",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1343",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1344",
+    "reason": "konu_birden_fazla_bolunmede",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1345",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1346",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1347",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1348",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1354",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1357",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1361",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1364",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_TR_1366",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "train"
+  },
+  {
+    "task_id": "T_ABST_VA_1370",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "val"
+  },
+  {
+    "task_id": "T_ABST_VA_1371",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "val"
+  },
+  {
+    "task_id": "T_ABST_VA_1374",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "val"
+  },
+  {
+    "task_id": "T_ABST_VA_1377",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "val"
+  },
+  {
+    "task_id": "T_ABST_TE_1383",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "test"
+  },
+  {
+    "task_id": "T_ABST_TE_1385",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "test"
+  },
+  {
+    "task_id": "T_ABST_TE_1386",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "test"
+  },
+  {
+    "task_id": "T_ABST_TE_1387",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "test"
+  },
+  {
+    "task_id": "T_ABST_TE_1388",
+    "reason": "konu_korpusta_var",
+    "category": "abstention",
+    "split": "test"
+  }
+]
