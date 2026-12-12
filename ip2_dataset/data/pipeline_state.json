@@ -10,23 +10,47 @@
     "D5_L4"
   ],
   "metrics": {
-    "calls": 3410,
-    "total_tokens": 12585379,
-    "cached_tokens": 1453632,
-    "credits": 8.391659,
-    "retries": 601
+    "calls": 3452,
+    "total_tokens": 12682357,
+    "cached_tokens": 1471168,
+    "credits": 8.770301,
+    "retries": 627
   },
-  "current_phase": "D0",
-  "status": "done",
-  "message": "D0 tamamlandı: görev havuzları + Neo4j düğüm embeddingleri hazır.",
-  "progress_pct": 100.0,
-  "updated_at": "2026-12-12 16:29:24",
+  "current_phase": "D1",
+  "status": "running",
+  "message": "D1 paralel üretim: 1230/1332 paket | 4919 ham soru | kalan ~48.9 dk",
+  "progress_pct": 92.3,
+  "updated_at": "2026-12-12 16:49:25",
   "models": {
     "qwen3-embedding-8b": {
       "calls": 289,
       "total_tokens": 1368031,
       "cached_tokens": 0,
       "credits": 0.050615
+    },
+    "qwen3.8-flash-next": {
+      "calls": 13,
+      "total_tokens": 14666,
+      "cached_tokens": 0,
+      "credits": 0.016528
+    },
+    "deepseek-v4.1-flash": {
+      "calls": 13,
+      "total_tokens": 35664,
+      "cached_tokens": 8832,
+      "credits": 0.04092
+    },
+    "gemma-4-31b": {
+      "calls": 5,
+      "total_tokens": 11028,
+      "cached_tokens": 0,
+      "credits": 0.007832
+    },
+    "glm-5.3": {
+      "calls": 11,
+      "total_tokens": 35620,
+      "cached_tokens": 8704,
+      "credits": 0.313362
     }
   }
 }
