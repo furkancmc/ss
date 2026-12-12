@@ -10,17 +10,17 @@
     "D5_L4"
   ],
   "metrics": {
-    "calls": 4171,
-    "total_tokens": 14825103,
+    "calls": 4279,
+    "total_tokens": 15247744,
     "cached_tokens": 1545024,
-    "credits": 10.116547,
-    "retries": 723
+    "credits": 12.539542,
+    "retries": 744
   },
-  "current_phase": "D4",
-  "status": "done",
-  "message": "D4 tamamlandı: 1000 Gold Test + 200 Train Spot insan doğrulama paketi hazır (http://localhost:8765 üzerinden de onaylanabilir).",
-  "progress_pct": 100.0,
-  "updated_at": "2026-12-12 20:20:38",
+  "current_phase": "D2",
+  "status": "running",
+  "message": "D2 Çift-Aile Doğrulama (Gemma+Qwen): 480/956 puanlama",
+  "progress_pct": 42.7,
+  "updated_at": "2026-12-12 22:06:54",
   "models": {
     "qwen3-embedding-8b": {
       "calls": 603,
@@ -47,10 +47,10 @@
       "credits": 0.103628
     },
     "glm-5.3": {
-      "calls": 33,
-      "total_tokens": 107026,
+      "calls": 141,
+      "total_tokens": 529667,
       "cached_tokens": 21504,
-      "credits": 1.007856
+      "credits": 3.430851
     }
   }
 }
