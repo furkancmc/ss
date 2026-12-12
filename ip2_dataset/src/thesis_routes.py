@@ -5,7 +5,8 @@ from urllib.parse import parse_qsl
 from . import thesis_data as data
 
 WEB = Path(__file__).resolve().parents[1] / "web"
-ASSETS = {"index.html": "text/html", "style.css": "text/css", "app.js": "text/javascript"}
+ASSETS = {"index.html": "text/html", "style.css": "text/css", "app.js": "text/javascript",
+          "graph.js": "text/javascript"}
 
 
 def serve(handler, parsed):
@@ -16,6 +17,9 @@ def serve(handler, parsed):
         try:
             if route == "overview":
                 payload = data.overview()
+            elif route == "graph":
+                from .thesis_graph import graph
+                payload = graph(params)
             elif route in data.FILES:
                 payload = data.browse(route, params)
             else:

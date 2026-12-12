@@ -1,5 +1,6 @@
 const pages = {
   overview: ["Genel bakış", "Araştırma", "M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"],
+  graph: ["Graf gezgini", "Araştırma", "M4 6l8 6 8-8 M12 12l7 8 M4 18l8-6 M2 4h4v4H2z M10 10h4v4h-4z M18 2h4v4h-4z M17 18h4v4h-4z M2 16h4v4H2z"],
   questions: ["Soru seti", "Araştırma", "M4 5h7l1 2 1-2h7v14h-7l-1 2-1-2H4z M12 7v13"],
   robustness: ["Dayanıklılık seti", "Araştırma", "M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z M8 12l3 3 5-6"]
 };
@@ -88,7 +89,10 @@ export async function render() {
   document.querySelector("#crumb").textContent=pages[page][1]+"  /  "+pages[page][0];
   content.setAttribute("aria-busy","true");
   try {
-    const html=page==="overview"?await overview():await browse(page,params);
+    let html;
+    if(page==="overview") html=await overview();
+    else if(page==="graph") html=await (await import("./graph.js")).graph(params);
+    else html=await browse(page,params);
     if(serial===generation) content.innerHTML=html;
   } catch(err) {
     if(serial===generation) content.innerHTML=intro(pages[page][0],err.message)+'<button id="retry">Tekrar dene</button>';
