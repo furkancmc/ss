@@ -30,6 +30,7 @@ RAW_QA_PATH = DATA_DIR / "d1_raw_qa.jsonl"
 VAL_GEMMA_PATH = DATA_DIR / "d2_val_gemma.jsonl"
 VAL_QWEN_PATH = DATA_DIR / "d2_val_qwen.jsonl"
 VAL_DEEPSEEK_PATH = DATA_DIR / "d2_val_deepseek.jsonl"
+VAL_GLM_PATH = DATA_DIR / "d2_val_glm.jsonl"  # çift onaysız sorular için üçüncü (güçlü) hakem
 FINAL_QA_PATH = DATA_DIR / "dataset_qa_5000.jsonl"
 D2_REPORT_PATH = DATA_DIR / "d2_validation_report.json"
 
@@ -317,6 +318,37 @@ def main() -> None:
             }
         )
 
+    # Üçüncü hakem (glm-5.3): iki hakem aynı fikirde değilse (ya da biri eksikse) oy çokluğu ile karar verir.
+    # 3 hakemden en az 2'si PASS (puan>=4) ise soru kabul edilir; glm de reddederse soru seçime hiç girmez.
+    tie_items = [x for x in scored if not x["dual_consensus_pass"] and x.get("generator_model") != "glm-5.3"]
+    glm_map: dict[str, dict[str, Any]] = {}
+    if tie_items:
+        print(f"[D2 ÜÇÜNCÜ HAKEM] glm-5.3 ile {len(tie_items)} çift onaysız soru puanlanıyor", flush=True)
+        tb_shared = {"done": 0}
+        glm_map = run_judge_stream(
+            "glm-5.3", VAL_GLM_PATH, tie_items, task_ctx, client, tracker, tb_shared, len(tie_items), 2
+        )
+    mode_counts: Counter[str] = Counter()
+    for x in scored:
+        if x["dual_consensus_pass"]:
+            x["consensus_mode"] = "dual"
+        else:
+            g = glm_map.get(x["id"])
+            x["glm_score"] = g.get("overall_score") if g else None
+            if g is None:
+                x["consensus_mode"] = "unresolved"
+            else:
+                votes = [x.get("gemma_score"), x.get("qwen_score"), x.get("deepseek_score")]
+                votes = [v for v in votes if v is not None]
+                pass_cnt = sum(1 for v in votes if v >= 4) + (1 if g.get("verdict") == "PASS" and int(g.get("overall_score", 0)) >= 4 else 0)
+                if pass_cnt >= 2 and pass_cnt * 2 > len(votes) + 1:
+                    x["dual_consensus_pass"] = True
+                    x["consensus_mode"] = "tiebreak_glm"
+                else:
+                    x["consensus_mode"] = "rejected_by_majority"
+        mode_counts[x["consensus_mode"]] += 1
+    print(f"[D2 UZLAŞI] {dict(mode_counts)}", flush=True)
+
     # Önce en yüksek uzlaşılı ve alıntısı doğrulanmış olanlar
     scored.sort(
         key=lambda x: (
@@ -333,7 +365,7 @@ def main() -> None:
     by_cat_in: dict[str, list[dict[str, Any]]] = {}
     for x in scored:
         # En az 3.5 ortalama puan altı kesin çöpleri baştan ele
-        if x["consensus_score"] >= 3.0:
+        if x["consensus_score"] >= 3.0 and x.get("consensus_mode") != "rejected_by_majority":
             by_cat_in.setdefault(x["category"], []).append(x)
     for cat, lst in by_cat_in.items():
         kept = deduplicate_by_embedding(lst, client, threshold=0.92)
@@ -381,6 +413,8 @@ def main() -> None:
         "final_dual_consensus_pct": round(
             100.0 * sum(1 for x in final_selected if x["dual_consensus_pass"]) / max(1, len(final_selected)), 2
         ),
+        "consensus_modes_all_candidates": dict(mode_counts),
+        "final_consensus_modes": dict(Counter(x.get("consensus_mode", "?") for x in final_selected)),
         "final_by_split": dict(Counter(x["split"] for x in final_selected)),
         "final_by_category": dict(Counter(x["category"] for x in final_selected)),
         "final_abstain_count": sum(1 for x in final_selected if x["must_abstain"]),
