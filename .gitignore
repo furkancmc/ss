@@ -36,3 +36,10 @@ docs/TEZ_METODOLOJI.md
 # Audit agent scratch files (prompts / stderr); reports (*.md) are tracked
 audit/raw/*.prompt.txt
 audit/raw/*.err.txt
+
+# Operasyon (canlı kontrol / commit kuyruğu, makineye özel)
+ops/control.json
+ops/next_commit.json
+ops/next_commit_message.txt
+ops/*.log
+ops/run_state.json

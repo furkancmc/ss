@@ -18,6 +18,8 @@ from typing import Any
 from dotenv import load_dotenv
 from openai import OpenAI
 
+from ops.control import check_control
+
 ROOT_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(ROOT_DIR / ".env")
 
@@ -96,6 +98,7 @@ class EvrenLLMClient:
         """Streaming (stream=True) yapısal JSON LLM çağrısı — proxy timeout'a takılmaz."""
         last_err: Exception | None = None
         for attempt in range(1, retries + 1):
+            check_control()  # ops/control.json: pause bekler, stop temiz çıkış ister
             t0 = time.time()
             try:
                 stream = self.client.chat.completions.create(

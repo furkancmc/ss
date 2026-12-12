@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "command(powershell -NoProfile -ExecutionPolicy Bypass -File C:\\Users\\furka\\Desktop\\ss\\ops\\commit_stage.ps1)"
+    ]
+  }
+}

@@ -21,6 +21,8 @@ from typing import Any
 from dotenv import load_dotenv
 from openai import APIStatusError, OpenAI
 
+from ops.control import check_control
+
 ROOT_DIR = Path(__file__).resolve().parent.parent.parent
 load_dotenv(ROOT_DIR / ".env")
 
@@ -193,6 +195,7 @@ class MultiModelEvrenClient:
         m_sem = self._get_sem(model)
         last_err: Exception | None = None
         for attempt in range(1, max_attempts + 1):
+            check_control()  # ops/control.json: pause bekler, stop temiz çıkış ister
             with self._global_sem, m_sem:
                 try:
                     kwargs: dict[str, Any] = {
