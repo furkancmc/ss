@@ -16,11 +16,11 @@
     "credits": 14.802653,
     "retries": 782
   },
-  "current_phase": "D5_L4",
+  "current_phase": "D4",
   "status": "done",
-  "message": "v1.1_clean TAMAMLANDI: HardNeg ROC-AUC=0.8835 (All=0.9411), Alpha=0.3125, Onarılan=181, Değiştirilen=69!",
+  "message": "D4 tamamlandı: 990 Gold Test + 200 Train Spot insan doğrulama paketi hazır (http://localhost:8765 üzerinden de onaylanabilir).",
   "progress_pct": 100.0,
-  "updated_at": "2026-12-12 22:30:05",
+  "updated_at": "2026-12-12 22:30:37",
   "models": {
     "qwen3-embedding-8b": {
       "calls": 758,
