@@ -1,7 +1,7 @@
 {
   "citation_source": "step4b",
-  "total_nodes": 10930,
-  "total_edges": 18980,
+  "total_nodes": 10949,
+  "total_edges": 19376,
   "nodes": {
     "Norm": 659,
     "Kisim": 41,
@@ -10,23 +10,23 @@
     "Fikra": 2936,
     "Bent": 1366,
     "Tablo": 87,
-    "Degisiklik": 2907,
+    "Degisiklik": 2909,
     "Atif": 1351,
     "Kurum": 34,
-    "Kavram": 120
+    "Kavram": 137
   },
   "edges": {
     "CONTAINS": 5772,
     "HAS_TABLE": 87,
-    "AMENDED_BY": 1643,
+    "AMENDED_BY": 1644,
     "ADDED_BY": 755,
     "REPEALED_BY": 285,
-    "ANNULLED_BY": 98,
+    "ANNULLED_BY": 99,
     "RATIFIED_BY": 58,
     "HAS_FOOTNOTE": 68,
     "HAS_CITATION": 1351,
     "TARGETS": 1309,
-    "ENACTED_BY": 2805,
+    "ENACTED_BY": 2860,
     "REFERS_TO": 985,
     "EXCEPTS": 88,
     "DELEGATES_TO": 6,
@@ -34,8 +34,8 @@
     "SANCTIONS_BY": 17,
     "TRANSITIONAL_FOR": 208,
     "ASSIGNS": 161,
-    "DEFINES": 126,
-    "MENTIONS": 3152,
+    "DEFINES": 143,
+    "MENTIONS": 3474,
     "SUCCEEDED_BY": 1
   },
   "broken_edges_count": 0
