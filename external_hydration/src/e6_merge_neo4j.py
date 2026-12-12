@@ -457,7 +457,7 @@ def main() -> None:
                         "degistiren_madde": ev.get("degistiren_madde"),
                         "tarih": ev.get("tarih"),
                         "kaynak_sayfa": ev.get("kaynak_sayfa"),
-                        "raw_text": (ev.get("raw_text") or "")[:500],
+                        "raw_text": (ev.get("raw_text") or ""),
                         "source_layer": "external_hydrated",
                     }
                 )

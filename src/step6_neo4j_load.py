@@ -405,7 +405,7 @@ def build_graph_payload() -> dict[str, Any]:
             edges["CONTAINS"].append({"src": b["parent_id"], "dst": b["id"]})
 
         for m in d2["maddes"]:
-            clean_m = clean_texts[m["id"]] if m["id"] in clean_texts else m["metin"]
+            clean_m = pick_clean_text(clean_texts, m)
             nodes["Madde"].append(
                 {
                     "id": m["id"],
@@ -425,7 +425,7 @@ def build_graph_payload() -> dict[str, Any]:
             edges["CONTAINS"].append({"src": m["parent_id"], "dst": m["id"]})
 
         for f in d2["fikras"]:
-            clean_f = clean_texts[f["id"]] if f["id"] in clean_texts else f["metin"]
+            clean_f = pick_clean_text(clean_texts, f)
             nodes["Fikra"].append(
                 {
                     "id": f["id"],
@@ -444,7 +444,7 @@ def build_graph_payload() -> dict[str, Any]:
             edges["CONTAINS"].append({"src": f["parent_id"], "dst": f["id"]})
 
         for bt in d2["bents"]:
-            clean_b = clean_texts[bt["id"]] if bt["id"] in clean_texts else bt["metin"]
+            clean_b = pick_clean_text(clean_texts, bt)
             nodes["Bent"].append(
                 {
                     "id": bt["id"],
@@ -699,6 +699,16 @@ def load_into_neo4j(payload: dict[str, Any], batch_size: int = 500) -> None:
     finally:
         driver.close()
 
+
+
+def pick_clean_text(clean_texts: dict[str, str], node: dict[str, Any]) -> str:
+    """Adım 3'ün temiz metnini kullanır. Bilerek boş bırakılan MÜLGA/İPTAL düğümler boş kalır;
+    yürürlükteki bir düğümün temiz metni boşsa (yalnızca '(Değişik: ...)' notu) [FN:n] işaretleri
+    atılmış ham metne düşülür, böylece yürürlükte boş düğüm oluşmaz ve graf metnine işaretçi sızmaz."""
+    txt = clean_texts.get(node["id"])
+    if txt is not None and (txt.strip() or node.get("durum") != "YURURLUKTE"):
+        return txt
+    return re.sub(r"\[FN:\d+\]", "", node["metin"]).strip()
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Neo4j Bilgi Grafı Yükleyici & Bütünlük Denetleyici")
