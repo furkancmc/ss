@@ -1249,3 +1249,11 @@
 {"task_id": "T_DEFI_TE_1587", "count": 4, "model": "deepseek-v4.1-flash"}
 {"task_id": "T_DEFI_TR_1588", "count": 4, "model": "deepseek-v4.1-flash"}
 {"task_id": "T_ABST_TR_1521", "count": 4, "model": "qwen3.8-flash-next"}
+{"task_id": "T_MULT_TR_1626", "count": 4, "model": "glm-5.3"}
+{"task_id": "T_DEFI_TR_1589", "count": 4, "model": "deepseek-v4.1-flash"}
+{"task_id": "T_ABST_TR_1522", "count": 4, "model": "qwen3.8-flash-next"}
+{"task_id": "T_ABST_TR_1523", "count": 4, "model": "qwen3.8-flash-next"}
+{"task_id": "T_DEFI_TR_1590", "count": 4, "model": "deepseek-v4.1-flash"}
+{"task_id": "T_ABST_TR_1524", "count": 4, "model": "qwen3.8-flash-next"}
+{"task_id": "T_DEFI_TR_1591", "count": 4, "model": "deepseek-v4.1-flash"}
+{"task_id": "T_MULT_TR_1631", "count": 4, "model": "glm-5.3"}
