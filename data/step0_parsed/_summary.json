@@ -29,11 +29,11 @@
     "extraction_method": "pymupdf_structural",
     "page_count": 30,
     "body_font_size": 12.0,
-    "total_body_chars": 68792,
-    "footnote_count": 21,
+    "total_body_chars": 67297,
+    "footnote_count": 26,
     "table_count": 1,
     "amendment_table_count": 1,
-    "superscript_count": 28
+    "superscript_count": 23
   },
   {
     "norm_id": "kanun_2920",
@@ -65,7 +65,7 @@
     "extraction_method": "pymupdf_structural",
     "page_count": 6,
     "body_font_size": 9.0,
-    "total_body_chars": 13026,
+    "total_body_chars": 13176,
     "footnote_count": 8,
     "table_count": 2,
     "amendment_table_count": 2,
@@ -89,11 +89,11 @@
     "extraction_method": "pymupdf_structural",
     "page_count": 82,
     "body_font_size": 12.0,
-    "total_body_chars": 180184,
-    "footnote_count": 83,
-    "table_count": 13,
+    "total_body_chars": 178595,
+    "footnote_count": 89,
+    "table_count": 9,
     "amendment_table_count": 7,
-    "superscript_count": 88
+    "superscript_count": 82
   },
   {
     "norm_id": "kanun_4735",
@@ -173,11 +173,11 @@
     "extraction_method": "pymupdf_structural",
     "page_count": 202,
     "body_font_size": 12.0,
-    "total_body_chars": 346668,
-    "footnote_count": 356,
+    "total_body_chars": 344448,
+    "footnote_count": 363,
     "table_count": 52,
     "amendment_table_count": 13,
-    "superscript_count": 389
+    "superscript_count": 384
   },
   {
     "norm_id": "cbk_7",

@@ -179,6 +179,13 @@ def extract_page_tables(page: pymupdf.Page, page_num: int) -> list[dict[str, Any
             [re.sub(r"\s+", " ", (c or "")).strip() for c in r]
             for r in rows
         ]
+        # İlk sayfadaki künye kutusu (Kanun Numarası / Kabul Tarihi / Yayımlandığı ...) bir veri tablosu değil;
+        # Adım 1 numarayı ve tarihleri gövde metninden okur, bu yüzden tablo yerine metin olarak kalmalı.
+        if page_num == 1 and any(
+            re.match(r"(?:Kanun(?:un)?|Kararname)\s+Numarası|Kabul\s+Tarihi", (r[0] if r else ""), re.IGNORECASE)
+            for r in clean_rows
+        ):
+            continue
         bbox = [round(v, 2) for v in tbl.bbox]
         tables_out.append(
             {
