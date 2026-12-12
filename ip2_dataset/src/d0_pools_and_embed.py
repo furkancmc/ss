@@ -28,6 +28,8 @@ import concurrent.futures
 import json
 import os
 import random
+import re
+import zlib
 from pathlib import Path
 from typing import Any
 
@@ -44,38 +46,27 @@ POOLS_PATH = DATA_DIR / "d0_pools.json"
 NODE_INDEX_PATH = DATA_DIR / "d0_node_index.json"
 NODE_EMB_PATH = DATA_DIR / "d0_node_embeddings.npy"
 
-# Kapsam-dışı / korpusta yer almayan gerçekçi SS & hukuk konu tohumları (abstention out-of-corpus)
+# Kapsam-dışı / korpusta yer almayan gerçekçi SS & hukuk konu tohumları (abstention out-of-corpus; 125+ benzersiz konu)
 OUT_OF_CORPUS_TOPICS: list[str] = [
     "ABD ITAR ve EAR ihracat kontrol lisans süreleri ve teknik sınırları",
     "NATO STANAG 4586 insansız hava aracı yer kontrol arayüzü teknik protokolleri",
     "6698 sayılı KVKK kişisel verilerin yurt dışına aktarılmasında standart sözleşme şartları",
-    "6098 sayılı Türk Borçlar Kanunu kira sözleşmelerinde tahliye taahhütnamesi geçerliliği",
-    "4857 sayılı İş Kanunu kıdem tazminatı tavan hesabı ve fazla mesai zamlı ücret oranları",
     "2918 sayılı Karayolları Trafik Kanunu hız sınırı aşımı idari para cezası kademeleri",
     "5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi erişim engeli süreleri",
-    "6102 sayılı Türk Ticaret Kanunu anonim şirket genel kurul toplantı nisapları",
     "6502 sayılı Tüketicinin Korunması Hakkında Kanun ayıplı malda cayma süresi",
-    "2004 sayılı İcra ve İflas Kanunu ilamsız takipte ödeme emrine itiraz süresi",
     "MIL-STD-810H çevresel dayanıklılık testlerinde sıcaklık şoku laboratuvar parametreleri",
     "DO-178C havacılık yazılımı DAL-A sertifikasyon kod kapsama (MC/DC) oranları",
     "AS9100D havacılık kalite yönetim sisteminde dış tetkik yenileme periyotları",
     "Avrupa Birliği Çift Kullanımlı Mallar Tüzüğü (EU 2021/821) EK-I kategori kodları",
-    "5237 sayılı Türk Ceza Kanunu bilişim sistemine girme suçu hapis cezası alt sınırları",
     "2577 sayılı İdari Yargılama Usulü Kanunu yürütmenin durdurulması itiraz süreleri",
-    "5520 sayılı Kurumlar Vergisi Kanunu Ar-Ge ve tasarım indirimi vergi muafiyet oranları",
     "5746 sayılı Ar-Ge Faaliyetlerinin Desteklenmesi Kanunu gelir vergisi stopaj teşviki",
     "4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu teknokent yazılım kazanç istisnası",
-    "213 sayılı Vergi Usul Kanunu e-fatura ve e-arşiv düzenleme ciro hadleri",
     "3065 sayılı Katma Değer Vergisi Kanunu ulusal güvenlik amaçlı teslimlerde KDV iadesi",
     "6331 sayılı İş Sağlığı ve Güvenliği Kanunu çok tehlikeli sınıfta uzman çalışma süreleri",
     "5846 sayılı Fikir ve Sanat Eserleri Kanunu yazılım telif hakkı koruma süresi",
     "6769 sayılı Sınai Mülkiyet Kanunu gizli patent başvuru ve tescil ücretleri",
-    "5393 sayılı Belediye Kanunu belediye meclisi imar planı onay çoğunlukları",
-    "4721 sayılı Türk Medeni Kanunu miras paylaşımında saklı pay oranları",
     "1567 sayılı Türk Parasının Kıymetini Koruma Kanunu dövizli sözleşme yasağı istisnaları",
-    "5411 sayılı Bankacılık Kanunu banka teminat mektubu komisyon üst sınırları",
     "492 sayılı Harçlar Kanunu noter sözleşme damga ve harç matrah oranları",
-    "2886 sayılı Devlet İhale Kanunu kapalı teklif usulünde geçici teminat iadesi",
     "3628 sayılı Mal Bildiriminde Bulunulması Kanunu bildirim yenileme yılları",
     "4982 sayılı Bilgi Edinme Hakkı Kanunu kurumların cevap verme iş günü sınırı",
     "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun cevaplama süreleri",
@@ -84,8 +75,104 @@ OUT_OF_CORPUS_TOPICS: list[str] = [
     "5809 sayılı Elektronik Haberleşme Kanunu frekans tahsis ve spektrum ücretleri",
     "2942 sayılı Kamulaştırma Kanunu acele kamulaştırma bedel tespit davası usulü",
     "3213 sayılı Maden Kanunu stratejik maden ruhsat ihale taban bedelleri",
-    "5326 sayılı Kabahatler Kanunu idari para cezalarına sulh ceza hakimliği itiraz süresi",
-    "6183 sayılı Amme Alacaklarının Tahsil Usulü Kanunu gecikme zammı aylık oranı",
+    "Wassenaar Düzenlemesi Müşterek Askeri Liste (ML) kategori sınıflandırma kriterleri",
+    "Füze Teknolojisi Kontrol Rejimi (MTCR) Kategori I faydalı yük ve menzil eşik değerleri",
+    "ABD DFARS 252.204-7012 kontrollü sınıflandırılmamış bilgi (CUI) olay bildirim süresi",
+    "ABD FAR Part 15 rekabetçi savunma ihalelerinde maliyet ve fiyatlandırma verisi eşikleri",
+    "ABD CMMC 2.0 Seviye 2 siber güvenlik olgunluk modeli üçüncü taraf değerlendirme sıklığı",
+    "ABD DDTC ITAR Part 129 savunma aracılığı (brokering) yıllık kayıt ve raporlama şartları",
+    "ABD EAR Ticaret Kontrol Listesi ECCN 9A610 askeri hava aracı parça ihracat istisnaları",
+    "ABD TAA (Technical Assistance Agreement) yabancı uyruklu teknik personel erişim sınırları",
+    "ABD Buy American Act ve Berry Amendment savunma tedarikinde yerli metal oranları",
+    "Birleşik Krallık Defence and Security Public Contracts Regulations 2011 tek kaynak muafiyetleri",
+    "Avrupa Birliği 2009/81/EC Savunma ve Güvenlik Tedarik Direktifi eşik değerleri",
+    "Avrupa Birliği PESCO projelerinde üçüncü devlet katılımına ilişkin idari koşullar",
+    "Avrupa Birliği EDF (European Defence Fund) konsorsiyum fikri mülkiyet paylaşım kuralları",
+    "Avrupa Savunma Ajansı (EDA) ortak tedarik düzenlemelerinde gizlilik sınıflandırması",
+    "OCCAR program yönetim sözleşmelerinde fiyat revizyonu ve gecikme cezası formülleri",
+    "NATO Destek ve Tedarik Ajansı (NSPA) tedarikçi uygunluk ve güvenlik klerans süreci",
+    "NATO AQAP-2110 tasarım, geliştirme ve üretim için kalite güvence doğrulama gereksinimleri",
+    "NATO AQAP-2210 AQAP-2110'a ek yazılım kalite güvence planı onay kriterleri",
+    "NATO AQAP-2310 havacılık, uzay ve savunma tedarikçileri kalite yönetim ek şartları",
+    "NATO SDIP-27 TEMPEST Seviye A elektromanyetik sızıntı zayıflatma test mesafeleri",
+    "NATO STANAG 4609 elektro-optik/kızılötesi tam hareketli video (FMV) üstveri profili",
+    "NATO STANAG 5516 Link-16 taktik veri bağı J-serisi mesaj formatı ve kripto anahtar döngüsü",
+    "NATO STANAG 4591 MELPe düşük bit hızlı askeri ses kodlama standardı bant genişliği",
+    "NATO STANAG 4175 taktik füze fırlatma arayüzü elektriksel uyumluluk şartları",
+    "NATO STANAG 4671 insansız hava aracı sistemleri uçuşa elverişlilik yapısal emniyet katsayısı",
+    "NATO STANAG 4703 hafif insansız hava sistemleri yer çarpma enerjisi sınıflandırması",
+    "NATO STANAG 7085 müşterek istihbarat görüntü veri bağı yüksek bant genişliği frekansları",
+    "MIL-STD-461G RE102 ışıma yoluyla elektromanyetik emisyon sınır eğrileri",
+    "MIL-STD-1553B çift yedekli askeri aviyonik veri yolu veri iletim hızı ve kelime yapısı",
+    "MIL-STD-1760E hava aracı-mühimmat elektriksel arayüz konnektör pin atamaları",
+    "MIL-STD-882E sistem güvenliği tehlike risk matrisi ve artık risk onay makamları",
+    "MIL-STD-129R askeri sevkiyat ambalajlarında RFID ve IUID barkod etiketleme kuralları",
+    "MIL-STD-498 savunma yazılımı geliştirme döngüsünde kritik tasarım gözden geçirme (CDR) çıktıları",
+    "MIL-PRF-38535 askeri sınıf radyasyona dayanıklı tümleşik devre QML kalifikasyon sınıfı",
+    "MIL-HDBK-217F elektronik ekipman güvenilirlik tahmininde parça gerilim ve MTBF hesabı",
+    "RTCA DO-254 havacılık elektronik donanımı DAL-B tasarım güvence doğrulama adımları",
+    "RTCA DO-160G Bölüm 22 yıldırım kaynaklı geçici gerilim duyarlılık test dalga formları",
+    "RTCA DO-330 yazılım doğrulama araçları için TQL-1'den TQL-5'e araç kalifikasyon seviyeleri",
+    "SAE ARP4754A sivil hava aracı ve sistem geliştirme sürecinde güvenlik değerlendirme tahsisi",
+    "SAE ARP4761 arıza ağacı analizi (FTA) ve fonksiyonel tehlike değerlendirmesi (FHA)",
+    "EASA Part-21 Altbölüm J Tasarım Organizasyonu Onayı (DOA) bağımsız izleme gereklilikleri",
+    "FAA TSO-C129a GPS aviyonik ekipman teknik standart onayı çevresel dayanım koşulları",
+    "ICAO Ek 10 (Annex 10) Cilt III havacılık telekomünikasyonu VHF veri bağı kanal aralığı",
+    "EUROCAE ED-12C yazılım yapılandırma yönetimi ve izlenebilirlik matrisi kuralları",
+    "ASD S1000D IETP teknik yayın veri modülü kodlama şeması ve SNS numaralandırma yapısı",
+    "ASD S2000M uluslararası savunma malzeme yönetimi ve yedek parça tedarik mesaj tipleri",
+    "ASD S3000L lojistik destek analizi (LSA) bakım görev analizi ve arıza modu kodlaması",
+    "ISO/IEC 15408 Ortak Kriterler (Common Criteria) EAL4+ güvenlik hedefi değerlendirmesi",
+    "ISO/IEC 27001 Ek-A bilgi güvenliği kontrollerinde kriptografik anahtar yaşam döngüsü",
+    "ISO 22301 iş sürekliliği yönetim sisteminde kurtarma süresi hedefi (RTO) doğrulaması",
+    "ISO 14001 savunma üretim tesislerinde tehlikeli atık yaşam döngüsü denetim aralığı",
+    "ISO 45001 savunma sanayii mühimmat dolum tesisleri iş güvenliği risk değerlendirmesi",
+    "IEEE 802.1AE MACsec katman-2 savunma ağı şifrelemesinde AES-GCM-256 oturum anahtarı süresi",
+    "IEEE 1588v2 PTP hassas zaman senkronizasyonu radar faz dizili anten gecikme toleransı",
+    "FIPS 140-3 Seviye 3 donanım güvenlik modülü fiziksel kurcalama algılama ve sıfırlama şartları",
+    "NIST SP 800-171 Rev. 3 çok faktörlü kimlik doğrulama ve medya imha standartları",
+    "NIST SP 800-53 Rev. 5 yüksek etki temel hattı erişim kontrolü AC-2 denetim gereksinimleri",
+    "IEC 61508 SIL-3 emniyetle ilişkili endüstriyel sistemlerde donanım hata toleransı hesabı",
+    "IEC 62443-4-2 savunma üretim PLC bileşenleri için güvenlik seviyesi SL-3 gereksinimleri",
+    "CMMI-DEV v3.0 Olgunluk Seviyesi 3 süreç alanı değerlendirme SCAMPI A ekibi nitelikleri",
+    "ESA ECSS-Q-ST-70-08C uzay sınıfı elektronik kartlarda kurşunlu lehimleme kalite muayenesi",
+    "ESA ECSS-E-ST-10-03C uydu fırlatma öncesi akustik ve sinüs titreşim kabul testi süreleri",
+    "NASA-STD-8739.4 uzay araçları kablo demeti ve kıvrımlı konnektör işçilik standartları",
+    "ITU Radyo Tüzüğü Madde 9 jeosenkron uydu yörünge koordinasyon ve bildirim süresi",
+    "IMO SOLAS Bölüm V gemi otomatik tanımlama sistemi (AIS) ve ECDIS yedekleme zorunluluğu",
+    "IMO MARPOL Ek VI askeri destek gemileri dışındaki ticari filolarda kükürt oksit emisyon sınırı",
+    "UN Birleşmiş Milletler Silah Ticareti Antlaşması (ATT) Madde 6 ve 7 ihracat risk değerlendirmesi",
+    "Kimyasal Silahların Yasaklanması Örgütü (OPCW) Çizelge 1 kimyasal bildirim eşikleri",
+    "Avustralya Grubu çift kullanımlı biyolojik ekipman ihracat kontrol eşik parametreleri",
+    "Nükleer Tedarikçiler Grubu (NSG) Bölüm 2 çift kullanımlı yüksek hızlı kamera kontrol sınırları",
+    "WTO Kamu Alımları Anlaşması (GPA) merkezi hükümet mal alımı eşik değerlerinin SDR hesabı",
+    "UNCITRAL Kamu Alımları Model Kanunu elektronik eksiltme ve çerçeve anlaşma ilkeleri",
+    "FIDIC Gümüş Kitap (Silver Book) anahtar teslimi projelerde yükleniciye geçen zemin riski",
+    "FIDIC Kırmızı Kitap (Red Book) Madde 20.1 yüklenici süre uzatımı ve maliyet talep bildirim süresi",
+    "ICC Incoterms 2020 CIF ve CIP teslim şekillerinde asgari sigorta teminat klozu farkları",
+    "ICC UCP 600 akreditif incelemesinde bankaların belge kontrolü için beş iş günü kuralı",
+    "ICSID Tahkim Kuralları uyarınca savunma altyapı yatırımı uyuşmazlıklarında yürütmenin durdurulması",
+    "LCIA Londra Uluslararası Tahkim Divanı acil hakem atama başvuru ücret ve süreleri",
+    "Avrupa İnsan Hakları Sözleşmesi Ek 1 No'lu Protokol mülkiyet hakkı kamulaştırma bedeli ölçütü",
+    "Avrupa Birliği GDPR Madde 33 kişisel veri ihlalinin 72 saat içinde denetim otoritesine bildirimi",
+    "Avrupa Birliği AI Act (EU 2024/1689) yüksek riskli yapay zeka sistemleri uygunluk beyanı şartları",
+    "Avrupa Birliği NIS2 Direktifi kritik savunma tedarik zinciri siber olay erken uyarı süreleri",
+    "Avrupa Birliği CBAM Sınırda Karbon Düzenleme Mekanizması geçiş dönemi üç aylık raporlama yükümlülüğü",
+    "Avrupa Birliği REACH Tüzüğü savunma sanayii özel muafiyet başvurularında üye devlet bildirimi",
+    "ABD FedRAMP High etki seviyesi bulut sağlayıcılarının sürekli izleme aylık tarama gereklilikleri",
+    "ABD Sarbanes-Oxley (SOX) Bölüm 404 iç kontrol etkinliği bağımsız denetçi onay raporu",
+    "ABD FCPA (Foreign Corrupt Practices Act) yabancı kamu görevlilerine kolaylaştırma ödemesi yasağı",
+    "Birleşik Krallık Bribery Act 2010 ticari kuruluşların rüşveti önleme prosedürü savunması",
+    "Almanya KrWaffKontrG Savaş Silahları Kontrol Yasası kapsamında ihracat izni bakanlık onayı",
+    "Fransa Code de la commande publique savunma ve güvenlik alımlarında pazarlık usulü şartları",
+    "İsviçre Federal Kamu Alımları Yasası (BöB) uluslararası tahkim ve itiraz başvuru süreleri",
+    "Japonya Dış Ticaret ve Kambiyo Yasası (FEFTA) savunma teknolojisi transferi ön bildirim eşiği",
+    "Güney Kore Savunma Tedarik Programı Yasası (DAPA) offset yükümlülüğü asgari oranı",
+    "Singapur Stratejik Mallar Kontrol Yasası (SGCA) aktarma ve transit lisanslama istisnaları",
+    "Kanada Controlled Goods Program (CGP) savunma projelerinde güvenlik değerlendirme geçerlilik süresi",
+    "Avustralya Defence Trade Controls Act 2012DSGL Liste 1 somut olmayan teknoloji transferi izni",
+    "Brezilya Ulusal Sivil Havacılık Ajansı (ANAC) RBAC 21 askeri türev sivil sertifikasyon süreci",
+    "Hindistan Savunma Tedarik Prosedürü (DAP 2020) Buy Indian-IDDM asgari yerli içerik oranı",
 ]
 
 
@@ -148,6 +235,36 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
                     else:
                         madde_split[item["id"]] = "train"
 
+            # Mülga / iptal maddeler de aynı 80/10/10 bölünmeye girer (durum x katman tabakalı);
+            # aksi halde authority_temporal'da MULGA/IPTAL'in tamamı sessizce train'e düşer.
+            inactive = [
+                dict(r)
+                for r in s.run(
+                    """
+                    MATCH (n:Norm {is_stub: false})-[:CONTAINS*1..3]->(m:Madde {is_stub: false})
+                    WHERE m.durum IN ['MULGA', 'IPTAL']
+                      AND coalesce(m.source_layer, 'core') IN ['core', 'regulation']
+                    RETURN m.id AS id, m.durum AS durum, coalesce(m.source_layer, 'core') AS layer
+                    """
+                )
+            ]
+            by_strata: dict[tuple[str, str], list[str]] = {}
+            for r in inactive:
+                if r["id"] not in madde_split:
+                    by_strata.setdefault((r["layer"], r["durum"]), []).append(r["id"])
+            for _key, ids in sorted(by_strata.items()):
+                ids.sort()
+                rng.shuffle(ids)
+                n_tot = len(ids)
+                n_test = max(1, round(n_tot * 0.10)) if n_tot >= 3 else 0
+                n_val = max(1, round(n_tot * 0.10)) if n_tot >= 3 else 0
+                for idx, mid_ in enumerate(ids):
+                    madde_split[mid_] = "test" if idx < n_test else "val" if idx < n_test + n_val else "train"
+
+            # Korpusta metni bulunan (stub olmayan; çekirdek + external_hydrated) normlar.
+            # Kapsam-dışı konu listesi bunlarla çakışmamalı; yalnızca atıf stub'ı olanlar gerçekten korpus dışıdır.
+            corpus_norm_ids = {r["id"] for r in s.run("MATCH (n:Norm {is_stub: false}) RETURN n.id AS id")}
+
             madde_by_id = {m["id"]: m for m in maddes}
 
             def node_to_madde_id(nid: str) -> str:
@@ -159,8 +276,22 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
                 return nid
 
             def split_of(nid: str) -> str:
+                """Bir düğümün bölünmesi = bağlı olduğu maddenin bölünmesi (bilinmeyen: deterministik hash)."""
                 mid = node_to_madde_id(nid)
-                return madde_split.get(mid, "train")
+                sp = madde_split.get(mid)
+                if sp is not None:
+                    return sp
+                h = zlib.crc32(mid.encode("utf-8")) % 100
+                return "test" if h < 10 else "val" if h < 20 else "train"
+
+            def group_split(node_ids: list[str]) -> str | None:
+                """Çok düğümlü görevin bölünmesi. Çekirdek düğümler farklı bölünmelerdeyse None (görev elenir:
+                aksi halde aynı madde hem eğitimde hem testte görünür). Dış (external_hydrated) hedefler yalnız
+                atıf hedefi olduğu için bu kontrolden muaftır."""
+                splits = {madde_split[mid] for mid in map(node_to_madde_id, node_ids) if mid in madde_split}
+                if len(splits) > 1:
+                    return None
+                return next(iter(splits)) if splits else split_of(node_ids[0])
 
             # 2) Kategori 2: Tanımlar (DEFINES — çekirdek 16 + 8 yönetmelik)
             defs_raw = [
@@ -176,19 +307,10 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
                     """
                 )
             ]
-            # Tanım düğümlerini kavram bazında ayrık 80/10/10 böl (test'te mutlaka 15 tanım görevi olsun!)
-            def_kavram_ids = sorted({d["kavram_id"] for d in defs_raw})
-            rng.shuffle(def_kavram_ids)
-            n_dk = len(def_kavram_ids)
-            dk_test = set(def_kavram_ids[: max(20, round(n_dk * 0.12))])
-            dk_val = set(def_kavram_ids[len(dk_test) : len(dk_test) + max(20, round(n_dk * 0.12))])
-
+            # Tanım görevleri, tanımı içeren maddenin bölünmesini izler (kavram bazlı bölme, aynı maddeyi hem
+            # train hem test yapıyordu: test tanım görevlerinin %100'ü train ile madde paylaşıyordu).
             def split_of_def(d: dict[str, Any]) -> str:
-                if d["kavram_id"] in dk_test:
-                    return "test"
-                if d["kavram_id"] in dk_val:
-                    return "val"
-                return "train"
+                return split_of(d["src_id"])
 
             # 3) Kategori 3: Çok-sekmeli atıf zincirleri (başlangıç %100 çekirdek/yönetmelik, hedef iç veya external_hydrated!)
             hop1_raw = [
@@ -308,12 +430,17 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
     def sample_by_split(items: list[dict[str, Any]], split_fn, quotas: dict[str, int]) -> list[tuple[str, dict[str, Any]]]:
         buckets: dict[str, list[dict[str, Any]]] = {"train": [], "val": [], "test": []}
         for it in items:
-            buckets[split_fn(it)].append(it)
+            sp_it = split_fn(it)
+            if sp_it is not None:  # None = bölünmeler arası sızıntı riski, eleniyor
+                buckets[sp_it].append(it)
         out: list[tuple[str, dict[str, Any]]] = []
         for sp in ("train", "val", "test"):
             pool = buckets[sp]
             rng.shuffle(pool)
             q = quotas[sp]
+            if len(pool) < q:
+                # Sızıntı filtresi val/test havuzunu daraltabilir; tekrar kullanımın boyutu görünür olsun
+                print(f"[D0 UYARI] {sp}: havuz {len(pool)} < kota {q} (örnekler tekrar kullanılacak)", flush=True)
             if not pool:
                 continue
             for idx in range(q):
@@ -385,7 +512,11 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
         + [{"kind": "hop1_cross", **x} for x in cross_hop1]
         + [{"kind": "hop1_same", **x} for x in same_hop1[:250]]
     )
-    for sp, item in sample_by_split(hop_combined, lambda x: split_of(x["a_id"]), split_quotas(375)):
+    def hop_split(x: dict[str, Any]) -> str | None:
+        ids = [x["a_id"], x["b_id"]] + ([x["c_id"]] if x["kind"] == "hop2" else [])
+        return group_split(ids)
+
+    for sp, item in sample_by_split(hop_combined, hop_split, split_quotas(375)):
         nodes = [
             {"id": item["a_id"], "name": item["a_name"], "norm_ad": item["a_norm"], "baslik": f"Kaynak ({item['r1']})", "metin": item["a_metin"][:1800]},
             {"id": item["b_id"], "name": item["b_name"], "norm_ad": item["b_norm"], "baslik": "Hedef 1", "metin": item["b_metin"][:1800]},
@@ -418,7 +549,7 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
         if k not in seen_lr:
             seen_lr.add(k)
             lr_unique.append(x)
-    for sp, item in sample_by_split(lr_unique, lambda x: split_of(x["ym_id"]), split_quotas(300)):
+    for sp, item in sample_by_split(lr_unique, lambda x: group_split([x["ym_id"], x["km_id"]]), split_quotas(300)):
         tasks.append(
             {
                 "task_id": next_tid("law_regulation", sp),
@@ -469,12 +600,23 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
     # --- CAT 6: abstention (225 tasks × 4 = 900 raw -> %15 "Bilgi Yetersiz") -> deepseek-v4.1-flash ---
     # 113 paket out-of-corpus + 112 paket empty-retrieval (korpus alanından ama erişim boş bırakılacak)
     q_ooc = split_quotas(113)
-    topics_shuffled = list(OUT_OF_CORPUS_TOPICS)
+    # Konu listesi korpustaki bir kanunla çakışırsa o konu "kapsam dışı" olamaz (2886 / 4857 vakası)
+    clash = []
+    for topic_ in OUT_OF_CORPUS_TOPICS:
+        for num in re.findall(r"\b(\d{1,5})\s+sayılı", topic_):
+            if any(f"{pref}:{num}" in corpus_norm_ids for pref in ("KANUN", "KHK", "CBK")):
+                clash.append(topic_)
+    if clash:
+        raise ValueError(f"Kapsam-dışı konu listesi korpustaki kanunlarla çakışıyor: {clash}")
+    topics_shuffled = list(dict.fromkeys(OUT_OF_CORPUS_TOPICS))
+    if len(topics_shuffled) < 113:
+        raise ValueError(f"En az 113 benzersiz kapsam-dışı konu gerekli, {len(topics_shuffled)} var")
     rng.shuffle(topics_shuffled)
     t_idx = 0
     for sp in ("train", "val", "test"):
         for _ in range(q_ooc[sp]):
-            topic = topics_shuffled[t_idx % len(topics_shuffled)]
+            # Modulo yok: her konu tek bir bölünmede, bir kez kullanılır (bölünmeler arası konu sızıntısı yok)
+            topic = topics_shuffled[t_idx]
             t_idx += 1
             tasks.append(
                 {
