@@ -50,12 +50,17 @@ def parse_tr_date(date_str: str | None) -> str | None:
 # Satır içi değişiklik parantez kalıbı
 INLINE_ANNOTATION_RE = re.compile(
     r"\(\s*(?:"
-    r"Değişik|Ek(?:\s+(?:fıkra|cümle|bent|ibare|madde|paragraf))?"
+    r"Değişik"
+    # "Ek" yalnızca ayırıcıyla (":" / "-") birlikte değişiklik etiketidir; "(Ekonometrici)",
+    # "(Ek gösterge dahil)" gibi hukuk metni parantezleri etiket sayılmaz.
+    r"|Ek(?:\s+(?:fıkra|cümle|bent|ibare|madde|paragraf|cetvel|tablo))?(?=\s*[:\-–])"
     r"|Mülga(?:\s+(?:birinci|ikinci|üçüncü|dördüncü|beşinci|son)?\s*(?:fıkra|cümle|bent|ibare|paragraf))?"
     r"|İptal(?:\s*:|\s+edilmiştir)?"
     r"|Yeniden\s+düzenleme"
     r"|Yürürlükten\s+kaldırıl\w+"
-    r"|Birinci\s+fıkra[^)]{0,40}iptal"
+    # Sıra sözcüğüyle başlayan etiketler: "(Son fıkra Mülga: ...)", "(Üçüncü fıkra İptal: ...)"
+    r"|(?:Birinci|İkinci|Üçüncü|Dördüncü|Beşinci|Altıncı|Yedinci|Sekizinci|Dokuzuncu|Onuncu|Son)"
+    r"(?:\s*(?:,|ve)\s*\w+)?\s+(?:fıkra\w*|cümle\w*|bent\w*|ibare\w*|paragraf\w*)\s*:?\s*(?:Mülga|İptal)"
     r")\s*[:\-–]?[^)]{3,450}\)",
     re.IGNORECASE,
 )
@@ -117,10 +122,13 @@ def classify_action(text: str, is_footnote: bool = False) -> tuple[str, str]:
             return "IPTAL", "ANNULLED_BY"
         if "yürürlükten kaldırıl" in low or "metinden çıkarıl" in low or "mülga" in low:
             return "ILGA", "REPEALED_BY"
-        if "değiştirilmiştir" in low or "şeklinde değiştiril" in low or "ibaresi" in low:
+        if "değiştirilmiştir" in low or "şeklinde değiştiril" in low:
             return "DEGISIKLIK", "AMENDED_BY"
+        # Saf ekleme ("... ibaresi eklenmiştir") değiştirme sayılmasın: eklenmiştir kontrolü "ibaresi"nden önce
         if "eklenmiştir" in low or "ilave edil" in low:
             return "EKLEME", "ADDED_BY"
+        if "ibaresi" in low:
+            return "DEGISIKLIK", "AMENDED_BY"
         return "ACIKLAMA", "HAS_FOOTNOTE"
 
     if "mülga" in low or "yürürlükten kaldır" in low:
@@ -140,7 +148,13 @@ def parse_amending_instrument(text: str) -> dict[str, Any]:
 
     # 1. Anayasa Mahkemesi kararı
     aym_m = AYM_EK_RE.search(text)
-    if aym_m or "anayasa mahkeme" in tr_lower(text):
+    # Değiştirilen metnin kendisi "Anayasa Mahkemesi ..." içerebilir (ör. 'Anayasa Mahkemesi Basın
+    # Müşavirliğine' ibaresi). Gerçek bir kanun/KHK/CBK kimliği varsa AYM kararı sayma.
+    _has_real_instrument = bool(
+        KHK_LONG_RE.search(text) or CBK_LONG_RE.search(text) or KANUN_LONG_RE.search(text) or KHK_SHORT_RE.search(text)
+    )
+    _aym_words = "anayasa mahkeme" in tr_lower(text)
+    if aym_m or (_aym_words and not _has_real_instrument):
         deg_tur = "AYM"
         if aym_m:
             e_no, k_no = aym_m.group(1), aym_m.group(2)
