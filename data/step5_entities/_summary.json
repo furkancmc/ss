@@ -2,69 +2,69 @@
   "kurum_count": 34,
   "kavram_count": 120,
   "defines_edges": 126,
-  "assigns_edges": 234,
+  "assigns_edges": 161,
   "assigns_by_type": {
-    "YUKUMLULUK": 29,
-    "YETKI": 189,
-    "YASAK": 16
+    "YUKUMLULUK": 16,
+    "YETKI": 143,
+    "YASAK": 2
   },
-  "mentions_kurum_edges": 1207,
-  "mentions_kavram_edges": 2007,
+  "mentions_kurum_edges": 1147,
+  "mentions_kavram_edges": 2005,
   "succeeded_by_edges": 1,
   "top_10_kurum": [
     {
       "id": "KURUM:CUMHURBASKANI",
       "ad": "Cumhurbaşkanı / Cumhurbaşkanlığı",
-      "mentions": 287,
-      "assigns": 54
+      "mentions": 238,
+      "assigns": 45
     },
     {
       "id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
       "ad": "Hazine ve Maliye Bakanlığı",
-      "mentions": 181,
-      "assigns": 50
+      "mentions": 180,
+      "assigns": 47
     },
     {
       "id": "KURUM:ULASTIRMA_VE_ALTYAPI_BAKANLIGI",
       "ad": "Ulaştırma ve Altyapı Bakanlığı",
       "mentions": 73,
-      "assigns": 14
+      "assigns": 10
     },
     {
       "id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
       "ad": "Millî Savunma Bakanlığı",
       "mentions": 71,
-      "assigns": 15
+      "assigns": 8
     },
     {
       "id": "KURUM:DEVLET_PERSONEL_BASKANLIGI",
       "ad": "Devlet Personel Başkanlığı (Mülga)",
-      "mentions": 53,
-      "assigns": 6
+      "mentions": 52,
+      "assigns": 5
     },
     {
       "id": "KURUM:BAKANLAR_KURULU",
       "ad": "Bakanlar Kurulu (Mülga - 703 KHK öncesi)",
-      "mentions": 46,
-      "assigns": 18
+      "mentions": 45,
+      "assigns": 16
     },
     {
       "id": "KURUM:ICISLERI_BAKANLIGI",
       "ad": "İçişleri Bakanlığı",
       "mentions": 39,
-      "assigns": 9
+      "assigns": 7
     },
     {
       "id": "KURUM:SAYISTAY",
       "ad": "Sayıştay",
-      "mentions": 37,
-      "assigns": 1
+      "mentions": 35,
+      "assigns": 0
     },
     {
       "id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
       "ad": "Savunma Sanayii Başkanlığı",
       "mentions": 32,
-      "assigns": 7
+      "assigns": 5
     },
     {
       "id": "KURUM:TBMM",
@@ -94,7 +94,7 @@
     {
       "id": "KAVRAM:MUSTESAR",
       "ad": "Müsteşar",
-      "mentions": 156,
+      "mentions": 155,
       "defined_in": [
         "KANUN:4749"
       ]
@@ -102,7 +102,7 @@
     {
       "id": "KAVRAM:PROJE",
       "ad": "Proje",
-      "mentions": 127,
+      "mentions": 125,
       "defined_in": [
         "KANUN:4749"
       ]
@@ -118,7 +118,7 @@
     {
       "id": "KAVRAM:MUSTESARLIK",
       "ad": "Müsteşarlık",
-      "mentions": 82,
+      "mentions": 83,
       "defined_in": [
         "KANUN:4749"
       ]

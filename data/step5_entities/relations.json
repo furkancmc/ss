@@ -17,14 +17,6 @@
       "context_sentence": "Komitenin sekretarya hizmetlerini Başkanlık yürütür"
     },
     {
-      "source_id": "CBK:7:MADDE:5:FIKRA:2",
-      "target_id": "KURUM:SAVUNMA_SANAYII_ICRA_KOMITESI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "CBK:7",
-      "context_sentence": "Komitenin sekretarya hizmetlerini Başkanlık yürütür"
-    },
-    {
       "source_id": "CBK:7:MADDE:6:FIKRA:1",
       "target_id": "KURUM:SAVUNMA_SANAYII_ICRA_KOMITESI",
       "edge_type": "ASSIGNS",
@@ -65,14 +57,6 @@
       "context_sentence": "Atama usulüne ilişkin Cumhurbaşkanlığı Kararnamesinde belirlenenler dışındaki Başkanlık personeli Cumhurbaşkanı onayı ile atanır"
     },
     {
-      "source_id": "CBK:7:MADDE:8:FIKRA:5",
-      "target_id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "CBK:7",
-      "context_sentence": "Atama usulüne ilişkin Cumhurbaşkanlığı Kararnamesinde belirlenenler dışındaki Başkanlık personeli Cumhurbaşkanı onayı ile atanır"
-    },
-    {
       "source_id": "CBK:7:MADDE:11:FIKRA:1",
       "target_id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
       "edge_type": "ASSIGNS",
@@ -90,39 +74,7 @@
     },
     {
       "source_id": "CBK:7:MADDE:6:FIKRA:1:BENT:B",
-      "target_id": "KURUM:TSK",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "CBK:7",
-      "context_sentence": "Türk Silahlı Kuvvetleri için Stratejik Hedef Planına ve Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı ve Emniyet Genel Müdürlüğü için İçişleri Bakanlığının güvenlik önceliklerine göre temini gerekli olan modern silah, araç ve gereçlerin üretimi, yurt "
-    },
-    {
-      "source_id": "CBK:7:MADDE:6:FIKRA:1:BENT:B",
       "target_id": "KURUM:ICISLERI_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "CBK:7",
-      "context_sentence": "Türk Silahlı Kuvvetleri için Stratejik Hedef Planına ve Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı ve Emniyet Genel Müdürlüğü için İçişleri Bakanlığının güvenlik önceliklerine göre temini gerekli olan modern silah, araç ve gereçlerin üretimi, yurt "
-    },
-    {
-      "source_id": "CBK:7:MADDE:6:FIKRA:1:BENT:B",
-      "target_id": "KURUM:JANDARMA_GENEL_KOMUTANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "CBK:7",
-      "context_sentence": "Türk Silahlı Kuvvetleri için Stratejik Hedef Planına ve Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı ve Emniyet Genel Müdürlüğü için İçişleri Bakanlığının güvenlik önceliklerine göre temini gerekli olan modern silah, araç ve gereçlerin üretimi, yurt "
-    },
-    {
-      "source_id": "CBK:7:MADDE:6:FIKRA:1:BENT:B",
-      "target_id": "KURUM:SAHIL_GUVENLIK_KOMUTANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "CBK:7",
-      "context_sentence": "Türk Silahlı Kuvvetleri için Stratejik Hedef Planına ve Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı ve Emniyet Genel Müdürlüğü için İçişleri Bakanlığının güvenlik önceliklerine göre temini gerekli olan modern silah, araç ve gereçlerin üretimi, yurt "
-    },
-    {
-      "source_id": "CBK:7:MADDE:6:FIKRA:1:BENT:B",
-      "target_id": "KURUM:EMNIYET_GENEL_MUDURLUGU",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "CBK:7",
@@ -212,7 +164,7 @@
       "source_id": "KANUN:2920:MADDE:6:FIKRA:2",
       "target_id": "KURUM:ULASTIRMA_VE_ALTYAPI_BAKANLIGI",
       "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
+      "tur": "YETKI",
       "norm_id": "KANUN:2920",
       "context_sentence": "Yukarıda belirtilenler dışında kalan her türlü hava aracının Türk Hava Sahasını kullanması Ulaştırma Bakanlığının iznine tabidir"
     },
@@ -223,14 +175,6 @@
       "tur": "YETKI",
       "norm_id": "KANUN:2920",
       "context_sentence": "Bir kaza, ölüm veya yaralanma ile sonuçlanmasa dahi, sivil havacılıkta can ve mal güvenliğinin korunması bakımından önem taşıyan olaylar hakkında da Ulaştırma Bakanlığı bu bölümde yer alan esaslar dairesinde kıyasen işlem yapmaya yetkilidir"
-    },
-    {
-      "source_id": "KANUN:2920:MADDE:27:FIKRA:3",
-      "target_id": "KURUM:SHGM",
-      "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
-      "norm_id": "KANUN:2920",
-      "context_sentence": "Bu maddenin birinci fıkrasında belirtilen tüm gerçek kişiler, özel hukuk tüzel kişileri, kamu kurum ve kuruluşları, gerçekleştirdiği sivil havacılık faaliyeti ile ilgili; Sivil Havacılık Genel Müdürlüğünün düzenlemelerini takip etmek, verdiği talimatlara uymak"
     },
     {
       "source_id": "KANUN:2920:MADDE:37:FIKRA:1",
@@ -265,52 +209,12 @@
       "context_sentence": "Bakanlık, bu görevini öncelikle İçişleri Bakanlığı olmak üzere diğer kurum ve kuruluşlar ile koordineli şekilde yürütür"
     },
     {
-      "source_id": "KANUN:2920:MADDE:40:FIKRA:3",
-      "target_id": "KURUM:ICISLERI_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:2920",
-      "context_sentence": "Sivil havacılık alanında faaliyet gösteren tüm kurum ve kuruluşlar, şahıslar ve yolcuların uyması gereken güvenlik tedbirleri ile yasaklanan hususlar, 5/6/1945 tarihli ve 4749 sayılı Kanunla uygun bulunan Şikago Sözleşmesinin 17 numaralı eki ile uluslararası u"
-    },
-    {
-      "source_id": "KANUN:2920:MADDE:40:FIKRA:3",
-      "target_id": "KURUM:ULASTIRMA_VE_ALTYAPI_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:2920",
-      "context_sentence": "Sivil havacılık alanında faaliyet gösteren tüm kurum ve kuruluşlar, şahıslar ve yolcuların uyması gereken güvenlik tedbirleri ile yasaklanan hususlar, 5/6/1945 tarihli ve 4749 sayılı Kanunla uygun bulunan Şikago Sözleşmesinin 17 numaralı eki ile uluslararası u"
-    },
-    {
       "source_id": "KANUN:2920:MADDE:40:FIKRA:6",
       "target_id": "KURUM:ICISLERI_BAKANLIGI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:2920",
       "context_sentence": "Türkiye’ye uçuşu olan yabancı tescilli sivil hava araçlarında silahlı güvenlik görevlisi bulundurulmasına izin verilmesine, mütekabiliyet ilkesi saklı kalmak kaydıyla İçişleri Bakanlığı yetkilidir"
-    },
-    {
-      "source_id": "KANUN:2920:MADDE:44:FIKRA:1",
-      "target_id": "KURUM:ULASTIRMA_VE_ALTYAPI_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:2920",
-      "context_sentence": "Ulaştırma Bakanlığı, havaalanlarında, yolcu ve yük trafiğinin ve her türlü hizmetlerin çağdaş sivil havacılık ilkelerine ve ülke çıkarlarına uygun bir biçimde yürütülmesi amacı ile gereken önlemleri almaya veya aldırmaya yetkilidir"
-    },
-    {
-      "source_id": "KANUN:2920:MADDE:45:FIKRA:1",
-      "target_id": "KURUM:ULASTIRMA_VE_ALTYAPI_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
-      "norm_id": "KANUN:2920",
-      "context_sentence": "Ulaştırma Bakanlığı, havaalanlarında, sivil havacılığın güvenli, süratli ve düzenli bir biçimde yürütülmesini sağlamak amacı ile çağdaş teknolojiye uygun olarak, her türlü trafik, haberleşme, işaret sistemlerini ve tesislerini doğrudan doğruya veya bağlı veya "
-    },
-    {
-      "source_id": "KANUN:2920:MADDE:47:FIKRA:1",
-      "target_id": "KURUM:SHGM",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:2920",
-      "context_sentence": "Havaalanlarının ve ilgili tesis ve teçhizatın dâhilinde ve çevresinde, Sivil Havacılık Genel Müdürlüğünce belirlenen esaslar ve yayımlanan plan sınırları çerçevesinde hava trafiğini ve seyrüsefer yardımcı cihazlarını engelleyecek ve havacılık emniyetini ve güv"
     },
     {
       "source_id": "KANUN:2920:MADDE:47:FIKRA:3",
@@ -426,14 +330,6 @@
     },
     {
       "source_id": "KANUN:3212:MADDE:7:FIKRA:4",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:3212",
-      "context_sentence": "Parasal limiti ve cinsi her yıl Cumhurbaşkanı tarafından belirlenen mal veya hizmetlerin, anlaşma akdedilmeksizin dost veya müttefik devletlere ve bu devletlerde bulunan kamu veya özel nitelikteki kurum ve kuruluşlara hibesi, mübadelesi veya yardım olarak veri"
-    },
-    {
-      "source_id": "KANUN:3212:MADDE:7:FIKRA:4",
       "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
@@ -449,12 +345,20 @@
       "context_sentence": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür"
     },
     {
-      "source_id": "KANUN:3238:MADDE:13:FIKRA:2",
+      "source_id": "KANUN:3238:MADDE:13:FIKRA:3",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:3238",
       "context_sentence": "Bu meblağın beyanına ait usûl ve esasları belirlemeye Maliye Bakanlığı yetkilidir"
+    },
+    {
+      "source_id": "KANUN:3238:MADDE:13:FIKRA:5",
+      "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
+      "edge_type": "ASSIGNS",
+      "tur": "YETKI",
+      "norm_id": "KANUN:3238",
+      "context_sentence": "Bu meblağın beyanına ait usul ve esasları belirlemeye Maliye ve Gümrük Bakanlığı yetkilidir"
     },
     {
       "source_id": "KANUN:3238:MADDE:22:FIKRA:1",
@@ -466,51 +370,11 @@
     },
     {
       "source_id": "KANUN:3833:MADDE:1:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:3833",
-      "context_sentence": "Türk Silahlı Kuvvetleri Stratejik Hedef Planının, ilgili yıl genel ekonomik büyüklükleri ile bütçe büyüklükleri dikkate alınmak suretiyle Cumhurbaşkanınca onaylanan yıllık programlarında yer verilen mal ve hizmet alımı, üretimi ve yenileştirme, yapım ana silah"
-    },
-    {
-      "source_id": "KANUN:3833:MADDE:1:FIKRA:1",
-      "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:3833",
-      "context_sentence": "Türk Silahlı Kuvvetleri Stratejik Hedef Planının, ilgili yıl genel ekonomik büyüklükleri ile bütçe büyüklükleri dikkate alınmak suretiyle Cumhurbaşkanınca onaylanan yıllık programlarında yer verilen mal ve hizmet alımı, üretimi ve yenileştirme, yapım ana silah"
-    },
-    {
-      "source_id": "KANUN:3833:MADDE:1:FIKRA:1",
-      "target_id": "KURUM:TSK",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:3833",
-      "context_sentence": "Türk Silahlı Kuvvetleri Stratejik Hedef Planının, ilgili yıl genel ekonomik büyüklükleri ile bütçe büyüklükleri dikkate alınmak suretiyle Cumhurbaşkanınca onaylanan yıllık programlarında yer verilen mal ve hizmet alımı, üretimi ve yenileştirme, yapım ana silah"
-    },
-    {
-      "source_id": "KANUN:3833:MADDE:1:FIKRA:1",
       "target_id": "KURUM:ICISLERI_BAKANLIGI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:3833",
       "context_sentence": "Türk Silahlı Kuvvetleri Stratejik Hedef Planının, ilgili yıl genel ekonomik büyüklükleri ile bütçe büyüklükleri dikkate alınmak suretiyle Cumhurbaşkanınca onaylanan yıllık programlarında yer verilen mal ve hizmet alımı, üretimi ve yenileştirme, yapım ana silah"
-    },
-    {
-      "source_id": "KANUN:3833:MADDE:1:FIKRA:3",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:3833",
-      "context_sentence": "Cumhurbaşkanı, projeleri revize etmeye ve revize yetkisinin belli bir limite kadar olan kısmını ilgisine göre Milli Savunma Bakanlığına veya İçişleri Bakanlığına devretmeye yetkilidir"
-    },
-    {
-      "source_id": "KANUN:3833:MADDE:1:FIKRA:3",
-      "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:3833",
-      "context_sentence": "Cumhurbaşkanı, projeleri revize etmeye ve revize yetkisinin belli bir limite kadar olan kısmını ilgisine göre Milli Savunma Bakanlığına veya İçişleri Bakanlığına devretmeye yetkilidir"
     },
     {
       "source_id": "KANUN:3833:MADDE:1:FIKRA:3",
@@ -537,14 +401,6 @@
       "context_sentence": "Bu Kanun kapsamında (...) verilecek teminat mektuplarının kapsam ve şeklini tespite Kamu İhale Kurumu yetkilidir"
     },
     {
-      "source_id": "KANUN:4734:MADDE:59:FIKRA:4",
-      "target_id": "KURUM:KAMU_IHALE_KURUMU",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:4734",
-      "context_sentence": "Bu madde hükümlerine göre; mahkeme kararı ile yasaklananlar ve ceza hükmolunanlar, Cumhuriyet Savcılıklarınca sicillerine işlenmek üzere Kamu İhale Kurumuna, meslek sicillerine işlenmek üzere de ilgili meslek odalarına bildirilir"
-    },
-    {
       "source_id": "KANUN:4734:EK_MADDE:3:FIKRA:1",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "ASSIGNS",
@@ -561,32 +417,8 @@
       "context_sentence": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür"
     },
     {
-      "source_id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20:FIKRA:1",
-      "target_id": "KURUM:BAKANLAR_KURULU",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4734",
-      "context_sentence": "Bakanlar Kurulu gerektiğinde ücret adaletini sağlamak amacıyla kamu görevlilerine ödenmekte olan temsil ve görev tazminatı tavan gösterge rakamlarını üç katına kadar artırmaya ve artırılan miktar içerisinde kadro ve görev unvanı itibarıyla düzenlemeler yapmaya"
-    },
-    {
       "source_id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2:FIKRA:1",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4734",
-      "context_sentence": "İstanbul Menkul Kıymetler Borsası, Radyo ve Televizyon Üst Kurulu, Rekabet Kurumu, Sermaye Piyasası Kurulu, Bankacılık Düzenleme ve Denetleme Kurumu, Telekomünikasyon Kurumu, Enerji Piyasası Düzenleme Kurumu, Kamu İhale Kurumu ile Tütün, Tütün Mamulleri ve Alk"
-    },
-    {
-      "source_id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2:FIKRA:1",
-      "target_id": "KURUM:KAMU_IHALE_KURUMU",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4734",
-      "context_sentence": "İstanbul Menkul Kıymetler Borsası, Radyo ve Televizyon Üst Kurulu, Rekabet Kurumu, Sermaye Piyasası Kurulu, Bankacılık Düzenleme ve Denetleme Kurumu, Telekomünikasyon Kurumu, Enerji Piyasası Düzenleme Kurumu, Kamu İhale Kurumu ile Tütün, Tütün Mamulleri ve Alk"
-    },
-    {
-      "source_id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2:FIKRA:1",
-      "target_id": "KURUM:TCMB",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:4734",
@@ -601,24 +433,8 @@
       "context_sentence": "Kamu İhale Kurumu, bu Kanunda belirtilen esas, usul ve işlemlerin doğru olarak uygulanması konusunda görevli ve yetkilidir"
     },
     {
-      "source_id": "KANUN:4734:MADDE:53:FIKRA:11:BENT:E",
-      "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
-      "norm_id": "KANUN:4734",
-      "context_sentence": "Kurul üyeleri, göreve başlamadan önce sahip oldukları Hazine Müsteşarlığı tarafından çıkarılan borçlanmaya ilişkin menkul kıymetler dışındaki, piyasada faaliyet gösteren tüzel kişilere veya bunların iştiraklerine ait her türlü hisselerini ya da menkul kıymetle"
-    },
-    {
       "source_id": "KANUN:4735:MADDE:8:FIKRA:1",
       "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4735",
-      "context_sentence": "Sözleşme türlerine göre fiyat farkı verilebilmesine ilişkin esas ve usulleri tespite Kamu İhale Kurumunun teklifi üzerine Cumhurbaşkanı yetkilidir"
-    },
-    {
-      "source_id": "KANUN:4735:MADDE:8:FIKRA:1",
-      "target_id": "KURUM:KAMU_IHALE_KURUMU",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:4735",
@@ -631,22 +447,6 @@
       "tur": "YETKI",
       "norm_id": "KANUN:4735",
       "context_sentence": "Birim fiyat sözleşme ile yürütülen yapım işlerinde, Cumhurbaşkanı bu oranı sözleşme bazında % 40 'a kadar artırmaya yetkilidir"
-    },
-    {
-      "source_id": "KANUN:4735:MADDE:27:FIKRA:3",
-      "target_id": "KURUM:KAMU_IHALE_KURUMU",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:4735",
-      "context_sentence": "Bu madde hükümlerine göre; mahkeme kararı ile yasaklananlar ve ceza hükmolunanlar, Cumhuriyet Savcılıklarınca sicillerine işlenmek üzere Kamu İhale Kurumuna, meslek sicillerine işlenmek üzere de ilgili meslek odalarına bildirilir"
-    },
-    {
-      "source_id": "KANUN:4735:MADDE:27:FIKRA:4",
-      "target_id": "KURUM:KAMU_IHALE_KURUMU",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:4735",
-      "context_sentence": "Sürekli olarak kamu ihalelerine katılmaktan yasaklanmış olanlara ilişkin mahkeme kararları, Kamu İhale Kurumunca bildirimi izleyen onbeş gün içinde Resmi Gazetede yayımlanmak suretiyle duyurulur"
     },
     {
       "source_id": "KANUN:4735:EK_MADDE:1:FIKRA:1",
@@ -721,32 +521,8 @@
       "context_sentence": "Hazine yatırım garantisi ve Hazine ülke garantisi vermeye, verilen garantilerin şartlarında değişiklik yapmaya; borç ve hibe vermeye; gerçekleştirilmesi ivedi ve zaruri olan projeleri tespit etmeye ve gerektiğinde tespit edilen bu projelere Türkiye Cumhuriyeti"
     },
     {
-      "source_id": "KANUN:4749:MADDE:7/A:FIKRA:1",
-      "target_id": "KURUM:TCMB",
-      "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
-      "norm_id": "KANUN:4749",
-      "context_sentence": "Bu fıkra kapsamındaki kira sertifikaları, 14/1/1970 tarihli ve 1211 sayılı Türkiye Cumhuriyet Merkez Bankası Kanunu ve sermaye piyasası mevzuatı bakımından Müsteşarlık tarafından ihraç edilen menkul kıymetlere ilişkin olarak ilgili mevzuatta yer alan usul ve e"
-    },
-    {
       "source_id": "KANUN:4749:MADDE:8/A:FIKRA:1",
       "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4749",
-      "context_sentence": "Genel bütçe kapsamındaki kamu idareleri ile özel bütçeli idareler tarafından 8/6/1994 tarihli ve 3996 sayılı Bazı Yatırım ve Hizmetlerin Yap-İşlet-Devret Modeli Çerçevesinde Yaptırılması Hakkında Kanun hükümlerine göre yap-işlet-devret modeli ile gerçekleştiri"
-    },
-    {
-      "source_id": "KANUN:4749:MADDE:8/A:FIKRA:1",
-      "target_id": "KURUM:MILLI_EGITIM_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4749",
-      "context_sentence": "Genel bütçe kapsamındaki kamu idareleri ile özel bütçeli idareler tarafından 8/6/1994 tarihli ve 3996 sayılı Bazı Yatırım ve Hizmetlerin Yap-İşlet-Devret Modeli Çerçevesinde Yaptırılması Hakkında Kanun hükümlerine göre yap-işlet-devret modeli ile gerçekleştiri"
-    },
-    {
-      "source_id": "KANUN:4749:MADDE:8/A:FIKRA:1",
-      "target_id": "KURUM:SAGLIK_BAKANLIGI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:4749",
@@ -767,30 +543,6 @@
       "tur": "YETKI",
       "norm_id": "KANUN:4749",
       "context_sentence": "Türkiye Cumhuriyeti adına yabancı ülke ve kuruluşlara yapılacak savunma ve güvenlik amaçlı hibe ve yardımlarla ilgili görüşmelerde bulunmaya ve anlaşmalar imzalamaya, Cumhurbaşkanı veya Cumhurbaşkanı kararı ile belirlenecek kişi ve kuruluşlar yetkilidir"
-    },
-    {
-      "source_id": "KANUN:4749:MADDE:9:FIKRA:4",
-      "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4749",
-      "context_sentence": "Yurt dışı kaynaklardan hibe olarak yıl içinde elde edilecek imkânların Türk Lirası karşılıklarını Müsteşarlığın teklifi üzerine gereğine göre bütçeye gelir veya gelir-ödenek-gider kaydetmeye, dış kaynaklardan veya uluslararası antlaşmalarla bağış ve kredi yolu"
-    },
-    {
-      "source_id": "KANUN:4749:MADDE:9:FIKRA:4",
-      "target_id": "KURUM:JANDARMA_GENEL_KOMUTANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4749",
-      "context_sentence": "Yurt dışı kaynaklardan hibe olarak yıl içinde elde edilecek imkânların Türk Lirası karşılıklarını Müsteşarlığın teklifi üzerine gereğine göre bütçeye gelir veya gelir-ödenek-gider kaydetmeye, dış kaynaklardan veya uluslararası antlaşmalarla bağış ve kredi yolu"
-    },
-    {
-      "source_id": "KANUN:4749:MADDE:9:FIKRA:4",
-      "target_id": "KURUM:SAHIL_GUVENLIK_KOMUTANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4749",
-      "context_sentence": "Yurt dışı kaynaklardan hibe olarak yıl içinde elde edilecek imkânların Türk Lirası karşılıklarını Müsteşarlığın teklifi üzerine gereğine göre bütçeye gelir veya gelir-ödenek-gider kaydetmeye, dış kaynaklardan veya uluslararası antlaşmalarla bağış ve kredi yolu"
     },
     {
       "source_id": "KANUN:4749:MADDE:9:FIKRA:4",
@@ -854,27 +606,11 @@
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:4749",
-      "context_sentence": "Ancak, dış proje kredisi ve hibe kullanımlarından kaynaklanan, katma değer vergisi ve özel tüketim vergisi karşılığı iç kaynağın bulunamaması durumunda bu vergileri ve kur farklarından doğan maliyet artışlarını karşılamak amacıyla yılı yatırım programında yapı"
-    },
-    {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:5",
-      "target_id": "KURUM:YOK",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4749",
-      "context_sentence": "Ancak, dış proje kredisi ve hibe kullanımlarından kaynaklanan, katma değer vergisi ve özel tüketim vergisi karşılığı iç kaynağın bulunamaması durumunda bu vergileri ve kur farklarından doğan maliyet artışlarını karşılamak amacıyla yılı yatırım programında yapı"
+      "context_sentence": "(Ek cümleler: 31/7/2003-4969/10 md.) Ancak, dış proje kredisi ve hibe kullanımlarından kaynaklanan, katma değer vergisi ve özel tüketim vergisi karşılığı iç kaynağın bulunamaması durumunda bu vergileri ve kur farklarından doğan maliyet artışlarını karşılamak a"
     },
     {
       "source_id": "KANUN:4749:MADDE:14:FIKRA:14",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4749",
-      "context_sentence": "Genel bütçe kapsamındaki kamu idareleri ile Yükseköğretim Kurulu, üniversiteler ve yüksek teknoloji enstitüleri tarafından kullanılmak üzere sağlanan aynî ve nakdî hibe tutarlarını özel gelir ve özel ödenek olarak kaydettirmeye Müsteşarlığın teklifi üzerine Ma"
-    },
-    {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:14",
-      "target_id": "KURUM:YOK",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:4749",
@@ -969,14 +705,6 @@
       "context_sentence": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğünün bu maddenin yürürlük tarihi itibarıyla vadesi geçmiş Hazine garantili kredilerinden Müsteşarlıkça yapılan üstlenimlerden ve ikrazen kullandırılan kredilerinden doğan anapara, faiz, masraf ve "
     },
     {
-      "source_id": "KANUN:4749:GECICI_MADDE:16:FIKRA:1",
-      "target_id": "KURUM:ULASTIRMA_VE_ALTYAPI_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4749",
-      "context_sentence": "Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğünün bu maddenin yürürlük tarihi itibarıyla vadesi geçmiş Hazine garantili kredilerinden Müsteşarlıkça yapılan üstlenimlerden ve ikrazen kullandırılan kredilerinden doğan anapara, faiz, masraf ve "
-    },
-    {
       "source_id": "KANUN:4749:GECICI_MADDE:19:FIKRA:1",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
       "edge_type": "ASSIGNS",
@@ -1041,24 +769,8 @@
       "context_sentence": "Finansal istikrara katkı sağlamak ve gerçek kişilerin mevduat ve katılma hesaplarının getirilerini kur artışlarına karşı desteklemek amacıyla bankalar nezdinde 21/12/2021 ve 31/12/2022 tarihleri arasında açılan Türk lirası vadeli mevduat ve katılma hesaplarına"
     },
     {
-      "source_id": "KANUN:4749:GECICI_MADDE:35:FIKRA:1",
-      "target_id": "KURUM:TCMB",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4749",
-      "context_sentence": "Finansal istikrara katkı sağlamak ve gerçek kişilerin mevduat ve katılma hesaplarının getirilerini kur artışlarına karşı desteklemek amacıyla bankalar nezdinde 21/12/2021 ve 31/12/2022 tarihleri arasında açılan Türk lirası vadeli mevduat ve katılma hesaplarına"
-    },
-    {
       "source_id": "KANUN:4749:GECICI_MADDE:35:FIKRA:2",
       "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:4749",
-      "context_sentence": "Bu madde kapsamında ödenecek destek tutarını ve hesaplama yöntemini, destekten yararlanacak gerçek kişi kapsamını, hesap türlerini, vadeleri, limitleri, hesapların vadeden önce kapatılması durumunda yapılabilecek kesintiler ile bu kesintilerin Hazine ve Maliye"
-    },
-    {
-      "source_id": "KANUN:4749:GECICI_MADDE:35:FIKRA:2",
-      "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:4749",
@@ -1161,30 +873,6 @@
       "context_sentence": "Genel yönetim kapsamındaki diğer kamu idarelerini uygulama kapsamına almaya ve uygulamaya ilişkin usul ve esasları belirlemeye Türkiye Cumhuriyet Merkez Bankasının görüşünü almak suretiyle Hazine ve Maliye Bakanlığı yetkilidir"
     },
     {
-      "source_id": "KANUN:5018:MADDE:6:FIKRA:4",
-      "target_id": "KURUM:TCMB",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Genel yönetim kapsamındaki diğer kamu idarelerini uygulama kapsamına almaya ve uygulamaya ilişkin usul ve esasları belirlemeye Türkiye Cumhuriyet Merkez Bankasının görüşünü almak suretiyle Hazine ve Maliye Bakanlığı yetkilidir"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:10:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Bakanlar, Cumhurbaşkanı tarafından belirlenen politikaların uygulanması ile bakanlıkların ve bakanlıklara bağlı, ilgili ve ilişkili kuruluşların stratejik planları ile bütçelerinin kalkınma planlarına, yıllık programlara uygun olarak hazırlanması ve uygulanmas"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:21:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Ancak, ihtiyaç halinde yüzde yirmiyi aşan ödenek aktarma işlemlerini kurum bütçesinin başlangıç ödenekleri toplamının yüzde yirmisini geçmemek üzere yapmaya Cumhurbaşkanlığı, yılı yatırım programına ek yatırım cetvellerinde yer alan projelerde değişiklik yapıl"
-    },
-    {
       "source_id": "KANUN:5018:MADDE:22:FIKRA:2",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
       "edge_type": "ASSIGNS",
@@ -1209,40 +897,8 @@
       "context_sentence": "Türk Silahlı Kuvvetleri Stratejik Hedef Planında yer alan projeler için 2.7.1992 tarihli ve 3833 sayılı Kanun çerçevesinde gelecek yıllara yaygın yüklenmelere girişmeye, (…) Milli Savunma Bakanlığı (…) yetkilidir"
     },
     {
-      "source_id": "KANUN:5018:MADDE:28:FIKRA:2",
-      "target_id": "KURUM:TSK",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Türk Silahlı Kuvvetleri Stratejik Hedef Planında yer alan projeler için 2.7.1992 tarihli ve 3833 sayılı Kanun çerçevesinde gelecek yıllara yaygın yüklenmelere girişmeye, (…) Milli Savunma Bakanlığı (…) yetkilidir"
-    },
-    {
       "source_id": "KANUN:5018:MADDE:28:FIKRA:3",
       "target_id": "KURUM:ICISLERI_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığının bir mali yıl içinde tamamlanması mümkün olmayan asayiş ve güvenlik hizmetlerine yönelik alımları için gelecek yıllara yaygın yüklenmelere girişmeye İçişleri Bakanlığı yetkilid"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:28:FIKRA:3",
-      "target_id": "KURUM:JANDARMA_GENEL_KOMUTANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığının bir mali yıl içinde tamamlanması mümkün olmayan asayiş ve güvenlik hizmetlerine yönelik alımları için gelecek yıllara yaygın yüklenmelere girişmeye İçişleri Bakanlığı yetkilid"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:28:FIKRA:3",
-      "target_id": "KURUM:SAHIL_GUVENLIK_KOMUTANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığının bir mali yıl içinde tamamlanması mümkün olmayan asayiş ve güvenlik hizmetlerine yönelik alımları için gelecek yıllara yaygın yüklenmelere girişmeye İçişleri Bakanlığı yetkilid"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:28:FIKRA:3",
-      "target_id": "KURUM:EMNIYET_GENEL_MUDURLUGU",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:5018",
@@ -1255,14 +911,6 @@
       "tur": "YETKI",
       "norm_id": "KANUN:5018",
       "context_sentence": "Bu fıkrada sayılanlar dışında, birden fazla yıla yaygın olması zorunluluğu bulunan veya ekonomik olan diğer mal ve hizmet alımlarını, yüklenme süresi 3 yılı geçmemek üzere belirlemeye ve bu fıkrada belirlenen süreleri beş katına kadar artırmaya Cumhurbaşkanı y"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:30:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Cumhurbaşkanı, merkezî yönetim bütçe kanununun uygulamasına ilişkin olarak; harcamalarda tasarrufu sağlamak, tutarlı, dengeli ve etkili bir bütçe politikası yürütmek için gelir ve giderlere ilişkin kanun ve diğer mevzuatla belirlenmiş konularda uygulamaları dü"
     },
     {
       "source_id": "KANUN:5018:MADDE:30:FIKRA:2",
@@ -1297,32 +945,8 @@
       "context_sentence": "Genel bütçe kapsamındaki kamu idarelerinin her türlü taşınır ve taşınmazlarının satışına Çevre ve Şehircilik Bakanlığı yetkilidir"
     },
     {
-      "source_id": "KANUN:5018:MADDE:47:FIKRA:2",
-      "target_id": "KURUM:CEVRE_SEHIRCILIK_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Hazinenin özel mülkiyetindeki taşınmazlarla Devletin hüküm ve tasarrufu altındaki yerleri tahsis etmeye, kamu ihtiyaçları için gerekli olmayanların tahsisini kaldırmaya Çevre ve Şehircilik Bakanlığı; diğer taşınmazları tahsis etmeye ve tahsisini kaldırmaya ise"
-    },
-    {
       "source_id": "KANUN:5018:MADDE:52:FIKRA:4",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Bu Kanunda yer alan genel yönetim kapsamındaki kamu idareleri tanımına bağlı kalmaksızın; mali istatistiklerin derlenmesi amacıyla, uluslararası sınıflandırmalara uygun olarak, (…) Türkiye Cumhuriyet Merkez Bankası ve Türkiye İstatistik Kurumunun da görüşünü a"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:52:FIKRA:4",
-      "target_id": "KURUM:TUIK",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Bu Kanunda yer alan genel yönetim kapsamındaki kamu idareleri tanımına bağlı kalmaksızın; mali istatistiklerin derlenmesi amacıyla, uluslararası sınıflandırmalara uygun olarak, (…) Türkiye Cumhuriyet Merkez Bankası ve Türkiye İstatistik Kurumunun da görüşünü a"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:52:FIKRA:4",
-      "target_id": "KURUM:TCMB",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:5018",
@@ -1351,14 +975,6 @@
       "tur": "YETKI",
       "norm_id": "KANUN:5018",
       "context_sentence": "İç Denetim Koordinasyon Kurulu, kamu idarelerinin iç denetim sistemlerini izlemek, bağımsız ve tarafsız bir organ olarak hizmet vermek üzere aşağıdaki görevleri yürütür:"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:72:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Kanunların veya Cumhurbaşkanlığı kararnamelerinin öngördüğü şekilde yetkili kılınmamış hiçbir gerçek veya tüzel kişi, kamu adına tahsilat veya ödeme yapamaz"
     },
     {
       "source_id": "KANUN:5018:MADDE:80:FIKRA:1",
@@ -1433,36 +1049,12 @@
       "context_sentence": "Bu maddenin uygulamasına ilişkin usul ve esasları belirlemeye Maliye Bakanlığı yetkilidir"
     },
     {
-      "source_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:1",
-      "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:5018",
-      "context_sentence": "Genel bütçe kapsamındaki kamu idareleri ve hazine yardımı alan özel bütçeli idarelerin 2007 ve 2008 yıllarına ilişkin sosyal yardım zammı borçları ile Kamu İktisadi Teşebbüsleri ödeneklerinden ödeme yapılan Kamu İktisadi Teşebbüslerinin aynı döneme ilişkin, Ma"
-    },
-    {
       "source_id": "KANUN:5201:MADDE:5:FIKRA:2",
       "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
       "edge_type": "ASSIGNS",
       "tur": "YUKUMLULUK",
       "norm_id": "KANUN:5201",
       "context_sentence": "Millî Savunma Bakanlığına bildirmek zorundadır"
-    },
-    {
-      "source_id": "KANUN:5201:MADDE:5:FIKRA:3",
-      "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
-      "norm_id": "KANUN:5201",
-      "context_sentence": "Millî Savunma Bakanlığı, bu Kanun kapsamına giren kuruluşların sivil amaca yönelik üretimleri hariç olmak üzere, ulusal savunma ihtiyaçları dışındaki siparişlerin kabul edilip edilmeyeceği hususundaki kararını, ülke güvenliği ve ekonomisi ile kamu yararı açısı"
-    },
-    {
-      "source_id": "KANUN:5201:MADDE:5:FIKRA:3",
-      "target_id": "KURUM:GENELKURMAY_BASKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
-      "norm_id": "KANUN:5201",
-      "context_sentence": "Millî Savunma Bakanlığı, bu Kanun kapsamına giren kuruluşların sivil amaca yönelik üretimleri hariç olmak üzere, ulusal savunma ihtiyaçları dışındaki siparişlerin kabul edilip edilmeyeceği hususundaki kararını, ülke güvenliği ve ekonomisi ile kamu yararı açısı"
     },
     {
       "source_id": "KANUN:5201:MADDE:5:FIKRA:3",
@@ -1481,14 +1073,6 @@
       "context_sentence": "Bu Kanun kapsamındaki sanayi kuruluşları, bu Kanunda belirtilen hususlar yönünden Millî Savunma Bakanlığının denetimine tabidir"
     },
     {
-      "source_id": "KANUN:5201:MADDE:8:FIKRA:3",
-      "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:5201",
-      "context_sentence": "3 üncü madde hükmüne uyulmaksızın kurulan tesislerin kapatılması ve her türlü malzemenin satımının ve sevkinin yasaklanması, Millî Savunma Bakanlığınca yetkili ve görevli mahkemeden istenebilir"
-    },
-    {
       "source_id": "KANUN:5201:MADDE:12:FIKRA:1",
       "target_id": "KURUM:BAKANLAR_KURULU",
       "edge_type": "ASSIGNS",
@@ -1505,92 +1089,12 @@
       "context_sentence": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür"
     },
     {
-      "source_id": "KANUN:6136:MADDE:2:FIKRA:1",
-      "target_id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:6136",
-      "context_sentence": "Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı, Emniyet Genel Müdürlüğü, Milli İstihbarat Teşkilatı Müsteşarlığının ihtiyaçları ile Savunma Sanayii Geliştirme ve Destekleme İdaresi Başkanlığınca, kamu kurumlarına ve bu Kanuna göre silah taşımaya hak kazan"
-    },
-    {
-      "source_id": "KANUN:6136:MADDE:2:FIKRA:1",
-      "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:6136",
-      "context_sentence": "Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı, Emniyet Genel Müdürlüğü, Milli İstihbarat Teşkilatı Müsteşarlığının ihtiyaçları ile Savunma Sanayii Geliştirme ve Destekleme İdaresi Başkanlığınca, kamu kurumlarına ve bu Kanuna göre silah taşımaya hak kazan"
-    },
-    {
-      "source_id": "KANUN:6136:MADDE:2:FIKRA:1",
-      "target_id": "KURUM:MIT",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:6136",
-      "context_sentence": "Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı, Emniyet Genel Müdürlüğü, Milli İstihbarat Teşkilatı Müsteşarlığının ihtiyaçları ile Savunma Sanayii Geliştirme ve Destekleme İdaresi Başkanlığınca, kamu kurumlarına ve bu Kanuna göre silah taşımaya hak kazan"
-    },
-    {
-      "source_id": "KANUN:6136:MADDE:2:FIKRA:1",
-      "target_id": "KURUM:JANDARMA_GENEL_KOMUTANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:6136",
-      "context_sentence": "Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı, Emniyet Genel Müdürlüğü, Milli İstihbarat Teşkilatı Müsteşarlığının ihtiyaçları ile Savunma Sanayii Geliştirme ve Destekleme İdaresi Başkanlığınca, kamu kurumlarına ve bu Kanuna göre silah taşımaya hak kazan"
-    },
-    {
-      "source_id": "KANUN:6136:MADDE:2:FIKRA:1",
-      "target_id": "KURUM:EMNIYET_GENEL_MUDURLUGU",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:6136",
-      "context_sentence": "Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı, Emniyet Genel Müdürlüğü, Milli İstihbarat Teşkilatı Müsteşarlığının ihtiyaçları ile Savunma Sanayii Geliştirme ve Destekleme İdaresi Başkanlığınca, kamu kurumlarına ve bu Kanuna göre silah taşımaya hak kazan"
-    },
-    {
-      "source_id": "KANUN:6136:MADDE:10:FIKRA:3",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:6136",
-      "context_sentence": "Birinci fıkra gereğince Milli Savunma Bakanlığı emrine verilen ateşli silahlardan, Türk Silahlı Kuvvetleri ile ikinci fıkrada belirtilen kurumların ihtiyaçları karşılandıktan sonra artan miktarından bir kısmını, özel kanunlarına göre silah taşıma yetkisini hai"
-    },
-    {
       "source_id": "KANUN:6136:MADDE:10:FIKRA:3",
       "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:6136",
       "context_sentence": "Birinci fıkra gereğince Milli Savunma Bakanlığı emrine verilen ateşli silahlardan, Türk Silahlı Kuvvetleri ile ikinci fıkrada belirtilen kurumların ihtiyaçları karşılandıktan sonra artan miktarından bir kısmını, özel kanunlarına göre silah taşıma yetkisini hai"
-    },
-    {
-      "source_id": "KANUN:6136:MADDE:10:FIKRA:3",
-      "target_id": "KURUM:TSK",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:6136",
-      "context_sentence": "Birinci fıkra gereğince Milli Savunma Bakanlığı emrine verilen ateşli silahlardan, Türk Silahlı Kuvvetleri ile ikinci fıkrada belirtilen kurumların ihtiyaçları karşılandıktan sonra artan miktarından bir kısmını, özel kanunlarına göre silah taşıma yetkisini hai"
-    },
-    {
-      "source_id": "KANUN:6136:EK_MADDE:8:FIKRA:5",
-      "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:6136",
-      "context_sentence": "Bu silahlar ve mermilerin satın alınması için gelecek yıllara sari taahhütlere girişmeye Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı ve Emniyet Genel Müdürlüğü yetkilidir"
-    },
-    {
-      "source_id": "KANUN:6136:EK_MADDE:8:FIKRA:5",
-      "target_id": "KURUM:JANDARMA_GENEL_KOMUTANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:6136",
-      "context_sentence": "Bu silahlar ve mermilerin satın alınması için gelecek yıllara sari taahhütlere girişmeye Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı ve Emniyet Genel Müdürlüğü yetkilidir"
-    },
-    {
-      "source_id": "KANUN:6136:EK_MADDE:8:FIKRA:5",
-      "target_id": "KURUM:SAHIL_GUVENLIK_KOMUTANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:6136",
-      "context_sentence": "Bu silahlar ve mermilerin satın alınması için gelecek yıllara sari taahhütlere girişmeye Milli Savunma Bakanlığı, Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı ve Emniyet Genel Müdürlüğü yetkilidir"
     },
     {
       "source_id": "KANUN:6136:EK_MADDE:8:FIKRA:5",
@@ -1604,49 +1108,9 @@
       "source_id": "KANUN:6136:EK_MADDE:11:FIKRA:1",
       "target_id": "KURUM:ICISLERI_BAKANLIGI",
       "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
+      "tur": "YETKI",
       "norm_id": "KANUN:6136",
       "context_sentence": "Gençlik ve Spor Genel Müdürlüğüne bağlı Türkiye Atıcılık ve Avcılık Federasyonu ile diğer kamu kuruluşlarının sahip oldukları atış poligonları dışında, özel şahısların trap- skeet, atış alanı ile tabanca ve tüfek atış poligonu açması İçişleri Bakanlığının izni"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:1:FIKRA:3",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
-      "norm_id": "KANUN:657",
-      "context_sentence": "Anayasa Mahkemesi üye ve yedek üyeleri ile raportörleri; hakimlik ve savcılık mesleklerinde veya bu mesleklerden sayılan görevlerde bulunanlar, Danıştay ve Sayıştay meslek mensupları ve Sayıştay savcı ve yardımcıları, Üniversitelerin, İktisadi ve Ticari İlimle"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:1:FIKRA:3",
-      "target_id": "KURUM:SAYISTAY",
-      "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
-      "norm_id": "KANUN:657",
-      "context_sentence": "Anayasa Mahkemesi üye ve yedek üyeleri ile raportörleri; hakimlik ve savcılık mesleklerinde veya bu mesleklerden sayılan görevlerde bulunanlar, Danıştay ve Sayıştay meslek mensupları ve Sayıştay savcı ve yardımcıları, Üniversitelerin, İktisadi ve Ticari İlimle"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:1:FIKRA:3",
-      "target_id": "KURUM:DANISTAY",
-      "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
-      "norm_id": "KANUN:657",
-      "context_sentence": "Anayasa Mahkemesi üye ve yedek üyeleri ile raportörleri; hakimlik ve savcılık mesleklerinde veya bu mesleklerden sayılan görevlerde bulunanlar, Danıştay ve Sayıştay meslek mensupları ve Sayıştay savcı ve yardımcıları, Üniversitelerin, İktisadi ve Ticari İlimle"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:1:FIKRA:3",
-      "target_id": "KURUM:ANAYASA_MAHKEMESI",
-      "edge_type": "ASSIGNS",
-      "tur": "YUKUMLULUK",
-      "norm_id": "KANUN:657",
-      "context_sentence": "Anayasa Mahkemesi üye ve yedek üyeleri ile raportörleri; hakimlik ve savcılık mesleklerinde veya bu mesleklerden sayılan görevlerde bulunanlar, Danıştay ve Sayıştay meslek mensupları ve Sayıştay savcı ve yardımcıları, Üniversitelerin, İktisadi ve Ticari İlimle"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:10:FIKRA:3",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "ASSIGNS",
-      "tur": "YASAK",
-      "norm_id": "KANUN:657",
-      "context_sentence": "Amir, maiyetindeki memurlara kanunlara ve Cumhurbaşkanlığı kararnamelerine aykırı emir veremez ve maiyetindeki memurdan hususi bir menfaat temin edecek bir talepte bulunamaz, hediyesini kabul edemez ve borç alamaz"
     },
     {
       "source_id": "KANUN:657:MADDE:53:FIKRA:3",
@@ -1673,28 +1137,12 @@
       "context_sentence": "Türk Silahlı Kuvvetlerinde (…) görevli Devlet memurları için Millî Savunma Bakanı bu yetkisini devredebilir"
     },
     {
-      "source_id": "KANUN:657:MADDE:122:FIKRA:1",
-      "target_id": "KURUM:TSK",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:657",
-      "context_sentence": "Türk Silahlı Kuvvetlerinde (…) görevli Devlet memurları için Millî Savunma Bakanı bu yetkisini devredebilir"
-    },
-    {
       "source_id": "KANUN:657:MADDE:154:FIKRA:1",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:657",
       "context_sentence": "Ancak mali yılın ikinci yarısında, memleketin ekonomik gelişmesi genel geçim şartları ve Devletin mali imkanları gözönünde bulundurulmak suretiyle Cumhurbaşkanı bu katsayıları ikinci yarının tamamı veya üçer aylık dönemleri itibariyle uygulanmak üzere değiştir"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:164:FIKRA:3",
-      "target_id": "KURUM:TSK",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:657",
-      "context_sentence": "Aylıklarını 657 sayılı Devlet Memurları Kanunu, 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu, 3466 sayılı Uzman Jandarma Kanunu, 2802 sayılı Hakimler ve Savcılar Kanunu ve 2914 sayılı Yükseköğretim Personel Kanunu hükümlerine göre almakta bulunan Devlet "
     },
     {
       "source_id": "KANUN:657:MADDE:164:FIKRA:3",
@@ -1745,28 +1193,12 @@
       "context_sentence": "Milli İstihbarat Teşkilatında, 657 sayılı Devlet Memurları Kanunu ile diğer kanunların sözleşmeli personel çalıştırılmasına dair hükümleriyle bağlı olmaksızın; Cumhurbaşkanı tarafından belirlenecek uzmanlığı gerektiren alanlarda, Cumhurbaşkanı onayı ile kadro "
     },
     {
-      "source_id": "KANUN:657:EK_MADDE:29:FIKRA:2",
-      "target_id": "KURUM:MIT",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:657",
-      "context_sentence": "Milli İstihbarat Teşkilatında, 657 sayılı Devlet Memurları Kanunu ile diğer kanunların sözleşmeli personel çalıştırılmasına dair hükümleriyle bağlı olmaksızın; Cumhurbaşkanı tarafından belirlenecek uzmanlığı gerektiren alanlarda, Cumhurbaşkanı onayı ile kadro "
-    },
-    {
       "source_id": "KANUN:657:EK_MADDE:43:FIKRA:2",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:657",
       "context_sentence": "Yarım zamanlı çalışma hakkının kullanımına ilişkin usul ve esaslar ile bu haktan yararlanamayacak memurları; hizmet sınıfı, kadro unvanı, kurum veya teşkilat bazında birlikte veya ayrı ayrı belirlemeye Cumhurbaşkanı yetkilidir"
-    },
-    {
-      "source_id": "KANUN:657:GECICI_MADDE:37:FIKRA:7",
-      "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:657",
-      "context_sentence": "Bu maddenin uygulamasında ortaya çıkabilecek tereddütleri gidermeye Maliye Bakanlığı ve Devlet Personel Başkanlığı yetkilidir"
     },
     {
       "source_id": "KANUN:657:GECICI_MADDE:37:FIKRA:7",
@@ -1786,23 +1218,7 @@
     },
     {
       "source_id": "KANUN:657:GECICI_MADDE:41:FIKRA:11",
-      "target_id": "KURUM:ICISLERI_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:657",
-      "context_sentence": "Bu maddenin uygulamasında ortaya çıkabilecek tereddütleri gidermeye birinci fıkranın (a) bendi kapsamına girenler yönünden Maliye Bakanlığı ve Devlet Personel Başkanlığı, birinci fıkranın (b) bendi kapsamına girenler yönünden ise İçişleri Bakanlığı ve Maliye B"
-    },
-    {
-      "source_id": "KANUN:657:GECICI_MADDE:41:FIKRA:11",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "ASSIGNS",
-      "tur": "YETKI",
-      "norm_id": "KANUN:657",
-      "context_sentence": "Bu maddenin uygulamasında ortaya çıkabilecek tereddütleri gidermeye birinci fıkranın (a) bendi kapsamına girenler yönünden Maliye Bakanlığı ve Devlet Personel Başkanlığı, birinci fıkranın (b) bendi kapsamına girenler yönünden ise İçişleri Bakanlığı ve Maliye B"
-    },
-    {
-      "source_id": "KANUN:657:GECICI_MADDE:41:FIKRA:11",
-      "target_id": "KURUM:DEVLET_PERSONEL_BASKANLIGI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:657",
@@ -1849,20 +1265,20 @@
       "context_sentence": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür"
     },
     {
-      "source_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:3",
-      "target_id": "KURUM:BAKANLAR_KURULU",
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:4:FIKRA:3",
+      "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:657",
       "context_sentence": "Özel hesapta toplanmış bulunan keseneklerden konut edinme ve kullandırma programının finansmanında kullanılmış miktarı 8/7/1981 tarih ve 2487 sayılı Kanun gereğince kurulmuş Kamu Konut Fonuna maledilmesine; özel hesabın mevcut ve alacaklarının tasfiyesine; kes"
     },
     {
-      "source_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:3",
-      "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
+      "source_id": "KANUN:657:MADDE:43:FIKRA:3:BENT:B",
+      "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "ASSIGNS",
       "tur": "YETKI",
       "norm_id": "KANUN:657",
-      "context_sentence": "Özel hesapta toplanmış bulunan keseneklerden konut edinme ve kullandırma programının finansmanında kullanılmış miktarı 8/7/1981 tarih ve 2487 sayılı Kanun gereğince kurulmuş Kamu Konut Fonuna maledilmesine; özel hesabın mevcut ve alacaklarının tasfiyesine; kes"
+      "context_sentence": "II sayılı cetvelde yer alan unvanlarda değişiklik yapmaya ve yeni unvanlar ilave etmeye Cumhurbaşkanı yetkilidir"
     },
     {
       "source_id": "KANUN:657:MADDE:225:FIKRA:2:BENT:E",
@@ -2634,19 +2050,7 @@
   "MENTIONS_KURUM": [
     {
       "source_id": "CBK:7:MADDE:1:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "CBK:7"
-    },
-    {
-      "source_id": "CBK:7:MADDE:1:FIKRA:1",
       "target_id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "CBK:7"
-    },
-    {
-      "source_id": "CBK:7:MADDE:2:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "CBK:7"
     },
@@ -2759,12 +2163,6 @@
       "norm_id": "CBK:7"
     },
     {
-      "source_id": "CBK:7:MADDE:9:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "CBK:7"
-    },
-    {
       "source_id": "CBK:7:MADDE:10:FIKRA:1",
       "target_id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
       "edge_type": "MENTIONS",
@@ -2783,19 +2181,7 @@
       "norm_id": "CBK:7"
     },
     {
-      "source_id": "CBK:7:MADDE:13:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "CBK:7"
-    },
-    {
       "source_id": "CBK:7:MADDE:14:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "CBK:7"
-    },
-    {
-      "source_id": "CBK:7:MADDE:14:FIKRA:3",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "CBK:7"
@@ -2939,24 +2325,6 @@
       "norm_id": "KANUN:2886"
     },
     {
-      "source_id": "KANUN:2886:MADDE:14:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:2886"
-    },
-    {
-      "source_id": "KANUN:2886:MADDE:14:FIKRA:2",
-      "target_id": "KURUM:BAKANLAR_KURULU",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:2886"
-    },
-    {
-      "source_id": "KANUN:2886:MADDE:14:FIKRA:2",
-      "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:2886"
-    },
-    {
       "source_id": "KANUN:2886:MADDE:16:FIKRA:3",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
@@ -3013,12 +2381,6 @@
     {
       "source_id": "KANUN:2886:MADDE:51:FIKRA:4",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:2886"
-    },
-    {
-      "source_id": "KANUN:2886:MADDE:52:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:2886"
     },
@@ -3145,18 +2507,6 @@
     {
       "source_id": "KANUN:2886:MADDE:71:FIKRA:3:BENT:C",
       "target_id": "KURUM:TSK",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:2886"
-    },
-    {
-      "source_id": "KANUN:2886:MADDE:71:FIKRA:3:BENT:D",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:2886"
-    },
-    {
-      "source_id": "KANUN:2886:MADDE:71:FIKRA:3:BENT:E",
-      "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:2886"
     },
@@ -4061,12 +3411,6 @@
       "norm_id": "KANUN:3238"
     },
     {
-      "source_id": "KANUN:3238:MADDE:6:FIKRA:1",
-      "target_id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:3238"
-    },
-    {
       "source_id": "KANUN:3238:MADDE:9:FIKRA:1",
       "target_id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
       "edge_type": "MENTIONS",
@@ -4145,14 +3489,20 @@
       "norm_id": "KANUN:3238"
     },
     {
-      "source_id": "KANUN:3238:MADDE:13:FIKRA:2",
+      "source_id": "KANUN:3238:MADDE:13:FIKRA:3",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:3238"
     },
     {
-      "source_id": "KANUN:3238:MADDE:13:FIKRA:2",
+      "source_id": "KANUN:3238:MADDE:13:FIKRA:5",
       "target_id": "KURUM:BAKANLAR_KURULU",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:3238"
+    },
+    {
+      "source_id": "KANUN:3238:MADDE:13:FIKRA:5",
+      "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:3238"
     },
@@ -4164,18 +3514,24 @@
     },
     {
       "source_id": "KANUN:3238:MADDE:14:FIKRA:2",
-      "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:3238"
-    },
-    {
-      "source_id": "KANUN:3238:MADDE:14:FIKRA:4",
       "target_id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:3238"
     },
     {
-      "source_id": "KANUN:3238:MADDE:14:FIKRA:4",
+      "source_id": "KANUN:3238:MADDE:14:FIKRA:3",
+      "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:3238"
+    },
+    {
+      "source_id": "KANUN:3238:MADDE:14:FIKRA:5",
+      "target_id": "KURUM:SAVUNMA_SANAYII_BASKANLIGI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:3238"
+    },
+    {
+      "source_id": "KANUN:3238:MADDE:14:FIKRA:5",
       "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:3238"
@@ -4409,12 +3765,6 @@
       "norm_id": "KANUN:4734"
     },
     {
-      "source_id": "KANUN:4734:MADDE:10:FIKRA:4",
-      "target_id": "KURUM:SANAYI_VE_TEKNOLOJI_BAKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:4734"
-    },
-    {
       "source_id": "KANUN:4734:MADDE:35:FIKRA:1",
       "target_id": "KURUM:KAMU_IHALE_KURUMU",
       "edge_type": "MENTIONS",
@@ -4452,12 +3802,6 @@
     },
     {
       "source_id": "KANUN:4734:MADDE:53:FIKRA:23",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:4734"
-    },
-    {
-      "source_id": "KANUN:4734:MADDE:53:FIKRA:24",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4734"
@@ -4729,12 +4073,6 @@
     {
       "source_id": "KANUN:4734:ISLENEMEYEN:5398:GECICI_MADDE:2:FIKRA:2",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:4734"
-    },
-    {
-      "source_id": "KANUN:4734:MADDE:2:FIKRA:1:BENT:C",
-      "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4734"
     },
@@ -5759,12 +5097,6 @@
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:5018:MADDE:4:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
       "source_id": "KANUN:5018:MADDE:5:FIKRA:2",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
@@ -5832,30 +5164,6 @@
     },
     {
       "source_id": "KANUN:5018:MADDE:11:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:11:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:12:FIKRA:4",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:12:FIKRA:5",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:12:FIKRA:6",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:5018"
@@ -6047,12 +5355,6 @@
       "norm_id": "KANUN:5018"
     },
     {
-      "source_id": "KANUN:5018:MADDE:26:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
       "source_id": "KANUN:5018:MADDE:27:FIKRA:2",
       "target_id": "KURUM:MILLI_EGITIM_BAKANLIGI",
       "edge_type": "MENTIONS",
@@ -6113,12 +5415,6 @@
       "norm_id": "KANUN:5018"
     },
     {
-      "source_id": "KANUN:5018:MADDE:29:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
       "source_id": "KANUN:5018:MADDE:29:FIKRA:2",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
@@ -6151,12 +5447,6 @@
     {
       "source_id": "KANUN:5018:MADDE:31:FIKRA:2",
       "target_id": "KURUM:CEVRE_SEHIRCILIK_BAKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:31:FIKRA:3",
-      "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:5018"
     },
@@ -6221,12 +5511,6 @@
       "norm_id": "KANUN:5018"
     },
     {
-      "source_id": "KANUN:5018:MADDE:35:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
       "source_id": "KANUN:5018:MADDE:35:FIKRA:3",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
@@ -6277,12 +5561,6 @@
     {
       "source_id": "KANUN:5018:MADDE:37:FIKRA:4",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:39:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:5018"
     },
@@ -6491,19 +5769,7 @@
       "norm_id": "KANUN:5018"
     },
     {
-      "source_id": "KANUN:5018:MADDE:46:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
       "source_id": "KANUN:5018:MADDE:46:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:47:FIKRA:1",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:5018"
@@ -6797,12 +6063,6 @@
       "norm_id": "KANUN:5018"
     },
     {
-      "source_id": "KANUN:5018:MADDE:72:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
       "source_id": "KANUN:5018:MADDE:75:FIKRA:2",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
@@ -6925,18 +6185,6 @@
     {
       "source_id": "KANUN:5018:EK_MADDE:4:FIKRA:4",
       "target_id": "KURUM:SAYISTAY",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
-      "source_id": "KANUN:5018:EK_MADDE:5:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
-      "source_id": "KANUN:5018:EK_MADDE:6:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:5018"
     },
@@ -7139,26 +6387,8 @@
       "norm_id": "KANUN:5018"
     },
     {
-      "source_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:H",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:J",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
       "source_id": "KANUN:5018:MADDE:5:FIKRA:1:BENT:D",
       "target_id": "KURUM:TBMM",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:5018"
-    },
-    {
-      "source_id": "KANUN:5018:MADDE:13:FIKRA:1:BENT:B",
-      "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:5018"
     },
@@ -8249,43 +7479,13 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:MADDE:10:FIKRA:3",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:11:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
       "source_id": "KANUN:657:MADDE:13:FIKRA:3",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:MADDE:15:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
       "source_id": "KANUN:657:MADDE:21:FIKRA:3",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:28:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:33:FIKRA:2",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -8321,48 +7521,6 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:MADDE:36:FIKRA:44",
-      "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:36:FIKRA:44",
-      "target_id": "KURUM:DEVLET_PERSONEL_BASKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:36:FIKRA:44",
-      "target_id": "KURUM:YOK",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:36:FIKRA:45",
-      "target_id": "KURUM:ANAYASA_MAHKEMESI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:36:FIKRA:45",
-      "target_id": "KURUM:YOK",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:36:FIKRA:45",
-      "target_id": "KURUM:STRATEJI_VE_BUTCE_BASKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:36:FIKRA:45",
-      "target_id": "KURUM:DEVLET_PERSONEL_BASKANLIGI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
       "source_id": "KANUN:657:MADDE:36:FIKRA:45",
       "target_id": "KURUM:ICISLERI_BAKANLIGI",
       "edge_type": "MENTIONS",
@@ -8376,19 +7534,37 @@
     },
     {
       "source_id": "KANUN:657:MADDE:36:FIKRA:45",
+      "target_id": "KURUM:DISISLERI_BAKANLIGI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:36:FIKRA:45",
+      "target_id": "KURUM:DEVLET_PERSONEL_BASKANLIGI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:36:FIKRA:45",
+      "target_id": "KURUM:YOK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:36:FIKRA:45",
       "target_id": "KURUM:MILLI_SAVUNMA_BAKANLIGI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
       "source_id": "KANUN:657:MADDE:36:FIKRA:45",
-      "target_id": "KURUM:TUIK",
+      "target_id": "KURUM:STRATEJI_VE_BUTCE_BASKANLIGI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
       "source_id": "KANUN:657:MADDE:36:FIKRA:45",
-      "target_id": "KURUM:DISISLERI_BAKANLIGI",
+      "target_id": "KURUM:TUIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -8406,12 +7582,6 @@
     },
     {
       "source_id": "KANUN:657:MADDE:36:FIKRA:60",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:41:FIKRA:1",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -8555,12 +7725,6 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:MADDE:60:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
       "source_id": "KANUN:657:MADDE:60:FIKRA:3",
       "target_id": "KURUM:DISISLERI_BAKANLIGI",
       "edge_type": "MENTIONS",
@@ -8580,12 +7744,6 @@
     },
     {
       "source_id": "KANUN:657:MADDE:68:FIKRA:7",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:71:FIKRA:1",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -8639,12 +7797,6 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:MADDE:87:FIKRA:3",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
       "source_id": "KANUN:657:MADDE:89:FIKRA:2",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
@@ -8665,12 +7817,6 @@
     {
       "source_id": "KANUN:657:MADDE:92:FIKRA:5",
       "target_id": "KURUM:TBMM",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:99:FIKRA:3",
-      "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -8765,12 +7911,6 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:MADDE:124:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
       "source_id": "KANUN:657:MADDE:131:FIKRA:3",
       "target_id": "KURUM:DEVLET_PERSONEL_BASKANLIGI",
       "edge_type": "MENTIONS",
@@ -8784,12 +7924,6 @@
     },
     {
       "source_id": "KANUN:657:MADDE:134:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:146:FIKRA:2",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -9137,12 +8271,6 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:EK_MADDE:19:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
       "source_id": "KANUN:657:EK_MADDE:29:FIKRA:2",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
@@ -9162,12 +8290,6 @@
     },
     {
       "source_id": "KANUN:657:EK_MADDE:32:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:EK_MADDE:34:FIKRA:1",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -9239,18 +8361,6 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:EK_MADDE:40:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:EK_MADDE:41:FIKRA:1",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
       "source_id": "KANUN:657:EK_MADDE:41:FIKRA:1",
       "target_id": "KURUM:GENELKURMAY_BASKANLIGI",
       "edge_type": "MENTIONS",
@@ -9275,12 +8385,6 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:EK_MADDE:41:FIKRA:10",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
       "source_id": "KANUN:657:EK_MADDE:42:FIKRA:1",
       "target_id": "KURUM:YOK",
       "edge_type": "MENTIONS",
@@ -9288,18 +8392,6 @@
     },
     {
       "source_id": "KANUN:657:EK_MADDE:43:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:EK_MADDE:44:FIKRA:2",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:EK_MADDE:44:FIKRA:5",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -9449,7 +8541,7 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:EK_GECICI_MADDE:12:FIKRA:7",
+      "source_id": "KANUN:657:EK_GECICI_MADDE:12:FIKRA:8",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -9515,36 +8607,6 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:MADDE:239:FIKRA:3",
-      "target_id": "KURUM:ANAYASA_MAHKEMESI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:239:FIKRA:9",
-      "target_id": "KURUM:ANAYASA_MAHKEMESI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:239:FIKRA:14",
-      "target_id": "KURUM:SAYISTAY",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:239:FIKRA:16",
-      "target_id": "KURUM:SAYISTAY",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:239:FIKRA:18",
-      "target_id": "KURUM:ANAYASA_MAHKEMESI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
       "source_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:4:FIKRA:1",
       "target_id": "KURUM:BAKANLAR_KURULU",
       "edge_type": "MENTIONS",
@@ -9581,43 +8643,43 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:2:FIKRA:1",
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:2:FIKRA:1",
       "target_id": "KURUM:BAKANLAR_KURULU",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:1",
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:4:FIKRA:1",
       "target_id": "KURUM:TCMB",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:2",
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:4:FIKRA:2",
       "target_id": "KURUM:BAKANLAR_KURULU",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:3",
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:4:FIKRA:3",
       "target_id": "KURUM:BAKANLAR_KURULU",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:3",
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:4:FIKRA:3",
       "target_id": "KURUM:HAZINE_VE_MALIYE_BAKANLIGI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:4:FIKRA:4",
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:4:FIKRA:4",
       "target_id": "KURUM:TCMB",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:7:FIKRA:2",
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:7:FIKRA:2",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -9707,13 +8769,7 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:MADDE:87:FIKRA:1:BENT:C",
-      "target_id": "KURUM:CUMHURBASKANI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:88:FIKRA:1:BENT:A",
+      "source_id": "KANUN:657:MADDE:43:FIKRA:3:BENT:B",
       "target_id": "KURUM:CUMHURBASKANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -11845,12 +10901,6 @@
       "norm_id": "KANUN:3212"
     },
     {
-      "source_id": "KANUN:3238:MADDE:6:FIKRA:1",
-      "target_id": "KAVRAM:MUSTESAR",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:3238"
-    },
-    {
       "source_id": "KANUN:3238:MADDE:10:FIKRA:2",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -11918,18 +10968,30 @@
     },
     {
       "source_id": "KANUN:3238:MADDE:14:FIKRA:2",
-      "target_id": "KAVRAM:PROJE",
+      "target_id": "KAVRAM:MUSTESARLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:3238"
+    },
+    {
+      "source_id": "KANUN:3238:MADDE:14:FIKRA:2",
+      "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:3238"
     },
     {
       "source_id": "KANUN:3238:MADDE:14:FIKRA:3",
-      "target_id": "KAVRAM:KISI_GUVENLIK_BELGESI",
+      "target_id": "KAVRAM:PROJE",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:3238"
     },
     {
       "source_id": "KANUN:3238:MADDE:14:FIKRA:4",
+      "target_id": "KAVRAM:KISI_GUVENLIK_BELGESI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:3238"
+    },
+    {
+      "source_id": "KANUN:3238:MADDE:14:FIKRA:5",
       "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:3238"
@@ -12289,12 +11351,6 @@
       "norm_id": "KANUN:4734"
     },
     {
-      "source_id": "KANUN:4734:MADDE:4:FIKRA:30",
-      "target_id": "KAVRAM:PROJE",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:4734"
-    },
-    {
       "source_id": "KANUN:4734:MADDE:4:FIKRA:32",
       "target_id": "KAVRAM:ON_ILAN",
       "edge_type": "MENTIONS",
@@ -12405,12 +11461,6 @@
     {
       "source_id": "KANUN:4734:MADDE:10:FIKRA:4",
       "target_id": "KAVRAM:TEKLIF",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:4734"
-    },
-    {
-      "source_id": "KANUN:4734:MADDE:10:FIKRA:4",
-      "target_id": "KAVRAM:PROJE",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4734"
     },
@@ -13407,12 +12457,6 @@
     {
       "source_id": "KANUN:4734:MADDE:53:FIKRA:25",
       "target_id": "KAVRAM:SOSYAL_GUVENLIK_KURUMLARI",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:4734"
-    },
-    {
-      "source_id": "KANUN:4734:MADDE:53:FIKRA:27",
-      "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4734"
     },
@@ -19129,73 +18173,73 @@
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:A",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:A",
       "target_id": "KAVRAM:MUSTESARLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:A",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:A",
       "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:B",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:B",
       "target_id": "KAVRAM:MUSTESARLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:B",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:B",
       "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:B",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:B",
       "target_id": "KAVRAM:IKRAZ_UCRETI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:C",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:C",
       "target_id": "KAVRAM:MUSTESARLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:C",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:C",
       "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:C",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:C",
       "target_id": "KAVRAM:GARANTI_UCRETI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:E",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:E",
       "target_id": "KAVRAM:MUSTESARLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:E",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:E",
       "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:G",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:G",
       "target_id": "KAVRAM:MUSTESARLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
     },
     {
-      "source_id": "KANUN:4749:MADDE:14:FIKRA:21:BENT:G",
+      "source_id": "KANUN:4749:MADDE:14/A:FIKRA:1:BENT:G",
       "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4749"
@@ -21205,14 +20249,8 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:MADDE:36:FIKRA:44",
+      "source_id": "KANUN:657:MADDE:36:FIKRA:45",
       "target_id": "KAVRAM:MUSTESARLIK",
-      "edge_type": "MENTIONS",
-      "norm_id": "KANUN:657"
-    },
-    {
-      "source_id": "KANUN:657:MADDE:36:FIKRA:44",
-      "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -21457,7 +20495,7 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:EK_MADDE:33:FIKRA:3",
+      "source_id": "KANUN:657:EK_MADDE:33:FIKRA:4",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -21643,7 +20681,7 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:EK_GECICI_MADDE:12:FIKRA:7",
+      "source_id": "KANUN:657:EK_GECICI_MADDE:12:FIKRA:8",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -21709,13 +20747,13 @@
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:3:FIKRA:1",
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:3:FIKRA:1",
       "target_id": "KAVRAM:TASIMA",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
-      "source_id": "KANUN:657:ISLENEMEYEN:2509:GECICI_MADDE:9:FIKRA:1",
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:9:FIKRA:1",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
@@ -21764,6 +20802,12 @@
     },
     {
       "source_id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
+      "target_id": "KAVRAM:MUSTESAR",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_475:GECICI_MADDE:4:FIKRA:1",
       "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"

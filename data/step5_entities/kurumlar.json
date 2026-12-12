@@ -7,8 +7,8 @@
       "Bakanlar Kurulu",
       "Başbakanlık"
     ],
-    "mention_count": 287,
-    "assign_count": 54,
+    "mention_count": 238,
+    "assign_count": 45,
     "norms": [
       "CBK:7",
       "KANUN:244",
@@ -35,8 +35,8 @@
       "Hazine Müsteşarlığı",
       "Maliye ve Gümrük Bakanlığı"
     ],
-    "mention_count": 181,
-    "assign_count": 50,
+    "mention_count": 180,
+    "assign_count": 47,
     "norms": [
       "KANUN:2886",
       "KANUN:2920",
@@ -59,7 +59,7 @@
       "Ulaştırma, Denizcilik ve Haberleşme Bakanlığı"
     ],
     "mention_count": 73,
-    "assign_count": 14,
+    "assign_count": 10,
     "norms": [
       "KANUN:2920",
       "KANUN:4734",
@@ -75,7 +75,7 @@
       "Savunma Sanayii Milli Güvenlik Makamı"
     ],
     "mention_count": 71,
-    "assign_count": 15,
+    "assign_count": 8,
     "norms": [
       "CBK:7",
       "KANUN:2886",
@@ -98,8 +98,8 @@
     "eski_adlar": [
       "Devlet Personel Dairesi"
     ],
-    "mention_count": 53,
-    "assign_count": 6,
+    "mention_count": 52,
+    "assign_count": 5,
     "norms": [
       "KANUN:657"
     ]
@@ -109,8 +109,8 @@
     "ad": "Bakanlar Kurulu (Mülga - 703 KHK öncesi)",
     "kategori": "YURUTME_TARIHSEL",
     "eski_adlar": [],
-    "mention_count": 46,
-    "assign_count": 18,
+    "mention_count": 45,
+    "assign_count": 16,
     "norms": [
       "KANUN:244",
       "KANUN:2531",
@@ -135,7 +135,7 @@
     "kategori": "BAKANLIK",
     "eski_adlar": [],
     "mention_count": 39,
-    "assign_count": 9,
+    "assign_count": 7,
     "norms": [
       "CBK:7",
       "KANUN:2886",
@@ -156,8 +156,8 @@
     "ad": "Sayıştay",
     "kategori": "YARGI_DENETIM",
     "eski_adlar": [],
-    "mention_count": 37,
-    "assign_count": 1,
+    "mention_count": 35,
+    "assign_count": 0,
     "norms": [
       "KANUN:2886",
       "KANUN:3238",
@@ -177,7 +177,7 @@
       "Savunma Sanayii Geliştirme ve Destekleme İdaresi Başkanlığı"
     ],
     "mention_count": 32,
-    "assign_count": 7,
+    "assign_count": 5,
     "norms": [
       "CBK:7",
       "KANUN:3238",
@@ -208,7 +208,7 @@
     "kategori": "KURUM",
     "eski_adlar": [],
     "mention_count": 30,
-    "assign_count": 8,
+    "assign_count": 3,
     "norms": [
       "KANUN:3212",
       "KANUN:3238",
@@ -224,7 +224,7 @@
     "kategori": "SAVUNMA",
     "eski_adlar": [],
     "mention_count": 30,
-    "assign_count": 6,
+    "assign_count": 0,
     "norms": [
       "CBK:7",
       "KANUN:2886",
@@ -244,7 +244,7 @@
     "kategori": "SAVUNMA",
     "eski_adlar": [],
     "mention_count": 24,
-    "assign_count": 2,
+    "assign_count": 1,
     "norms": [
       "CBK:7",
       "KANUN:2886",
@@ -262,7 +262,7 @@
     "kategori": "GUVENLIK",
     "eski_adlar": [],
     "mention_count": 24,
-    "assign_count": 5,
+    "assign_count": 0,
     "norms": [
       "CBK:7",
       "KANUN:2920",
@@ -279,7 +279,7 @@
     "kategori": "GUVENLIK",
     "eski_adlar": [],
     "mention_count": 23,
-    "assign_count": 4,
+    "assign_count": 1,
     "norms": [
       "CBK:7",
       "KANUN:2886",
@@ -297,7 +297,7 @@
     "kategori": "BAKANLIK",
     "eski_adlar": [],
     "mention_count": 23,
-    "assign_count": 2,
+    "assign_count": 1,
     "norms": [
       "KANUN:4734",
       "KANUN:4749",
@@ -311,23 +311,9 @@
     "kategori": "KURUM",
     "eski_adlar": [],
     "mention_count": 23,
-    "assign_count": 4,
-    "norms": [
-      "KANUN:2920",
-      "KANUN:5018",
-      "KANUN:657"
-    ]
-  },
-  {
-    "id": "KURUM:YOK",
-    "ad": "Yükseköğretim Kurulu",
-    "kategori": "KURUM",
-    "eski_adlar": [],
-    "mention_count": 21,
     "assign_count": 2,
     "norms": [
-      "KANUN:4734",
-      "KANUN:4749",
+      "KANUN:2920",
       "KANUN:5018",
       "KANUN:657"
     ]
@@ -338,7 +324,7 @@
     "kategori": "GUVENLIK",
     "eski_adlar": [],
     "mention_count": 20,
-    "assign_count": 4,
+    "assign_count": 0,
     "norms": [
       "CBK:7",
       "KANUN:3833",
@@ -349,12 +335,26 @@
     ]
   },
   {
+    "id": "KURUM:YOK",
+    "ad": "Yükseköğretim Kurulu",
+    "kategori": "KURUM",
+    "eski_adlar": [],
+    "mention_count": 20,
+    "assign_count": 0,
+    "norms": [
+      "KANUN:4734",
+      "KANUN:4749",
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
     "id": "KURUM:KAMU_IHALE_KURUMU",
     "ad": "Kamu İhale Kurumu",
     "kategori": "DUZENLEYICI_KURUM",
     "eski_adlar": [],
     "mention_count": 19,
-    "assign_count": 7,
+    "assign_count": 2,
     "norms": [
       "KANUN:4734",
       "KANUN:4735",
@@ -370,7 +370,7 @@
       "Çevre ve Şehircilik Bakanlığı"
     ],
     "mention_count": 18,
-    "assign_count": 3,
+    "assign_count": 2,
     "norms": [
       "KANUN:2886",
       "KANUN:2920",
@@ -419,7 +419,7 @@
       "Millî İstihbarat Teşkilâtı Müsteşarlığı"
     ],
     "mention_count": 15,
-    "assign_count": 2,
+    "assign_count": 0,
     "norms": [
       "KANUN:2886",
       "KANUN:3238",
@@ -438,25 +438,13 @@
       "Sanayi ve Ticaret Bakanlığı",
       "Bilim, Sanayi ve Teknoloji Bakanlığı"
     ],
-    "mention_count": 9,
+    "mention_count": 8,
     "assign_count": 0,
     "norms": [
       "KANUN:4734",
       "KANUN:5018",
       "KANUN:5201",
       "KANUN:5202"
-    ]
-  },
-  {
-    "id": "KURUM:ANAYASA_MAHKEMESI",
-    "ad": "Anayasa Mahkemesi",
-    "kategori": "YARGI_DENETIM",
-    "eski_adlar": [],
-    "mention_count": 7,
-    "assign_count": 1,
-    "norms": [
-      "KANUN:5018",
-      "KANUN:657"
     ]
   },
   {
@@ -467,7 +455,7 @@
       "Devlet İstatistik Enstitüsü"
     ],
     "mention_count": 7,
-    "assign_count": 1,
+    "assign_count": 0,
     "norms": [
       "KANUN:4735",
       "KANUN:5018",
@@ -491,7 +479,7 @@
     "kategori": "SAVUNMA",
     "eski_adlar": [],
     "mention_count": 6,
-    "assign_count": 2,
+    "assign_count": 1,
     "norms": [
       "CBK:7",
       "KANUN:5018"
@@ -516,7 +504,7 @@
     "kategori": "BAKANLIK",
     "eski_adlar": [],
     "mention_count": 4,
-    "assign_count": 1,
+    "assign_count": 0,
     "norms": [
       "KANUN:4749",
       "KANUN:5018",
@@ -532,6 +520,18 @@
       "Kalkınma Bakanlığı"
     ],
     "mention_count": 4,
+    "assign_count": 0,
+    "norms": [
+      "KANUN:5018",
+      "KANUN:657"
+    ]
+  },
+  {
+    "id": "KURUM:ANAYASA_MAHKEMESI",
+    "ad": "Anayasa Mahkemesi",
+    "kategori": "YARGI_DENETIM",
+    "eski_adlar": [],
+    "mention_count": 3,
     "assign_count": 0,
     "norms": [
       "KANUN:5018",
@@ -555,7 +555,7 @@
     "kategori": "YARGI_DENETIM",
     "eski_adlar": [],
     "mention_count": 2,
-    "assign_count": 1,
+    "assign_count": 0,
     "norms": [
       "KANUN:5018",
       "KANUN:657"

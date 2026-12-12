@@ -48,7 +48,7 @@
     "defined_in_norms": [
       "KANUN:4749"
     ],
-    "mention_count": 156
+    "mention_count": 155
   },
   {
     "id": "KAVRAM:PROJE",
@@ -63,7 +63,7 @@
     "defined_in_norms": [
       "KANUN:4749"
     ],
-    "mention_count": 127
+    "mention_count": 125
   },
   {
     "id": "KAVRAM:TASIMA",
@@ -93,7 +93,7 @@
     "defined_in_norms": [
       "KANUN:4749"
     ],
-    "mention_count": 82
+    "mention_count": 83
   },
   {
     "id": "KAVRAM:IHALE_DOKUMANI",
@@ -1776,7 +1776,7 @@
       {
         "norm_id": "KANUN:4734",
         "node_id": "KANUN:4734:MADDE:4:FIKRA:30",
-        "tanim": "Kamu İhale Kurumunu, 14/7/2004 tarihli ve 5226 sayılı Kanunun 22 nci maddesiyle bu maddede yer alan “Röleve Projesi”, “Restorasyon projesi” ve “Restitüsyon Projesi” tanımları, madde metninden çıkartılmıştır."
+        "tanim": "Kamu İhale Kurumunu,"
       }
     ],
     "defined_in_norms": [
