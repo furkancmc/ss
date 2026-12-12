@@ -144,9 +144,10 @@ def a1_backup(log: Path) -> None:
 
 def a2_step4b(log: Path) -> None:
     cache = ROOT_DIR / "data" / "step4b_citations" / "_llm_cache.json"
-    if cache.exists():
+    bk = OPS / "backup"
+    if cache.exists() and not (bk / "_llm_cache.pre_audit.json").exists():
         # Atıf kimlikleri değiştiği için eski cevaplar yeniden kullanılmaz (git geçmişinde duruyor).
-        bk = OPS / "backup"
+        # Bir kez yedeklendikten sonra önbellek korunur: sonraki turlar LLM'e yeniden sormaz.
         bk.mkdir(exist_ok=True)
         shutil.move(str(cache), str(bk / "_llm_cache.pre_audit.json"))
     py("src.step4b_llm_citations", log=log, paths=["data/step4b_citations", "data/step4b_stub_norms.json"], label="step4b")
