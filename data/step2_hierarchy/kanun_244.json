@@ -182,14 +182,12 @@
       "baslik": "Yürürlük",
       "degisiklik_notu": null,
       "sira": 10,
-      "metin": "Bu Kanunu Bakanlar Kurulu yürütür.\n\n[TABLE:T3_1]",
+      "metin": "Bu Kanunu Bakanlar Kurulu yürütür.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 3,
       "bitis_sayfa": 3,
       "fn_refs": [],
-      "table_refs": [
-        "T3_1"
-      ]
+      "table_refs": []
     }
   ],
   "fikras": [
@@ -280,14 +278,12 @@
       "no": "1",
       "numarali": false,
       "sira": 1,
-      "metin": "Bu Kanunu Bakanlar Kurulu yürütür. [TABLE:T3_1]",
+      "metin": "Bu Kanunu Bakanlar Kurulu yürütür.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 3,
       "bitis_sayfa": 3,
       "fn_refs": [],
-      "table_refs": [
-        "T3_1"
-      ]
+      "table_refs": []
     }
   ],
   "bents": []

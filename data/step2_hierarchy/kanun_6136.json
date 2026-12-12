@@ -773,7 +773,7 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:6136:ISLENEMEYEN:GENEL:GECICI_MADDE:1",
+      "id": "KANUN:6136:ISLENEMEYEN:3684:GECICI_MADDE:1",
       "norm_id": "KANUN:6136",
       "parent_id": "KANUN:6136",
       "tip": "MADDE",
@@ -2782,9 +2782,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:6136:ISLENEMEYEN:GENEL:GECICI_MADDE:1:FIKRA:1",
+      "id": "KANUN:6136:ISLENEMEYEN:3684:GECICI_MADDE:1:FIKRA:1",
       "norm_id": "KANUN:6136",
-      "parent_id": "KANUN:6136:ISLENEMEYEN:GENEL:GECICI_MADDE:1",
+      "parent_id": "KANUN:6136:ISLENEMEYEN:3684:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "1",
       "numarali": false,
@@ -2797,9 +2797,9 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:6136:ISLENEMEYEN:GENEL:GECICI_MADDE:1:FIKRA:2",
+      "id": "KANUN:6136:ISLENEMEYEN:3684:GECICI_MADDE:1:FIKRA:2",
       "norm_id": "KANUN:6136",
-      "parent_id": "KANUN:6136:ISLENEMEYEN:GENEL:GECICI_MADDE:1",
+      "parent_id": "KANUN:6136:ISLENEMEYEN:3684:GECICI_MADDE:1",
       "tip": "FIKRA",
       "no": "2",
       "numarali": false,

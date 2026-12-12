@@ -7,7 +7,7 @@
     "madde_count": 100,
     "madde_mulga": 1,
     "madde_iptal": 0,
-    "fikra_count": 249,
+    "fikra_count": 247,
     "bent_count": 83,
     "id_collisions": 0,
     "collision_samples": []
@@ -347,13 +347,11 @@
       "baslik": "Komisyonların çalışması",
       "degisiklik_notu": null,
       "sira": 14,
-      "metin": "İhale komisyonları eksiksiz olarak toplanır. Komisyon kararları çoğunlukla alınır. Oyların eşit olması halinde başkanın bulunduğu taraf çoğunlukta kabul edilir. Kararlarda çekimser kalınamaz. Muhalif kalan üye karşı oy gerekçesine kararın altına yazarak imzalamak zorundadır. Komisyon başkan ve üyeleri, oy ve kararlarından sorumludurlar.\n\nİhale işlem dosyasının düzenlenmesi: [FN:5] 2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “Milli Savunma ve Maliye Bakanlıklarınca birlikte hazırlanacak ve Bakanlar Kurulunca çıkarılacak bir kararname” ibaresi “Cumhurbaşkanı kararı” şeklinde değiştirilmiştir.",
+      "metin": "İhale komisyonları eksiksiz olarak toplanır. Komisyon kararları çoğunlukla alınır. Oyların eşit olması halinde başkanın bulunduğu taraf çoğunlukta kabul edilir. Kararlarda çekimser kalınamaz. Muhalif kalan üye karşı oy gerekçesine kararın altına yazarak imzalamak zorundadır. Komisyon başkan ve üyeleri, oy ve kararlarından sorumludurlar.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 5,
       "bitis_sayfa": 5,
-      "fn_refs": [
-        "5"
-      ],
+      "fn_refs": [],
       "table_refs": []
     },
     {
@@ -363,7 +361,7 @@
       "tip": "MADDE",
       "madde_turu": "ANA",
       "no": "15",
-      "baslik": null,
+      "baslik": "İhale işlem dosyasının düzenlenmesi",
       "degisiklik_notu": null,
       "sira": 15,
       "metin": "İhale suretiyle yapılacak işler için bir işlem dosyası düzenlenir. Bu dosyada onay belgesi, varsa tahmin edilen bedele ilişkin hesap tutanağı, şartname ve ekleri, gerekli projeler, ilana ilişkin belge ve gazete nüshaları, sözleşme tasarısı ile saklanmasında yarar görülen diğer belgeler bulunur.\n\nŞartnamelerde tekniğe uygun olmayan veya gerçekleşmesi mümkün bulunmayan kayıt ve şartların bulunduğu anlaşıldığı takdirde, komisyonlar ilgili idareye şartnameleri düzelttirmek üzere ihaleyi erteler. Bu durumda ihale, yeniden düzenlenecek şartnameye ve 19 uncu madde uyarınca yapılacak ilana göre göre yürütülür.\n\n(Son fıkra Mülga: 2/3/1984 - 2990/5 md.)",
@@ -821,13 +819,11 @@
       "baslik": "İhale sonucunun karara bağlanması",
       "degisiklik_notu": null,
       "sira": 41,
-      "metin": "40 ıncı madde gereğince kabul edilen teklifler incelenerek:\n\na) İhalenin yapıldığı, ancak ita amirinin onayına bağlı kaldığı\n\nb) Tekliflerin daha ayrıntılı bir şekilde incelenmesi için süreye ihtiyaç duyulduğu ve şartnamelerde daha uzun bir süre öngörülmemiş ise ihalenin 15 günü geçmemek üzere başka [FN:12] Bu madde başlığı \"İç zarfların açılması :\"iken, 25/1/2007 tarihli ve 5577 sayılı Kanunun 1 inci maddesiyle metne işlendiği şekilde değiştirilmiştir. bir güne bırakıldığı,\n\nc) İhalenin yapılmadığı,\n\nHususlarından birine karar verilir ve bu husus gerekçeli bir karar veya karar özeti halinde yazılarak, komisyon başkan ve üyeleri tarafından imzalanır ve durum hazır bulunanlara bildirilir.",
+      "metin": "40 ıncı madde gereğince kabul edilen teklifler incelenerek:\n\na) İhalenin yapıldığı, ancak ita amirinin onayına bağlı kaldığı\n\nb) Tekliflerin daha ayrıntılı bir şekilde incelenmesi için süreye ihtiyaç duyulduğu ve şartnamelerde daha uzun bir süre öngörülmemiş ise ihalenin 15 günü geçmemek üzere başka bir güne bırakıldığı,\n\nc) İhalenin yapılmadığı,\n\nHususlarından birine karar verilir ve bu husus gerekçeli bir karar veya karar özeti halinde yazılarak, komisyon başkan ve üyeleri tarafından imzalanır ve durum hazır bulunanlara bildirilir.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 12,
       "bitis_sayfa": 13,
-      "fn_refs": [
-        "12"
-      ],
+      "fn_refs": [],
       "table_refs": []
     },
     {
@@ -1411,15 +1407,11 @@
       "baslik": "Ecrimisil ve tahliye",
       "degisiklik_notu": null,
       "sira": 75,
-      "metin": "Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz malları, özel bütçeli idarelerin mülkiyetinde bulunan taşınmaz mallar ve Vakıflar Genel Müdürlüğü ile idare ve temsil ettiği mazbut vakıflara ait taşınmaz malların, gerçek ve tüzelkişilerce işgali üzerine, fuzuli şagilden, bu Kanunun 9 uncu maddesindeki yerlerden sorulmak suretiyle, idareden taşınmaz ve değerleme konusunda işin ehli veya uzmanı üç kişiden oluşan komisyonca tespit tarihinden geriye doğru beş yılı geçmemek üzere tespit ve takdir edilecek ecrimisil istenir. Ecrimisil talep edilebilmesi için, idarelerin işgalden dolayı bir zarara uğramış olması gerekmez ve fuzuli şagilin kusuru aranmaz.212223\n\n(Ek cümle: 23/7/2010-6009/24 md.) Ecrimisile itiraz edilmemesi halinde yüzde yirmi, peşin ödenmesi halinde ise ayrıca yüzde onbeş indirim uygulanır. Ecrimisil fuzuli şagil tarafından rızaen ödenmez ise, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre tahsil olunur.\n\nKira sözleşmesinin bitim tarihinden itibaren, işgalin devam etmesi halinde, sözleşmede hüküm varsa ona göre hareket edilir. Aksi halde ecrimisil alınır.\n\nİşgal edilen taşınmaz mal, idarenin talebi üzerine, bulunduğu yer mülkiye amirince en geç 15 gün içinde tahliye ettirilerek, idareye teslim edilir.\n\n(Ek fıkra: 23/7/2010-6009/24 md.) Köy sınırları içerisinde yer alan Hazinenin özel mülkiyetinde veya Devletin hüküm ve tasarrufu altında bulunan taşınmazların işgalcilerinden tahsil edilen ecrimisil gelirlerinin yüzde beşi, 442 sayılı Köy Kanununda belirlenen görevlerde kullanılmak kaydıyla, tahsilatı izleyen ay içinde bu gelirlerin elde edildiği köy tüzel kişiliği hesabına aktarılmak üzere emanet nitelikli hesaplara kaydedilir. Maliye Bakanlığı bu oranı iki katına kadar artırmaya yetkilidir.\n\nMahalli komisyonların yetkileri: [FN:21] 20/2/2008 tarihli ve 5737 sayılı Kanunun 79 uncu maddesiyle bu fıkrada yer alan “Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz” ibaresinden sonra gelmek üzere “malları ve Vakıflar Genel Müdürlüğü ile idare ve temsil ettiği mazbut vakıflara ait taşınmaz” ibaresi eklenmiştir. [FN:22] 23/7/2010 tarihli ve 6009 sayılı Kanunun 24 üncü maddesiyle, bu fıkrada yer alan “13 üncü maddesinde gösterilen komisyonca takdir ve tespit edilecek” ibaresi “idareden taşınmaz ve değerleme konusunda işin ehli veya uzmanı üç kişiden oluşan komisyonca tespit tarihinden geriye doğru beş yılı geçmemek üzere tespit ve takdir edilecek” şeklinde değiştirilmiştir. [FN:23] 21/3/2018 tarihli ve 7103 sayılı Kanunun 26 ncı maddesiyle, bu fıkranın birinci cümlesine “Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz malları” ibaresinden sonra gelmek üzere “, özel bütçeli idarelerin mülkiyetinde bulunan taşınmaz mallar” ibaresi eklenmiş ve aynı fıkranın ikinci cümlesinde yer alan “Hazinenin” ibaresi “idarelerin” şeklinde değiştirilmiştir.",
+      "metin": "Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz malları, özel bütçeli idarelerin mülkiyetinde bulunan taşınmaz mallar ve Vakıflar Genel Müdürlüğü ile idare ve temsil ettiği mazbut vakıflara ait taşınmaz malların, gerçek ve tüzelkişilerce işgali üzerine, fuzuli şagilden, bu Kanunun 9 uncu maddesindeki yerlerden sorulmak suretiyle, idareden taşınmaz ve değerleme konusunda işin ehli veya uzmanı üç kişiden oluşan komisyonca tespit tarihinden geriye doğru beş yılı geçmemek üzere tespit ve takdir edilecek ecrimisil istenir. Ecrimisil talep edilebilmesi için, idarelerin işgalden dolayı bir zarara uğramış olması gerekmez ve fuzuli şagilin kusuru aranmaz.212223\n\n(Ek cümle: 23/7/2010-6009/24 md.) Ecrimisile itiraz edilmemesi halinde yüzde yirmi, peşin ödenmesi halinde ise ayrıca yüzde onbeş indirim uygulanır. Ecrimisil fuzuli şagil tarafından rızaen ödenmez ise, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre tahsil olunur.\n\nKira sözleşmesinin bitim tarihinden itibaren, işgalin devam etmesi halinde, sözleşmede hüküm varsa ona göre hareket edilir. Aksi halde ecrimisil alınır.\n\nİşgal edilen taşınmaz mal, idarenin talebi üzerine, bulunduğu yer mülkiye amirince en geç 15 gün içinde tahliye ettirilerek, idareye teslim edilir.\n\n(Ek fıkra: 23/7/2010-6009/24 md.) Köy sınırları içerisinde yer alan Hazinenin özel mülkiyetinde veya Devletin hüküm ve tasarrufu altında bulunan taşınmazların işgalcilerinden tahsil edilen ecrimisil gelirlerinin yüzde beşi, 442 sayılı Köy Kanununda belirlenen görevlerde kullanılmak kaydıyla, tahsilatı izleyen ay içinde bu gelirlerin elde edildiği köy tüzel kişiliği hesabına aktarılmak üzere emanet nitelikli hesaplara kaydedilir. Maliye Bakanlığı bu oranı iki katına kadar artırmaya yetkilidir.",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 23,
       "bitis_sayfa": 23,
-      "fn_refs": [
-        "21",
-        "22",
-        "23"
-      ],
+      "fn_refs": [],
       "table_refs": []
     },
     {
@@ -1429,7 +1421,7 @@
       "tip": "MADDE",
       "madde_turu": "ANA",
       "no": "76",
-      "baslik": null,
+      "baslik": "Mahalli komisyonların yetkileri",
       "degisiklik_notu": null,
       "sira": 76,
       "metin": "Taşınır ve taşınmaz malların satış, kira, trampa edilmesi ve mülkiyetin gayri ayni hak tesislerinde, mahalli komisyonların ne miktara kadar ihaleye selahiyetleri oldukları, her yıl Genel Bütçe Kanununda gösterilir.",
@@ -2568,23 +2560,6 @@
       "kaynak_sayfa": 5,
       "bitis_sayfa": 5,
       "fn_refs": [],
-      "table_refs": []
-    },
-    {
-      "id": "KANUN:2886:MADDE:14:FIKRA:2",
-      "norm_id": "KANUN:2886",
-      "parent_id": "KANUN:2886:MADDE:14",
-      "tip": "FIKRA",
-      "no": "2",
-      "numarali": false,
-      "sira": 2,
-      "metin": "İhale işlem dosyasının düzenlenmesi: [FN:5] 2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “Milli Savunma ve Maliye Bakanlıklarınca birlikte hazırlanacak ve Bakanlar Kurulunca çıkarılacak bir kararname” ibaresi “Cumhurbaşkanı kararı” şeklinde değiştirilmiştir.",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 5,
-      "bitis_sayfa": 5,
-      "fn_refs": [
-        "5"
-      ],
       "table_refs": []
     },
     {
@@ -4910,25 +4885,6 @@
       "table_refs": []
     },
     {
-      "id": "KANUN:2886:MADDE:75:FIKRA:6",
-      "norm_id": "KANUN:2886",
-      "parent_id": "KANUN:2886:MADDE:75",
-      "tip": "FIKRA",
-      "no": "6",
-      "numarali": false,
-      "sira": 6,
-      "metin": "Mahalli komisyonların yetkileri: [FN:21] 20/2/2008 tarihli ve 5737 sayılı Kanunun 79 uncu maddesiyle bu fıkrada yer alan “Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz” ibaresinden sonra gelmek üzere “malları ve Vakıflar Genel Müdürlüğü ile idare ve temsil ettiği mazbut vakıflara ait taşınmaz” ibaresi eklenmiştir. [FN:22] 23/7/2010 tarihli ve 6009 sayılı Kanunun 24 üncü maddesiyle, bu fıkrada yer alan “13 üncü maddesinde gösterilen komisyonca takdir ve tespit edilecek” ibaresi “idareden taşınmaz ve değerleme konusunda işin ehli veya uzmanı üç kişiden oluşan komisyonca tespit tarihinden geriye doğru beş yılı geçmemek üzere tespit ve takdir edilecek” şeklinde değiştirilmiştir. [FN:23] 21/3/2018 tarihli ve 7103 sayılı Kanunun 26 ncı maddesiyle, bu fıkranın birinci cümlesine “Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz malları” ibaresinden sonra gelmek üzere “, özel bütçeli idarelerin mülkiyetinde bulunan taşınmaz mallar” ibaresi eklenmiş ve aynı fıkranın ikinci cümlesinde yer alan “Hazinenin” ibaresi “idarelerin” şeklinde değiştirilmiştir.",
-      "durum": "YURURLUKTE",
-      "kaynak_sayfa": 23,
-      "bitis_sayfa": 23,
-      "fn_refs": [
-        "21",
-        "22",
-        "23"
-      ],
-      "table_refs": []
-    },
-    {
       "id": "KANUN:2886:MADDE:76:FIKRA:1",
       "norm_id": "KANUN:2886",
       "parent_id": "KANUN:2886:MADDE:76",
@@ -6149,13 +6105,11 @@
       "tip": "BENT",
       "no": "b",
       "sira": 2,
-      "metin": "Tekliflerin daha ayrıntılı bir şekilde incelenmesi için süreye ihtiyaç duyulduğu ve şartnamelerde daha uzun bir süre öngörülmemiş ise ihalenin 15 günü geçmemek üzere başka [FN:12] Bu madde başlığı \"İç zarfların açılması :\"iken, 25/1/2007 tarihli ve 5577 sayılı Kanunun 1 inci maddesiyle metne işlendiği şekilde değiştirilmiştir. bir güne bırakıldığı,",
+      "metin": "Tekliflerin daha ayrıntılı bir şekilde incelenmesi için süreye ihtiyaç duyulduğu ve şartnamelerde daha uzun bir süre öngörülmemiş ise ihalenin 15 günü geçmemek üzere başka bir güne bırakıldığı,",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 12,
       "bitis_sayfa": 13,
-      "fn_refs": [
-        "12"
-      ],
+      "fn_refs": [],
       "table_refs": []
     },
     {
