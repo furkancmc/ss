@@ -1399,6 +1399,42 @@
       "norm_id": "KANUN:2886"
     },
     {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:B",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:C",
+      "target_id": "KAVRAM:DEVLET_HAVA_ARACI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:D",
+      "target_id": "KAVRAM:TURK_SIVIL_HAVA_ARACI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:E",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:F",
+      "target_id": "KAVRAM:FERRY_UCUS",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:2920"
+    },
+    {
       "source_id": "KANUN:4734:MADDE:4:FIKRA:2",
       "target_id": "KAVRAM:MAL",
       "edge_type": "DEFINES",
@@ -2045,6 +2081,72 @@
       "target_id": "KAVRAM:SAVUNMA_SANAYII_MILLI_GUVENLIK_MAKAMI",
       "edge_type": "DEFINES",
       "norm_id": "KANUN:5202"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:B",
+      "target_id": "KAVRAM:SOZLESMELI_UCRETI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:C",
+      "target_id": "KAVRAM:GUNDELIK",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:Ç",
+      "target_id": "KAVRAM:ODUL",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:D",
+      "target_id": "KAVRAM:TEMSIL_GIDERLERI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:E",
+      "target_id": "KAVRAM:DERS_GOREVI_UCRETI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:F",
+      "target_id": "KAVRAM:FAZLA_CALISMA_UCRETI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:G",
+      "target_id": "KAVRAM:A_IS_GUCLUGU_ZAMMI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:B_2",
+      "target_id": "KAVRAM:IS_RISKI_ZAMMI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:C_2",
+      "target_id": "KAVRAM:ELEMAN_TEMININDEKI_GUCLUK_ZAMMI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:D_2",
+      "target_id": "KAVRAM:MALI_SORUMLULUK_TAZMINATI",
+      "edge_type": "DEFINES",
+      "norm_id": "KANUN:657"
     }
   ],
   "MENTIONS_KURUM": [
@@ -8963,6 +9065,12 @@
       "norm_id": "KANUN:244"
     },
     {
+      "source_id": "KANUN:2531:MADDE:1:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2531"
+    },
+    {
       "source_id": "KANUN:2531:MADDE:2:FIKRA:3",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -9019,6 +9127,12 @@
     {
       "source_id": "KANUN:2886:MADDE:4:FIKRA:3",
       "target_id": "KAVRAM:PROJE",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2886"
+    },
+    {
+      "source_id": "KANUN:2886:MADDE:4:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:2886"
     },
@@ -10127,6 +10241,12 @@
       "norm_id": "KANUN:2886"
     },
     {
+      "source_id": "KANUN:2886:MADDE:84:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2886"
+    },
+    {
       "source_id": "KANUN:2886:MADDE:85:FIKRA:2",
       "target_id": "KAVRAM:MUTEAHHIT",
       "edge_type": "MENTIONS",
@@ -10379,6 +10499,96 @@
       "norm_id": "KANUN:2886"
     },
     {
+      "source_id": "KANUN:2920:MADDE:4:FIKRA:1",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:5:FIKRA:1",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:6:FIKRA:1",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:6:FIKRA:2",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:6:FIKRA:2",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:7:FIKRA:1",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:8:FIKRA:1",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:9:FIKRA:2",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:9:FIKRA:3",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:9:FIKRA:3",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:10:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:12:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:13:FIKRA:4",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:16:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:17:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
       "source_id": "KANUN:2920:MADDE:18:FIKRA:1",
       "target_id": "KAVRAM:TASIMA",
       "edge_type": "MENTIONS",
@@ -10464,7 +10674,49 @@
     },
     {
       "source_id": "KANUN:2920:MADDE:34:FIKRA:2",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:34:FIKRA:2",
       "target_id": "KAVRAM:PROJE",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:34:FIKRA:3",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:34:FIKRA:4",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:36:FIKRA:1",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:36:FIKRA:2",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:36:FIKRA:2",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:38:FIKRA:1",
+      "target_id": "KAVRAM:HAVAALANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:2920"
     },
@@ -10481,8 +10733,182 @@
       "norm_id": "KANUN:2920"
     },
     {
+      "source_id": "KANUN:2920:MADDE:40:FIKRA:4",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:40:FIKRA:7",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:40:FIKRA:7",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:40:FIKRA:9",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:40:FIKRA:10",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:40:FIKRA:12",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:42:FIKRA:2",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:43:FIKRA:1",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:46:FIKRA:1",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:47:FIKRA:7",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:49:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:49:FIKRA:1",
+      "target_id": "KAVRAM:TURK_SIVIL_HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:54:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:55:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:56:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:57:FIKRA:3",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:58:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:58:FIKRA:1",
+      "target_id": "KAVRAM:TURK_SIVIL_HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:58:FIKRA:2",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:59:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:59:FIKRA:1",
+      "target_id": "KAVRAM:TURK_SIVIL_HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:60:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:61:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:61:FIKRA:1",
+      "target_id": "KAVRAM:TURK_SIVIL_HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:62:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:62:FIKRA:1",
+      "target_id": "KAVRAM:TURK_SIVIL_HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:63:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:63:FIKRA:1",
+      "target_id": "KAVRAM:TURK_SIVIL_HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
       "source_id": "KANUN:2920:MADDE:66:FIKRA:1",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:66:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:2920"
     },
@@ -10493,8 +10919,68 @@
       "norm_id": "KANUN:2920"
     },
     {
+      "source_id": "KANUN:2920:MADDE:67:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:68:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
       "source_id": "KANUN:2920:MADDE:68/A:FIKRA:1",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:68/A:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:69:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:71:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:72:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:74:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:77:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:78:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:80:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:2920"
     },
@@ -10511,8 +10997,86 @@
       "norm_id": "KANUN:2920"
     },
     {
+      "source_id": "KANUN:2920:MADDE:83:FIKRA:2",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:87:FIKRA:1",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:87:FIKRA:1",
+      "target_id": "KAVRAM:FERRY_UCUS",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:89:FIKRA:1",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
       "source_id": "KANUN:2920:MADDE:90:FIKRA:1",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:90:FIKRA:1",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:94:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:94:FIKRA:1",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:95:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:100:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:101:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:101:FIKRA:2",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:101:FIKRA:3",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:102:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:2920"
     },
@@ -10661,6 +11225,12 @@
       "norm_id": "KANUN:2920"
     },
     {
+      "source_id": "KANUN:2920:MADDE:118:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
       "source_id": "KANUN:2920:MADDE:119:FIKRA:1",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -10669,6 +11239,12 @@
     {
       "source_id": "KANUN:2920:MADDE:119:FIKRA:2",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:120:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:2920"
     },
@@ -10685,6 +11261,18 @@
       "norm_id": "KANUN:2920"
     },
     {
+      "source_id": "KANUN:2920:MADDE:121:FIKRA:2",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:121:FIKRA:2",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
       "source_id": "KANUN:2920:MADDE:121:FIKRA:3",
       "target_id": "KAVRAM:TASIMA",
       "edge_type": "MENTIONS",
@@ -10693,6 +11281,12 @@
     {
       "source_id": "KANUN:2920:MADDE:121:FIKRA:3",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:121:FIKRA:3",
+      "target_id": "KAVRAM:HAVAALANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:2920"
     },
@@ -10781,6 +11375,12 @@
       "norm_id": "KANUN:2920"
     },
     {
+      "source_id": "KANUN:2920:MADDE:131:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
       "source_id": "KANUN:2920:MADDE:132:FIKRA:1",
       "target_id": "KAVRAM:TASIMA",
       "edge_type": "MENTIONS",
@@ -10799,8 +11399,164 @@
       "norm_id": "KANUN:2920"
     },
     {
+      "source_id": "KANUN:2920:MADDE:133:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:133:FIKRA:2",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:133:FIKRA:3",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:134:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:135:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:136:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:138:FIKRA:1",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:144:FIKRA:2",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:144:FIKRA:2",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:144:FIKRA:3",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:144:FIKRA:6",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:EK_MADDE:1:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:EK_MADDE:1:FIKRA:1",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:EK_MADDE:1:FIKRA:2",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:EK_MADDE:1:FIKRA:2",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:EK_MADDE:1:FIKRA:3",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:EK_MADDE:1:FIKRA:4",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:EK_MADDE:1:FIKRA:5",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:EK_MADDE:3:FIKRA:1",
+      "target_id": "KAVRAM:HAVAALANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
       "source_id": "KANUN:2920:EK_MADDE:3:FIKRA:1",
       "target_id": "KAVRAM:PROJE",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:B",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:C",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:C",
+      "target_id": "KAVRAM:DEVLET_HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:D",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:D",
+      "target_id": "KAVRAM:TURK_SIVIL_HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:E",
+      "target_id": "KAVRAM:HAVAALANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:2920"
     },
@@ -10811,8 +11567,86 @@
       "norm_id": "KANUN:2920"
     },
     {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:F",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:F",
+      "target_id": "KAVRAM:FERRY_UCUS",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:6:FIKRA:1:BENT:C",
+      "target_id": "KAVRAM:TURK_HAVA_SAHASI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:27:FIKRA:4:BENT:A",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
       "source_id": "KANUN:2920:MADDE:27:FIKRA:4:BENT:B",
       "target_id": "KAVRAM:TASIMA",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:27:FIKRA:4:BENT:B",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:40:FIKRA:12:BENT:B",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:40:FIKRA:12:BENT:Ç",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:57:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:60:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:60:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:TURK_SIVIL_HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:60:FIKRA:1:BENT:C",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:61:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:2920"
+    },
+    {
+      "source_id": "KANUN:2920:MADDE:61:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:TURK_SIVIL_HAVA_ARACI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:2920"
     },
@@ -10891,6 +11725,12 @@
     {
       "source_id": "KANUN:3212:MADDE:3:FIKRA:11",
       "target_id": "KAVRAM:PROJE",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:3212"
+    },
+    {
+      "source_id": "KANUN:3212:MADDE:6:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:3212"
     },
@@ -12461,8 +13301,20 @@
       "norm_id": "KANUN:4734"
     },
     {
+      "source_id": "KANUN:4734:MADDE:53:FIKRA:27",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:4734"
+    },
+    {
       "source_id": "KANUN:4734:MADDE:53:FIKRA:28",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:4734"
+    },
+    {
+      "source_id": "KANUN:4734:MADDE:53:FIKRA:28",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4734"
     },
@@ -12547,6 +13399,12 @@
     {
       "source_id": "KANUN:4734:MADDE:56:FIKRA:3",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:4734"
+    },
+    {
+      "source_id": "KANUN:4734:MADDE:56:FIKRA:6",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4734"
     },
@@ -13031,6 +13889,12 @@
       "norm_id": "KANUN:4734"
     },
     {
+      "source_id": "KANUN:4734:EK_MADDE:8:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:4734"
+    },
+    {
       "source_id": "KANUN:4734:EK_MADDE:9:FIKRA:1",
       "target_id": "KAVRAM:PROJE",
       "edge_type": "MENTIONS",
@@ -13141,6 +14005,18 @@
     {
       "source_id": "KANUN:4734:GECICI_MADDE:16:FIKRA:2",
       "target_id": "KAVRAM:MAHALLI_IDARE",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:4734"
+    },
+    {
+      "source_id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:4734"
+    },
+    {
+      "source_id": "KANUN:4734:ISLENEMEYEN:4761:MADDE:20:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4734"
     },
@@ -13589,6 +14465,12 @@
       "norm_id": "KANUN:4734"
     },
     {
+      "source_id": "KANUN:4734:MADDE:53:FIKRA:22:BENT:İ",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:4734"
+    },
+    {
       "source_id": "KANUN:4734:MADDE:53:FIKRA:28:BENT:1",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -13621,6 +14503,12 @@
     {
       "source_id": "KANUN:4734:MADDE:62:FIKRA:1:BENT:B",
       "target_id": "KAVRAM:MALI_YIL",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:4734"
+    },
+    {
+      "source_id": "KANUN:4734:MADDE:62:FIKRA:1:BENT:C",
+      "target_id": "KAVRAM:HAVAALANI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4734"
     },
@@ -14101,6 +14989,12 @@
     {
       "source_id": "KANUN:4735:MADDE:22:FIKRA:2",
       "target_id": "KAVRAM:YUKLENICI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:4735"
+    },
+    {
+      "source_id": "KANUN:4735:MADDE:22:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4735"
     },
@@ -14917,6 +15811,12 @@
     {
       "source_id": "KANUN:4735:GECICI_MADDE:7:FIKRA:1:BENT:B",
       "target_id": "KAVRAM:IHALE_DOKUMANI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:4735"
+    },
+    {
+      "source_id": "KANUN:4735:GECICI_MADDE:7:FIKRA:1:BENT:B",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:4735"
     },
@@ -17153,6 +18053,12 @@
       "norm_id": "KANUN:4749"
     },
     {
+      "source_id": "KANUN:4749:MADDE:14:FIKRA:17",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:4749"
+    },
+    {
       "source_id": "KANUN:4749:MADDE:14:FIKRA:18",
       "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
@@ -18761,6 +19667,12 @@
       "norm_id": "KANUN:5018"
     },
     {
+      "source_id": "KANUN:5018:MADDE:30:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
       "source_id": "KANUN:5018:MADDE:31:FIKRA:1",
       "target_id": "KAVRAM:HARCAMA_BIRIMI",
       "edge_type": "MENTIONS",
@@ -19043,6 +19955,12 @@
       "norm_id": "KANUN:5018"
     },
     {
+      "source_id": "KANUN:5018:MADDE:49:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
       "source_id": "KANUN:5018:MADDE:49:FIKRA:5",
       "target_id": "KAVRAM:GENEL_YONETIM_KAPSAMINDAKI_KAMU_IDARELERI",
       "edge_type": "MENTIONS",
@@ -19123,6 +20041,18 @@
     {
       "source_id": "KANUN:5018:MADDE:53:FIKRA:2",
       "target_id": "KAVRAM:MAHALLI_IDARE",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
+      "source_id": "KANUN:5018:MADDE:53:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
+      "source_id": "KANUN:5018:MADDE:53:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:5018"
     },
@@ -19235,6 +20165,12 @@
       "norm_id": "KANUN:5018"
     },
     {
+      "source_id": "KANUN:5018:MADDE:66:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
       "source_id": "KANUN:5018:MADDE:68:FIKRA:1",
       "target_id": "KAVRAM:GENEL_YONETIM_KAPSAMINDAKI_KAMU_IDARELERI",
       "edge_type": "MENTIONS",
@@ -19243,6 +20179,24 @@
     {
       "source_id": "KANUN:5018:MADDE:68:FIKRA:6",
       "target_id": "KAVRAM:GENEL_YONETIM_KAPSAMINDAKI_KAMU_IDARELERI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
+      "source_id": "KANUN:5018:MADDE:70:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
+      "source_id": "KANUN:5018:MADDE:71:FIKRA:5",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
+      "source_id": "KANUN:5018:MADDE:73:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:5018"
     },
@@ -19273,6 +20227,12 @@
     {
       "source_id": "KANUN:5018:MADDE:78:FIKRA:2",
       "target_id": "KAVRAM:DUZENLEYICI_VE_DENETLEYICI_KURUMLAR",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
+      "source_id": "KANUN:5018:MADDE:78:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:5018"
     },
@@ -19325,6 +20285,12 @@
       "norm_id": "KANUN:5018"
     },
     {
+      "source_id": "KANUN:5018:GECICI_MADDE:19:FIKRA:1",
+      "target_id": "KAVRAM:HAVA_ARACI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
       "source_id": "KANUN:5018:GECICI_MADDE:20:FIKRA:1",
       "target_id": "KAVRAM:PROJE",
       "edge_type": "MENTIONS",
@@ -19339,6 +20305,12 @@
     {
       "source_id": "KANUN:5018:GECICI_MADDE:21:FIKRA:1",
       "target_id": "KAVRAM:SOSYAL_GUVENLIK_KURUMLARI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
+      "source_id": "KANUN:5018:GECICI_MADDE:21:FIKRA:6",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:5018"
     },
@@ -19639,6 +20611,12 @@
     {
       "source_id": "KANUN:5018:MADDE:60:FIKRA:1:BENT:M",
       "target_id": "KAVRAM:IC_KONTROL",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:5018"
+    },
+    {
+      "source_id": "KANUN:5018:MADDE:62:FIKRA:1:BENT:E",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:5018"
     },
@@ -20015,6 +20993,12 @@
       "norm_id": "KANUN:6136"
     },
     {
+      "source_id": "KANUN:6136:MADDE:7:FIKRA:12",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:6136"
+    },
+    {
       "source_id": "KANUN:6136:MADDE:7:FIKRA:13",
       "target_id": "KAVRAM:TASIMA",
       "edge_type": "MENTIONS",
@@ -20141,6 +21125,12 @@
       "norm_id": "KANUN:6136"
     },
     {
+      "source_id": "KANUN:6136:GECICI_MADDE:5:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:6136"
+    },
+    {
       "source_id": "KANUN:6136:GECICI_MADDE:6:FIKRA:2",
       "target_id": "KAVRAM:TASIMA",
       "edge_type": "MENTIONS",
@@ -20195,6 +21185,12 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:2:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:4:FIKRA:1",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -20225,6 +21221,12 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:4:FIKRA:7",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:4:FIKRA:8",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -20249,6 +21251,12 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:18:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:36:FIKRA:45",
       "target_id": "KAVRAM:MUSTESARLIK",
       "edge_type": "MENTIONS",
@@ -20267,8 +21275,50 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:36:FIKRA:59",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:36:FIKRA:60",
       "target_id": "KAVRAM:MUSTESAR",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:37:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:43:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:43:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:43:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:45:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:45:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20309,6 +21359,12 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:57:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:58:FIKRA:1",
       "target_id": "KAVRAM:TEKLIF",
       "edge_type": "MENTIONS",
@@ -20339,8 +21395,26 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:63:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:64:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:67:FIKRA:1",
       "target_id": "KAVRAM:TASIMA",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:67:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20351,14 +21425,104 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:68:FIKRA:6",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:68:FIKRA:7",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:69:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:71:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:72:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:74:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:76:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:76:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:77:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:79:FIKRA:1",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:79:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:79:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:79:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:86:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:86:FIKRA:3",
       "target_id": "KAVRAM:MAHALLI_IDARE",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:91:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:91:FIKRA:2",
+      "target_id": "KAVRAM:FAZLA_CALISMA_UCRETI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20375,6 +21539,12 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:92:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:92:FIKRA:3",
       "target_id": "KAVRAM:TASIMA",
       "edge_type": "MENTIONS",
@@ -20383,6 +21553,24 @@
     {
       "source_id": "KANUN:657:MADDE:93:FIKRA:1",
       "target_id": "KAVRAM:TASIMA",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:103:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:105:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:105:FIKRA:7",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20399,8 +21587,98 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:125:FIKRA:6",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:125:FIKRA:7",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:125:FIKRA:15",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:126:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:128:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:132:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:132:FIKRA:4",
       "target_id": "KAVRAM:DUZENLEYICI_VE_DENETLEYICI_KURUMLAR",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:132:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:135:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:141:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:141:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:146:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:146:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:149:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:150:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:10",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20411,8 +21689,110 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:19",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:25",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:46",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:47",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:48",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:52",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:53",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:54",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:55",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:67",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:69",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:154:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:154:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:155:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:156:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:164:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:164:FIKRA:2",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:164:FIKRA:2",
+      "target_id": "KAVRAM:GUNDELIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20423,8 +21803,74 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:164:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:165:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:169:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:170:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:171:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:172:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:174:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:175:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:175:FIKRA:2",
       "target_id": "KAVRAM:TASIMA",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:175:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:176:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:177:FIKRA:1",
+      "target_id": "KAVRAM:GUNDELIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20435,8 +21881,80 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:177:FIKRA:2",
+      "target_id": "KAVRAM:GUNDELIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:180:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:180:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:182:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:183:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:183:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:184:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:184:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:185:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:202:FIKRA:2",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:202:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:203:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:219:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20447,8 +21965,20 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:232:FIKRA:4",
+      "target_id": "KAVRAM:FAZLA_CALISMA_UCRETI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:233:FIKRA:1",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_MADDE:24:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20477,6 +22007,12 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:EK_MADDE:29:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:EK_MADDE:29:FIKRA:4",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -20495,8 +22031,20 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:EK_MADDE:33:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:EK_MADDE:33:FIKRA:4",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_MADDE:36:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20531,6 +22079,12 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:GECICI_MADDE:37:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:GECICI_MADDE:37:FIKRA:6",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -20545,6 +22099,12 @@
     {
       "source_id": "KANUN:657:GECICI_MADDE:39:FIKRA:3",
       "target_id": "KAVRAM:KAMU_MALI_YONETIMI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:GECICI_MADDE:40:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20567,6 +22127,12 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:GECICI_MADDE:41:FIKRA:6",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:GECICI_MADDE:41:FIKRA:7",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -20581,6 +22147,12 @@
     {
       "source_id": "KANUN:657:GECICI_MADDE:41:FIKRA:10",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:GECICI_MADDE:42:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20639,6 +22211,12 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:GECICI_MADDE:48:FIKRA:7",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:GECICI_MADDE:48:FIKRA:8",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -20675,8 +22253,26 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:GECICI_MADDE:51:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:GECICI_MADDE:52:FIKRA:1",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:5",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:9:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20689,6 +22285,24 @@
     {
       "source_id": "KANUN:657:EK_GECICI_MADDE:13:FIKRA:3",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:14:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:15:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:15:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20717,6 +22331,36 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:19:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:21:FIKRA:3",
+      "target_id": "KAVRAM:FAZLA_CALISMA_UCRETI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:21:FIKRA:3",
+      "target_id": "KAVRAM:IS_RISKI_ZAMMI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:21:FIKRA:3",
+      "target_id": "KAVRAM:MALI_SORUMLULUK_TAZMINATI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:31:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:EK_GECICI_MADDE:48:FIKRA:2",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -20741,8 +22385,44 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:1:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:3:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:ISLENEMEYEN:1897:GECICI_MADDE:4:FIKRA:1",
       "target_id": "KAVRAM:TEKLIF",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:1:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20753,8 +22433,104 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:5:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:ISLENEMEYEN:2595:GECICI_MADDE:9:FIKRA:1",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:1:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2:FIKRA:5",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:2:FIKRA:6",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:3:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:3:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:3:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:4:FIKRA:2",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:4:FIKRA:3",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_2:GECICI_MADDE:4:FIKRA:4",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:1:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_9:GECICI_MADDE:2:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:2:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_241:GECICI_MADDE:3:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20795,6 +22571,12 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:ISLENEMEYEN:KHK_281:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:ISLENEMEYEN:KHK_351:GECICI_MADDE:NUMARASIZ_1:FIKRA:1",
       "target_id": "KAVRAM:TASIMA",
       "edge_type": "MENTIONS",
@@ -20831,14 +22613,146 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:43:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:43:FIKRA:3:BENT:B",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:68:FIKRA:7:BENT:C",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:98:FIKRA:1:BENT:B",
       "target_id": "KAVRAM:TASIMA",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:B",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:C",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:D",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:E",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:F",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:108:FIKRA:1:BENT:G",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:127:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:B",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:B",
+      "target_id": "KAVRAM:SOZLESMELI_UCRETI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:C",
+      "target_id": "KAVRAM:GUNDELIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:D",
+      "target_id": "KAVRAM:TEMSIL_GIDERLERI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:E",
+      "target_id": "KAVRAM:DERS_GOREVI_UCRETI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:F",
+      "target_id": "KAVRAM:FAZLA_CALISMA_UCRETI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:G",
+      "target_id": "KAVRAM:A_IS_GUCLUGU_ZAMMI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:B_2",
+      "target_id": "KAVRAM:IS_RISKI_ZAMMI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:C_2",
+      "target_id": "KAVRAM:ELEMAN_TEMININDEKI_GUCLUK_ZAMMI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:D_2",
+      "target_id": "KAVRAM:MALI_SORUMLULUK_TAZMINATI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:1:BENT:B",
+      "target_id": "KAVRAM:IS_RISKI_ZAMMI",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20867,6 +22781,24 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:27:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:27:BENT:B",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:152:FIKRA:27:BENT:C",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:MADDE:152:FIKRA:51:BENT:A",
       "target_id": "KAVRAM:MUSTESAR",
       "edge_type": "MENTIONS",
@@ -20875,6 +22807,72 @@
     {
       "source_id": "KANUN:657:MADDE:152:FIKRA:51:BENT:C",
       "target_id": "KAVRAM:MUSTESAR",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:161:FIKRA:3:BENT:B",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:178:FIKRA:3:BENT:B",
+      "target_id": "KAVRAM:FAZLA_CALISMA_UCRETI",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:184:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:184:FIKRA:2:BENT:B",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:186:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:188:FIKRA:1:BENT:C",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:188:FIKRA:1:BENT:D",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:225:FIKRA:2:BENT:E",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_MADDE:8:FIKRA:2:BENT:C",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_MADDE:26:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_MADDE:26:FIKRA:1:BENT:B",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },
@@ -20939,6 +22937,24 @@
       "norm_id": "KANUN:657"
     },
     {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:4:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:2:FIKRA:4:BENT:B",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:9:FIKRA:2:BENT:B",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
       "source_id": "KANUN:657:EK_GECICI_MADDE:12:FIKRA:1:BENT:A",
       "target_id": "KAVRAM:SOZLESME",
       "edge_type": "MENTIONS",
@@ -20947,6 +22963,24 @@
     {
       "source_id": "KANUN:657:EK_GECICI_MADDE:13:FIKRA:1:BENT:A",
       "target_id": "KAVRAM:SOZLESME",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:13:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:EK_GECICI_MADDE:17:FIKRA:1:BENT:A",
+      "target_id": "KAVRAM:AYLIK",
+      "edge_type": "MENTIONS",
+      "norm_id": "KANUN:657"
+    },
+    {
+      "source_id": "KANUN:657:MADDE:237:FIKRA:1:BENT:B",
+      "target_id": "KAVRAM:AYLIK",
       "edge_type": "MENTIONS",
       "norm_id": "KANUN:657"
     },

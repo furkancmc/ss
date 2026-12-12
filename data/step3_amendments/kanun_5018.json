@@ -2,13 +2,13 @@
   "norm_id": "KANUN:5018",
   "file_id": "kanun_5018",
   "stats": {
-    "total_events": 479,
+    "total_events": 481,
     "inline_events": 245,
     "footnote_events": 125,
     "footnote_matched_specific": 124,
     "footnote_fallback": 1,
-    "table_events": 109,
-    "resolved_instrument_events": 473,
+    "table_events": 111,
+    "resolved_instrument_events": 479,
     "unique_amending_instruments": 108,
     "clean_text_nodes": 862
   },
@@ -6200,9 +6200,9 @@
       "table_id": "T63_1",
       "islem_turu": "DEGISIKLIK",
       "edge_type": "AMENDED_BY",
-      "degistiren_tur": "UNKNOWN",
-      "degistiren_no": null,
-      "degistiren_norm_id": null,
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "5436",
+      "degistiren_norm_id": "KANUN:5436",
       "degistiren_madde": null,
       "tarih": "2006-01-01",
       "yururluk_tarihi": "2006-01-01",
@@ -6218,9 +6218,9 @@
       "table_id": "T63_1",
       "islem_turu": "DEGISIKLIK",
       "edge_type": "AMENDED_BY",
-      "degistiren_tur": "UNKNOWN",
-      "degistiren_no": null,
-      "degistiren_norm_id": null,
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "5436",
+      "degistiren_norm_id": "KANUN:5436",
       "degistiren_madde": null,
       "tarih": "2007-01-01",
       "yururluk_tarihi": "2007-01-01",
@@ -6290,9 +6290,9 @@
       "table_id": "T63_1",
       "islem_turu": "DEGISIKLIK",
       "edge_type": "AMENDED_BY",
-      "degistiren_tur": "UNKNOWN",
-      "degistiren_no": null,
-      "degistiren_norm_id": null,
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "5538",
+      "degistiren_norm_id": "KANUN:5538",
       "degistiren_madde": null,
       "tarih": "2006-07-12",
       "yururluk_tarihi": "2006-07-12",
@@ -6470,9 +6470,9 @@
       "table_id": "T64_1",
       "islem_turu": "DEGISIKLIK",
       "edge_type": "AMENDED_BY",
-      "degistiren_tur": "UNKNOWN",
-      "degistiren_no": null,
-      "degistiren_norm_id": null,
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "5917",
+      "degistiren_norm_id": "KANUN:5917",
       "degistiren_madde": null,
       "tarih": "2010-01-01",
       "yururluk_tarihi": "2010-01-01",
@@ -6705,6 +6705,24 @@
       "islem_turu": "DEGISIKLIK",
       "edge_type": "AMENDED_BY",
       "degistiren_tur": "KHK",
+      "degistiren_no": "643",
+      "degistiren_norm_id": "KHK:643",
+      "degistiren_madde": null,
+      "tarih": null,
+      "yururluk_tarihi": null,
+      "etkilenen_maddeler_raw": "",
+      "kaynak_sayfa": 65,
+      "raw_text": " |  | milletvekili seçiminden sonra kurulan ilk Bakanlar Kurulu üyelerinin atandığı tarihte"
+    },
+    {
+      "id": "DEG:KANUN:5018:TBL:408",
+      "norm_id": "KANUN:5018",
+      "target_node_id": "KANUN:5018",
+      "source_channel": "amendment_table",
+      "table_id": "T65_1",
+      "islem_turu": "DEGISIKLIK",
+      "edge_type": "AMENDED_BY",
+      "degistiren_tur": "KHK",
       "degistiren_no": "644",
       "degistiren_norm_id": "KHK:644",
       "degistiren_madde": null,
@@ -6715,7 +6733,7 @@
       "raw_text": "KHK/644 | (I) Sayılı Cetvel | 12/6/2011 tarihinde yapılan milletvekili seçiminden sonra kurulan ilk Bakanlar Kurulu üyelerinin atandığı tarihte"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:408",
+      "id": "DEG:KANUN:5018:TBL:409",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6733,7 +6751,7 @@
       "raw_text": "KHK/648 | (II) Sayılı Cetvel | 17/8/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:409",
+      "id": "DEG:KANUN:5018:TBL:410",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6751,7 +6769,7 @@
       "raw_text": "KHK/649 | (II) Sayılı Cetvel | 17/8/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:410",
+      "id": "DEG:KANUN:5018:TBL:411",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6769,7 +6787,7 @@
       "raw_text": "KHK/655 | (I) Sayılı Cetvel | 1/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:411",
+      "id": "DEG:KANUN:5018:TBL:412",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6787,7 +6805,7 @@
       "raw_text": "KHK/656 | (II) Sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:412",
+      "id": "DEG:KANUN:5018:TBL:413",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6805,7 +6823,7 @@
       "raw_text": "KHK/657 | (I) sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:413",
+      "id": "DEG:KANUN:5018:TBL:414",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6823,7 +6841,7 @@
       "raw_text": "KHK/662 | (I) sayılı Cetvel, (II) Sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:414",
+      "id": "DEG:KANUN:5018:TBL:415",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6841,7 +6859,7 @@
       "raw_text": "KHK/658 | (II) sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:415",
+      "id": "DEG:KANUN:5018:TBL:416",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6859,7 +6877,7 @@
       "raw_text": "KHK/659 | 16, 17 | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:416",
+      "id": "DEG:KANUN:5018:TBL:417",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6877,7 +6895,7 @@
       "raw_text": "KHK/660 | (III) sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:417",
+      "id": "DEG:KANUN:5018:TBL:418",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6895,7 +6913,7 @@
       "raw_text": "KHK/663 | (I) sayılı Cetvel, (II) Sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:418",
+      "id": "DEG:KANUN:5018:TBL:419",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6913,7 +6931,7 @@
       "raw_text": "6287 | 20, (II) sayılı Cetvel | 11/4/2012"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:419",
+      "id": "DEG:KANUN:5018:TBL:420",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6931,7 +6949,7 @@
       "raw_text": "6296 | (II) sayılı Cetvel | 27/4/2012"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:420",
+      "id": "DEG:KANUN:5018:TBL:421",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6949,7 +6967,7 @@
       "raw_text": "6307 | (II) sayılı Cetvel | 31/5/2012"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:421",
+      "id": "DEG:KANUN:5018:TBL:422",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6967,7 +6985,7 @@
       "raw_text": "6328 | (II) sayılı Cetvel | 29/6/2012"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:422",
+      "id": "DEG:KANUN:5018:TBL:423",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6985,7 +7003,7 @@
       "raw_text": "6332 | (II) sayılı Cetvel | 29/6/2012"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:423",
+      "id": "DEG:KANUN:5018:TBL:424",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7003,7 +7021,7 @@
       "raw_text": "6338 | 15, 20, 25, 31, 51, 79 | 1/1/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:424",
+      "id": "DEG:KANUN:5018:TBL:425",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7021,7 +7039,7 @@
       "raw_text": "6410 | (II) sayılı Cetvel | 31/1/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:425",
+      "id": "DEG:KANUN:5018:TBL:426",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7039,7 +7057,7 @@
       "raw_text": "6458 | (I) sayılı Cetvel | 11/4/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:426",
+      "id": "DEG:KANUN:5018:TBL:427",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7057,7 +7075,7 @@
       "raw_text": "6456 | Geçici Madde 21 | 18/4/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:427",
+      "id": "DEG:KANUN:5018:TBL:428",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7075,7 +7093,7 @@
       "raw_text": "6501 | (II) sayılı Cetvel | 7/11/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:428",
+      "id": "DEG:KANUN:5018:TBL:429",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7093,7 +7111,7 @@
       "raw_text": "6514 | 28, Geçici Madde 19 | 18/1/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:429",
+      "id": "DEG:KANUN:5018:TBL:430",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7111,7 +7129,7 @@
       "raw_text": "6552 | 28 | 11/9/2014"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:430",
+      "id": "DEG:KANUN:5018:TBL:431",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7129,7 +7147,7 @@
       "raw_text": "6562 | (II) sayılı Cetvel | 4/11/2014"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:431",
+      "id": "DEG:KANUN:5018:TBL:432",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7147,7 +7165,7 @@
       "raw_text": "6569 | (II) sayılı Cetvel | 26/11/2014"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:432",
+      "id": "DEG:KANUN:5018:TBL:433",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7165,7 +7183,7 @@
       "raw_text": "6639 | 24, (II) sayılı Cetvel | 15/4/2015"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:433",
+      "id": "DEG:KANUN:5018:TBL:434",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7183,7 +7201,7 @@
       "raw_text": "6640 | (II) sayılı Cetvel | 23/4/2015"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:434",
+      "id": "DEG:KANUN:5018:TBL:435",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7201,7 +7219,7 @@
       "raw_text": "6641 | (II) sayılı Cetvel | 23/4/2015"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:435",
+      "id": "DEG:KANUN:5018:TBL:436",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7219,7 +7237,7 @@
       "raw_text": "6645 | 27 | 23/4/2015"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:436",
+      "id": "DEG:KANUN:5018:TBL:437",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7237,7 +7255,7 @@
       "raw_text": "6698 | (III) sayılı Cetvel | 7/4/2016"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:437",
+      "id": "DEG:KANUN:5018:TBL:438",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7255,7 +7273,7 @@
       "raw_text": "6701 | (II) sayılı Cetvel | 20/4/2016"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:438",
+      "id": "DEG:KANUN:5018:TBL:439",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7273,7 +7291,7 @@
       "raw_text": "KHK/676 | 11, 27, 28, 35 | 29/10/2016"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:439",
+      "id": "DEG:KANUN:5018:TBL:440",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7291,7 +7309,7 @@
       "raw_text": "KHK/678 | 44 | 22/11/2016"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:440",
+      "id": "DEG:KANUN:5018:TBL:441",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7309,7 +7327,7 @@
       "raw_text": "6761 | 21 | 1/1/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:441",
+      "id": "DEG:KANUN:5018:TBL:442",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7327,7 +7345,7 @@
       "raw_text": "6764 | Ek Madde 3 | 9/12/2016"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:442",
+      "id": "DEG:KANUN:5018:TBL:443",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7345,7 +7363,7 @@
       "raw_text": "6769 | (II) sayılı Cetvel | 10/1/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:443",
+      "id": "DEG:KANUN:5018:TBL:444",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7363,7 +7381,7 @@
       "raw_text": "7033 | (II) sayılı Cetvel | 1/7/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:444",
+      "id": "DEG:KANUN:5018:TBL:445",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7381,7 +7399,7 @@
       "raw_text": "KHK/694 | 24, (I) sayılı Cetvel | 25/8/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:445",
+      "id": "DEG:KANUN:5018:TBL:446",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7399,7 +7417,7 @@
       "raw_text": "7060 | (II) sayılı Cetvel | 18/11/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:446",
+      "id": "DEG:KANUN:5018:TBL:447",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7417,7 +7435,7 @@
       "raw_text": "7061 | Ek Madde 4 | 5/12/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:447",
+      "id": "DEG:KANUN:5018:TBL:448",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7435,7 +7453,7 @@
       "raw_text": "7063 | (II) sayılı Cetvel | 20/12/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:448",
+      "id": "DEG:KANUN:5018:TBL:449",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7453,7 +7471,7 @@
       "raw_text": "KHK/696 | (III) sayılı Cetvel | 24/12/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:449",
+      "id": "DEG:KANUN:5018:TBL:450",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7471,7 +7489,7 @@
       "raw_text": "7070 | 11, 27, 28, 35 | 8/3/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:450",
+      "id": "DEG:KANUN:5018:TBL:451",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7489,7 +7507,7 @@
       "raw_text": "7071 | 44 | 8/3/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:451",
+      "id": "DEG:KANUN:5018:TBL:452",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7507,7 +7525,7 @@
       "raw_text": "7078 | 24, (I) sayılı Cetvel | 8/3/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:452",
+      "id": "DEG:KANUN:5018:TBL:453",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7525,7 +7543,7 @@
       "raw_text": "7079 | (III) sayılı Cetvel | 8/3/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:453",
+      "id": "DEG:KANUN:5018:TBL:454",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7543,7 +7561,7 @@
       "raw_text": "7141 | (II) sayılı Cetvel | 18/5/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:454",
+      "id": "DEG:KANUN:5018:TBL:455",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7561,7 +7579,25 @@
       "raw_text": "KHK/702 | (III) sayılı Cetvel | 24/6/2018 tarihinde birlikte yapılan Türkiye Büyük Millet Meclisi ve Cumhurbaşkanlığı seçimleri sonucunda Cumhurbaşkanının andiçerek göreve başladığı tarihte"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:455",
+      "id": "DEG:KANUN:5018:TBL:456",
+      "norm_id": "KANUN:5018",
+      "target_node_id": "KANUN:5018",
+      "source_channel": "amendment_table",
+      "table_id": "T67_1",
+      "islem_turu": "DEGISIKLIK",
+      "edge_type": "AMENDED_BY",
+      "degistiren_tur": "KHK",
+      "degistiren_no": "702",
+      "degistiren_norm_id": "KHK:702",
+      "degistiren_madde": null,
+      "tarih": "2018-07-09",
+      "yururluk_tarihi": "2018-07-09",
+      "etkilenen_maddeler_raw": "",
+      "kaynak_sayfa": 67,
+      "raw_text": " |  | (9/7/2018)"
+    },
+    {
+      "id": "DEG:KANUN:5018:TBL:457",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7579,7 +7615,7 @@
       "raw_text": "KHK/703 | 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 51, 52, 53, 54, 55, 58, 60, 61, 62, 65, 66, 67, 71, 72, 75, 77, 78, 80, Ek Madde 1, Ek Madde 2, Ek Madde 4, Ek Madde 5, Ek Madde 6, Geçici Madde 13, Geçici Madde 22 | 24/6/2018 tarihinde birlikte yapılan Türkiye Büyük Millet Meclisi ve Cumhurbaşkanlığı seçimleri sonucunda Cumhurbaşkanının andiçerek göreve başladığı tarihte (9/7/2018)"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:456",
+      "id": "DEG:KANUN:5018:TBL:458",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7597,7 +7633,7 @@
       "raw_text": "4 numaralı Cumhurbaşkanlığı Kararnamesi | (I) sayılı Cetvel, (II) sayılı Cetvel | 15/7/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:457",
+      "id": "DEG:KANUN:5018:TBL:459",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7615,7 +7651,7 @@
       "raw_text": "19 numaralı Cumhurbaşkanlığı Kararnamesi | (I) sayılı Cetvel | 11/10/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:458",
+      "id": "DEG:KANUN:5018:TBL:460",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7633,7 +7669,7 @@
       "raw_text": "23 numaralı Cumhurbaşkanlığı Kararnamesi | (II) Sayılı Cetvel | 13/12/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:459",
+      "id": "DEG:KANUN:5018:TBL:461",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7651,7 +7687,7 @@
       "raw_text": "7153 | 10, 31, 33, 41, 49 | 10/12/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:460",
+      "id": "DEG:KANUN:5018:TBL:462",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7669,7 +7705,7 @@
       "raw_text": "7161 | (II) Sayılı Cetvel | 18/1/2019"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:461",
+      "id": "DEG:KANUN:5018:TBL:463",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7687,7 +7723,7 @@
       "raw_text": "7167 | (II) Sayılı Cetvel | 28/2/2019"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:462",
+      "id": "DEG:KANUN:5018:TBL:464",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7705,7 +7741,7 @@
       "raw_text": "34 numaralı Cumhurbaşkanlığı Kararnamesi | (II) Sayılı Cetvel | 2/5/2019"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:463",
+      "id": "DEG:KANUN:5018:TBL:465",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7723,7 +7759,7 @@
       "raw_text": "47 numaralı Cumhurbaşkanlığı Kararnamesi | (III) Sayılı Cetvel | 18/10/2019"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:464",
+      "id": "DEG:KANUN:5018:TBL:466",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7741,7 +7777,7 @@
       "raw_text": "57 numaralı Cumhurbaşkanlığı Kararnamesi | (II) Sayılı Cetvel | 28/3/2020"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:465",
+      "id": "DEG:KANUN:5018:TBL:467",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7759,7 +7795,7 @@
       "raw_text": "7244 | Ek Madde 7 | 17/4/2020"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:466",
+      "id": "DEG:KANUN:5018:TBL:468",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7777,7 +7813,7 @@
       "raw_text": "Anayasa | (I) Sayılı Cetvel | 23/7/2020"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:467",
+      "id": "DEG:KANUN:5018:TBL:469",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7795,7 +7831,7 @@
       "raw_text": "Mahkemesinin 11/6/2020 tarihli ve E.:2018/155; K.:2020/27 sayılı kararı |  | "
     },
     {
-      "id": "DEG:KANUN:5018:TBL:468",
+      "id": "DEG:KANUN:5018:TBL:470",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7813,7 +7849,7 @@
       "raw_text": "7254 | 9,13,15,17, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (III) Sayılı Cetvel | 16/10/2020"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:469",
+      "id": "DEG:KANUN:5018:TBL:471",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7831,7 +7867,7 @@
       "raw_text": "7319 | 9, 14, 16, 17, 18, Ek Madde 8, (I) Sayılı Cetvel | 25/5/2021"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:470",
+      "id": "DEG:KANUN:5018:TBL:472",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7849,7 +7885,7 @@
       "raw_text": "7333 | (I) Sayılı Cetvel, (II) Sayılı Cetvel | 30/6/2021 tarihinden itibaren geçerli olmak üzere yayımı tarihinde (28/7/2021)"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:471",
+      "id": "DEG:KANUN:5018:TBL:473",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7867,7 +7903,7 @@
       "raw_text": "7341 | (I) Sayılı Cetvel | 6/11/2021"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:472",
+      "id": "DEG:KANUN:5018:TBL:474",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7885,7 +7921,7 @@
       "raw_text": "7349 | Geçici Madde 23 | 25/12/2021"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:473",
+      "id": "DEG:KANUN:5018:TBL:475",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7903,7 +7939,7 @@
       "raw_text": "Anayasa Mahkemesinin 13/10/2022 Tarihli ve E: 2021/133, K: 2022/120 Sayılı Kararı | Geçici Madde 23 | 13/10/2022"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:474",
+      "id": "DEG:KANUN:5018:TBL:476",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7921,7 +7957,7 @@
       "raw_text": "7432 | (II) Sayılı Cetvel | 26/1/2023"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:475",
+      "id": "DEG:KANUN:5018:TBL:477",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7939,7 +7975,7 @@
       "raw_text": "7471 | (II) Sayılı Cetvel | 9/11/2023"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:476",
+      "id": "DEG:KANUN:5018:TBL:478",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7957,7 +7993,7 @@
       "raw_text": "Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K: 2023/212 Sayılı Kararı | 14 | 4/6/2024"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:477",
+      "id": "DEG:KANUN:5018:TBL:479",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7975,7 +8011,7 @@
       "raw_text": "7521 | Ek Madde 9 | 26/7/2024"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:478",
+      "id": "DEG:KANUN:5018:TBL:480",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7993,7 +8029,7 @@
       "raw_text": "7545 | (II) Sayılı Cetvel | 19/3/2025"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:479",
+      "id": "DEG:KANUN:5018:TBL:481",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",

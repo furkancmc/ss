@@ -112,7 +112,7 @@
     "footnote_matched_specific": 88,
     "footnote_fallback": 1,
     "table_events": 87,
-    "resolved_instrument_events": 397,
+    "resolved_instrument_events": 409,
     "unique_amending_instruments": 77,
     "clean_text_nodes": 735
   },
@@ -138,20 +138,20 @@
     "footnote_matched_specific": 75,
     "footnote_fallback": 2,
     "table_events": 54,
-    "resolved_instrument_events": 241,
+    "resolved_instrument_events": 246,
     "unique_amending_instruments": 48,
     "clean_text_nodes": 372
   },
   {
     "norm_id": "KANUN:5018",
     "file_id": "kanun_5018",
-    "total_events": 479,
+    "total_events": 481,
     "inline_events": 245,
     "footnote_events": 125,
     "footnote_matched_specific": 124,
     "footnote_fallback": 1,
-    "table_events": 109,
-    "resolved_instrument_events": 473,
+    "table_events": 111,
+    "resolved_instrument_events": 479,
     "unique_amending_instruments": 108,
     "clean_text_nodes": 862
   },
@@ -200,10 +200,10 @@
     "total_events": 1265,
     "inline_events": 608,
     "footnote_events": 365,
-    "footnote_matched_specific": 290,
-    "footnote_fallback": 75,
+    "footnote_matched_specific": 297,
+    "footnote_fallback": 68,
     "table_events": 292,
-    "resolved_instrument_events": 1209,
+    "resolved_instrument_events": 1241,
     "unique_amending_instruments": 295,
     "clean_text_nodes": 1737
   }

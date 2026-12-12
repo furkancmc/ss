@@ -1,7 +1,7 @@
 {
   "kurum_count": 34,
-  "kavram_count": 120,
-  "defines_edges": 126,
+  "kavram_count": 137,
+  "defines_edges": 143,
   "assigns_edges": 161,
   "assigns_by_type": {
     "YUKUMLULUK": 16,
@@ -9,7 +9,7 @@
     "YASAK": 2
   },
   "mentions_kurum_edges": 1147,
-  "mentions_kavram_edges": 2005,
+  "mentions_kavram_edges": 2327,
   "succeeded_by_edges": 1,
   "top_10_kurum": [
     {
@@ -92,6 +92,14 @@
       ]
     },
     {
+      "id": "KAVRAM:AYLIK",
+      "ad": "Aylık",
+      "mentions": 182,
+      "defined_in": [
+        "KANUN:657"
+      ]
+    },
+    {
       "id": "KAVRAM:MUSTESAR",
       "ad": "Müsteşar",
       "mentions": 155,
@@ -132,27 +140,19 @@
       ]
     },
     {
+      "id": "KAVRAM:HAVA_ARACI",
+      "ad": "Hava Aracı",
+      "mentions": 70,
+      "defined_in": [
+        "KANUN:2920"
+      ]
+    },
+    {
       "id": "KAVRAM:YUKLENICI",
       "ad": "Yüklenici",
       "mentions": 61,
       "defined_in": [
         "KANUN:4734"
-      ]
-    },
-    {
-      "id": "KAVRAM:SARTNAME",
-      "ad": "Şartname",
-      "mentions": 48,
-      "defined_in": [
-        "KANUN:2886"
-      ]
-    },
-    {
-      "id": "KAVRAM:DIS_FINANSMAN",
-      "ad": "Dış finansman",
-      "mentions": 42,
-      "defined_in": [
-        "KANUN:4749"
       ]
     }
   ]

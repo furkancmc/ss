@@ -36,6 +36,21 @@
     "mention_count": 222
   },
   {
+    "id": "KAVRAM:AYLIK",
+    "ad": "Aylık",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:657",
+        "node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:A",
+        "tanim": "Bu Kanuna tabi kurumlarda görevlendirilen memurlara hizmetlerinin karşılığında, kadroya dayanılarak ay itibariyle ödenen parayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:657"
+    ],
+    "mention_count": 182
+  },
+  {
     "id": "KAVRAM:MUSTESAR",
     "ad": "Müsteşar",
     "tanimlar": [
@@ -109,6 +124,21 @@
       "KANUN:4734"
     ],
     "mention_count": 75
+  },
+  {
+    "id": "KAVRAM:HAVA_ARACI",
+    "ad": "Hava Aracı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2920",
+        "node_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:B",
+        "tanim": "havalanabilen ve havada seyredebilme kaabiliyetine sahip her türlü aracı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2920"
+    ],
+    "mention_count": 70
   },
   {
     "id": "KAVRAM:YUKLENICI",
@@ -244,6 +274,21 @@
       "KANUN:5018"
     ],
     "mention_count": 25
+  },
+  {
+    "id": "KAVRAM:HAVAALANI",
+    "ad": "Havaalanı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2920",
+        "node_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:E",
+        "tanim": "Karada ve su üzerinde hava araçlarının kalkması ve inmesi için özel olarak hazırlanmış, hava araçlarının bakım ve diğer ihtiyaçlarının karşılanmasına, yolcu ve yük alınmasına ve verilmesine elverişli tesisleri bulunan yerleri,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2920"
+    ],
+    "mention_count": 24
   },
   {
     "id": "KAVRAM:MAHALLI_IDARE",
@@ -394,6 +439,21 @@
       "KANUN:2886"
     ],
     "mention_count": 16
+  },
+  {
+    "id": "KAVRAM:TURK_HAVA_SAHASI",
+    "ad": "Türk Hava Sahası",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2920",
+        "node_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:A",
+        "tanim": "Türkiye Cumhuriyetinin egemenliği altındaki ülke ile Türk karasuları üzerindeki sahayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2920"
+    ],
+    "mention_count": 15
   },
   {
     "id": "KAVRAM:PAZARLIK_USULU",
@@ -572,6 +632,21 @@
     ],
     "defined_in_norms": [
       "KANUN:4749"
+    ],
+    "mention_count": 9
+  },
+  {
+    "id": "KAVRAM:TURK_SIVIL_HAVA_ARACI",
+    "ad": "Türk Sivil Hava Aracı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2920",
+        "node_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:D",
+        "tanim": "Devlet hava araçları tanımı dışında kalan ve mülkiyeti Türk Devletine veya kamu tüzelkişilerine veya Türk vatandaşlarına ait araçları,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2920"
     ],
     "mention_count": 9
   },
@@ -861,6 +936,21 @@
     "mention_count": 5
   },
   {
+    "id": "KAVRAM:FAZLA_CALISMA_UCRETI",
+    "ad": "Fazla çalışma ücreti",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:657",
+        "node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:F",
+        "tanim": "Kurumların, bu Kanunun 178 inci maddesinde yazılı esaslar çerçevesinde normal çalışma saatleri dışında çalıştırdıkları memurlara, fazla çalışma saati itibariyle ödenen parayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:657"
+    ],
+    "mention_count": 5
+  },
+  {
     "id": "KAVRAM:HAZINE_GERI_ODEME_GARANTISI",
     "ad": "Hazine geri ödeme garantisi",
     "tanimlar": [
@@ -932,6 +1022,21 @@
     ],
     "defined_in_norms": [
       "KANUN:5202"
+    ],
+    "mention_count": 4
+  },
+  {
+    "id": "KAVRAM:GUNDELIK",
+    "ad": "Gündelik",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:657",
+        "node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:C",
+        "tanim": "4 üncü maddenin (C) ve (D) bentleri gereğince çalıştırılan personele ödenen parayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:657"
     ],
     "mention_count": 4
   },
@@ -1176,6 +1281,21 @@
     "mention_count": 3
   },
   {
+    "id": "KAVRAM:IS_RISKI_ZAMMI",
+    "ad": "İş riski zammı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:657",
+        "node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:B_2",
+        "tanim": "Hayat ve sağlık için tahlike arz eden hizmetlerde çalışanlara ödenen parayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:657"
+    ],
+    "mention_count": 3
+  },
+  {
     "id": "KAVRAM:TESIS_GUVENLIK_BELGESI",
     "ad": "Tesis Güvenlik Belgesi",
     "tanimlar": [
@@ -1251,6 +1371,21 @@
     "mention_count": 2
   },
   {
+    "id": "KAVRAM:FERRY_UCUS",
+    "ad": "Ferry Uçuş",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2920",
+        "node_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:F",
+        "tanim": "Bir hava aracının yolcu ve yük taşımaksızın; satın alınması veya kiralanmasında tescil işlemleri yapılmadan yurda getirilmesi maksadıyla yapılan uçuşlar ile, uçuşa elverişliliğine halel getirmeyen kısmi arızalı olarak yapılan uçuşları;"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2920"
+    ],
+    "mention_count": 2
+  },
+  {
     "id": "KAVRAM:IHRAC_TUTARI",
     "ad": "İhraç tutarı",
     "tanimlar": [
@@ -1262,6 +1397,21 @@
     ],
     "defined_in_norms": [
       "KANUN:4749"
+    ],
+    "mention_count": 2
+  },
+  {
+    "id": "KAVRAM:MALI_SORUMLULUK_TAZMINATI",
+    "ad": "Mali sorumluluk tazminatı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:657",
+        "node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:D_2",
+        "tanim": "Sayıştay'a hesap vermekle yükümlü olan saymanlarla vezne açığından sorumlu veznedarlara ödenen parayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:657"
     ],
     "mention_count": 2
   },
@@ -1341,6 +1491,21 @@
     "mention_count": 2
   },
   {
+    "id": "KAVRAM:A_IS_GUCLUGU_ZAMMI",
+    "ad": "a) İş güçlüğü zammı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:657",
+        "node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:G",
+        "tanim": "Niteliği ve çalışma şartları bakımından güç olan işlerde çalışanlara ödenen parayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:657"
+    ],
+    "mention_count": 1
+  },
+  {
     "id": "KAVRAM:BASVURU_BELGESI",
     "ad": "Başvuru belgesi",
     "tanimlar": [
@@ -1356,6 +1521,36 @@
     "mention_count": 1
   },
   {
+    "id": "KAVRAM:DERS_GOREVI_UCRETI",
+    "ad": "Ders görevi ücreti",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:657",
+        "node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:E",
+        "tanim": "Bu Kanuna tabi kurumlara ait her derecedeki eğitim ve öğretim kurumları ile okul, kurs veya yaygın eğitim yapan kurumlarda ve benzeri kuruluşlarda öğretmenlik veya öğretim üyeliği yapan öğretmen, öğretim üyesi ve diğer memurlara ders saati itibariyle ödenen parayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:657"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:DEVLET_HAVA_ARACI",
+    "ad": "Devlet Hava Aracı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:2920",
+        "node_id": "KANUN:2920:MADDE:3:FIKRA:1:BENT:C",
+        "tanim": "Devletin askerlik, güvenlik, gümrük ve orman yangınları ile mücadele hizmetlerinde kullandığı hava araçları,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:2920"
+    ],
+    "mention_count": 1
+  },
+  {
     "id": "KAVRAM:DEVLET_TAHVILI",
     "ad": "Devlet tahvili",
     "tanimlar": [
@@ -1367,6 +1562,21 @@
     ],
     "defined_in_norms": [
       "KANUN:4749"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:ELEMAN_TEMININDEKI_GUCLUK_ZAMMI",
+    "ad": "Eleman teminindeki güçlük zammı",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:657",
+        "node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:C_2",
+        "tanim": "Temininde, görevde tutulmasında veya belli yerlerde istihdam edilmesinde güçlük bulunan elemanlar için ödenen parayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:657"
     ],
     "mention_count": 1
   },
@@ -1517,6 +1727,36 @@
     ],
     "defined_in_norms": [
       "KANUN:4749"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:SOZLESMELI_UCRETI",
+    "ad": "Sözleşmeli ücreti",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:657",
+        "node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:B",
+        "tanim": "4 üncü maddenin (B) bendi gereğince çalıştırılan personele ödenen parayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:657"
+    ],
+    "mention_count": 1
+  },
+  {
+    "id": "KAVRAM:TEMSIL_GIDERLERI",
+    "ad": "Temsil giderleri",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:657",
+        "node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:D",
+        "tanim": "Belirli yetki ve sorumluluk makamlarını işgal eden memurlara temsili mahiyette ve görevleri icabı olarak yaptıkları gerçek giderleri karşılamak üzere ilgili kurumların bütçelerine bu maksat için konulan ödenekten özel yönetmeliği hükümleri gereğince ödenen parayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:657"
     ],
     "mention_count": 1
   },
@@ -1796,6 +2036,21 @@
     ],
     "defined_in_norms": [
       "KANUN:4734"
+    ],
+    "mention_count": 0
+  },
+  {
+    "id": "KAVRAM:ODUL",
+    "ad": "Ödül",
+    "tanimlar": [
+      {
+        "norm_id": "KANUN:657",
+        "node_id": "KANUN:657:MADDE:147:FIKRA:1:BENT:Ç",
+        "tanim": "Kanunun 123 üncü maddesinde yazılı hallerde memurlara ödenen parayı,"
+      }
+    ],
+    "defined_in_norms": [
+      "KANUN:657"
     ],
     "mention_count": 0
   },
