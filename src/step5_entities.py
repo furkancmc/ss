@@ -54,7 +54,11 @@ CANONICAL_INSTITUTIONS: list[dict[str, Any]] = [
         "ad": "Cumhurbaşkanı / Cumhurbaşkanlığı",
         "kategori": "YURUTME",
         "eski_adlar": ["Bakanlar Kurulu", "Başbakanlık"],
-        "patterns": [r"\bCumhurbaşkan(?:ı|lığı|ınca|ının|ına|ından|lık)\w*\b"],
+        # "Cumhurbaşkanlığı Kararnamesi" ve "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı" bir norm türü / başka kurumdur
+        "patterns": [
+            r"\bCumhurbaşkan(?:ı|lığı(?!\s+(?:Kararname|Strateji\s+ve\s+Bütçe))|ınca|ının|ına|ından"
+            r"|lık(?!\s+Kararname))\w*\b"
+        ],
     },
     {
         "id": "KURUM:BAKANLAR_KURULU",
@@ -346,7 +350,8 @@ DEONTIC_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         re.compile(
             r"\b(?:yetkilidir|yetkisine\s+haiz|yetkisini\s+devredebilir|karar\s+al(?:ır|mak)|"
             r"izin\s+ver(?:ir|meye)|onay(?:ı|ıyla|ına)\s+(?:ile|bağlı)|belirlemeye\s+yetkili|"
-            r"düzenlemeler\s+yapabilir|teşkilat\w*\s+kurmaya\s+yetkili|yürütür)\b",
+            r"düzenlemeler\s+yapabilir|teşkilat\w*\s+kurmaya\s+yetkili|yürütür|"
+            r"(?:iznine|onayına|ruhsatına|müsaadesine)\s+tabidir)\b",
             re.IGNORECASE,
         ),
     ),
@@ -354,11 +359,52 @@ DEONTIC_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         "YUKUMLULUK",
         re.compile(
             r"\b(?:yükümlüdür|zorundadır|mecburdur|sorumludur|görevlidir|görevleri\s+aşağıda|"
-            r"bildirmekle\s+yükümlü|uymak\s+zorunda|yerine\s+getir(?:ir|mekle)|tabidir)\b",
+            r"bildirmekle\s+yükümlü|uymak\s+zorunda|yerine\s+getir(?:ir|mekle)|"
+            # "iznine tabidir" bir yükümlülük değil izin/yetki ilişkisidir (YETKI'de ele alınır)
+            r"(?<!iznine\s)(?<!onayına\s)(?<!ruhsatına\s)(?<!müsaadesine\s)tabidir)\b",
             re.IGNORECASE,
         ),
     ),
 ]
+
+# "1211 sayılı Türkiye Cumhuriyet Merkez Bankası Kanununa tabidir": kanun adındaki kurum adı özne değildir
+LAW_NAME_MASK_RE = re.compile(
+    r"\b\d{1,4}\s+sayılı\s+[^,;.]{0,90}?(?:Kanun|KHK|Kararname|Yönetmelik|Tüzük)\w*",
+    re.IGNORECASE,
+)
+
+
+def assign_deontic_subjects(
+    sent: str,
+    compiled_insts: list[dict[str, Any]],
+    norm_id: str,
+) -> set[tuple[str, str]]:
+    """Her deontik yüklemin öznesini bulur: yüklemden önceki en yakın kurum anılması.
+
+    Cümledeki diğer kurumlar (tamlayan/nesne) yetki, yükümlülük veya yasak almaz. Kanun adları maskelenir;
+    yüklemle kurum arasında ';' veya 200 karakterden uzun bir mesafe varsa bağ kurulmaz.
+    """
+    masked = LAW_NAME_MASK_RE.sub(lambda m: " " * len(m.group(0)), sent)
+    mentions: list[tuple[int, int, str]] = []
+    for ci in compiled_insts:
+        pats = ci["global"] + ci["scoped"].get(norm_id, [])
+        for p in pats:
+            for m in p.finditer(masked):
+                mentions.append((m.start(), m.end(), ci["id"]))
+    if not mentions:
+        return set()
+    pairs: set[tuple[str, str]] = set()
+    for d_tur, d_pat in DEONTIC_PATTERNS:
+        for dm in d_pat.finditer(masked):
+            before = [x for x in mentions if x[1] <= dm.start()]
+            if not before:
+                continue
+            _s, e, kid = max(before, key=lambda x: x[1])
+            gap = masked[e : dm.start()]
+            if ";" in gap or len(gap) > 200:
+                continue
+            pairs.add((kid, d_tur))
+    return pairs
 
 SENT_SPLIT_RE = re.compile(
     r"(?<!\bmd)(?<!\bvb)(?<!\bNo)(?<!\bT\.C)(?<!\bE)(?<!\bK)(?<!\d)\.(?:\s+|$)"
@@ -561,13 +607,6 @@ def main() -> None:
                 if not matched_kurums:
                     continue
 
-                # Deontik kip kontrolü (bu cümlede YETKI / YUKUMLULUK / YASAK var mı?)
-                deontic_found: str | None = None
-                for d_tur, d_pat in DEONTIC_PATTERNS:
-                    if d_pat.search(sent):
-                        deontic_found = d_tur
-                        break
-
                 for kid in matched_kurums:
                     kurum_nodes[kid]["norms"].add(norm_id)
                     if (nid_node, kid) not in seen_mkurum:
@@ -581,21 +620,23 @@ def main() -> None:
                                 "norm_id": norm_id,
                             }
                         )
-                    if deontic_found:
-                        akey = (nid_node, kid, deontic_found)
-                        if akey not in seen_assigns:
-                            seen_assigns.add(akey)
-                            kurum_nodes[kid]["assign_count"] += 1
-                            assigns_edges.append(
-                                {
-                                    "source_id": nid_node,
-                                    "target_id": kid,
-                                    "edge_type": "ASSIGNS",
-                                    "tur": deontic_found,
-                                    "norm_id": norm_id,
-                                    "context_sentence": sent[:260],
-                                }
-                            )
+
+                # Deontik kip: yalnızca yüklemin ÖZNESİ olan kuruma yetki / yükümlülük / yasak atanır
+                for kid, d_tur in sorted(assign_deontic_subjects(sent, compiled_insts, norm_id)):
+                    akey = (nid_node, kid, d_tur)
+                    if akey not in seen_assigns:
+                        seen_assigns.add(akey)
+                        kurum_nodes[kid]["assign_count"] += 1
+                        assigns_edges.append(
+                            {
+                                "source_id": nid_node,
+                                "target_id": kid,
+                                "edge_type": "ASSIGNS",
+                                "tur": d_tur,
+                                "norm_id": norm_id,
+                                "context_sentence": sent[:260],
+                            }
+                        )
 
             # Kavram MENTIONS tespiti
             for cid, cpat in concept_patterns:
