@@ -1,17 +1,17 @@
 {
-  "qa_total": 4801,
+  "qa_total": 4734,
   "exact_split_overlap": {
     "train_test": 0,
     "train_val": 0,
     "val_test": 0
   },
   "flag_counts": {
-    "single_or_low_jury_consensus": 558,
-    "target_norm_spoiler": 91,
+    "target_norm_spoiler": 88,
     "multi_node_under_2": 350,
-    "quote_not_verified": 72
+    "quote_not_verified": 57,
+    "single_or_low_jury_consensus": 13
   },
-  "total_flagged_qa": 947,
+  "total_flagged_qa": 504,
   "hard_error_flagged_ids": [
     "Q_T_AUTH_TE_1265_4",
     "Q_T_AUTH_TE_1274_3",
@@ -25,16 +25,13 @@
     "Q_T_AUTH_TR_1134_4",
     "Q_T_AUTH_TR_1138_2",
     "Q_T_AUTH_TR_1138_3",
-    "Q_T_AUTH_TR_1139_4",
     "Q_T_AUTH_TR_1140_1",
     "Q_T_AUTH_TR_1141_4",
     "Q_T_AUTH_TR_1145_2",
     "Q_T_AUTH_TR_1145_3",
     "Q_T_AUTH_TR_1151_2",
-    "Q_T_AUTH_TR_1159_4",
     "Q_T_AUTH_TR_1165_2",
     "Q_T_AUTH_TR_1165_4",
-    "Q_T_AUTH_TR_1169_4",
     "Q_T_AUTH_TR_1170_2",
     "Q_T_AUTH_TR_1170_4",
     "Q_T_AUTH_TR_1172_2",
@@ -48,83 +45,44 @@
     "Q_T_AUTH_TR_1183_4",
     "Q_T_AUTH_TR_1185_4",
     "Q_T_AUTH_TR_1190_4",
-    "Q_T_AUTH_TR_1191_4",
     "Q_T_AUTH_TR_1194_1",
     "Q_T_AUTH_TR_1194_4",
     "Q_T_AUTH_TR_1195_2",
     "Q_T_AUTH_TR_1195_3",
     "Q_T_AUTH_TR_1199_2",
     "Q_T_AUTH_TR_1199_3",
-    "Q_T_AUTH_TR_1202_2",
     "Q_T_AUTH_TR_1202_3",
     "Q_T_AUTH_TR_1204_3",
-    "Q_T_AUTH_TR_1213_3",
     "Q_T_AUTH_TR_1216_1",
     "Q_T_AUTH_TR_1216_4",
     "Q_T_AUTH_TR_1217_1",
     "Q_T_AUTH_TR_1217_2",
-    "Q_T_AUTH_TR_1219_3",
-    "Q_T_AUTH_TR_1221_1",
     "Q_T_AUTH_TR_1228_1",
     "Q_T_AUTH_TR_1228_3",
     "Q_T_AUTH_TR_1229_2",
     "Q_T_AUTH_TR_1229_3",
-    "Q_T_AUTH_TR_1235_1",
-    "Q_T_AUTH_TR_1235_2",
     "Q_T_AUTH_TR_1569_2",
     "Q_T_AUTH_TR_1570_2",
     "Q_T_AUTH_TR_1570_4",
     "Q_T_AUTH_TR_1575_2",
     "Q_T_AUTH_TR_1575_4",
-    "Q_T_AUTH_VA_1246_4",
-    "Q_T_AUTH_VA_1248_4",
-    "Q_T_AUTH_VA_1251_4",
     "Q_T_AUTH_VA_1252_3",
-    "Q_T_AUTH_VA_1254_2",
     "Q_T_AUTH_VA_1258_4",
     "Q_T_AUTH_VA_9001_3",
-    "Q_T_AUTH_VA_9002_3",
-    "Q_T_SING_VA_0258_3"
+    "Q_T_AUTH_VA_9002_3"
   ],
-  "conflicting_chunk_random_mulga_fixed": 1,
+  "conflicting_chunk_random_mulga_fixed": 0,
   "lora_triple_check": {
     "train": {
-      "total": 9918,
+      "total": 9804,
       "short_or_empty_chunks": 27
     },
     "val": {
-      "total": 1485,
+      "total": 1428,
       "short_or_empty_chunks": 2
     }
   },
   "flags_by_id": {
-    "Q_T_SING_TR_0001_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0027_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0139_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0153_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0185_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TE_0278_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0015_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0015_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_DEFI_TE_1584_4": [
-      "single_or_low_jury_consensus"
-    ],
     "Q_T_MULT_TR_0513_2": [
       "target_norm_spoiler"
     ],
@@ -275,164 +233,41 @@
     "Q_T_MULT_TR_0652_1": [
       "multi_node_under_2"
     ],
-    "Q_T_MULT_TR_0561_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0561_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0572_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0573_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0573_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0573_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0573_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0693_2": [
-      "single_or_low_jury_consensus"
-    ],
     "Q_T_MULT_TR_0696_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0700_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0700_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0743_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0743_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0743_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TE_0789_1": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TE_0789_2": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TE_0789_3": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TE_0789_4": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0510_2": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0510_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0510_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0514_2": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0605_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0605_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0606_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0606_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0606_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0606_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0614_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0614_4": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0670_1": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0670_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0670_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0740_1": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0740_2": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0740_3": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0740_4": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0455_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0455_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0514_3": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0514_4": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0614_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0614_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0683_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0683_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0683_4": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TE_0816_1": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TE_0816_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0970_3": [
       "multi_node_under_2"
@@ -470,47 +305,32 @@
     "Q_T_LAW__TR_0941_3": [
       "multi_node_under_2"
     ],
-    "Q_T_LAW__TR_0840_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0840_4": [
-      "single_or_low_jury_consensus"
-    ],
     "Q_T_LAW__TE_1114_1": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TE_1114_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TE_1114_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TE_1114_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0904_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0904_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0889_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0889_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0970_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_AUTH_TR_1134_2": [
       "quote_not_verified"
@@ -522,9 +342,6 @@
       "quote_not_verified"
     ],
     "Q_T_AUTH_TR_1177_3": [
-      "quote_not_verified"
-    ],
-    "Q_T_AUTH_TR_1202_2": [
       "quote_not_verified"
     ],
     "Q_T_AUTH_TR_1202_3": [
@@ -548,68 +365,17 @@
     "Q_T_AUTH_TE_9008_3": [
       "quote_not_verified"
     ],
-    "Q_T_AUTH_TR_1135_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1184_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TE_1265_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1213_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1226_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1568_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1221_4": [
-      "single_or_low_jury_consensus"
-    ],
     "Q_T_AUTH_TR_1185_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
+      "quote_not_verified"
     ],
     "Q_T_AUTH_TE_1274_3": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
+      "quote_not_verified"
     ],
     "Q_T_AUTH_TE_1275_2": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1213_3": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1221_1": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
+      "quote_not_verified"
     ],
     "Q_T_AUTH_TE_1265_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0210_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0210_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0036_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0036_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0036_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_VA_0261_2": [
-      "single_or_low_jury_consensus"
+      "quote_not_verified"
     ],
     "Q_T_MULT_TR_0452_2": [
       "target_norm_spoiler"
@@ -677,9 +443,6 @@
     "Q_T_MULT_VA_1637_3": [
       "multi_node_under_2"
     ],
-    "Q_T_MULT_TR_0650_2": [
-      "multi_node_under_2"
-    ],
     "Q_T_MULT_VA_0756_3": [
       "multi_node_under_2"
     ],
@@ -696,11 +459,7 @@
       "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0476_2": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0476_3": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_1629_1": [
       "single_or_low_jury_consensus"
@@ -709,15 +468,6 @@
       "single_or_low_jury_consensus"
     ],
     "Q_T_MULT_VA_1638_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_VA_0770_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0609_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0609_4": [
       "single_or_low_jury_consensus"
     ],
     "Q_T_MULT_VA_1633_2": [
@@ -745,27 +495,8 @@
     "Q_T_LAW__VA_1079_4": [
       "multi_node_under_2"
     ],
-    "Q_T_LAW__VA_1086_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__VA_1086_2": [
-      "single_or_low_jury_consensus"
-    ],
     "Q_T_LAW__VA_1079_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__VA_1070_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__VA_1070_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__VA_1070_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__VA_1070_4": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_AUTH_TR_1170_2": [
       "quote_not_verified"
@@ -794,289 +525,8 @@
     "Q_T_AUTH_VA_9001_3": [
       "quote_not_verified"
     ],
-    "Q_T_AUTH_TR_1239_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1239_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1246_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1250_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1255_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1258_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_9001_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1246_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1250_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1254_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1254_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1246_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1248_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0007_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0017_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0039_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0039_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0039_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0041_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0054_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0054_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0054_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0068_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0072_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0091_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0096_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0096_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0098_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0155_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0155_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0168_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0169_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0183_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0191_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0230_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0230_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0009_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0009_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0017_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0043_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0043_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0068_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0068_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0069_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0069_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0079_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0079_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0099_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0129_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0140_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0166_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0168_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0168_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0170_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0170_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0200_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0209_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0006_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0006_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0006_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0014_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0014_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0043_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0043_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0070_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0099_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0113_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0113_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0113_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0124_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0141_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0166_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0166_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0187_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0187_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0187_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0197_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0197_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0197_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0200_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0200_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0208_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0208_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0228_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0228_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_DEFI_TR_0350_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_DEFI_TR_0411_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_DEFI_TR_0413_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_DEFI_TR_1589_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_DEFI_TR_0343_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_DEFI_TR_0390_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_DEFI_TR_0408_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_DEFI_TR_0343_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_DEFI_TR_0389_3": [
-      "single_or_low_jury_consensus"
+    "Q_T_AUTH_VA_1258_4": [
+      "quote_not_verified"
     ],
     "Q_T_MULT_TR_0453_4": [
       "target_norm_spoiler"
@@ -1462,6 +912,21 @@
     "Q_T_MULT_TR_0716_3": [
       "multi_node_under_2"
     ],
+    "Q_T_MULT_TR_0500_2": [
+      "multi_node_under_2"
+    ],
+    "Q_T_MULT_TR_0500_4": [
+      "multi_node_under_2"
+    ],
+    "Q_T_MULT_TR_0501_3": [
+      "target_norm_spoiler"
+    ],
+    "Q_T_MULT_TR_0501_4": [
+      "target_norm_spoiler"
+    ],
+    "Q_T_MULT_TR_0503_2": [
+      "multi_node_under_2"
+    ],
     "Q_T_MULT_TR_0522_1": [
       "multi_node_under_2"
     ],
@@ -1471,386 +936,94 @@
     "Q_T_MULT_TR_0522_3": [
       "target_norm_spoiler"
     ],
-    "Q_T_MULT_TR_0500_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0500_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0501_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0501_3": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0501_4": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0503_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0534_2": [
-      "single_or_low_jury_consensus"
-    ],
     "Q_T_MULT_TR_0550_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0581_4": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0586_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0597_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0598_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0598_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0618_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0618_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0618_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0621_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0470_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0473_2": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0483_4": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0487_1": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0487_2": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0487_3": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0487_4": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0494_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0503_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0503_3": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0516_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0522_4": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0529_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0532_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0533_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0578_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0581_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0586_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0586_3": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0604_1": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0604_2": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0604_3": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0604_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0613_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0621_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0621_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0660_4": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0665_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0669_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0671_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0671_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0689_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0689_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0689_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0691_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0695_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0695_3": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0697_2": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0697_3": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0710_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0710_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0710_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0725_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0725_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0725_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0725_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0726_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0726_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0726_3": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0726_4": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0734_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0736_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0745_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0454_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0453_2": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0470_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0470_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0494_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0529_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0529_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0533_1": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0533_2": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0533_4": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0541_2": [
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_MULT_TR_0554_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0592_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0602_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0602_2": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0602_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0602_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0612_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0613_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0613_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0613_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0632_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0632_3": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0636_1": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0636_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0636_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0646_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0646_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0646_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0646_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0658_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0665_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0665_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0665_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0679_3": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0679_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0681_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0681_4": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0682_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0682_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0682_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0689_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_TR_0727_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0734_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_MULT_TR_0734_4": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_MULT_VA_0750_3": [
+      "multi_node_under_2"
+    ],
+    "Q_T_MULT_TR_0532_2": [
       "multi_node_under_2",
       "single_or_low_jury_consensus"
     ],
@@ -2184,353 +1357,127 @@
     "Q_T_LAW__TR_1612_2": [
       "multi_node_under_2"
     ],
+    "Q_T_LAW__TR_0849_1": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_0853_2": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_0859_3": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_0928_3": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_0905_2": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_0907_3": [
+      "multi_node_under_2"
+    ],
     "Q_T_LAW__TR_0913_4": [
       "multi_node_under_2"
     ],
-    "Q_T_LAW__TR_0827_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0827_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0874_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0835_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0835_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0849_1": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0851_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0853_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0857_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0859_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0871_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0877_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0877_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0914_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0914_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0914_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0918_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0928_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0928_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0928_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0932_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0905_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0905_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0907_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0907_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0911_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0911_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0921_4": [
-      "single_or_low_jury_consensus"
-    ],
     "Q_T_LAW__TR_0923_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0923_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0956_4": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0925_1": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0925_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0929_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0929_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0933_4": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0953_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0994_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0959_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0961_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0973_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0973_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0973_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0981_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0981_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0997_2": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0999_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0999_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1001_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1001_4": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_1005_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1005_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1009_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1009_4": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_1021_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1019_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1033_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1033_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1045_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1045_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1045_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1051_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1059_1": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_1065_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1617_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0844_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0844_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0844_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0844_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0852_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0852_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0850_1": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0850_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0850_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0848_1": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0868_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0843_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0843_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0843_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0882_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0888_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0888_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0888_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0888_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0906_4": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0910_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0910_4": [
-      "target_norm_spoiler",
-      "single_or_low_jury_consensus"
+      "target_norm_spoiler"
     ],
     "Q_T_LAW__TR_0902_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0902_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0920_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0920_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0885_3": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0889_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0926_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0891_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0903_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0903_3": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0915_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0915_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0917_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0917_4": [
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
     "Q_T_LAW__TR_0925_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
+      "multi_node_under_2"
     ],
-    "Q_T_LAW__TR_0974_3": [
-      "single_or_low_jury_consensus"
+    "Q_T_LAW__TR_0995_2": [
+      "multi_node_under_2"
     ],
-    "Q_T_LAW__TR_0978_1": [
-      "single_or_low_jury_consensus"
+    "Q_T_LAW__TR_0995_3": [
+      "multi_node_under_2"
     ],
-    "Q_T_LAW__TR_0978_2": [
-      "single_or_low_jury_consensus"
+    "Q_T_LAW__TR_0995_4": [
+      "multi_node_under_2"
     ],
-    "Q_T_LAW__TR_0978_3": [
+    "Q_T_LAW__TR_0999_3": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_1007_4": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_1058_2": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_1058_3": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_0852_2": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_0889_1": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_0966_2": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_0994_3": [
+      "multi_node_under_2"
+    ],
+    "Q_T_LAW__TR_1617_4": [
       "single_or_low_jury_consensus"
     ],
     "Q_T_LAW__TR_0978_4": [
@@ -2550,221 +1497,10 @@
       "multi_node_under_2",
       "single_or_low_jury_consensus"
     ],
-    "Q_T_LAW__TR_0959_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0963_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0998_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0998_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0998_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0979_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0991_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0995_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0995_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0995_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0997_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0997_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0999_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1001_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1007_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1007_4": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1054_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1054_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1056_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1056_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1056_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1056_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1060_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1060_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1060_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1058_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1058_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1058_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1020_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1020_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1020_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1020_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0852_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0848_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0848_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0848_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0873_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0885_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0885_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0885_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0887_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0891_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0956_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0952_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0952_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0952_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0952_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0966_2": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0972_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0972_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0972_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0972_4": [
-      "single_or_low_jury_consensus"
-    ],
     "Q_T_LAW__TR_0984_2": [
       "single_or_low_jury_consensus"
     ],
     "Q_T_LAW__TR_0984_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0992_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0992_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0992_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_0994_3": [
-      "multi_node_under_2",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1000_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1000_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1000_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1002_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1002_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1022_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1022_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1039_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1039_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1039_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_LAW__TR_1039_4": [
       "single_or_low_jury_consensus"
     ],
     "Q_T_AUTH_TR_1128_2": [
@@ -2854,214 +1590,14 @@
     "Q_T_AUTH_TR_1575_2": [
       "quote_not_verified"
     ],
-    "Q_T_AUTH_TR_1131_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1131_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1131_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1159_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1162_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1194_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1215_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1215_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1215_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1243_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1244_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1127_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1139_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1148_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1148_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1148_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1173_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1205_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1205_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1206_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1244_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1244_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1230_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1230_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1234_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1159_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
     "Q_T_AUTH_TR_1183_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1219_3": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
+      "quote_not_verified"
     ],
     "Q_T_AUTH_TR_1575_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1139_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1169_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1191_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1235_1": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
+      "quote_not_verified"
     ],
     "Q_T_AUTH_TR_1569_2": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_TR_1235_2": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0027_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0027_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0028_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0028_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0128_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0128_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0128_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TE_0271_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TE_0271_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TE_0284_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TE_0284_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0180_1": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0180_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0211_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0233_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TR_0233_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_TE_0300_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_VA_0261_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_VA_0261_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_VA_0243_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_VA_0243_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_VA_0249_2": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_VA_0249_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_VA_0249_4": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_VA_0253_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_VA_0254_3": [
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_SING_VA_0258_3": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1251_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1254_2": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
-    ],
-    "Q_T_AUTH_VA_1258_4": [
-      "quote_not_verified",
-      "single_or_low_jury_consensus"
+      "quote_not_verified"
     ]
   }
 }

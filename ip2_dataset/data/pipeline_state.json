@@ -16,11 +16,11 @@
     "credits": 14.802653,
     "retries": 782
   },
-  "current_phase": "D3",
+  "current_phase": "D5_L4",
   "status": "done",
-  "message": "D3 tamamlandı: 500 Dayanıklılık Gold Test + 9804 Train / 1428 Val İP4 LoRA üçlüsü hazır!",
+  "message": "v1.1_clean TAMAMLANDI: HardNeg ROC-AUC=0.8835 (All=0.9411), Alpha=0.3125, Onarılan=181, Değiştirilen=69!",
   "progress_pct": 100.0,
-  "updated_at": "2026-12-12 22:29:20",
+  "updated_at": "2026-12-12 22:30:05",
   "models": {
     "qwen3-embedding-8b": {
       "calls": 758,

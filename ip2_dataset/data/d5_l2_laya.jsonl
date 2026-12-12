@@ -4817,3 +4817,4 @@
 {"id": "Q_T_SING_TR_0211_3", "model": "laya", "choice": "DESTEKLI", "prob_destekli": 0.835, "prob_desteksiz": 0.0626, "kalite_score": 1.9547}
 {"id": "Q_T_SING_TR_0233_3", "model": "laya", "choice": "DESTEKLI", "prob_destekli": 0.853, "prob_desteksiz": 0.0702, "kalite_score": 1.7987}
 {"id": "Q_T_SING_TR_0233_4", "model": "laya", "choice": "DESTEKLI", "prob_destekli": 0.8068, "prob_desteksiz": 0.0891, "kalite_score": 1.6907}
+{"id": "Q_T_LAW__TR_1038_1", "model": "laya", "choice": "DESTEKLI", "prob_destekli": 0.5112, "prob_desteksiz": 0.2366, "kalite_score": 1.0788}

@@ -1,18 +1,18 @@
 {
   "dataset_version": "ip2_v1.1_clean",
-  "qa_total": 4801,
+  "qa_total": 4734,
   "qa_by_split": {
-    "test": 1000,
-    "val": 495,
-    "train": 3306
+    "test": 990,
+    "val": 476,
+    "train": 3268
   },
   "qa_by_category": {
-    "single_article": 1077,
-    "multi_hop": 1155,
-    "law_regulation": 824,
-    "authority_temporal": 519,
+    "single_article": 1071,
+    "multi_hop": 1152,
+    "law_regulation": 820,
+    "authority_temporal": 501,
     "definition": 408,
-    "abstention": 818
+    "abstention": 782
   },
   "layer1_summary": {
     "exact_split_overlap": {
@@ -20,44 +20,44 @@
       "train_val": 0,
       "val_test": 0
     },
-    "conflicting_chunk_fixed": 1,
+    "conflicting_chunk_fixed": 0,
     "initial_flags": {
-      "single_or_low_jury_consensus": 558,
-      "target_norm_spoiler": 91,
+      "target_norm_spoiler": 88,
       "multi_node_under_2": 350,
-      "quote_not_verified": 72
+      "quote_not_verified": 57,
+      "single_or_low_jury_consensus": 13
     }
   },
   "layer2_discriminative": {
     "metrics_stage": "pre_l3_baseline_rescore_required",
-    "pending_l2_rescore_count": 261,
-    "rerank_scored": 3912,
-    "gold_score_mean": 0.7003,
-    "gold_score_median": 0.781,
-    "gold_score_p10": 0.3726,
-    "hard_neg_count": 1893,
-    "hard_neg_score_mean": 0.2407,
-    "hard_neg_score_median": 0.1284,
-    "gold_vs_hard_neg_roc_auc": 0.8828,
-    "irrel_neg_count": 1868,
+    "pending_l2_rescore_count": 249,
+    "rerank_scored": 3884,
+    "gold_score_mean": 0.7023,
+    "gold_score_median": 0.7816,
+    "gold_score_p10": 0.3835,
+    "hard_neg_count": 1885,
+    "hard_neg_score_mean": 0.2416,
+    "hard_neg_score_median": 0.1293,
+    "gold_vs_hard_neg_roc_auc": 0.8835,
+    "irrel_neg_count": 1849,
     "irrel_neg_score_mean": 0.0008,
     "irrel_neg_score_median": 0.0004,
     "gold_vs_irrel_neg_roc_auc": 0.9999,
-    "neg_score_mean": 0.1218,
-    "neg_score_median": 0.0041,
-    "gold_vs_all_neg_roc_auc": 0.9408,
-    "laya_destekli_pct": 93.69,
-    "clef_gold_test_destekli_pct": 97.11
+    "neg_score_mean": 0.1226,
+    "neg_score_median": 0.0042,
+    "gold_vs_all_neg_roc_auc": 0.9411,
+    "laya_destekli_pct": 93.74,
+    "clef_gold_test_destekli_pct": 97.72
   },
   "layer3_repair": {
-    "total_reviewed": 659,
+    "total_reviewed": 640,
     "actions": {
-      "KEEP": 392,
-      "DROP": 77,
-      "REPAIR": 190
+      "KEEP": 389,
+      "DROP": 70,
+      "REPAIR": 181
     },
-    "replaced_from_reserve": 71,
-    "robustness_false_negatives_cleaned": 2,
+    "replaced_from_reserve": 69,
+    "robustness_false_negatives_cleaned": 1,
     "lora_triples_cleaned": {
       "train_fn_fixed": 63,
       "train_short_fixed": 52,
