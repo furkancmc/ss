@@ -76,8 +76,8 @@ Her eleman şu alanlara sahip olmalı:
 Kurallar:
 1. "ilgili mevzuat", "diğer kanun hükümleri" gibi tek bir kanuna veya maddeye işaret etmeyen genel ifadeler için KESİNLİKLE uydurma hedef verme -> resolution="GENERAL_NON_SPECIFIC", target_id=null, target_norm_id=null yap.
 2. "yukarıda belirtilen esaslar", "anılan Kanun", "söz konusu fıkra" gibi metin içinde açıkça belirli bir önceki fıkra/madde/kanuna gönderme yapıyorsa:
-   - Bizdeki 16 normdan biriyse target_id mutlaka verilen geçerli ID biçiminde olsun (ör. KANUN:5202:MADDE:11:FIKRA:1 veya KANUN:657:MADDE:48).
-   - Dış bir kanun/KHK ise resolution="EXTERNAL_STUB", target_norm_id="KANUN:2004" (veya KHK:375) yap.
+   - Bizdeki 16 normdan biriyse target_id mutlaka verilen kanonik ID biçiminde olsun: `MADDE`, `EK_MADDE`, `GECICI_MADDE`, `EK_GECICI_MADDE`, `FIKRA`, `BENT` (ör. `KANUN:5202:MADDE:11:FIKRA:1`, `KANUN:657:EK_MADDE:34:FIKRA:2`, `KANUN:5018:GECICI_MADDE:5`, `KANUN:657:MADDE:4:FIKRA:3:BENT:B`; `MADDE:EK:34` gibi şema dışı biçimler kullanma).
+   - Dış bir kanun/KHK ise resolution="EXTERNAL_STUB", target_id="KANUN:2004" (veya madde belliyse "KANUN:2004:MADDE:26") ve target_norm_id="KANUN:2004" (veya "KHK:375") alanlarının ikisini de doldur.
 3. atif_turu seçimi:
    - ISTISNA: hariç, uygulanmaz, saklı kalmak kaydıyla, muafiyet/istisna
    - YETKI: yönetmelik çıkarma, usul ve esas belirleme, görev/yetki devri
@@ -103,6 +103,14 @@ SADECE şu formatta geçerli bir JSON dizisi döndür:
 """
 
 
+def _normalize_target_id(tid: str) -> str:
+    """LLM'in sık yaptığı ID şema sapmalarını kanonik biçime çevirir."""
+    tid = re.sub(r":MADDE:(?:EK_GECICI_MADDE|EK_GECICI):", ":EK_GECICI_MADDE:", tid)
+    tid = re.sub(r":MADDE:(?:GECICI_MADDE|GECICI):", ":GECICI_MADDE:", tid)
+    tid = re.sub(r":MADDE:(?:EK_MADDE|EK):", ":EK_MADDE:", tid)
+    return tid
+
+
 def validate_llm_target(
     target_id: str | None,
     target_norm_id: str | None,
@@ -115,11 +123,16 @@ def validate_llm_target(
     Returns:
         (final_target_id, final_norm_id, final_status, is_stub, validated_ok)
     """
-    if resolution == "GENERAL_NON_SPECIFIC" or not target_id:
+    if resolution == "GENERAL_NON_SPECIFIC":
         return "GENERAL_NON_SPECIFIC", "GENERAL_NON_SPECIFIC", "GENERAL_NON_SPECIFIC", False, True
 
-    tid = target_id.strip().upper()
+    raw_tid = (target_id or "").strip().upper()
     tnid = (target_norm_id or "").strip().upper()
+    tid = raw_tid or tnid
+    if not tid:
+        return "UNRESOLVED", "UNRESOLVED", "UNRESOLVED", False, False
+
+    tid = _normalize_target_id(tid)
     if not tnid and ":" in tid:
         parts = tid.split(":")
         if len(parts) >= 2:
@@ -129,25 +142,27 @@ def validate_llm_target(
     if not re.fullmatch(r"(?:KANUN|KHK|CBK|ANAYASA|TUZUK):\d+", tnid):
         return "UNRESOLVED", "UNRESOLVED", "UNRESOLVED", False, False
 
+    # target_id ile target_norm_id aynı norma işaret etmeli
+    if tid != tnid and not tid.startswith(f"{tnid}:"):
+        return "UNRESOLVED", "UNRESOLVED", "UNRESOLVED", False, False
+
     if tnid in real_norms:
         vset = valid_nodes_by_norm.get(tnid, set())
         if tid in vset:
             return tid, tnid, "RESOLVED_LLM", False, True
-        # En yakın geçerli üst düğüme inmeyi dene (ör. FIKRA yoksa MADDE)
+        # En yakın geçerli madde/fıkra üst düğümüne inmeyi dene (ör. FIKRA yoksa MADDE; norm düzeyine inme!)
         parts = tid.split(":")
-        while len(parts) >= 4:
+        while len(parts) > 4:
             parts = parts[:-2]
             cand = ":".join(parts)
-            if cand in vset:
+            if cand != tnid and cand in vset:
                 return cand, tnid, "RESOLVED_LLM_PARENT", False, True
-        if tnid in vset:
-            return tnid, tnid, "RESOLVED_LLM_NORM", False, True
         return "UNRESOLVED", "UNRESOLVED", "UNRESOLVED", False, False
 
     # Dış stub norm -> formatı temizse kabul et
-    if re.match(r"^(?:KANUN|KHK|CBK|ANAYASA|TUZUK):\d+(?::[A-Z0-9_/]+)*$", tid):
+    if re.fullmatch(r"(?:KANUN|KHK|CBK|ANAYASA|TUZUK):\d+(?::[A-Z0-9_/]+)*", tid):
         return tid, tnid, "RESOLVED_STUB_LLM", True, True
-    return tnid, tnid, "RESOLVED_STUB_LLM", True, True
+    return "UNRESOLVED", "UNRESOLVED", "UNRESOLVED", False, False
 
 
 def chunk_list(items: list[Any], size: int) -> list[list[Any]]:
@@ -364,7 +379,7 @@ def main() -> None:
                 )
                 if not ok:
                     ablation["llm_hallucination_rejected"] += 1
-                    c["llm_rejected_proposal"] = r.get("target_id")
+                    c["llm_rejected_proposal"] = r.get("target_id") or r.get("target_norm_id")
                     ablation["ambiguous_still_unresolved"] += 1
                 else:
                     c["target_id"] = tid
