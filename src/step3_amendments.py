@@ -406,7 +406,7 @@ def resolve_footnote_target(
         if m["kaynak_sayfa"] <= page <= m["bitis_sayfa"]
     ]
     if len(page_maddes) == 1 and re.search(
-        r"\bbu\s+(?:madde|fıkra|bent|alt\s+bent|tanım)", tr_lower(fn["text"])
+        r"\bbu\s+(?:madde|fıkra|ben[td]|alt\s+ben[td]|tanım|hük[üm]|hükm|sınıf|cetvel)", tr_lower(fn["text"])
     ):
         return page_maddes[0], "single_madde_on_page"
 
@@ -528,6 +528,7 @@ def process_norm_amendments(
     # KANAL C: Yürürlüğe Giriş / Değişiklik Listesi Tabloları
     # ------------------------------------------------------------------
     table_events_count = 0
+    last_col0 = ""  # dikey birleştirilmiş hücre: alt satırlarda boş gelen değiştiren kanun üst satırdan miras alınır
     for tbl in step0_doc.get("tables", []):
         if not tbl.get("is_amendment_table"):
             continue
@@ -541,6 +542,10 @@ def process_norm_amendments(
             col0 = row[0].strip() if len(row) > 0 else ""
             col1 = row[1].strip() if len(row) > 1 else ""
             col2 = row[2].strip() if len(row) > 2 else ""
+            if col0:
+                last_col0 = col0
+            elif col1 or col2:
+                col0 = last_col0
 
             # Başlık tekrarı (çok sayfalı tablolarda yeni sayfada başlık tekrar eder)
             if "değiştiren kanun" in tr_lower(col0) or "yürürlüğe giriş" in tr_lower(col2):

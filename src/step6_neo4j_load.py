@@ -381,7 +381,7 @@ def build_graph_payload() -> dict[str, Any]:
                     "name": f"{short_norm_label(nid)} Kısım {k['no']}",
                     "norm_id": nid,
                     "no": k["no"],
-                    "baslik": k.get("baslik"),
+                    "baslik": clean_heading(k.get("baslik")),
                     "sira": k["sira"],
                     "kaynak_sayfa": k["kaynak_sayfa"],
                 }
@@ -396,7 +396,7 @@ def build_graph_payload() -> dict[str, Any]:
                     "name": f"{short_norm_label(nid)} Bölüm {b['no']}",
                     "norm_id": nid,
                     "no": b["no"],
-                    "baslik": b.get("baslik"),
+                    "baslik": clean_heading(b.get("baslik")),
                     "sira": b["sira"],
                     "kaynak_sayfa": b["kaynak_sayfa"],
                 }
@@ -405,7 +405,7 @@ def build_graph_payload() -> dict[str, Any]:
             edges["CONTAINS"].append({"src": b["parent_id"], "dst": b["id"]})
 
         for m in d2["maddes"]:
-            clean_m = clean_texts.get(m["id"], "") or m["metin"]
+            clean_m = clean_texts[m["id"]] if m["id"] in clean_texts else m["metin"]
             nodes["Madde"].append(
                 {
                     "id": m["id"],
@@ -425,7 +425,7 @@ def build_graph_payload() -> dict[str, Any]:
             edges["CONTAINS"].append({"src": m["parent_id"], "dst": m["id"]})
 
         for f in d2["fikras"]:
-            clean_f = clean_texts.get(f["id"], "") or f["metin"]
+            clean_f = clean_texts[f["id"]] if f["id"] in clean_texts else f["metin"]
             nodes["Fikra"].append(
                 {
                     "id": f["id"],
@@ -444,7 +444,7 @@ def build_graph_payload() -> dict[str, Any]:
             edges["CONTAINS"].append({"src": f["parent_id"], "dst": f["id"]})
 
         for bt in d2["bents"]:
-            clean_b = clean_texts.get(bt["id"], "") or bt["metin"]
+            clean_b = clean_texts[bt["id"]] if bt["id"] in clean_texts else bt["metin"]
             nodes["Bent"].append(
                 {
                     "id": bt["id"],
@@ -485,7 +485,7 @@ def build_graph_payload() -> dict[str, Any]:
                     "degistiren_madde": ev.get("degistiren_madde"),
                     "tarih": ev.get("tarih"),
                     "kaynak_sayfa": ev["kaynak_sayfa"],
-                    "raw_text": ev["raw_text"][:500],
+                    "raw_text": ev["raw_text"],
                 }
             )
             all_node_ids.add(deg_id)

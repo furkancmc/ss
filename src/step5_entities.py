@@ -436,7 +436,7 @@ def extract_statutory_concepts(
         tanim_madde_ids = {
             m["id"]
             for m in d2["maddes"]
-            if "tanım" in tr_lower(m.get("baslik") or "") and m["durum"] == "YURURLUKTE"
+            if re.search(r"tanım|deyim|terimler", tr_lower(m.get("baslik") or "")) and m["durum"] == "YURURLUKTE"
         }
         if not tanim_madde_ids:
             continue
@@ -459,10 +459,16 @@ def extract_statutory_concepts(
             txt = ct.get(node["id"], node["metin"]).strip()
             if not txt or tr_lower(txt).startswith(("bu kanun", "bu cumhurbaşkanlığı")):
                 continue
+            # '"Türk Hava Sahası" terimi: ...' gibi tırnaklı tanımlar: iki noktadan önceki kısımdaki tırnaklar atılır
+            head, sep, tail = txt.partition(":")
+            if sep and len(head) <= 100:
+                txt = re.sub(r"[\"“”„]+", "", head).strip() + ":" + tail
             m = def_pattern.match(txt)
             if not m:
                 continue
             raw_term = re.sub(r"\s*\([^)]*\)", "", m.group(1)).strip(" ,.-–")
+            raw_term = re.sub(r"[\"“”„]+", "", raw_term)
+            raw_term = re.sub(r"\s+(?:terimi|tabiri|deyimi|kavramı|ifadesi)$", "", raw_term).strip(" ,.-–")
             definition = m.group(2).strip()
             # Çok kısa/anlamsız veya uzun cümleleri ele
             if len(raw_term) < 3 or len(raw_term.split()) > 8:
