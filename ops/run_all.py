@@ -119,7 +119,14 @@ def dir_stats(p: Path) -> tuple[int, int]:
 # ───────────────────────── aşamalar ─────────────────────────
 def a1_backup(log: Path) -> None:
     """Neo4j'i durdur, neo4j_data klasörünü repo dışına kopyala, doğrula, yeniden başlat."""
-    src = ROOT_DIR / "neo4j_data"
+    # Gerçek veri klasörü kapsayıcının /data bağ noktasından okunur (repo içindeki neo4j_data kopyası canlı DB olmayabilir!)
+    mount = subprocess.run(
+        ["docker", "inspect", "-f", '{{range .Mounts}}{{if eq .Destination "/data"}}{{.Source}}{{end}}{{end}}',
+         "mevzuat_neo4j"], capture_output=True, text=True,
+    ).stdout.strip()
+    if not mount:
+        raise RuntimeError("Kapsayıcının /data bağ noktası bulunamadı; yedek alınamaz")
+    src = Path(mount).parent
     if NEO4J_BACKUP.exists() and dir_stats(NEO4J_BACKUP) == dir_stats(src):
         log.write_text("Yedek zaten var ve kaynakla eşit.\n", encoding="utf-8")
         return
@@ -190,6 +197,15 @@ def b1_d0(log: Path) -> None:
 
 def b2_d1(log: Path) -> None:
     py("ip2_dataset.src.d1_generate_qa", log=log, paths=["ip2_dataset/data"], label="d1")
+    # D1 tek tek görev hatalarını yutar; eksik görev varsa aşama "bitti" sayılmamalı
+    pools = json.loads((ROOT_DIR / "ip2_dataset" / "data" / "d0_pools.json").read_text(encoding="utf-8"))
+    done_path = ROOT_DIR / "ip2_dataset" / "data" / "d1_done_tasks.jsonl"
+    done = {json.loads(x)["task_id"] for x in done_path.read_text(encoding="utf-8").splitlines() if x.strip()}
+    missing = [t["task_id"] for t in pools["tasks"] if t["task_id"] not in done]
+    if read_cmd() == "stop":
+        raise StopRequested("Durdurma istendi")
+    if missing:
+        raise RuntimeError(f"D1: {len(missing)} görev üretilemedi (örnek: {missing[:3]}); aynı komutla yeniden denenir")
 
 
 def b3_d2(log: Path) -> None:
@@ -197,10 +213,12 @@ def b3_d2(log: Path) -> None:
 
 
 def b4_d3(log: Path) -> None:
+    wait_neo4j()
     py("ip2_dataset.src.d3_robustness", log=log, paths=["ip2_dataset/data"], label="d3")
 
 
 def b5_d5(log: Path) -> None:
+    wait_neo4j()
     for m in ("d5_layer1_deterministic", "d5_layer2_discriminative", "d5_layer3_4_clean_and_stats"):
         py(f"ip2_dataset.src.{m}", log=log, paths=["ip2_dataset/data"], label=m)
 

@@ -234,15 +234,20 @@ def main() -> None:
         is_abs = task["category"] == "abstention"
 
         try:
-            res = client.chat_json(
-                model=model,
-                system_prompt=sys_p,
-                user_prompt=user_p,
-                max_tokens=2048,
-                temperature=0.45,
-                thinking=False,
-                seed=2026,
+            call_kwargs = dict(
+                system_prompt=sys_p, user_prompt=user_p, max_tokens=2048,
+                temperature=0.45, thinking=False, seed=2026,
             )
+            try:
+                res = client.chat_json(model=model, max_attempts=4 if model == "glm-5.3" else 10, **call_kwargs)
+            except Exception as glm_err:  # noqa: BLE001
+                if model != "glm-5.3":
+                    raise
+                # glm-5.3 sunucuda dolu (503) ya da zaman aşımı: görev kaybolmasın, yedek modelle üretilir.
+                # Kayıtlara gerçekten üreten model yazılır (tezde model dağılımı doğru raporlanır).
+                print(f"  [D1 YEDEK MODEL] {tid}: glm-5.3 yanıt vermedi ({str(glm_err)[:60]}), deepseek-v4.1-flash ile üretiliyor", flush=True)
+                model = "deepseek-v4.1-flash"
+                res = client.chat_json(model=model, **call_kwargs)
             qlist = res.get("questions") or res.get("items") or []
             records: list[dict[str, Any]] = []
             for idx, q in enumerate(qlist, 1):

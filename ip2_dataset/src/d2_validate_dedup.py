@@ -45,8 +45,9 @@ SADECE şu kompakt JSON nesnesini döndür:
 {"r":[{"id":"Q_...","f":5,"n":5,"o":5,"v":"P"}]}"""
 
 TARGET_SPLIT_CAT: dict[str, dict[str, int]] = {
+    # Hedefli yeniden bölme (ops/resplit.py) sonrası: test 1000, val 500, train = kalan (üst sınır 4000).
     "train": {
-        "single_article": 800,
+        "single_article": 900,
         "definition": 400,
         "multi_hop": 1000,
         "law_regulation": 800,
@@ -54,20 +55,20 @@ TARGET_SPLIT_CAT: dict[str, dict[str, int]] = {
         "abstention": 600,
     },
     "val": {
-        "single_article": 100,
-        "definition": 50,
-        "multi_hop": 125,
-        "law_regulation": 100,
-        "authority_temporal": 50,
-        "abstention": 75,
+        "single_article": 166,
+        "definition": 4,
+        "multi_hop": 130,
+        "law_regulation": 20,
+        "authority_temporal": 80,
+        "abstention": 100,
     },
     "test": {
-        "single_article": 100,
-        "definition": 50,
-        "multi_hop": 125,
-        "law_regulation": 100,
-        "authority_temporal": 50,
-        "abstention": 75,
+        "single_article": 230,
+        "definition": 70,
+        "multi_hop": 300,
+        "law_regulation": 68,
+        "authority_temporal": 150,
+        "abstention": 180,
     },
 }
 
@@ -359,8 +360,8 @@ def main() -> None:
                 shortfalls[f"{sp}:{cat}"] = target_n - len(take)
 
     # Eğer herhangi bir hücrede ufak açık kaldıysa aynı split'in artan yüksek puanlılarından tamamla
-    if len(final_selected) < 5000:
-        for sp, cap in (("test", 500), ("val", 500), ("train", 4000)):
+    if len(final_selected) < 5500:
+        for sp, cap in (("test", 1000), ("val", 500), ("train", 4000)):
             cur = sum(1 for x in final_selected if x["split"] == sp)
             if cur < cap:
                 extras = [x for x in deduped if x["split"] == sp and x["id"] not in used_ids]

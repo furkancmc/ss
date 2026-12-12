@@ -61,7 +61,6 @@ OUT_OF_CORPUS_TOPICS: list[str] = [
     "2577 sayılı İdari Yargılama Usulü Kanunu yürütmenin durdurulması itiraz süreleri",
     "5746 sayılı Ar-Ge Faaliyetlerinin Desteklenmesi Kanunu gelir vergisi stopaj teşviki",
     "4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu teknokent yazılım kazanç istisnası",
-    "3065 sayılı Katma Değer Vergisi Kanunu ulusal güvenlik amaçlı teslimlerde KDV iadesi",
     "6331 sayılı İş Sağlığı ve Güvenliği Kanunu çok tehlikeli sınıfta uzman çalışma süreleri",
     "5846 sayılı Fikir ve Sanat Eserleri Kanunu yazılım telif hakkı koruma süresi",
     "6769 sayılı Sınai Mülkiyet Kanunu gizli patent başvuru ve tescil ücretleri",
@@ -345,7 +344,7 @@ def build_subgraph_pools(
                     RETURN a.id AS a_id, a.name AS a_name, a.norm_id AS a_norm, a.metin AS a_metin,
                            type(r) AS r1,
                            b.id AS b_id, b.name AS b_name, b.norm_id AS b_norm, b.metin AS b_metin
-                    LIMIT 1200
+                    LIMIT 20000
                     """
                 )
             ]
@@ -366,7 +365,7 @@ def build_subgraph_pools(
                            b.id AS b_id, b.name AS b_name, b.norm_id AS b_norm, b.metin AS b_metin,
                            type(r2) AS r2,
                            c.id AS c_id, c.name AS c_name, c.norm_id AS c_norm, c.metin AS c_metin
-                    LIMIT 400
+                    LIMIT 20000
                     """
                 )
             ]
@@ -399,7 +398,7 @@ def build_subgraph_pools(
                       )
                     RETURN DISTINCT y.id AS y_norm, y.ad AS y_ad, ym.id AS ym_id, ym.name AS ym_name, ym.metin AS ym_metin,
                            'IMPLEMENTS' AS rel, km.id AS km_id, km.name AS km_name, k.id AS k_norm, km.metin AS km_metin
-                    LIMIT 900
+                    LIMIT 20000
                     """
                 )
             ]
@@ -430,7 +429,7 @@ def build_subgraph_pools(
                            coalesce(m.baslik, '') AS baslik, left(coalesce(m.metin,''), 600) AS metin,
                            type(r) AS deg_edge, d.islem_turu AS islem, coalesce(d.degistiren_norm_id,'') AS deg_norm,
                            coalesce(d.tarih,'') AS tarih, d.raw_text AS deg_raw
-                    LIMIT 600
+                    LIMIT 5000
                     """
                 )
             ]
@@ -979,12 +978,64 @@ def build_incremental(tracker: StateTracker) -> dict[str, Any]:
     return pools_doc
 
 
+def patch_mulga_coverage() -> dict[str, int]:
+    """val/test authority_temporal hücreleri dolu olduğu için MULGA/IPTAL görevi girmemişti: aday varsa,
+    aynı sayıda sıradan görev çıkarılıp yerine konur (yeni görevler 9xxx numarasıyla, diğer kimlikler değişmez)."""
+    pools = json.loads(POOLS_PATH.read_text(encoding="utf-8"))
+    fresh = build_subgraph_pools(
+        type("T", (), {"set_phase": staticmethod(lambda *a, **k: None)})(),
+        frozen_split=pools["madde_split"], write=False, force=True,
+    )
+    pat = re.compile(r"Durumu: (MULGA|IPTAL)")
+
+    def is_mulga(t: dict[str, Any]) -> bool:
+        return bool(t["nodes"]) and bool(pat.search(t["nodes"][0].get("baslik", "")))
+
+    used = {n["id"] for t in pools["tasks"] for n in t["nodes"]}
+    rng = random.Random(777)
+    added: list[dict[str, Any]] = []
+    removed: list[dict[str, Any]] = []
+    for sp in ("val", "test"):
+        cands = [t for t in fresh["tasks"] if t["category"] == "authority_temporal" and t["split"] == sp
+                 and is_mulga(t) and not ({n["id"] for n in t["nodes"]} & used)]
+        have = [t for t in pools["tasks"] if t["category"] == "authority_temporal" and t["split"] == sp]
+        if any(is_mulga(t) for t in have):
+            continue  # yama daha önce uygulanmış
+        ordinary = [t for t in have if not is_mulga(t)]
+        rng.shuffle(cands)
+        rng.shuffle(ordinary)
+        k = min(len(cands), len(ordinary), 5)
+        for i in range(k):
+            new_t = {**cands[i], "task_id": f"T_AUTH_{sp[:2].upper()}_{9000 + len(added)}"}
+            added.append(new_t)
+            removed.append(ordinary[i])
+    drop_ids = {t["task_id"] for t in removed}
+    pools["tasks"] = [t for t in pools["tasks"] if t["task_id"] not in drop_ids] + added
+    s = pools["stats"]
+    s["total_tasks"] = len(pools["tasks"])
+    s["mulga_patch"] = {"added": len(added), "removed": len(removed)}
+    s["val_test_mulga_iptal_tasks"] = sum(1 for t in pools["tasks"] if t["split"] in ("val", "test") and is_mulga(t))
+    n_raw = _rewrite_jsonl_without(RAW_QA_PATH, drop_ids)
+    n_done = _rewrite_jsonl_without(DONE_TASKS_PATH, drop_ids)
+    dropped = json.loads(DROPPED_PATH.read_text(encoding="utf-8")) if DROPPED_PATH.exists() else []
+    dropped += [{"task_id": t["task_id"], "reason": "mulga_kapsami_icin_degisim", "category": t["category"],
+                 "split": t["split"]} for t in removed]
+    DROPPED_PATH.write_text(json.dumps(dropped, ensure_ascii=False, indent=2), encoding="utf-8")
+    POOLS_PATH.write_text(json.dumps(pools, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[D0 MÜLGA YAMASI] eklenen={len(added)} çıkarılan={len(removed)} ham={n_raw} done={n_done}", flush=True)
+    return {"added": len(added), "removed": len(removed)}
+
+
 def main() -> None:
     import argparse
 
     ap = argparse.ArgumentParser()
     ap.add_argument("--incremental", action="store_true", help="Sağlam görevleri koru, yalnız hatalıları değiştir")
+    ap.add_argument("--mulga-patch", action="store_true", help="val/test'e MULGA/IPTAL authority görevleri ekle")
     args = ap.parse_args()
+    if args.mulga_patch:
+        patch_mulga_coverage()
+        return
     tracker = StateTracker()
     client = MultiModelEvrenClient(tracker=tracker)
     if args.incremental:
