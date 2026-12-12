@@ -4,7 +4,10 @@ const pages = {
   questions: ["Soru seti", "Araştırma", "M4 5h7l1 2 1-2h7v14h-7l-1 2-1-2H4z M12 7v13"],
   robustness: ["Dayanıklılık seti", "Araştırma", "M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z M8 12l3 3 5-6"],
   models: ["Model ve maliyet", "İzleme", "M3 20h18 M5 16V9h3v7z M11 16V4h3v12z M17 16v-5h3v5z"],
-  operations: ["Akış ve kalite", "İzleme", "M2 12h5l3-8 4 16 3-8h5"]
+  operations: ["Akış ve kalite", "İzleme", "M2 12h5l3-8 4 16 3-8h5"],
+  query: ["Sorgu", "Deneyler", "M3 4h18v13H8l-5 4z M7 8h10 M7 12h6"],
+  evaluate: ["Değerlendirme", "Deneyler", "M5 3h14v18H5z M8 8l1 1 2-3 M13 8h3 M8 14l1 1 2-3 M13 14h3"],
+  compare: ["Yöntem karşılaştırma", "Deneyler", "M4 5h6v15H4z M14 5h6v15h-6z"]
 };
 export const esc = value => String(value ?? "").replace(/[&<>"']/g, s => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[s]));
 export const fmt = v => v == null ? "Henüz bağlanmadı" : typeof v === "number" ? v.toLocaleString("tr-TR",{maximumFractionDigits:6}) : esc(v);
@@ -95,6 +98,7 @@ export async function render() {
     if(page==="overview") html=await overview();
     else if(page==="graph") html=await (await import("./graph.js")).graph(params);
     else if(page==="models" || page==="operations") html=await (await import("./operations.js"))[page](params);
+    else if(["query","evaluate","compare"].includes(page)) html=await (await import("./lab.js")).lab(page);
     else html=await browse(page,params);
     if(serial===generation) content.innerHTML=html;
   } catch(err) {

@@ -23,3 +23,10 @@ Savunma sanayii ve kamu hukuku eksenindeki 16 mevzuat PDF'inden (15 Kanun + 1 Cu
 ## Mevzuat Atlası
 
 Proje kökünde sanal ortam etkin durumdayken `python -m ip2_dataset.src.dashboard_server --port 8766` komutunu çalıştırın. [Mevzuat Atlası](http://127.0.0.1:8766/tez) aynı sunucuda [soru izleme paneli](http://127.0.0.1:8766/) ve [akış paneli](http://127.0.0.1:8766/ops) ile birlikte açılır. Ayrı bir Git çalışma dizininden canlı veriyi izlemek için sunucuyu başlatmadan önce PowerShell'de `$env:MEVZUAT_DATA_ROOT` değişkenini canlı deponun tam yoluna ayarlayın. Graf özeti Adım 6 envanterinin anlık görüntüsüdür. Her kalite göstergesinin kaynak raporu ekranda belirtilir.
+
+### Ekranlar ve veri bağlantıları
+
+- **Araştırma** bölümünde soru ve dayanıklılık setleri dosyadan, graf gezgini Neo4j’den okunur. Soru ayrıntısındaki dayanak kimliği ilgili graf düğümüne gider. Neo4j bağlantısı için mevcut `NEO4J_URI`, `NEO4J_USER` ve `NEO4J_PASSWORD` değerleri sunucu ortamından veya veri kökündeki `.env` dosyasından okunur.
+- **İzleme** bölümünde model toplamları `pipeline_state.json` dosyasından, kredi tarifesi EVREN istemcisinden gelir. Aşama başına model sayaçları kaynakta bulunmadığı sürece bu döküm boş kalır. Akış kontrol düğmeleri seçili veri kökündeki `ops/control.json` dosyasını günceller.
+- **Deneyler** bölümünde sorgu, değerlendirme ve yöntem karşılaştırması için bağlantı noktaları bulunur. `ip2_dataset/src/rag_backend.py` içindeki `RagBackend` sözleşmesini uygulayan bir sağlayıcı `backend` değişkenine bağlandığında uygun yöntemler çalışır. Teslim edilen sağlayıcı bağlı yöntem bildirmez.
+- Değerlendirmede yalnızca test bölümü kullanılır. Alt düğümler madde kimliğine indirgenir. Yanıttan kaçınma ayrı değerlendirilir. Karşılaştırma aynı test seçimini her iki yönteme verir. Ölçüm kontrolleri için `python -m unittest discover -s ip2_dataset/tests` çalıştırılabilir.
