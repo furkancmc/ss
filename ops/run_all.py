@@ -278,6 +278,10 @@ def main() -> int:
         save_state(st)
         try:
             fn(log)
+            if sid in ("B1", "B2", "B3"):
+                from ops.question_changes import build as build_changes
+
+                build_changes()  # panelin "Soru Değişimi" sayfası için eski/yeni karşılaştırma kaydı
             if commit:
                 subject, body, paths = commit
                 sha = request_commit(subject, body, paths)

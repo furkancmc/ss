@@ -1,9 +1,9 @@
 """Adım D1 – Paralel Çoklu-Model Kayıpsız Soru–Cevap Üretimi (`~6.000` Ham Aday -> Net `5.000`).
 
 Özellikler:
-  - `glm-5.3` (2 worker, amiral: `multi_hop` + `law_regulation`) ve
-    `deepseek-v4.1-flash` (4 worker, dev: `single_article` + `definition` + `authority_temporal` + `abstention`)
-    eşzamanlı olarak ayrı iş parçacıklarında paralel çalışır (toplam 6 <= 8 hesap limiti!).
+  - Zorluğa göre model yönlendirmesi: `glm-5.3` (karmaşık: `multi_hop` + `law_regulation`),
+    `deepseek-v4.1-flash` (`definition` + `authority_temporal`), `gemma-4-31b` (`single_article`),
+    `qwen3.8-flash-next` (`abstention`); dört model tek 4-worker havuzda harmanlanır (hesap limiti 4).
   - Sabit geniş sistem istemi -> EVREN prefix caching (%3 kota ağırlığı, 50× ucuz girdi!).
   - `thinking: False` + `response_format={"type": "json_object"}` -> hızlı, temiz JSON.
   - Her paket bitince `d1_raw_qa.jsonl` ve `d1_done_tasks.jsonl` dosyalarına anında yazılır;
@@ -209,19 +209,19 @@ def main() -> None:
     progress = {"done_tasks": len(done_ids), "total_qs": existing_q_count, "failed": 0}
     t_start = time.time()
 
-    # 3 ayrı model havuzu (head-of-line blokajı 0, tam 8/8 hesap kapasitesi, 0 429!):
-    #   - deepseek-v4.1-flash (2w): multi_hop (375) + law_regulation yarısı (150) = 525
-    #   - gemma-4-31b (4w, fair_share yok!): single_article (300) + definition (150) + authority_temporal (150) + law_regulation yarısı (150) = 750
-    #   - qwen3.8-flash-next (2w): abstention (225)
+    # Zorluğa göre model yönlendirmesi (güçlü model karmaşık işe, küçükler basit işe; model başı <= 2 eşzamanlı):
+    #   - glm-5.3 (güçlü, ~10x pahalı): multi_hop + law_regulation (çok düğümlü, karmaşık akıl yürütme)
+    #   - deepseek-v4.1-flash: definition + authority_temporal (orta; kurum/yürürlük bağlamı)
+    #   - gemma-4-31b: single_article (tek madde, basit)
+    #   - qwen3.8-flash-next: abstention (kısa, bilgi-yetersiz soruları)
+    # Hesap toplam sınırı 4 eşzamanlı olduğu için 4 model tek 4-worker havuzda harmanlanır.
     def assign_fast_model(task: dict[str, Any]) -> str:
         cat = task["category"]
-        if cat == "multi_hop":
+        if cat in ("multi_hop", "law_regulation"):
+            return "glm-5.3"
+        if cat in ("definition", "authority_temporal"):
             return "deepseek-v4.1-flash"
-        if cat == "law_regulation":
-            # Çift/tek task no'ya göre 50/50 böl (ikisi de yüksek kaliteli!)
-            num = int(re.search(r"(\d+)$", task["task_id"]).group(1))
-            return "deepseek-v4.1-flash" if num % 2 == 0 else "gemma-4-31b"
-        if cat in ("single_article", "definition", "authority_temporal"):
+        if cat == "single_article":
             return "gemma-4-31b"
         return "qwen3.8-flash-next"
 
@@ -318,13 +318,15 @@ def main() -> None:
 
     # EVREN yoğunluk limiti toplam 4 eşzamanlı istek (model başı <= 2):
     # 3 modeli harmanlayıp tek 4-worker havuzda çalıştır -> 0 429, 0 tıkanma, 4/4 tam doluluk!
-    buckets_m: dict[str, list[dict[str, Any]]] = {"deepseek-v4.1-flash": [], "gemma-4-31b": [], "qwen3.8-flash-next": []}
+    buckets_m: dict[str, list[dict[str, Any]]] = {
+        "glm-5.3": [], "deepseek-v4.1-flash": [], "gemma-4-31b": [], "qwen3.8-flash-next": [],
+    }
     for t in pending:
         buckets_m[assign_fast_model(t)].append(t)
     interleaved: list[dict[str, Any]] = []
     max_len = max((len(v) for v in buckets_m.values()), default=0)
     for i in range(max_len):
-        for mname in ("gemma-4-31b", "deepseek-v4.1-flash", "qwen3.8-flash-next"):
+        for mname in ("glm-5.3", "gemma-4-31b", "deepseek-v4.1-flash", "qwen3.8-flash-next"):
             if i < len(buckets_m[mname]):
                 interleaved.append(buckets_m[mname][i])
 

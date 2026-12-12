@@ -184,8 +184,18 @@ def split_quotas(total: int) -> dict[str, int]:
     return {"train": train, "val": val, "test": test}
 
 
-def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
-    if POOLS_PATH.exists():
+def build_subgraph_pools(
+    tracker: StateTracker,
+    frozen_split: dict[str, str] | None = None,
+    write: bool = True,
+    force: bool = False,
+) -> dict[str, Any]:
+    """Alt-graf görev havuzlarını üretir.
+
+    frozen_split: verilirse madde bölünmesi aynen korunur (yeni maddeler hash ile atanır); böylece
+    zaten üretilmiş sağlam sorular yeni bölünmeyle çelişmez. write=False: dosyaya yazmaz (hedefli kip birleştirir).
+    """
+    if POOLS_PATH.exists() and not force and frozen_split is None:
         existing = json.loads(POOLS_PATH.read_text(encoding="utf-8"))
         if len(existing.get("tasks", [])) >= 1500:
             print(f"[D0] Mevcut d0_pools.json yüklendi ({len(existing['tasks'])} görev).", flush=True)
@@ -234,6 +244,14 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
                         madde_split[item["id"]] = "val"
                     else:
                         madde_split[item["id"]] = "train"
+
+            if frozen_split is not None:
+                # Dondurulmuş bölünme: eski atamalar aynen kalır, yalnız yeni maddeler (ör. 4749 m.14/A) hash ile atanır.
+                madde_split = dict(frozen_split)
+                for m in maddes:
+                    if m["id"] not in madde_split:
+                        h = zlib.crc32(m["id"].encode("utf-8")) % 100
+                        madde_split[m["id"]] = "test" if h < 10 else "val" if h < 20 else "train"
 
             # Mülga / iptal maddeler de aynı 80/10/10 bölünmeye girer (durum x katman tabakalı);
             # aksi halde authority_temporal'da MULGA/IPTAL'in tamamı sessizce train'e düşer.
@@ -672,6 +690,10 @@ def build_subgraph_pools(tracker: StateTracker) -> dict[str, Any]:
         },
         "tasks": tasks,
     }
+    pools_doc["_aux"] = {"corpus_norm_ids": sorted(corpus_norm_ids)}
+    if not write:
+        return pools_doc
+    pools_doc.pop("_aux")
     POOLS_PATH.write_text(json.dumps(pools_doc, ensure_ascii=False, indent=2), encoding="utf-8")
     print("[D0 HAVUZ ÖZETİ]", json.dumps(pools_doc["stats"], ensure_ascii=False, indent=2), flush=True)
     return pools_doc
@@ -771,12 +793,209 @@ def build_node_embeddings(tracker: StateTracker, client: MultiModelEvrenClient) 
     print(f"[D0 EMBED TAMAMLANDI] {mat.shape} -> {NODE_EMB_PATH.name}", flush=True)
 
 
+PRE_POOLS_PATH = DATA_DIR / "d0_pools.pre_incremental.json"
+DROPPED_PATH = DATA_DIR / "d0_dropped_tasks.json"
+RAW_QA_PATH = DATA_DIR / "d1_raw_qa.jsonl"
+DONE_TASKS_PATH = DATA_DIR / "d1_done_tasks.jsonl"
+
+
+def _madde_id(nid: str) -> str:
+    parts = nid.split(":")
+    if len(parts) >= 4 and parts[2] in ("MADDE", "EK_MADDE", "GECICI_MADDE", "EK_GECICI_MADDE", "MUKERRER_MADDE"):
+        return ":".join(parts[:4])
+    if len(parts) >= 6 and parts[2] == "ISLENEMEYEN":
+        return ":".join(parts[:6])
+    return nid
+
+
+def _rewrite_jsonl_without(path: Path, task_ids: set[str]) -> int:
+    """JSONL'den `task_id` kümesine ait satırları atar (orijinal git geçmişinde durur). Atılan satır sayısı döner."""
+    if not path.exists():
+        return 0
+    kept: list[str] = []
+    dropped = 0
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        if not ln.strip():
+            continue
+        if json.loads(ln).get("task_id") in task_ids:
+            dropped += 1
+        else:
+            kept.append(ln)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text("\n".join(kept) + ("\n" if kept else ""), encoding="utf-8")
+    tmp.replace(path)
+    return dropped
+
+
+def build_incremental(tracker: StateTracker) -> dict[str, Any]:
+    """Hedefli yenileme: sağlam görevleri korur, sızıntılı/hatalı olanları eler, yalnız boşlukları yeni görevle doldurur."""
+    if not PRE_POOLS_PATH.exists():
+        PRE_POOLS_PATH.write_text(POOLS_PATH.read_text(encoding="utf-8"), encoding="utf-8")
+    old = json.loads(PRE_POOLS_PATH.read_text(encoding="utf-8"))
+    tracker.set_phase("D0", "running", "Hedefli yenileme: dondurulmuş bölünmeyle yeni aday havuzu çıkarılıyor...", 10)
+    fresh = build_subgraph_pools(tracker, frozen_split=old["madde_split"], write=False, force=True)
+    split_map: dict[str, str] = fresh["madde_split"]
+    corpus_ids = set(fresh["_aux"]["corpus_norm_ids"])
+
+    # 1) Eski görevlerin düğümleri grafta hâlâ var mı?
+    all_ids = sorted({n["id"] for t in old["tasks"] for n in t["nodes"]})
+    driver = GraphDatabase.driver(
+        os.environ.get("NEO4J_URI", "bolt://localhost:7687"),
+        auth=(os.environ.get("NEO4J_USER", "neo4j"), os.environ["NEO4J_PASSWORD"]),
+    )
+    try:
+        with driver.session() as s:
+            present = {r["id"] for r in s.run("MATCH (n) WHERE n.id IN $ids RETURN n.id AS id", ids=all_ids)}
+    finally:
+        driver.close()
+
+    # 2) Eski OOC konuları: korpusla çakışan ve bölünmeler arası tekrar edenler
+    topic_pref = {"test": 0, "val": 1, "train": 2}
+    topic_splits: dict[str, set[str]] = {}
+    for t in old["tasks"]:
+        if t.get("abstention_subtype") == "out_of_corpus":
+            topic_splits.setdefault(t["topic_seed"], set()).add(t["split"])
+    topic_home = {tp: min(sp, key=lambda x: topic_pref[x]) for tp, sp in topic_splits.items()}
+
+    def topic_in_corpus(topic: str) -> bool:
+        return any(
+            f"{pref}:{num}" in corpus_ids
+            for num in re.findall(r"\b(\d{1,5})\s+sayılı", topic)
+            for pref in ("KANUN", "KHK", "CBK")
+        )
+
+    # 3) Görev bazlı karar
+    kept: list[dict[str, Any]] = []
+    dropped: list[dict[str, Any]] = []
+    for t in old["tasks"]:
+        reason = None
+        if t.get("abstention_subtype") == "out_of_corpus":
+            if topic_in_corpus(t["topic_seed"]):
+                reason = "konu_korpusta_var"
+            elif topic_home[t["topic_seed"]] != t["split"]:
+                reason = "konu_birden_fazla_bolunmede"
+        else:
+            if any(n["id"] not in present for n in t["nodes"]):
+                reason = "dayanak_dugum_kayip"
+            else:
+                core = {split_map[m] for m in (_madde_id(n["id"]) for n in t["nodes"]) if m in split_map}
+                if core and core != {t["split"]}:
+                    reason = "bolunme_uyumsuz_sizinti"
+        if reason:
+            dropped.append({"task_id": t["task_id"], "reason": reason, "category": t["category"], "split": t["split"]})
+        else:
+            kept.append(t)
+
+    # 4) Hücre bazında eksik (bölünme x kategori x alt tür)
+    def cell(t: dict[str, Any]) -> tuple[str, str, str]:
+        return (t["category"], t.get("abstention_subtype", ""), t["split"])
+
+    need: dict[tuple[str, str, str], int] = {}
+    for t in old["tasks"]:
+        need[cell(t)] = need.get(cell(t), 0) + 1
+    for t in kept:
+        need[cell(t)] -= 1
+
+    used_ids = {n["id"] for t in kept for n in t["nodes"]}
+    kept_topics = {t["topic_seed"] for t in kept if t.get("abstention_subtype") == "out_of_corpus"}
+    seq = max(int(re.search(r"(\d+)$", t["task_id"]).group(1)) for t in old["tasks"])
+    new_tasks: list[dict[str, Any]] = []
+    rng = random.Random(4242)
+
+    def new_id(cat: str, sp: str) -> str:
+        nonlocal seq
+        seq += 1
+        return f"T_{cat[:4].upper()}_{sp[:2].upper()}_{seq:04d}"
+
+    fresh_by_cell: dict[tuple[str, str, str], list[dict[str, Any]]] = {}
+    for t in fresh["tasks"]:
+        fresh_by_cell.setdefault(cell(t), []).append(t)
+
+    free_topics = [x for x in dict.fromkeys(OUT_OF_CORPUS_TOPICS) if x not in kept_topics and not topic_in_corpus(x)]
+    rng.shuffle(free_topics)
+    short: dict[str, int] = {}
+    for key, n_need in sorted(need.items()):
+        if n_need <= 0:
+            continue
+        cat, sub, sp = key
+        if sub == "out_of_corpus":
+            for _ in range(n_need):
+                if not free_topics:
+                    short[str(key)] = short.get(str(key), 0) + 1
+                    continue
+                topic = free_topics.pop()
+                new_tasks.append({
+                    "task_id": new_id(cat, sp), "category": cat, "abstention_subtype": "out_of_corpus", "split": sp,
+                    "model": "deepseek-v4.1-flash", "num_questions": 4, "hop_count": 0,
+                    "requires_regulation": False, "topic_seed": topic, "nodes": [],
+                })
+            continue
+        cands = [c for c in fresh_by_cell.get(key, []) if not ({n["id"] for n in c["nodes"]} & used_ids)]
+        rng.shuffle(cands)
+        if cat == "authority_temporal" and sp in ("val", "test"):
+            # val/test'te mülga/iptal kapsamı olsun (eski sette sıfırdı): bunlar öne alınır
+            cands.sort(key=lambda c: 0 if re.search(r"Durumu: (MULGA|IPTAL)", c["nodes"][0].get("baslik", "")) else 1)
+        for c in cands[:n_need]:
+            c = {**c, "task_id": new_id(cat, sp)}
+            used_ids |= {n["id"] for n in c["nodes"]}
+            new_tasks.append(c)
+        if len(cands) < n_need:
+            short[str(key)] = n_need - len(cands)
+            print(f"[D0 UYARI] {key}: {n_need} görev gerekli, aday havuzunda {len(cands)} var", flush=True)
+
+    tasks = kept + new_tasks
+    pools_doc = {
+        "seed": 2026,
+        "madde_split": split_map,
+        "stats": {
+            "total_tasks": len(tasks),
+            "kept": len(kept),
+            "dropped": len(dropped),
+            "new": len(new_tasks),
+            "unfilled_cells": short,
+            "dropped_by_reason": {r: sum(1 for d in dropped if d["reason"] == r) for r in {d["reason"] for d in dropped}},
+            "by_category": {c: sum(1 for t in tasks if t["category"] == c) for c in
+                            ["single_article", "definition", "multi_hop", "law_regulation", "authority_temporal", "abstention"]},
+            "by_split": {sp: sum(1 for t in tasks if t["split"] == sp) for sp in ("train", "val", "test")},
+            "val_test_mulga_iptal_tasks": sum(
+                1 for t in new_tasks if t["split"] in ("val", "test")
+                and re.search(r"Durumu: (MULGA|IPTAL)", (t["nodes"][0].get("baslik", "") if t["nodes"] else ""))
+            ),
+        },
+        "tasks": tasks,
+    }
+    drop_ids = {d["task_id"] for d in dropped}
+    # Soru değişimi panelinin "eski/yeni" karşılaştırması için ham soruların eski halini repo dışında sakla
+    snap = ROOT_DIR / "ops" / "backup"
+    snap.mkdir(parents=True, exist_ok=True)
+    if RAW_QA_PATH.exists() and not (snap / "d1_raw_qa.pre_incremental.jsonl").exists():
+        (snap / "d1_raw_qa.pre_incremental.jsonl").write_text(RAW_QA_PATH.read_text(encoding="utf-8"), encoding="utf-8")
+    n_raw = _rewrite_jsonl_without(RAW_QA_PATH, drop_ids)
+    n_done = _rewrite_jsonl_without(DONE_TASKS_PATH, drop_ids)
+    DROPPED_PATH.write_text(json.dumps(dropped, ensure_ascii=False, indent=2), encoding="utf-8")
+    POOLS_PATH.write_text(json.dumps(pools_doc, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("[D0 HEDEFLİ ÖZET]", json.dumps(pools_doc["stats"], ensure_ascii=False, indent=2), flush=True)
+    print(f"[D0] ham sorulardan atılan: {n_raw} satır, done kaydından atılan: {n_done} görev", flush=True)
+    return pools_doc
+
+
 def main() -> None:
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--incremental", action="store_true", help="Sağlam görevleri koru, yalnız hatalıları değiştir")
+    args = ap.parse_args()
     tracker = StateTracker()
     client = MultiModelEvrenClient(tracker=tracker)
-    build_subgraph_pools(tracker)
+    if args.incremental:
+        build_incremental(tracker)
+        # Graf yeniden yüklendiği için düğüm embeddingleri eskidi: yeniden üret (ucuz, yalnız embedding)
+        for p in (NODE_INDEX_PATH, NODE_EMB_PATH):
+            p.unlink(missing_ok=True)
+    else:
+        build_subgraph_pools(tracker)
     build_node_embeddings(tracker, client)
-    tracker.mark_phase_done("D0", "D0 tamamlandı: 1.500 sızıntısız görev paketi + Neo4j düğüm embeddingleri hazır.")
+    tracker.mark_phase_done("D0", "D0 tamamlandı: görev havuzları + Neo4j düğüm embeddingleri hazır.")
 
 
 if __name__ == "__main__":

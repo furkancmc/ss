@@ -43,3 +43,4 @@ ops/next_commit.json
 ops/next_commit_message.txt
 ops/*.log
 ops/run_state.json
+ops/backup/

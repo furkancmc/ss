@@ -24,6 +24,8 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
+from ops.control import write_cmd
+
 ROOT_DIR = Path(__file__).resolve().parent.parent.parent
 DATA_DIR = ROOT_DIR / "ip2_dataset" / "data"
 STATE_PATH = DATA_DIR / "pipeline_state.json"
@@ -193,6 +195,7 @@ HTML_PAGE = """<!DOCTYPE html>
 </style>
 </head>
 <body>
+<div style="padding:6px 14px;background:#161b22;font-size:13px"><a href="/ops" style="color:#58a6ff">▶ Akış paneli: aşamalar, duraklat/durdur, model kullanımı, soru değişimi</a></div>
 <div class="wrap">
   <header>
     <h1>⚡ İP2 Canlı Veri Seti Üretim & Doğrulama Paneli <span id="phaseBadge" class="pill">Yükleniyor...</span></h1>
@@ -360,6 +363,92 @@ setInterval(() => { if(autoOn) refresh(); }, 2500);
 """
 
 
+OPS_DIR = ROOT_DIR / "ops"
+
+
+def build_ops_payload() -> dict[str, Any]:
+    """Akış (ops/run_state.json), kontrol komutu, model sayaçları ve aktif aşama log kuyruğu."""
+    def _load(p: Path, default: Any) -> Any:
+        try:
+            return json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return default
+
+    run = _load(OPS_DIR / "run_state.json", {"stages": {}, "current": None, "message": "Akış henüz başlamadı"})
+    ctrl = _load(OPS_DIR / "control.json", {"cmd": "run"})
+    st = _load(STATE_PATH, {})
+    tail: list[str] = []
+    cur = run.get("current")
+    if cur:
+        try:
+            tail = (OPS_DIR / f"{cur}.log").read_text(encoding="utf-8", errors="replace").splitlines()[-14:]
+        except OSError:
+            tail = []
+    return {
+        "run": run, "control": ctrl.get("cmd", "run"), "tail": tail,
+        "models": st.get("models", {}), "metrics": st.get("metrics", {}),
+        "phase": st.get("current_phase"), "message": st.get("message"),
+    }
+
+
+def build_changes_payload(status: str, category: str, split: str, search: str, limit: int) -> dict[str, Any]:
+    rows = read_jsonl_safe(OPS_DIR / "question_changes.jsonl")
+    counts = Counter(r["status"] for r in rows)
+    reasons = Counter(r["reason"] for r in rows if r["status"] == "elenen")
+    sel = [
+        r for r in rows
+        if (not status or r["status"] == status) and (not category or r["category"] == category)
+        and (not split or r["split"] == split)
+        and (not search or search.lower() in (r["question"] + " " + r["id"]).lower())
+    ]
+    return {"counts": dict(counts), "reasons": dict(reasons), "total": len(sel), "items": sel[:limit]}
+
+
+OPS_PAGE = """<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>İP1 + İP2 Akış Paneli</title>
+<style>
+body{font-family:system-ui,Segoe UI,sans-serif;background:#0f1419;color:#e6edf3;margin:0;padding:18px}
+a{color:#58a6ff}h1{font-size:20px;margin:0 0 4px}.muted{color:#8b949e;font-size:13px}
+.row{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0}.card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px;flex:1;min-width:300px}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 8px;border-bottom:1px solid #21262d;text-align:left;vertical-align:top}
+.s-done{color:#3fb950}.s-running{color:#d29922}.s-failed{color:#f85149}.s-stopped{color:#8b949e}
+button{background:#238636;color:#fff;border:0;border-radius:6px;padding:7px 14px;cursor:pointer;margin-right:6px;font-size:14px}
+button.warn{background:#9e6a03}button.stop{background:#da3633}
+pre{background:#010409;padding:8px;border-radius:6px;font-size:12px;overflow:auto;max-height:230px;white-space:pre-wrap}
+select,input{background:#0d1117;color:#e6edf3;border:1px solid #30363d;border-radius:6px;padding:5px}
+.tag{padding:1px 7px;border-radius:10px;font-size:12px}.t-korunan{background:#12261e;color:#3fb950}.t-elenen{background:#3d1d20;color:#f85149}.t-yeni{background:#102a43;color:#58a6ff}
+</style></head><body>
+<h1>İP1 + İP2 Akış Paneli</h1>
+<div class="muted"><a href="/">Soru paneli</a> · <span id="msg"></span> · son yenileme <span id="ts"></span></div>
+<div class="row"><div class="card"><b>Kontrol</b> <span id="ctrl" class="muted"></span><br><br>
+<button onclick="ctl('pause')" class="warn">⏸ Duraklat</button><button onclick="ctl('run')">▶ Devam</button><button onclick="ctl('stop')" class="stop">⏹ Durdur</button>
+<p class="muted">Duraklat: çağrılar bekler, veri kaybolmaz. Durdur: temiz çıkış; aynı komutla kaldığı yerden devam edilir.</p></div>
+<div class="card"><b>Model kullanımı</b><table id="models"></table></div></div>
+<div class="row"><div class="card"><b>Aşamalar</b><table id="stages"></table></div>
+<div class="card"><b>Aktif aşama günlüğü</b><pre id="tail"></pre></div></div>
+<div class="card"><b>Soru değişimi</b> <span id="counts" class="muted"></span><br><br>
+<select id="f_status" onchange="loadCh()"><option value="">tümü</option><option>korunan</option><option>elenen</option><option>yeni</option></select>
+<select id="f_cat" onchange="loadCh()"><option value="">kategori</option><option>single_article</option><option>definition</option><option>multi_hop</option><option>law_regulation</option><option>authority_temporal</option><option>abstention</option></select>
+<select id="f_split" onchange="loadCh()"><option value="">bölünme</option><option>train</option><option>val</option><option>test</option></select>
+<input id="f_q" placeholder="ara..." oninput="loadCh()"> <span id="reasons" class="muted"></span>
+<table id="ch" style="margin-top:10px"></table></div>
+<script>
+const esc=s=>String(s??"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+async function ctl(cmd){await fetch("/api/control",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({cmd})});load();}
+async function load(){const d=await (await fetch("/api/ops")).json();
+ document.getElementById("msg").textContent=d.run.message||"";document.getElementById("ts").textContent=new Date().toLocaleTimeString();
+ document.getElementById("ctrl").textContent="durum: "+d.control;
+ const st=d.run.stages||{};document.getElementById("stages").innerHTML="<tr><th>Aşama</th><th>Durum</th><th>Commit</th></tr>"+Object.entries(st).map(([k,v])=>`<tr><td>${k} ${esc(v.title)}</td><td class="s-${v.status}">${v.status}${v.error?"<br>"+esc(v.error):""}</td><td>${esc(v.commit||"")}</td></tr>`).join("");
+ document.getElementById("tail").textContent=(d.tail||[]).join("\\n");
+ const m=d.models||{};document.getElementById("models").innerHTML="<tr><th>Model</th><th>Çağrı</th><th>Token</th><th>Kredi</th></tr>"+Object.entries(m).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${v.calls}</td><td>${v.total_tokens}</td><td>${v.credits}</td></tr>`).join("")+`<tr><td><b>Toplam</b></td><td>${d.metrics.calls||0}</td><td>${d.metrics.total_tokens||0}</td><td>${d.metrics.credits||0}</td></tr>`;}
+async function loadCh(){const q=new URLSearchParams({status:f_status.value,category:f_cat.value,split:f_split.value,search:f_q.value,limit:60});
+ const d=await (await fetch("/api/changes?"+q)).json();
+ document.getElementById("counts").textContent=Object.entries(d.counts).map(([k,v])=>k+": "+v).join(" · ");
+ document.getElementById("reasons").textContent=Object.entries(d.reasons).map(([k,v])=>k+": "+v).join(" · ");
+ document.getElementById("ch").innerHTML="<tr><th>Durum</th><th>Kategori/Bölünme</th><th>Soru</th><th>Model</th><th>Son sette</th></tr>"+d.items.map(r=>`<tr><td><span class="tag t-${r.status}">${r.status}</span>${r.reason?"<br><span class=muted>"+esc(r.reason)+"</span>":""}</td><td>${esc(r.category)}<br><span class="muted">${esc(r.split)}</span></td><td>${esc(r.question)}</td><td>${esc(r.model)}</td><td>${r.in_final?"✓":""}</td></tr>`).join("");}
+load();loadCh();setInterval(load,3000);setInterval(loadCh,15000);
+</script></body></html>"""
+
+
 class DashboardHandler(BaseHTTPRequestHandler):
     def log_message(self, format: str, *args: Any) -> None:
         return  # Konsolu HTTP loglarıyla kirletme
@@ -382,6 +471,26 @@ class DashboardHandler(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(raw)
             return
+        if parsed.path == "/ops":
+            raw = OPS_PAGE.encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(raw)))
+            self.end_headers()
+            self.wfile.write(raw)
+            return
+        if parsed.path == "/api/ops":
+            self._send_json(build_ops_payload())
+            return
+        if parsed.path == "/api/changes":
+            qs = parse_qs(parsed.query)
+            self._send_json(
+                build_changes_payload(
+                    qs.get("status", [""])[0], qs.get("category", [""])[0], qs.get("split", [""])[0],
+                    qs.get("search", [""])[0], int(qs.get("limit", ["60"])[0]),
+                )
+            )
+            return
         if parsed.path == "/api/status":
             qs = parse_qs(parsed.query)
             payload = build_status_payload(
@@ -397,6 +506,16 @@ class DashboardHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         parsed = urlparse(self.path)
+        if parsed.path == "/api/control":
+            length = int(self.headers.get("Content-Length", "0"))
+            body = json.loads(self.rfile.read(length).decode("utf-8"))
+            cmd = body.get("cmd")
+            if cmd not in ("run", "pause", "stop"):
+                self._send_json({"ok": False, "error": "geçersiz komut"}, 400)
+                return
+            write_cmd(cmd)
+            self._send_json({"ok": True, "cmd": cmd})
+            return
         if parsed.path == "/api/review":
             length = int(self.headers.get("Content-Length", "0"))
             body = json.loads(self.rfile.read(length).decode("utf-8"))

@@ -102,6 +102,18 @@ class StateTracker:
             self.state["updated_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
             self._flush()
 
+    def add_model_metrics(self, model: str, tokens: int, cached: int, credits: float) -> None:
+        """Model bazlı kümülatif sayaç (panel ve tezdeki "hangi model nerede" tablosu için)."""
+        with self._lock:
+            m = self.state.setdefault("models", {}).setdefault(
+                model, {"calls": 0, "total_tokens": 0, "cached_tokens": 0, "credits": 0.0}
+            )
+            m["calls"] += 1
+            m["total_tokens"] += tokens
+            m["cached_tokens"] += cached
+            m["credits"] = round(m["credits"] + credits, 6)
+            self._flush()
+
     def add_metrics(self, calls: int = 0, total_tokens: int = 0, cached_tokens: int = 0, credits: float = 0.0, retries: int = 0) -> None:
         with self._lock:
             m = self.state["metrics"]
@@ -180,6 +192,7 @@ class MultiModelEvrenClient:
             st["credits"] = round(st["credits"] + credits, 6)
         if self.tracker:
             self.tracker.add_metrics(calls=1, total_tokens=tot, cached_tokens=cached, credits=credits)
+            self.tracker.add_model_metrics(model, tot, cached, credits)
 
     def chat_json(
         self,
