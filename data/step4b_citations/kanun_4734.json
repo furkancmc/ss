@@ -1032,7 +1032,7 @@
       "method": "ambiguous_needs_llm",
       "kaynak_sayfa": 38,
       "raw_match": "yukarıda belirtilen esaslara",
-      "context_sentence": "Görevden alma nedeniyle veya süresi dolmadan herhangi bir sebeple boşalan Kurul üyeliklerine bir ay içerisinde yukarıda belirtilen esaslara göre yeniden atama yapılır.4344",
+      "context_sentence": "Görevden alma nedeniyle veya süresi dolmadan herhangi bir sebeple boşalan Kurul üyeliklerine bir ay içerisinde yukarıda belirtilen esaslara göre yeniden atama yapılır",
       "rule_atif_turu": "YOLLAMA",
       "llm_updated": true,
       "llm_gerekce": "Aynı maddenin önceki fıkralarındaki atama esaslarına gönderme yapıyor."
