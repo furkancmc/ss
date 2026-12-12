@@ -1,26 +1,30 @@
 {
-  "raw_total": 5992,
-  "dual_consensus_pass_raw": 4857,
-  "after_dedup_total": 5329,
-  "final_selected_total": 5000,
-  "final_dual_consensus_pct": 90.92,
+  "raw_total": 5327,
+  "dual_consensus_pass_raw": 4365,
+  "after_dedup_total": 4808,
+  "final_selected_total": 4702,
+  "final_dual_consensus_pct": 88.79,
   "final_by_split": {
-    "test": 500,
-    "val": 500,
+    "test": 355,
+    "val": 347,
     "train": 4000
   },
   "final_by_category": {
-    "single_article": 1015,
-    "definition": 500,
-    "multi_hop": 1249,
-    "law_regulation": 999,
-    "authority_temporal": 487,
-    "abstention": 750
+    "single_article": 1098,
+    "definition": 407,
+    "multi_hop": 1095,
+    "law_regulation": 823,
+    "authority_temporal": 513,
+    "abstention": 766
   },
-  "final_abstain_count": 750,
+  "final_abstain_count": 766,
   "shortfalls": {
-    "val:multi_hop": 1,
-    "val:law_regulation": 1,
-    "train:authority_temporal": 13
+    "test:multi_hop": 102,
+    "test:law_regulation": 78,
+    "val:definition": 50,
+    "val:multi_hop": 53,
+    "val:law_regulation": 80,
+    "train:definition": 48,
+    "train:law_regulation": 19
   }
 }
