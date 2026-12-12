@@ -15,16 +15,16 @@
     "REFINE_AND_ANSWER": 125,
     "ABSTAIN": 62
   },
-  "ip4_lora_train_total": 12000,
+  "ip4_lora_train_total": 9918,
   "ip4_lora_train_by_label": {
-    "DOGRU": 3400,
-    "BELIRSIZ": 3400,
-    "YANLIS": 5200
+    "DOGRU": 2772,
+    "BELIRSIZ": 2772,
+    "YANLIS": 4374
   },
-  "ip4_lora_val_total": 1041,
+  "ip4_lora_val_total": 1485,
   "ip4_lora_val_by_label": {
-    "DOGRU": 267,
-    "BELIRSIZ": 267,
-    "YANLIS": 507
+    "DOGRU": 395,
+    "BELIRSIZ": 395,
+    "YANLIS": 695
   }
 }
