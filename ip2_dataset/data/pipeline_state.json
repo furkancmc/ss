@@ -10,23 +10,23 @@
     "D5_L4"
   ],
   "metrics": {
-    "calls": 4279,
-    "total_tokens": 15247744,
+    "calls": 4441,
+    "total_tokens": 15948633,
     "cached_tokens": 1545024,
-    "credits": 12.539542,
-    "retries": 744
+    "credits": 14.79185,
+    "retries": 782
   },
   "current_phase": "D2",
-  "status": "running",
-  "message": "D2 Çift-Aile Doğrulama (Gemma+Qwen): 480/956 puanlama",
-  "progress_pct": 42.7,
-  "updated_at": "2026-12-12 22:06:54",
+  "status": "done",
+  "message": "D2 tamamlandı: 4734 doğrulanmış soru (% 99.73 çift-aile uzlaşı) -> dataset_qa_5000.jsonl",
+  "progress_pct": 100.0,
+  "updated_at": "2026-12-12 22:28:01",
   "models": {
     "qwen3-embedding-8b": {
-      "calls": 603,
-      "total_tokens": 2571684,
+      "calls": 683,
+      "total_tokens": 2876062,
       "cached_tokens": 0,
-      "credits": 0.09515
+      "credits": 0.106409
     },
     "qwen3.8-flash-next": {
       "calls": 135,
@@ -47,10 +47,10 @@
       "credits": 0.103628
     },
     "glm-5.3": {
-      "calls": 141,
-      "total_tokens": 529667,
+      "calls": 223,
+      "total_tokens": 926178,
       "cached_tokens": 21504,
-      "credits": 3.430851
+      "credits": 5.6719
     }
   }
 }

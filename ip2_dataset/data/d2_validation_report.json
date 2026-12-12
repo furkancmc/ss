@@ -1,35 +1,48 @@
 {
   "raw_total": 5327,
   "dual_consensus_pass_raw": 4365,
-  "after_dedup_total": 4807,
-  "final_selected_total": 4801,
-  "final_dual_consensus_pct": 87.38,
+  "after_dedup_total": 4734,
+  "final_selected_total": 4734,
+  "final_dual_consensus_pct": 99.73,
+  "consensus_modes_all_candidates": {
+    "dual": 4365,
+    "rejected_by_majority": 352,
+    "tiebreak_glm": 593,
+    "unresolved": 17
+  },
+  "final_consensus_modes": {
+    "dual": 4194,
+    "tiebreak_glm": 527,
+    "unresolved": 13
+  },
   "final_by_split": {
-    "test": 1000,
-    "val": 495,
-    "train": 3306
+    "test": 990,
+    "val": 476,
+    "train": 3268
   },
   "final_by_category": {
-    "single_article": 1124,
+    "single_article": 1118,
     "definition": 407,
-    "multi_hop": 1116,
-    "law_regulation": 822,
-    "authority_temporal": 514,
-    "abstention": 818
+    "multi_hop": 1112,
+    "law_regulation": 818,
+    "authority_temporal": 497,
+    "abstention": 782
   },
-  "final_abstain_count": 818,
+  "final_abstain_count": 782,
   "shortfalls": {
     "test:definition": 10,
-    "test:multi_hop": 6,
+    "test:multi_hop": 9,
     "test:law_regulation": 2,
-    "test:authority_temporal": 1,
+    "test:authority_temporal": 5,
     "val:definition": 4,
-    "val:multi_hop": 14,
-    "train:single_article": 199,
+    "val:multi_hop": 15,
+    "val:authority_temporal": 3,
+    "val:abstention": 11,
+    "train:single_article": 203,
     "train:definition": 53,
     "train:multi_hop": 294,
-    "train:law_regulation": 64,
-    "train:authority_temporal": 118,
-    "train:abstention": 66
+    "train:law_regulation": 68,
+    "train:authority_temporal": 125,
+    "train:abstention": 89
   }
 }
