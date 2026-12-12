@@ -114,10 +114,60 @@ MULTI_NORM_RE = re.compile(
 EXT_NORM_RE = re.compile(
     r"(?:(?:\d{1,2}[./]\d{1,2}[./]\d{4})\s+tarih(?:li)?\s+ve\s+)?"
     r"\b(\d{1,4})\s+(?:sayılı|numaralı)\s+"
-    r"(?:(?:[A-ZÇĞİÖŞÜa-zçğıöşüâîû0-9,/\-]+\s+){0,14}?)"
+    r"(?:(?:[A-ZÇĞİÖŞÜa-zçğıöşüâîû0-9,/;'’\-]+\s+){0,30}?)"
     r"(Cumhurbaşkanlığı\s+Kararname\w*|Kanun\s+Hükmünde\s+Kararname\w*|KHK(?:'\w+|’\w+)?|Kanun\w*)",
     re.IGNORECASE,
 )
+# Başlığın gerçek türünü belirleyen kapanış: "... Değişiklik Yapılması Hakkında Kanun Hükmünde Kararname"
+# EXT_NORM_RE ilk anahtar sözcükte durduğu için ("Bazı Kanun ve KHK'lerde ...") türü yanlış çıkarabilir.
+EXT_TITLE_TAIL_RE = re.compile(
+    r"\b(?:Hakkında|Dair)\s+(Cumhurbaşkanlığı\s+Kararname\w*|Kanun\s+Hükmünde\s+Kararname\w*|KHK(?:'\w+|’\w+)?|Kanun\w*)",
+    re.IGNORECASE,
+)
+# Madde atfının hemen öncesinde anılan, tanınmayan (numarasız) ve ADI GEÇEN dış mevzuat:
+# büyük harfle başlayan özel ad + kanun sözcüğü ("Toprak ve Tarım Reformu Kanununun", "Şikago Sözleşmesi").
+# Büyük/küçük harfe duyarlı: kanunun kendi metnindeki çıplak "Kanunun 13 üncü maddesi" iç atıftır.
+NAMED_EXT_LAW_BEFORE_RE = re.compile(
+    r"\b[A-ZÇĞİÖŞÜ][\wçğıöşüâîû'’]*\s+"
+    r"(?:Kanun\w*|Kararname\w*|Sözleşme\w*|Antlaşma\w*|Yönetmelik\w*|Tüzük\w*)\s*,?\s*$"
+)
+# "Aynı kanunun 4 üncü maddesi": önceki cümleye gönderen, bu cümlede çözümlenemeyen zamir
+SAME_LAW_BEFORE_RE = re.compile(
+    r"\baynı\s+(?:Kanun\w*|Kararname\w*|KHK\w*|Yönetmelik\w*|Tüzük\w*|Sözleşme\w*)\s*,?\s*$",
+    re.IGNORECASE,
+)
+# Önceki dış norma işaret eden zamir ifadeleri ("anılan Kanunun 26 ncı maddesi")
+ANAPHORA_BEFORE_RE = re.compile(
+    r"\b(?:anılan|adı\s+geçen|söz\s+konusu|mezkur)\s+"
+    r"(?:Kanun\w*|Kararname\w*|KHK\w*|Yönetmelik\w*|Tüzük\w*|Sözleşme\w*)\s*,?\s*$",
+    re.IGNORECASE,
+)
+# Dış norm anılması ile madde atfı arasında bağı koparan yan cümle / kapsam işaretleri
+CLAUSE_BREAK_RE = re.compile(
+    r"kapsam(?:ında\w*|ına)|uyarınca|çerçevesinde|gereğince|hükümlerine\s+göre|"
+    r"\bolmak\s+üzere\b|\bolup\b|;",
+    re.IGNORECASE,
+)
+SELF_LAW_BEFORE_RE = re.compile(
+    r"\bbu\s+(?:Kanun\w*|Kanun\s+Hükmünde\s+Kararname\w*|Kararname\w*|Cumhurbaşkanlığı\s+Kararname\w*"
+    r"|Yönetmelik\w*|Sözleşme\w*|Tüzük\w*)\s*,?\s*$",
+    re.IGNORECASE,
+)
+
+
+def refine_ext_norm_type(sent: str, m: "re.Match[str]") -> tuple[str, int]:
+    """EXT_NORM_RE eşleşmesinin norm türünü başlık kapanışına ("... Hakkında Kanun/KHK") göre düzeltir.
+
+    Başka bir "sayılı" ifadesine kadar uzanan başlıkta kapanış sözcüğü bulunursa onu (ve bitiş konumunu) döndürür.
+    """
+    window = sent[m.start(2) : m.start(2) + 220]
+    nxt = re.search(r"\bsayılı\b", window, re.IGNORECASE)
+    if nxt:
+        window = window[: nxt.start()]
+    tm = EXT_TITLE_TAIL_RE.search(window)
+    if tm:
+        return tm.group(1), m.start(2) + tm.end(1)
+    return m.group(2), m.end()
 
 # 3. Aralık madde: "48 inci ila 52 nci maddeleri"
 RANGE_MADDE_RE = re.compile(
@@ -508,10 +558,11 @@ def extract_citations_for_norm(
                 if span_overlaps_any(m.start(), m.end(), occupied_norm_spans):
                     continue
                 no_g = m.group(1)
-                tur = norm_type_from_word(m.group(2))
+                type_word, m_end = refine_ext_norm_type(sent, m)
+                tur = norm_type_from_word(type_word)
                 nid = f"{tur}:{no_g}"
-                norm_mentions.append((m.start(), m.end(), nid, tur, no_g, m.group(0)))
-                occupied_norm_spans.append((m.start(), m.end()))
+                norm_mentions.append((m.start(), m_end, nid, tur, no_g, sent[m.start() : m_end]))
+                occupied_norm_spans.append((m.start(), m_end))
 
             # A3) Numarasız kanun adı aliasları ("Türk Ceza Kanunu", "Anayasa"...)
             for nid, tur, no_g, pat in alias_patterns:
@@ -528,8 +579,17 @@ def extract_citations_for_norm(
             # Yardımcı: cümlede pozisyon `pos` öncesindeki en yakın norm bağlamını bul
             norm_mentions.sort(key=lambda x: x[0])
 
+            # (başlangıç, bitiş, norm_mentions indeksi): bir dış norma bağlanmış madde atıfları
+            bound_article_spans: list[tuple[int, int, int]] = []
+
             def active_norm_at(pos: int) -> tuple[str, int | None]:
-                """Pozisyon öncesinde en son anılan norm_id ve onun norm_mentions indeksini döndürür."""
+                """Pozisyon öncesinde en son anılan norm_id ve onun norm_mentions indeksini döndürür.
+
+                Bir dış norm yalnızca (a) maddeye bitişik anıldıysa ("... sayılı Kanunun 5 inci maddesi") veya
+                (b) aynı norma bağlı bir önceki madde atfından sonra kısa aralıkla zincirleniyorsa ("... 21 inci
+                maddesinin (b) bendi ile 22 nci maddesi") geçerlidir. Cümlenin başında anılıp araya yan cümle
+                girdikten sonra gelen iç madde atıfları dış norma kaçırılmaz.
+                """
                 last_self = max((e for s, e in self_resets if s < pos), default=-1)
                 best_idx = None
                 best_end = -1
@@ -538,8 +598,48 @@ def extract_citations_for_norm(
                         best_end = e
                         best_idx = idx
                 if best_idx is not None and best_end > last_self:
-                    return norm_mentions[best_idx][2], best_idx
+                    gap = sent[best_end:pos]
+                    adjacent = len(gap) <= 15
+                    chained = any(
+                        bi == best_idx and be <= pos and pos - be <= 60 for _bs, be, bi in bound_article_spans
+                    )
+                    # "anılan Kanunun 26 ncı maddesi": zamir ifadesi önceki dış norma işaret eder
+                    anaphora = ANAPHORA_BEFORE_RE.search(sent[max(0, pos - 40) : pos]) is not None
+                    # Yalnızca arada açık bir yan cümle/kapsam işareti varsa bağı kopar
+                    clause_break = CLAUSE_BREAK_RE.search(gap) is not None or len(gap) > 160
+                    if adjacent or chained or anaphora or not clause_break:
+                        return norm_mentions[best_idx][2], best_idx
                 return source_norm_id, None
+
+            def unrecognized_external_before(pos: int) -> bool:
+                """Madde atfının hemen öncesinde tanınmayan bir dış mevzuat adı ("... Reformu Kanununun") var mı?"""
+                pre = sent[max(0, pos - 80) : pos]
+                if SELF_LAW_BEFORE_RE.search(pre):
+                    return False
+                return bool(
+                    NAMED_EXT_LAW_BEFORE_RE.search(pre)
+                    or SAME_LAW_BEFORE_RE.search(pre)
+                    or ANAPHORA_BEFORE_RE.search(pre)
+                )
+
+            def emit_unresolved_external(s_pos: int, e_pos: int, raw_txt: str) -> None:
+                """Adı geçen ama numarasız/tanınmayan dış mevzuat maddesi: yanlış iç hedef yerine LLM kuyruğuna."""
+                at_tur, e_type = classify_citation_type(sent, s_pos, e_pos, src_is_trans, False, False)
+                add_citation(
+                    node,
+                    cur_madde_id,
+                    "UNRESOLVED",
+                    "UNRESOLVED",
+                    "UNRESOLVED",
+                    False,
+                    0.30,
+                    True,
+                    at_tur,
+                    e_type,
+                    raw_txt,
+                    sent,
+                    "unrecognized_external_norm_needs_llm",
+                )
 
             used_norm_indices: set[int] = set()
             occupied_article_spans: list[tuple[int, int]] = []
@@ -604,8 +704,13 @@ def extract_citations_for_norm(
                 if not (0 < n1 < n2 and (n2 - n1) <= 30):
                     continue
                 t_norm, n_idx = active_norm_at(m.start())
+                if n_idx is None and unrecognized_external_before(m.start()):
+                    occupied_article_spans.append((m.start(), m.end()))
+                    emit_unresolved_external(m.start(), m.end(), m.group(0))
+                    continue
                 if n_idx is not None:
                     used_norm_indices.add(n_idx)
+                    bound_article_spans.append((m.start(), m.end(), n_idx))
                     _, _, nid, tur, no_g, obs = norm_mentions[n_idx]
                     register_stub(nid, tur, no_g, obs)
                 occupied_article_spans.append((m.start(), m.end()))
@@ -623,8 +728,13 @@ def extract_citations_for_norm(
                 if len(nums) < 2:
                     continue
                 t_norm, n_idx = active_norm_at(m.start())
+                if n_idx is None and unrecognized_external_before(m.start()):
+                    occupied_article_spans.append((m.start(), m.end()))
+                    emit_unresolved_external(m.start(), m.end(), m.group(0))
+                    continue
                 if n_idx is not None:
                     used_norm_indices.add(n_idx)
+                    bound_article_spans.append((m.start(), m.end(), n_idx))
                     _, _, nid, tur, no_g, obs = norm_mentions[n_idx]
                     register_stub(nid, tur, no_g, obs)
                 occupied_article_spans.append((m.start(), m.end()))
@@ -642,8 +752,13 @@ def extract_citations_for_norm(
                 f_no = parse_fikra_no(m.group(3))
                 b_no = m.group(4)
                 t_norm, n_idx = active_norm_at(m.start())
+                if n_idx is None and unrecognized_external_before(m.start()):
+                    occupied_article_spans.append((m.start(), m.end()))
+                    emit_unresolved_external(m.start(), m.end(), m.group(0))
+                    continue
                 if n_idx is not None:
                     used_norm_indices.add(n_idx)
+                    bound_article_spans.append((m.start(), m.end(), n_idx))
                     _, _, nid, tur, no_g, obs = norm_mentions[n_idx]
                     register_stub(nid, tur, no_g, obs)
                 occupied_article_spans.append((m.start(), m.end()))
@@ -700,6 +815,13 @@ def extract_citations_for_norm(
                 for m in REL_ORD_FIKRA_RE.finditer(sent):
                     if span_overlaps_any(m.start(), m.end(), occupied_article_spans):
                         continue
+                    # "14 üncü maddenin beşinci ve altıncı fıkraları", "30 uncu maddesinin mülga birinci fıkrası":
+                    # hemen önceki madde atfına ait kalan fıkra ifadesi, kaynak maddeye bağlanmaz.
+                    prev_ends = [e for _s, e in occupied_article_spans if e <= m.start()]
+                    if prev_ends:
+                        gap = tr_lower(sent[max(prev_ends) : m.start()])
+                        if len(gap) <= 100 and not re.search(r"\b(?:bu|aynı)\s+(?:madde|fıkra|bent)", gap):
+                            continue
                     f_no = parse_fikra_no(m.group(1))
                     b_no = m.group(2)
                     if f_no:
