@@ -2,17 +2,17 @@
   "norm_id": "KANUN:5201",
   "file_id": "kanun_5201",
   "stats": {
-    "total_citations": 8,
+    "total_citations": 9,
     "internal_same_norm": 8,
     "cross_among_16_norms": 0,
-    "external_stub_citations": 0,
+    "external_stub_citations": 1,
     "needs_llm_review": 0,
     "by_type": {
-      "YOLLAMA": 4,
+      "YOLLAMA": 5,
       "GECICI_UYGULAMA": 4
     },
     "by_status": {
-      "RESOLVED": 8
+      "RESOLVED": 9
     }
   },
   "citations": [
@@ -37,6 +37,24 @@
     {
       "id": "ATIF:KANUN:5201:2",
       "source_norm_id": "KANUN:5201",
+      "source_node_id": "KANUN:5201:MADDE:10:FIKRA:1",
+      "source_madde_id": "KANUN:5201:MADDE:10",
+      "target_id": "KANUN:3763",
+      "target_norm_id": "KANUN:3763",
+      "target_is_stub": true,
+      "atif_turu": "YOLLAMA",
+      "edge_type": "REFERS_TO",
+      "resolution_status": "RESOLVED",
+      "guven": 0.9,
+      "needs_llm_review": false,
+      "method": "regex_norm_level",
+      "kaynak_sayfa": 3,
+      "raw_match": "3.1.1940 tarihli ve 3763 sayılı Türkiye'de Harp Silâh ve Mühimmatı Yapan Hususi Sanayi Müesseselerinin Kontrolü Hakkında Kanun",
+      "context_sentence": "3.1.1940 tarihli ve 3763 sayılı Türkiye'de Harp Silâh ve Mühimmatı Yapan Hususi Sanayi Müesseselerinin Kontrolü Hakkında Kanun yürürlükten kaldırılmıştır"
+    },
+    {
+      "id": "ATIF:KANUN:5201:3",
+      "source_norm_id": "KANUN:5201",
       "source_node_id": "KANUN:5201:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:5201:GECICI_MADDE:1",
       "target_id": "KANUN:5201:MADDE:9",
@@ -53,29 +71,11 @@
       "context_sentence": "9 uncu maddede öngörülen yönetmelik yürürlüğe girinceye kadar, Türkiye'de Harp Silâh ve Mühimmatı Yapan Hususi Sanayi Müesseselerinin Kontrolü Hakkında Nizamnamenin bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam olunur"
     },
     {
-      "id": "ATIF:KANUN:5201:3",
-      "source_norm_id": "KANUN:5201",
-      "source_node_id": "KANUN:5201:GECICI_MADDE:2:FIKRA:1",
-      "source_madde_id": "KANUN:5201:GECICI_MADDE:2",
-      "target_id": "KANUN:5201:MADDE:3",
-      "target_norm_id": "KANUN:5201",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "RESOLVED",
-      "guven": 0.95,
-      "needs_llm_review": false,
-      "method": "regex_multi_madde",
-      "kaynak_sayfa": 4,
-      "raw_match": "3 üncü ve 5 inci maddeler",
-      "context_sentence": "Bu Kanun kapsamındaki sanayi kuruluşları, bu Kanun uyarınca çıkarılacak yönetmeliğin yürürlüğe konulmasından itibaren altı ay içerisinde 3 üncü ve 5 inci maddeler ile yönetmelikte öngörülen işlemleri tamamlamak zorundadırlar"
-    },
-    {
       "id": "ATIF:KANUN:5201:4",
       "source_norm_id": "KANUN:5201",
       "source_node_id": "KANUN:5201:GECICI_MADDE:2:FIKRA:1",
       "source_madde_id": "KANUN:5201:GECICI_MADDE:2",
-      "target_id": "KANUN:5201:MADDE:5",
+      "target_id": "KANUN:5201:MADDE:3",
       "target_norm_id": "KANUN:5201",
       "target_is_stub": false,
       "atif_turu": "GECICI_UYGULAMA",
@@ -93,6 +93,24 @@
       "source_norm_id": "KANUN:5201",
       "source_node_id": "KANUN:5201:GECICI_MADDE:2:FIKRA:1",
       "source_madde_id": "KANUN:5201:GECICI_MADDE:2",
+      "target_id": "KANUN:5201:MADDE:5",
+      "target_norm_id": "KANUN:5201",
+      "target_is_stub": false,
+      "atif_turu": "GECICI_UYGULAMA",
+      "edge_type": "TRANSITIONAL_FOR",
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
+      "needs_llm_review": false,
+      "method": "regex_multi_madde",
+      "kaynak_sayfa": 4,
+      "raw_match": "3 üncü ve 5 inci maddeler",
+      "context_sentence": "Bu Kanun kapsamındaki sanayi kuruluşları, bu Kanun uyarınca çıkarılacak yönetmeliğin yürürlüğe konulmasından itibaren altı ay içerisinde 3 üncü ve 5 inci maddeler ile yönetmelikte öngörülen işlemleri tamamlamak zorundadırlar"
+    },
+    {
+      "id": "ATIF:KANUN:5201:6",
+      "source_norm_id": "KANUN:5201",
+      "source_node_id": "KANUN:5201:GECICI_MADDE:2:FIKRA:1",
+      "source_madde_id": "KANUN:5201:GECICI_MADDE:2",
       "target_id": "KANUN:5201:MADDE:8",
       "target_norm_id": "KANUN:5201",
       "target_is_stub": false,
@@ -107,7 +125,7 @@
       "context_sentence": "Bu işlemleri tamamlamayanlar hakkında 8 inci madde hükümleri uygulanır"
     },
     {
-      "id": "ATIF:KANUN:5201:6",
+      "id": "ATIF:KANUN:5201:7",
       "source_norm_id": "KANUN:5201",
       "source_node_id": "KANUN:5201:MADDE:8:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:5201:MADDE:8",
@@ -125,7 +143,7 @@
       "context_sentence": "3 üncü maddesi hükümlerine aykırı hareket edenler, iki aydan bir yıla kadar hapis ve dörtmilyar liradan aşağı olmamak üzere ağır para cezası ile,"
     },
     {
-      "id": "ATIF:KANUN:5201:7",
+      "id": "ATIF:KANUN:5201:8",
       "source_norm_id": "KANUN:5201",
       "source_node_id": "KANUN:5201:MADDE:8:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:5201:MADDE:8",
@@ -143,7 +161,7 @@
       "context_sentence": "5 inci maddesi hükümlerine uymayanlar, bir aydan altı aya kadar hapis ve ikimilyar liradan aşağı olmamak üzere ağır para cezası ile,"
     },
     {
-      "id": "ATIF:KANUN:5201:8",
+      "id": "ATIF:KANUN:5201:9",
       "source_norm_id": "KANUN:5201",
       "source_node_id": "KANUN:5201:MADDE:8:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:5201:MADDE:8",

@@ -2,8 +2,8 @@
   "norm_id": "KANUN:4735",
   "file_id": "kanun_4735",
   "stats": {
-    "total_citations": 86,
-    "internal_same_norm": 47,
+    "total_citations": 85,
+    "internal_same_norm": 46,
     "cross_among_16_norms": 29,
     "external_stub_citations": 8,
     "needs_llm_review": 2,
@@ -11,13 +11,12 @@
       "YOLLAMA": 64,
       "TANIM": 2,
       "ISTISNA": 14,
-      "GECICI_UYGULAMA": 6
+      "GECICI_UYGULAMA": 5
     },
     "by_status": {
       "RESOLVED": 80,
       "UNRESOLVED": 2,
-      "RESOLVED_STUB": 3,
-      "PARTIAL_MADDE_FALLBACK": 1
+      "RESOLVED_STUB": 3
     }
   },
   "citations": [
@@ -1212,24 +1211,6 @@
     {
       "id": "ATIF:KANUN:4735:67",
       "source_norm_id": "KANUN:4735",
-      "source_node_id": "KANUN:4735:GECICI_MADDE:7:FIKRA:4",
-      "source_madde_id": "KANUN:4735:GECICI_MADDE:7",
-      "target_id": "KANUN:4735:GECICI_MADDE:7",
-      "target_norm_id": "KANUN:4735",
-      "target_is_stub": false,
-      "atif_turu": "GECICI_UYGULAMA",
-      "edge_type": "TRANSITIONAL_FOR",
-      "resolution_status": "PARTIAL_MADDE_FALLBACK",
-      "guven": 0.7,
-      "needs_llm_review": false,
-      "method": "relative_ord_fikra",
-      "kaynak_sayfa": 20,
-      "raw_match": "yedinci fıkraları",
-      "context_sentence": "Geçici 5 inci maddenin altıncı ve yedinci fıkraları kapsamındaki yapım işleri sözleşmeleri için bu maddeye uygun olarak ilgili mevzuatında düzenleme yapılabilir"
-    },
-    {
-      "id": "ATIF:KANUN:4735:68",
-      "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
       "target_id": "KANUN:4734",
@@ -1246,7 +1227,7 @@
       "context_sentence": "4734 ve 4735 sayılı kanunlarda bu Kanunla yapılan değişikliklerden dolayı yeniden düzenlenmesi gereken standart ihale dokümanı, Tip Sözleşme ve yönetmelikler, bu Kanunun yayımlandığı tarihten itibaren altmış gün içinde Kurum tarafından hazırlanarak yürürlüğe konulur"
     },
     {
-      "id": "ATIF:KANUN:4735:69",
+      "id": "ATIF:KANUN:4735:68",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1264,7 +1245,7 @@
       "context_sentence": "4734 sayılı Kanundaki parasal limitlerde bu Kanunla yapılan değişiklikler ve yeni eklenen parasal limitler, 22.1.2002 tarihinde geçerli kabul edilerek 1.1.2003 tarihine göre 4734 sayılı Kanunun 67 nci maddesindeki esaslar dahilinde Kurum tarafından güncellenir"
     },
     {
-      "id": "ATIF:KANUN:4735:70",
+      "id": "ATIF:KANUN:4735:69",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:1",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1282,7 +1263,7 @@
       "context_sentence": "4734 sayılı Kanundaki parasal limitlerde bu Kanunla yapılan değişiklikler ve yeni eklenen parasal limitler, 22.1.2002 tarihinde geçerli kabul edilerek 1.1.2003 tarihine göre 4734 sayılı Kanunun 67 nci maddesindeki esaslar dahilinde Kurum tarafından güncellenir"
     },
     {
-      "id": "ATIF:KANUN:4735:71",
+      "id": "ATIF:KANUN:4735:70",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1300,7 +1281,7 @@
       "context_sentence": "4734 sayılı Kanunun 3 üncü ve geçici 4 üncü maddelerinde bu Kanunla yapılan değişikliklerden dolayı hazırlanması ve yürürlüğe konulması gereken esas ve usuller, bu Kanunun yayımlandığı tarihten itibaren otuz gün içinde hazırlanır ve yürürlüğe konulur"
     },
     {
-      "id": "ATIF:KANUN:4735:72",
+      "id": "ATIF:KANUN:4735:71",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1318,7 +1299,7 @@
       "context_sentence": "Bu düzenlemelerin yayımlanmasına kadar idareler, 4734 sayılı Kanunun bu Kanunla değiştirilmeden önce yürürlükte bulunan 3 üncü ve geçici 4 üncü maddeleri gereği hazırlanan ve yürürlüğe konulan esas ve usulleri uygulamaya devam ederler"
     },
     {
-      "id": "ATIF:KANUN:4735:73",
+      "id": "ATIF:KANUN:4735:72",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:2",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1336,7 +1317,7 @@
       "context_sentence": "Bu düzenlemelerin yayımlanmasına kadar idareler, 4734 sayılı Kanunun bu Kanunla değiştirilmeden önce yürürlükte bulunan 3 üncü ve geçici 4 üncü maddeleri gereği hazırlanan ve yürürlüğe konulan esas ve usulleri uygulamaya devam ederler"
     },
     {
-      "id": "ATIF:KANUN:4735:74",
+      "id": "ATIF:KANUN:4735:73",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1:FIKRA:3",
       "source_madde_id": "KANUN:4735:ISLENEMEYEN:4964:GECICI_MADDE:1",
@@ -1354,11 +1335,29 @@
       "context_sentence": "4734 sayılı Kanunun 3 üncü maddesinin (g) bendindeki istisna hükmünden yararlanan kuruluşların sözleşme altında yüklenici oldukları yapım işi alımları da on yıl süreyle aynı bentte öngörülen istisna hükümlerine tâbidir"
     },
     {
-      "id": "ATIF:KANUN:4735:75",
+      "id": "ATIF:KANUN:4735:74",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:17:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:4735:MADDE:17",
       "target_id": "KANUN:4735:MADDE:20",
+      "target_norm_id": "KANUN:4735",
+      "target_is_stub": false,
+      "atif_turu": "ISTISNA",
+      "edge_type": "EXCEPTS",
+      "resolution_status": "RESOLVED",
+      "guven": 0.95,
+      "needs_llm_review": false,
+      "method": "regex_multi_madde",
+      "kaynak_sayfa": 8,
+      "raw_match": "20 ve 22 nci maddeye",
+      "context_sentence": "Yüklenicinin iflas etmesi halinde, sözleşme feshedilerek yasaklama hariç hakkında 20 ve 22 nci maddeye göre işlem yapılır"
+    },
+    {
+      "id": "ATIF:KANUN:4735:75",
+      "source_norm_id": "KANUN:4735",
+      "source_node_id": "KANUN:4735:MADDE:17:FIKRA:1:BENT:B",
+      "source_madde_id": "KANUN:4735:MADDE:17",
+      "target_id": "KANUN:4735:MADDE:22",
       "target_norm_id": "KANUN:4735",
       "target_is_stub": false,
       "atif_turu": "ISTISNA",
@@ -1374,24 +1373,6 @@
     {
       "id": "ATIF:KANUN:4735:76",
       "source_norm_id": "KANUN:4735",
-      "source_node_id": "KANUN:4735:MADDE:17:FIKRA:1:BENT:B",
-      "source_madde_id": "KANUN:4735:MADDE:17",
-      "target_id": "KANUN:4735:MADDE:22",
-      "target_norm_id": "KANUN:4735",
-      "target_is_stub": false,
-      "atif_turu": "ISTISNA",
-      "edge_type": "EXCEPTS",
-      "resolution_status": "RESOLVED",
-      "guven": 0.95,
-      "needs_llm_review": false,
-      "method": "regex_multi_madde",
-      "kaynak_sayfa": 8,
-      "raw_match": "20 ve 22 nci maddeye",
-      "context_sentence": "Yüklenicinin iflas etmesi halinde, sözleşme feshedilerek yasaklama hariç hakkında 20 ve 22 nci maddeye göre işlem yapılır"
-    },
-    {
-      "id": "ATIF:KANUN:4735:77",
-      "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:17:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:4735:MADDE:17",
       "target_id": "KANUN:4735:MADDE:20",
@@ -1408,7 +1389,7 @@
       "context_sentence": "Bu hükümlerin uygulanmaması halinde, sözleşme feshedilerek yasaklama hariç haklarında 20 ve 22 nci maddeye göre işlem yapılır"
     },
     {
-      "id": "ATIF:KANUN:4735:78",
+      "id": "ATIF:KANUN:4735:77",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:17:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:4735:MADDE:17",
@@ -1426,7 +1407,7 @@
       "context_sentence": "Bu hükümlerin uygulanmaması halinde, sözleşme feshedilerek yasaklama hariç haklarında 20 ve 22 nci maddeye göre işlem yapılır"
     },
     {
-      "id": "ATIF:KANUN:4735:79",
+      "id": "ATIF:KANUN:4735:78",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:20:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:4735:MADDE:20",
@@ -1444,7 +1425,7 @@
       "context_sentence": "Sözleşmenin uygulanması sırasında yüklenicinin 25 inci maddede sayılan yasak fiil veya davranışlarda bulunduğunun tespit edilmesi,"
     },
     {
-      "id": "ATIF:KANUN:4735:80",
+      "id": "ATIF:KANUN:4735:79",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:25:FIKRA:1:BENT:E",
       "source_madde_id": "KANUN:4735:MADDE:25",
@@ -1462,7 +1443,7 @@
       "context_sentence": "Bilgi ve deneyimini idarenin zararına kullanmak veya 29 uncu madde hükümlerine aykırı hareket etmek"
     },
     {
-      "id": "ATIF:KANUN:4735:81",
+      "id": "ATIF:KANUN:4735:80",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:25:FIKRA:1:BENT:G",
       "source_madde_id": "KANUN:4735:MADDE:25",
@@ -1480,7 +1461,7 @@
       "context_sentence": "Sözleşmenin 16 ncı madde hükmüne aykırı olarak devredilmesi veya devir alınması"
     },
     {
-      "id": "ATIF:KANUN:4735:82",
+      "id": "ATIF:KANUN:4735:81",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:39:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4735:MADDE:39",
@@ -1498,7 +1479,7 @@
       "context_sentence": "Kamu İhale Kanununa göre yapılan ihalelere ilişkin düzenlenen sözleşmeler açısından 8.9.1983 tarihli ve 2886 sayılı Devlet İhale Kanunu hükümleri uygulanmaz"
     },
     {
-      "id": "ATIF:KANUN:4735:83",
+      "id": "ATIF:KANUN:4735:82",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:39:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4735:MADDE:39",
@@ -1516,7 +1497,7 @@
       "context_sentence": "Kamu İhale Kanununa göre yapılan ihalelere ilişkin düzenlenen sözleşmeler açısından 8.9.1983 tarihli ve 2886 sayılı Devlet İhale Kanunu hükümleri uygulanmaz"
     },
     {
-      "id": "ATIF:KANUN:4735:84",
+      "id": "ATIF:KANUN:4735:83",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:39:FIKRA:1:BENT:B",
       "source_madde_id": "KANUN:4735:MADDE:39",
@@ -1534,7 +1515,7 @@
       "context_sentence": "Diğer kanunların 8.9.1983 tarihli ve 2886 sayılı Devlet İhale Kanunundan muafiyet tanıyan hükümleri ile bu Kanuna uymayan hükümleri uygulanmaz"
     },
     {
-      "id": "ATIF:KANUN:4735:85",
+      "id": "ATIF:KANUN:4735:84",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:MADDE:39:FIKRA:1:BENT:C",
       "source_madde_id": "KANUN:4735:MADDE:39",
@@ -1552,7 +1533,7 @@
       "context_sentence": "2985 sayılı Toplu Konut Kanunu kapsamında yapılacak sözleşmelerde, cezaî yaptırımlar ve katılma yasakları bu Kanuna tâbi olmak kaydıyla, özel sözleşme usul ve esasları belirlemeye Cumhurbaşkanı yetkilidir"
     },
     {
-      "id": "ATIF:KANUN:4735:86",
+      "id": "ATIF:KANUN:4735:85",
       "source_norm_id": "KANUN:4735",
       "source_node_id": "KANUN:4735:GECICI_MADDE:7:FIKRA:1:BENT:A",
       "source_madde_id": "KANUN:4735:GECICI_MADDE:7",

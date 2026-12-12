@@ -3,10 +3,10 @@
   "file_id": "kanun_2920",
   "stats": {
     "total_citations": 102,
-    "internal_same_norm": 62,
+    "internal_same_norm": 61,
     "cross_among_16_norms": 6,
     "external_stub_citations": 32,
-    "needs_llm_review": 2,
+    "needs_llm_review": 3,
     "by_type": {
       "YOLLAMA": 93,
       "YAPTIRIM": 3,
@@ -15,9 +15,9 @@
       "TANIM": 1
     },
     "by_status": {
-      "RESOLVED": 84,
+      "RESOLVED": 83,
       "RESOLVED_STUB": 16,
-      "UNRESOLVED": 2
+      "UNRESOLVED": 3
     }
   },
   "citations": [
@@ -656,15 +656,15 @@
       "source_norm_id": "KANUN:2920",
       "source_node_id": "KANUN:2920:MADDE:90:FIKRA:1",
       "source_madde_id": "KANUN:2920:MADDE:90",
-      "target_id": "KANUN:2920:MADDE:3",
-      "target_norm_id": "KANUN:2920",
+      "target_id": "UNRESOLVED",
+      "target_norm_id": "UNRESOLVED",
       "target_is_stub": false,
       "atif_turu": "YOLLAMA",
       "edge_type": "REFERS_TO",
-      "resolution_status": "RESOLVED",
-      "guven": 0.95,
-      "needs_llm_review": false,
-      "method": "regex_single_madde",
+      "resolution_status": "UNRESOLVED",
+      "guven": 0.3,
+      "needs_llm_review": true,
+      "method": "unrecognized_external_norm_needs_llm",
       "kaynak_sayfa": 22,
       "raw_match": "3 üncü maddesi",
       "context_sentence": "Şikago Sözleşmesi 3 üncü maddesi hükümleri saklıdır"

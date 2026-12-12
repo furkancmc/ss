@@ -260,8 +260,8 @@
       "source_norm_id": "KANUN:6136",
       "source_node_id": "KANUN:6136:MADDE:7:FIKRA:5",
       "source_madde_id": "KANUN:6136:MADDE:7",
-      "target_id": "KHK:7068",
-      "target_norm_id": "KHK:7068",
+      "target_id": "KANUN:7068",
+      "target_norm_id": "KANUN:7068",
       "target_is_stub": true,
       "atif_turu": "ISTISNA",
       "edge_type": "EXCEPTS",
@@ -270,7 +270,7 @@
       "needs_llm_review": false,
       "method": "regex_norm_level",
       "kaynak_sayfa": 4,
-      "raw_match": "31/1/2018 tarihli ve 7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun Hükmünde Kararnamenin",
+      "raw_match": "31/1/2018 tarihli ve 7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun Hükmünde Kararnamenin Kabul Edilmesine Dair Kanun",
       "context_sentence": "4. A) Mahkeme kararı ile ya da haklarında verilen mahkûmiyet kararının sonucu olarak Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığından tart ve ihraç edilenler, rütbesinin geri alınmasına hükmolunanlar ile 31/1/2013 tarihli ve 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu hükümleri uyarınca ayırma işlemine t"
     },
     {
@@ -594,7 +594,7 @@
       "needs_llm_review": false,
       "method": "regex_norm_level",
       "kaynak_sayfa": 9,
-      "raw_match": "Harp Araç ve Gereçleri ile Silâh, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Kanun",
+      "raw_match": "29/6/2004 tarihli ve 5201 sayılı Harp Araç ve Gereçleri ile Silâh, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Kanun",
       "context_sentence": "Her kim bu Kanunun kapsamına giren ateşli silahları, bunlara ait mermileri veya bunlara ait namlu, sürgü, gövde, çerçeve, silindir, mekanizma başı, çıkarıcı, tırnak, ateşleme iğnesinden oluşan ana veya balistik önemi haiz parçaları ülkeye sokar veya sokmaya kalkışır veya bunların ülkeye sokulmasına aracılık eder veya bunları 29/6/2004 tarihli ve 52"
     },
     {
@@ -1572,9 +1572,9 @@
     {
       "id": "ATIF:KANUN:6136:87",
       "source_norm_id": "KANUN:6136",
-      "source_node_id": "KANUN:6136:ISLENEMEYEN:GENEL:GECICI_MADDE:1:FIKRA:2",
-      "source_madde_id": "KANUN:6136:ISLENEMEYEN:GENEL:GECICI_MADDE:1",
-      "target_id": "KANUN:6136:ISLENEMEYEN:GENEL:GECICI_MADDE:1:FIKRA:1",
+      "source_node_id": "KANUN:6136:ISLENEMEYEN:3684:GECICI_MADDE:1:FIKRA:2",
+      "source_madde_id": "KANUN:6136:ISLENEMEYEN:3684:GECICI_MADDE:1",
+      "target_id": "KANUN:6136:ISLENEMEYEN:3684:GECICI_MADDE:1:FIKRA:1",
       "target_norm_id": "KANUN:6136",
       "target_is_stub": false,
       "atif_turu": "GECICI_UYGULAMA",
