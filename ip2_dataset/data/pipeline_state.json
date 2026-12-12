@@ -10,17 +10,17 @@
     "D5_L4"
   ],
   "metrics": {
-    "calls": 3556,
-    "total_tokens": 12906316,
+    "calls": 3564,
+    "total_tokens": 12915230,
     "cached_tokens": 1512192,
-    "credits": 9.636818,
+    "credits": 9.646781,
     "retries": 721
   },
   "current_phase": "D1",
-  "status": "running",
-  "message": "D1 paralel üretim: 1320/1332 paket | 5279 ham soru | kalan ~3.6 dk",
-  "progress_pct": 99.1,
-  "updated_at": "2026-12-12 19:02:28",
+  "status": "done",
+  "message": "D1 tamamlandı: 1332/1332 paket, 5327 ham soru (hata=0).",
+  "progress_pct": 100.0,
+  "updated_at": "2026-12-12 19:05:00",
   "models": {
     "qwen3-embedding-8b": {
       "calls": 289,
@@ -29,10 +29,10 @@
       "credits": 0.050615
     },
     "qwen3.8-flash-next": {
-      "calls": 59,
-      "total_tokens": 66279,
+      "calls": 67,
+      "total_tokens": 75193,
       "cached_tokens": 0,
-      "credits": 0.074478
+      "credits": 0.084441
     },
     "deepseek-v4.1-flash": {
       "calls": 49,
