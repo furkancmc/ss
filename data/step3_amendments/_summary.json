@@ -10,7 +10,7 @@
     "table_events": 0,
     "resolved_instrument_events": 0,
     "unique_amending_instruments": 0,
-    "clean_text_nodes": 59
+    "clean_text_nodes": 57
   },
   {
     "norm_id": "KANUN:244",
@@ -28,28 +28,28 @@
   {
     "norm_id": "KANUN:2531",
     "file_id": "kanun_2531",
-    "total_events": 8,
-    "inline_events": 4,
+    "total_events": 7,
+    "inline_events": 3,
     "footnote_events": 0,
     "footnote_matched_specific": 0,
     "footnote_fallback": 0,
     "table_events": 4,
-    "resolved_instrument_events": 8,
+    "resolved_instrument_events": 7,
     "unique_amending_instruments": 4,
     "clean_text_nodes": 21
   },
   {
     "norm_id": "KANUN:2886",
     "file_id": "kanun_2886",
-    "total_events": 70,
-    "inline_events": 34,
-    "footnote_events": 21,
-    "footnote_matched_specific": 21,
+    "total_events": 76,
+    "inline_events": 35,
+    "footnote_events": 26,
+    "footnote_matched_specific": 26,
     "footnote_fallback": 0,
     "table_events": 15,
-    "resolved_instrument_events": 70,
+    "resolved_instrument_events": 76,
     "unique_amending_instruments": 17,
-    "clean_text_nodes": 432
+    "clean_text_nodes": 430
   },
   {
     "norm_id": "KANUN:2920",
@@ -80,15 +80,15 @@
   {
     "norm_id": "KANUN:3238",
     "file_id": "kanun_3238",
-    "total_events": 75,
-    "inline_events": 44,
+    "total_events": 74,
+    "inline_events": 43,
     "footnote_events": 8,
     "footnote_matched_specific": 8,
     "footnote_fallback": 0,
     "table_events": 23,
-    "resolved_instrument_events": 75,
+    "resolved_instrument_events": 74,
     "unique_amending_instruments": 24,
-    "clean_text_nodes": 87
+    "clean_text_nodes": 98
   },
   {
     "norm_id": "KANUN:3833",
@@ -106,13 +106,13 @@
   {
     "norm_id": "KANUN:4734",
     "file_id": "kanun_4734",
-    "total_events": 413,
-    "inline_events": 243,
-    "footnote_events": 83,
-    "footnote_matched_specific": 82,
+    "total_events": 417,
+    "inline_events": 241,
+    "footnote_events": 89,
+    "footnote_matched_specific": 88,
     "footnote_fallback": 1,
     "table_events": 87,
-    "resolved_instrument_events": 393,
+    "resolved_instrument_events": 397,
     "unique_amending_instruments": 77,
     "clean_text_nodes": 735
   },
@@ -132,26 +132,26 @@
   {
     "norm_id": "KANUN:4749",
     "file_id": "kanun_4749",
-    "total_events": 255,
-    "inline_events": 124,
+    "total_events": 254,
+    "inline_events": 123,
     "footnote_events": 77,
     "footnote_matched_specific": 72,
     "footnote_fallback": 5,
     "table_events": 54,
-    "resolved_instrument_events": 242,
+    "resolved_instrument_events": 241,
     "unique_amending_instruments": 48,
-    "clean_text_nodes": 373
+    "clean_text_nodes": 372
   },
   {
     "norm_id": "KANUN:5018",
     "file_id": "kanun_5018",
-    "total_events": 483,
-    "inline_events": 249,
+    "total_events": 479,
+    "inline_events": 245,
     "footnote_events": 125,
     "footnote_matched_specific": 124,
     "footnote_fallback": 1,
     "table_events": 109,
-    "resolved_instrument_events": 477,
+    "resolved_instrument_events": 473,
     "unique_amending_instruments": 108,
     "clean_text_nodes": 862
   },
@@ -184,13 +184,13 @@
   {
     "norm_id": "KANUN:6136",
     "file_id": "kanun_6136",
-    "total_events": 111,
-    "inline_events": 71,
+    "total_events": 114,
+    "inline_events": 74,
     "footnote_events": 18,
     "footnote_matched_specific": 18,
     "footnote_fallback": 0,
     "table_events": 22,
-    "resolved_instrument_events": 109,
+    "resolved_instrument_events": 112,
     "unique_amending_instruments": 36,
     "clean_text_nodes": 196
   },
@@ -198,13 +198,13 @@
     "norm_id": "KANUN:657",
     "file_id": "kanun_657",
     "total_events": 1263,
-    "inline_events": 615,
-    "footnote_events": 356,
-    "footnote_matched_specific": 275,
-    "footnote_fallback": 81,
+    "inline_events": 608,
+    "footnote_events": 363,
+    "footnote_matched_specific": 278,
+    "footnote_fallback": 85,
     "table_events": 292,
-    "resolved_instrument_events": 1194,
-    "unique_amending_instruments": 293,
-    "clean_text_nodes": 1750
+    "resolved_instrument_events": 1207,
+    "unique_amending_instruments": 295,
+    "clean_text_nodes": 1737
   }
 ]

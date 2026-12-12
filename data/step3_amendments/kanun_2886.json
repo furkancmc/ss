@@ -2,15 +2,15 @@
   "norm_id": "KANUN:2886",
   "file_id": "kanun_2886",
   "stats": {
-    "total_events": 70,
-    "inline_events": 34,
-    "footnote_events": 21,
-    "footnote_matched_specific": 21,
+    "total_events": 76,
+    "inline_events": 35,
+    "footnote_events": 26,
+    "footnote_matched_specific": 26,
     "footnote_fallback": 0,
     "table_events": 15,
-    "resolved_instrument_events": 70,
+    "resolved_instrument_events": 76,
     "unique_amending_instruments": 17,
-    "clean_text_nodes": 432
+    "clean_text_nodes": 430
   },
   "unique_amenders": [
     "AYM:2013/71:2013/77",
@@ -155,6 +155,21 @@
     {
       "id": "DEG:KANUN:2886:INLINE:9",
       "norm_id": "KANUN:2886",
+      "target_node_id": "KANUN:2886:MADDE:15:FIKRA:3",
+      "source_channel": "inline",
+      "islem_turu": "ILGA",
+      "edge_type": "REPEALED_BY",
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "2990",
+      "degistiren_norm_id": "KANUN:2990",
+      "degistiren_madde": "5",
+      "tarih": "1984-03-02",
+      "kaynak_sayfa": 6,
+      "raw_text": "Son fıkra Mülga: 2/3/1984 - 2990/5 md."
+    },
+    {
+      "id": "DEG:KANUN:2886:INLINE:10",
+      "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:25:FIKRA:1",
       "source_channel": "inline",
       "islem_turu": "DEGISIKLIK",
@@ -168,7 +183,7 @@
       "raw_text": "Değişik birinci fıkra: 17/9/2004 – 5234/9 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:10",
+      "id": "DEG:KANUN:2886:INLINE:11",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:26:FIKRA:4",
       "source_channel": "inline",
@@ -183,7 +198,7 @@
       "raw_text": "Ek fıkra: 17/9/2004 – 5234/9 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:11",
+      "id": "DEG:KANUN:2886:INLINE:12",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:28:FIKRA:5",
       "source_channel": "inline",
@@ -198,7 +213,7 @@
       "raw_text": "Değişik: 2/3/1984 - 2990/6 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:12",
+      "id": "DEG:KANUN:2886:INLINE:13",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:32:FIKRA:1",
       "source_channel": "inline",
@@ -213,7 +228,7 @@
       "raw_text": "İptal ikinci cümle: Anayasa Mahkemesi’nin 18/6/2013 tarihli ve E.: 2013/71, K.: 2013/77 sayılı Kararı ile."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:13",
+      "id": "DEG:KANUN:2886:INLINE:14",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:40:FIKRA:3",
       "source_channel": "inline",
@@ -228,7 +243,7 @@
       "raw_text": "Ek fıkra: 25/1/2007-5577/1 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:14",
+      "id": "DEG:KANUN:2886:INLINE:15",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:40:FIKRA:4",
       "source_channel": "inline",
@@ -243,7 +258,7 @@
       "raw_text": "Ek fıkra: 25/1/2007-5577/1 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:15",
+      "id": "DEG:KANUN:2886:INLINE:16",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:40:FIKRA:5",
       "source_channel": "inline",
@@ -258,7 +273,7 @@
       "raw_text": "Ek fıkra: 25/1/2007-5577/1 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:16",
+      "id": "DEG:KANUN:2886:INLINE:17",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:54:FIKRA:1",
       "source_channel": "inline",
@@ -273,7 +288,7 @@
       "raw_text": "Ek cümle:17/9/2004- 5234/9 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:17",
+      "id": "DEG:KANUN:2886:INLINE:18",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:64:FIKRA:1",
       "source_channel": "inline",
@@ -288,7 +303,7 @@
       "raw_text": "Ek ibare: 20/2/2001 - 4628/17 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:18",
+      "id": "DEG:KANUN:2886:INLINE:19",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:64:FIKRA:1",
       "source_channel": "inline",
@@ -303,7 +318,7 @@
       "raw_text": "Ek ibare: 18/4/2001 - 4646/13 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:19",
+      "id": "DEG:KANUN:2886:INLINE:20",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:72:FIKRA:2",
       "source_channel": "inline",
@@ -318,7 +333,7 @@
       "raw_text": "Ek cümle: 23/7/2010-6009/23 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:20",
+      "id": "DEG:KANUN:2886:INLINE:21",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:75:FIKRA:2",
       "source_channel": "inline",
@@ -333,7 +348,7 @@
       "raw_text": "Ek cümle: 23/7/2010-6009/24 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:21",
+      "id": "DEG:KANUN:2886:INLINE:22",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:75:FIKRA:5",
       "source_channel": "inline",
@@ -348,7 +363,7 @@
       "raw_text": "Ek fıkra: 23/7/2010-6009/24 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:22",
+      "id": "DEG:KANUN:2886:INLINE:23",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:81:FIKRA:4",
       "source_channel": "inline",
@@ -363,7 +378,7 @@
       "raw_text": "Değişik: 2/3/1984 - 2990/9 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:23",
+      "id": "DEG:KANUN:2886:INLINE:24",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:84:FIKRA:4",
       "source_channel": "inline",
@@ -378,7 +393,7 @@
       "raw_text": "Ek: 26/2/2014-6527/8 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:24",
+      "id": "DEG:KANUN:2886:INLINE:25",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:85:FIKRA:4",
       "source_channel": "inline",
@@ -393,7 +408,7 @@
       "raw_text": "Değişik: 2/1/2003-4782/4 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:25",
+      "id": "DEG:KANUN:2886:INLINE:26",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:6:FIKRA:2:BENT:D",
       "source_channel": "inline",
@@ -408,7 +423,7 @@
       "raw_text": "Değişik: 2/3/1984 - 2990/2 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:26",
+      "id": "DEG:KANUN:2886:INLINE:27",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:17:FIKRA:2:BENT:A",
       "source_channel": "inline",
@@ -423,7 +438,7 @@
       "raw_text": "Değişik paragraf: 13/10/2022-7418/26 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:27",
+      "id": "DEG:KANUN:2886:INLINE:28",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:17:FIKRA:3:BENT:B",
       "source_channel": "inline",
@@ -438,7 +453,7 @@
       "raw_text": "Değişik: 13/10/2022-7418/26 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:28",
+      "id": "DEG:KANUN:2886:INLINE:29",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:26:FIKRA:1:BENT:B",
       "source_channel": "inline",
@@ -453,7 +468,7 @@
       "raw_text": "Değişik: 17/9/2004 – 5234/9 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:29",
+      "id": "DEG:KANUN:2886:INLINE:30",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:26:FIKRA:1:BENT:C",
       "source_channel": "inline",
@@ -468,7 +483,7 @@
       "raw_text": "Değişik: 17/9/2004 – 5234/9 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:30",
+      "id": "DEG:KANUN:2886:INLINE:31",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:51:FIKRA:1:BENT:C",
       "source_channel": "inline",
@@ -483,7 +498,7 @@
       "raw_text": "Değişik: 2/3/1984 - 2990/8 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:31",
+      "id": "DEG:KANUN:2886:INLINE:32",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:51:FIKRA:1:BENT:H",
       "source_channel": "inline",
@@ -498,7 +513,7 @@
       "raw_text": "Değişik: 3/7/2003-4916/20 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:32",
+      "id": "DEG:KANUN:2886:INLINE:33",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:51:FIKRA:1:BENT:P",
       "source_channel": "inline",
@@ -513,7 +528,7 @@
       "raw_text": "Değişik: 2/3/1984 - 2990/8 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:33",
+      "id": "DEG:KANUN:2886:INLINE:34",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:81:FIKRA:1:BENT:P",
       "source_channel": "inline",
@@ -528,7 +543,7 @@
       "raw_text": "Ek: 2/3/1984 - 2990/9 md."
     },
     {
-      "id": "DEG:KANUN:2886:INLINE:34",
+      "id": "DEG:KANUN:2886:INLINE:35",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:94:FIKRA:1:BENT:B",
       "source_channel": "inline",
@@ -543,7 +558,7 @@
       "raw_text": "Değişik: 9/11/1983-2944/1 md."
     },
     {
-      "id": "DEG:KANUN:2886:FN:35",
+      "id": "DEG:KANUN:2886:FN:36",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:1:FIKRA:1",
       "source_channel": "footnote",
@@ -561,7 +576,7 @@
       "raw_text": "Dış memleketlerden satın alınacak eşya ve hizmetler hakkında Artırma Eksiltme ve İhale Kanunun ile Muhasebei Umumiye Kanununun 83 üncü maddesinin (H) bendinin uygulanmaması halinde ne gibi işlem yapılacağını hükme bağlayan 10/2/1954 ve 6246 sayılı Kanunla getirilmiş ve 17/4/1975 tarih ve 1891 sayılı Kanunla değiştirilmiş olan ve yürürlükteki hükümlerin tek metin haline getirilmesi çalışmaları gereği olarak 1050 sayılı Kanuna ek 6 ncı madde olarak ilave edilmiş olan hükme bakınız."
     },
     {
-      "id": "DEG:KANUN:2886:FN:36",
+      "id": "DEG:KANUN:2886:FN:37",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:1:FIKRA:2",
       "source_channel": "footnote",
@@ -579,7 +594,7 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “Maliye Bakanlığınca hazırlanarak Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:37",
+      "id": "DEG:KANUN:2886:FN:38",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:4:FIKRA:3",
       "source_channel": "footnote",
@@ -597,7 +612,7 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu tanımda yer alan “, tüzük ve yönetmeliklere” ibaresi “ve diğer mevzuata” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:38",
+      "id": "DEG:KANUN:2886:FN:39",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:8:FIKRA:1",
       "source_channel": "footnote",
@@ -615,11 +630,29 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:39",
+      "id": "DEG:KANUN:2886:FN:40",
+      "norm_id": "KANUN:2886",
+      "target_node_id": "KANUN:2886:MADDE:13:FIKRA:2",
+      "source_channel": "footnote",
+      "footnote_id": "FN_5",
+      "footnote_label": "5",
+      "match_method": "fikra_exact_p+0",
+      "islem_turu": "DEGISIKLIK",
+      "edge_type": "AMENDED_BY",
+      "degistiren_tur": "KHK",
+      "degistiren_no": "700",
+      "degistiren_norm_id": "KHK:700",
+      "degistiren_madde": "81",
+      "tarih": "2018-07-02",
+      "kaynak_sayfa": 5,
+      "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “Milli Savunma ve Maliye Bakanlıklarınca birlikte hazırlanacak ve Bakanlar Kurulunca çıkarılacak bir kararname” ibaresi “Cumhurbaşkanı kararı” şeklinde değiştirilmiştir."
+    },
+    {
+      "id": "DEG:KANUN:2886:FN:41",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:16:FIKRA:3",
       "source_channel": "footnote",
-      "footnote_id": "FN_5",
+      "footnote_id": "FN_6",
       "footnote_label": "6",
       "match_method": "fikra_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -633,11 +666,11 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “ilgili bakanlıkların görüşü alınarak Bayındırlık Bakanlığınca hazırlanacak tüzükte” ibaresi “Cumhurbaşkanınca çıkarılan yönetmelikle” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:40",
+      "id": "DEG:KANUN:2886:FN:42",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:17",
       "source_channel": "footnote",
-      "footnote_id": "FN_6",
+      "footnote_id": "FN_7",
       "footnote_label": "7",
       "match_method": "madde_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -651,15 +684,15 @@
       "raw_text": "13/10/2022 tarihli ve 7418 sayılı Kanunun 26 ncı maddesiyle, bu maddenin birinci fıkrasının (1) numaralı bendinin (a) alt bendinin ikinci paragrafına “Gazete” ibaresinden sonra gelmek üzere “ve internet haber sitesi” ibaresi eklenmiş ve aynı fıkranın (2) numaralı bendine “başka,” ibaresinden sonra gelmek üzere “bir internet haber sitesi ve” ibaresi eklenmiş, aynı bentte yer alan “bir” ibaresi “birer” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:41",
+      "id": "DEG:KANUN:2886:FN:43",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:17:FIKRA:8",
       "source_channel": "footnote",
-      "footnote_id": "FN_7",
+      "footnote_id": "FN_8",
       "footnote_label": "8",
       "match_method": "fikra_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "7418",
       "degistiren_norm_id": "KANUN:7418",
@@ -669,11 +702,11 @@
       "raw_text": "13/10/2022 tarihli ve 7418 sayılı Kanunun 26 ncı maddesiyle, bu bentte yer alan “başka gazeteler veya” ibaresinden sonra gelmek üzere “internet haber siteleri ya da” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:42",
+      "id": "DEG:KANUN:2886:FN:44",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:26:FIKRA:2",
       "source_channel": "footnote",
-      "footnote_id": "FN_8",
+      "footnote_id": "FN_9",
       "footnote_label": "9",
       "match_method": "fikra_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -687,11 +720,11 @@
       "raw_text": "Bu fıkraya \"Bankalarca\" ibaresinden sonra gelmek üzere, 17/9/2004 tarihli ve 5234 sayılı Kanunun 9 uncu maddesiyle \"ve özel finans kurumlarınca\" ibaresi eklenmiş ve metne işlenmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:43",
+      "id": "DEG:KANUN:2886:FN:45",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:27",
       "source_channel": "footnote",
-      "footnote_id": "FN_9",
+      "footnote_id": "FN_10",
       "footnote_label": "10",
       "match_method": "madde_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -705,11 +738,11 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu maddede yer alan “, kararname, tüzük ve yönetmeliklere” ibaresi “ve diğer mevzuata” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:44",
+      "id": "DEG:KANUN:2886:FN:46",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:28:FIKRA:4",
       "source_channel": "footnote",
-      "footnote_id": "FN_10",
+      "footnote_id": "FN_11",
       "footnote_label": "11",
       "match_method": "fikra_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -723,11 +756,29 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:45",
+      "id": "DEG:KANUN:2886:FN:47",
+      "norm_id": "KANUN:2886",
+      "target_node_id": "KANUN:2886:MADDE:40",
+      "source_channel": "footnote",
+      "footnote_id": "FN_12",
+      "footnote_label": "12",
+      "match_method": "madde_exact_p+0",
+      "islem_turu": "DEGISIKLIK",
+      "edge_type": "AMENDED_BY",
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "5577",
+      "degistiren_norm_id": "KANUN:5577",
+      "degistiren_madde": "1",
+      "tarih": "2007-01-25",
+      "kaynak_sayfa": 12,
+      "raw_text": "Bu madde başlığı \"İç zarfların açılması :\"iken, 25/1/2007 tarihli ve 5577 sayılı Kanunun 1 inci maddesiyle metne işlendiği şekilde değiştirilmiştir."
+    },
+    {
+      "id": "DEG:KANUN:2886:FN:48",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:44:FIKRA:2",
       "source_channel": "footnote",
-      "footnote_id": "FN_11",
+      "footnote_id": "FN_13",
       "footnote_label": "13",
       "match_method": "fikra_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -741,11 +792,11 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “Maliye ve Gümrük Bakanlığının görüşüne dayanılarak Bakanlar Kurulundan” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:46",
+      "id": "DEG:KANUN:2886:FN:49",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:51:FIKRA:1:BENT:B",
       "source_channel": "footnote",
-      "footnote_id": "FN_12",
+      "footnote_id": "FN_14",
       "footnote_label": "14",
       "match_method": "bent_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -759,11 +810,11 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu bentte yer alan “tatbikatları ile sıkıyönetim faaliyetlerinin” ibaresi “tatbikatlarının” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:47",
+      "id": "DEG:KANUN:2886:FN:50",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:51:FIKRA:1:BENT:H",
       "source_channel": "footnote",
-      "footnote_id": "FN_13",
+      "footnote_id": "FN_15",
       "footnote_label": "15",
       "match_method": "bent_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -777,11 +828,11 @@
       "raw_text": "6/11/2019 tarihli ve 7191 sayılı Kanunun 17 nci maddesiyle bu bentte yer alan “il özel idarelerince” ibaresi “Tarım ve Orman Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:48",
+      "id": "DEG:KANUN:2886:FN:51",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:51:FIKRA:1:BENT:N",
       "source_channel": "footnote",
-      "footnote_id": "FN_14",
+      "footnote_id": "FN_16",
       "footnote_label": "16",
       "match_method": "bent_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -795,11 +846,11 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu bentte yer alan “Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:49",
+      "id": "DEG:KANUN:2886:FN:52",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:52:FIKRA:2",
       "source_channel": "footnote",
-      "footnote_id": "FN_15",
+      "footnote_id": "FN_17",
       "footnote_label": "17",
       "match_method": "fikra_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -813,15 +864,15 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “kanunlarında” ibaresi “kanunları ile Cumhurbaşkanlığı kararnamelerinde” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:50",
+      "id": "DEG:KANUN:2886:FN:53",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:64:FIKRA:1",
       "source_channel": "footnote",
-      "footnote_id": "FN_16",
+      "footnote_id": "FN_18",
       "footnote_label": "18",
       "match_method": "fikra_glued_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "4628",
       "degistiren_norm_id": "KANUN:4628",
@@ -831,15 +882,15 @@
       "raw_text": "Bu fıkrada yer alan “ve enerji üretimi tesisleri ile iletim ve dağıtım tesis ve şebekelerinin ihtiyacı olan arazilerin” ibaresi 20/2/2001 tarihli ve 4628 sayılı Kanunla eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:51",
+      "id": "DEG:KANUN:2886:FN:54",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:64:FIKRA:1",
       "source_channel": "footnote",
-      "footnote_id": "FN_17",
+      "footnote_id": "FN_19",
       "footnote_label": "19",
       "match_method": "fikra_glued_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "4646",
       "degistiren_norm_id": "KANUN:4646",
@@ -849,11 +900,11 @@
       "raw_text": "Bu fıkrada yeralan; “ve doğal gaz iletim, dağıtım ve depolama tesis ve şebekelerinin ihtiyacı olan arazilerin” ibaresi 18/4/2001 tarihli ve 4646 sayılı Kanunla eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:52",
+      "id": "DEG:KANUN:2886:FN:55",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:71:FIKRA:3:BENT:D",
       "source_channel": "footnote",
-      "footnote_id": "FN_18",
+      "footnote_id": "FN_20",
       "footnote_label": "20",
       "match_method": "bent_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -867,11 +918,65 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu maddenin birinci fıkrasının (2) numaralı bendinin (d) alt bendinde yer alan “Özel kanun” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnameleri” ibaresi eklenmiş ve (e) alt bendinde yer alan “kanunlarla” ibaresi “kanunlar veya Cumhurbaşkanlığı kararnameleriyle” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:53",
+      "id": "DEG:KANUN:2886:FN:56",
+      "norm_id": "KANUN:2886",
+      "target_node_id": "KANUN:2886:MADDE:75:FIKRA:1",
+      "source_channel": "footnote",
+      "footnote_id": "FN_21",
+      "footnote_label": "21",
+      "match_method": "fikra_glued_p+0",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "5737",
+      "degistiren_norm_id": "KANUN:5737",
+      "degistiren_madde": "79",
+      "tarih": "2008-02-20",
+      "kaynak_sayfa": 23,
+      "raw_text": "20/2/2008 tarihli ve 5737 sayılı Kanunun 79 uncu maddesiyle bu fıkrada yer alan “Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz” ibaresinden sonra gelmek üzere “malları ve Vakıflar Genel Müdürlüğü ile idare ve temsil ettiği mazbut vakıflara ait taşınmaz” ibaresi eklenmiştir."
+    },
+    {
+      "id": "DEG:KANUN:2886:FN:57",
+      "norm_id": "KANUN:2886",
+      "target_node_id": "KANUN:2886:MADDE:75:FIKRA:1",
+      "source_channel": "footnote",
+      "footnote_id": "FN_22",
+      "footnote_label": "22",
+      "match_method": "fikra_glued_p+0",
+      "islem_turu": "DEGISIKLIK",
+      "edge_type": "AMENDED_BY",
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "6009",
+      "degistiren_norm_id": "KANUN:6009",
+      "degistiren_madde": "24",
+      "tarih": "2010-07-23",
+      "kaynak_sayfa": 23,
+      "raw_text": "23/7/2010 tarihli ve 6009 sayılı Kanunun 24 üncü maddesiyle, bu fıkrada yer alan “13 üncü maddesinde gösterilen komisyonca takdir ve tespit edilecek” ibaresi “idareden taşınmaz ve değerleme konusunda işin ehli veya uzmanı üç kişiden oluşan komisyonca tespit tarihinden geriye doğru beş yılı geçmemek üzere tespit ve takdir edilecek” şeklinde değiştirilmiştir."
+    },
+    {
+      "id": "DEG:KANUN:2886:FN:58",
+      "norm_id": "KANUN:2886",
+      "target_node_id": "KANUN:2886:MADDE:75:FIKRA:1",
+      "source_channel": "footnote",
+      "footnote_id": "FN_23",
+      "footnote_label": "23",
+      "match_method": "fikra_glued_p+0",
+      "islem_turu": "DEGISIKLIK",
+      "edge_type": "AMENDED_BY",
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "7103",
+      "degistiren_norm_id": "KANUN:7103",
+      "degistiren_madde": "26",
+      "tarih": "2018-03-21",
+      "kaynak_sayfa": 23,
+      "raw_text": "21/3/2018 tarihli ve 7103 sayılı Kanunun 26 ncı maddesiyle, bu fıkranın birinci cümlesine “Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz malları” ibaresinden sonra gelmek üzere “, özel bütçeli idarelerin mülkiyetinde bulunan taşınmaz mallar” ibaresi eklenmiş ve aynı fıkranın ikinci cümlesinde yer alan “Hazinenin” ibaresi “idarelerin” şeklinde değiştirilmiştir."
+    },
+    {
+      "id": "DEG:KANUN:2886:FN:59",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:81:FIKRA:5",
       "source_channel": "footnote",
-      "footnote_id": "FN_19",
+      "footnote_id": "FN_24",
       "footnote_label": "24",
       "match_method": "fikra_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -885,11 +990,11 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “Milli Savunma, Maliye, Bayındırlık, Enerji ve Tabii Kaynaklar ve Köy İşleri ve Kooperatifler bakanlıklarınca hazırlanacak ve Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:54",
+      "id": "DEG:KANUN:2886:FN:60",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:89",
       "source_channel": "footnote",
-      "footnote_id": "FN_20",
+      "footnote_id": "FN_25",
       "footnote_label": "25",
       "match_method": "madde_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -903,11 +1008,11 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu maddede yer alan “Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:FN:55",
+      "id": "DEG:KANUN:2886:FN:61",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886:MADDE:91:FIKRA:2",
       "source_channel": "footnote",
-      "footnote_id": "FN_21",
+      "footnote_id": "FN_26",
       "footnote_label": "26",
       "match_method": "fikra_exact_p+0",
       "islem_turu": "DEGISIKLIK",
@@ -921,7 +1026,7 @@
       "raw_text": "2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “Milli Savunma, Maliye ve Bayındırlık bakanlıklarınca hazırlanarak Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:2886:TBL:56",
+      "id": "DEG:KANUN:2886:TBL:62",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -939,7 +1044,7 @@
       "raw_text": "2944 | 94 | 1/1/1984"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:57",
+      "id": "DEG:KANUN:2886:TBL:63",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -957,7 +1062,7 @@
       "raw_text": "2990 | 2, 6, 11, 13, 15, 28, 44, 51, 81, 89 | 17/3/1984"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:58",
+      "id": "DEG:KANUN:2886:TBL:64",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -975,7 +1080,7 @@
       "raw_text": "4628 | 64 | 3/3/2001"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:59",
+      "id": "DEG:KANUN:2886:TBL:65",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -993,7 +1098,7 @@
       "raw_text": "4782 | 85 | 11/1/2003"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:60",
+      "id": "DEG:KANUN:2886:TBL:66",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -1011,7 +1116,7 @@
       "raw_text": "4916 | 51 | 19/7/2003"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:61",
+      "id": "DEG:KANUN:2886:TBL:67",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -1029,7 +1134,7 @@
       "raw_text": "5234 | 25,26, 54 | 1/1/2005"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:62",
+      "id": "DEG:KANUN:2886:TBL:68",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -1047,7 +1152,7 @@
       "raw_text": "5577 | 40, 42 | 31/1/2007"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:63",
+      "id": "DEG:KANUN:2886:TBL:69",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -1065,7 +1170,7 @@
       "raw_text": "5737 | 75 | 27/2/2008"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:64",
+      "id": "DEG:KANUN:2886:TBL:70",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -1083,7 +1188,7 @@
       "raw_text": "6009 | 72, 75, Geçici Madde 3 | 1/8/2010"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:65",
+      "id": "DEG:KANUN:2886:TBL:71",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -1101,7 +1206,7 @@
       "raw_text": "Anayasa Mahkemesinin 18/6/2013 tarihli ve E.: 2013/71, K.: 2013/77 sayılı kararı | 32 | 26/7/2013"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:66",
+      "id": "DEG:KANUN:2886:TBL:72",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -1119,7 +1224,7 @@
       "raw_text": "6527 | 84, Geçici Madde 4 | 1/3/2014"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:67",
+      "id": "DEG:KANUN:2886:TBL:73",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -1137,7 +1242,7 @@
       "raw_text": "7103 | 75 | 27/3/2018"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:68",
+      "id": "DEG:KANUN:2886:TBL:74",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -1155,7 +1260,7 @@
       "raw_text": "KHK/700 | 1, 4, 8, 13, 16, 27, 28, 44, 51, 52, 71, 81, 89, 91 | 24/6/2018 tarihinde birlikte yapılan Türkiye Büyük Millet Meclisi ve Cumhurbaşkanlığı seçimleri sonucunda Cumhurbaşkanının andiçerek göreve başladığı tarihte (9/7/2018)"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:69",
+      "id": "DEG:KANUN:2886:TBL:75",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -1173,7 +1278,7 @@
       "raw_text": "7191 | 51 | 1/1/2020"
     },
     {
-      "id": "DEG:KANUN:2886:TBL:70",
+      "id": "DEG:KANUN:2886:TBL:76",
       "norm_id": "KANUN:2886",
       "target_node_id": "KANUN:2886",
       "source_channel": "amendment_table",
@@ -1205,8 +1310,8 @@
     "KANUN:2886:MADDE:11": "İhalesi yapılacak her iş için bir onay belgesi hazırlanır. Onay belgesinde, ihale konusu olan işin nevi, niteliği, miktarı, varsa proje numarası, tahmin edilen bedeli, kullanılabilir ödenek tutarı, avans ve fiyat farkı verilecekse şartları, ihalede uygulanacak usul, yapılacaksa ilanın şekli ve adedi, alınacaksa geçici teminat miktarı belirtilir.\n\nOnay belgesinde ayrıca, Şartname ve eklerinin bir bedel karşılığında verilip verilmeyeceği, bedel karşılığı verilecekse bedelin ne olacağı gösterilir.",
     "KANUN:2886:MADDE:12": "İhalesi yapılacak işe ait şartnameler ve ekleri, özel kanunlarındaki hükümler saklı kalmak kaydıyla, ilgili idarelerce hazırlanır ve tasdikli örnekleri bedelsiz veya özelliklerine göre idarelerce takdir edilecek bir bedel karşılığında isteyenlere verilir.\n\nŞartname ve ekleri idarede bedelsiz görülebilir.",
     "KANUN:2886:MADDE:13": "İta amirleri, ilgili idarenin memurlarından birinin başkanlığında idareden, yapım işlerinde işin ehli veya uzmanı olmak şartıyla, en az bir kişi ve maliye memurunun katılmasıyla kurulacak komisyonları görevlendirirler.\n\nAskeri ihale komisyonlarının kaç kişiden ibaret olacağı ve nasıl kurulacağı Cumhurbaşkanı kararı tespit edilir.\n\nTBMM, Cumhurbaşkanlığı ve Sayıştay Başkanlığında teşkil edilecek satınalma komisyonlarında maliye memurluğu görevi, bu kuruluşların saymanlık işlerini yürüten muhasebe müdürü veya vazifelendireceği bir memur tarafından yerine getirilir.\n\nAskeri ihale komisyonları ile diğer ihale komisyonlarına katılacak maliye memuru, Maliye Bakanlığınca belirlenecek usule göre tespit edilir.\n\nİl özel idarelerine ait ihaleler, il daimi encümenince, belediyelere ait ihaleler belediye encümenince bu Kanun hükümlerine güre yürütülür.\n\nKomisyonlara yardımcı olmak üzere, ihale kararlarına katılmamak şartı ile gereği kadar memur ve uzman da görevlendirilebilir.",
-    "KANUN:2886:MADDE:14": "İhale komisyonları eksiksiz olarak toplanır. Komisyon kararları çoğunlukla alınır. Oyların eşit olması halinde başkanın bulunduğu taraf çoğunlukta kabul edilir. Kararlarda çekimser kalınamaz. Muhalif kalan üye karşı oy gerekçesine kararın altına yazarak imzalamak zorundadır. Komisyon başkan ve üyeleri, oy ve kararlarından sorumludurlar.\n\nİhale işlem dosyasının düzenlenmesi: 2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “Milli Savunma ve Maliye Bakanlıklarınca birlikte hazırlanacak ve Bakanlar Kurulunca çıkarılacak bir kararname” ibaresi “Cumhurbaşkanı kararı” şeklinde değiştirilmiştir.",
-    "KANUN:2886:MADDE:15": "İhale suretiyle yapılacak işler için bir işlem dosyası düzenlenir. Bu dosyada onay belgesi, varsa tahmin edilen bedele ilişkin hesap tutanağı, şartname ve ekleri, gerekli projeler, ilana ilişkin belge ve gazete nüshaları, sözleşme tasarısı ile saklanmasında yarar görülen diğer belgeler bulunur.\n\nŞartnamelerde tekniğe uygun olmayan veya gerçekleşmesi mümkün bulunmayan kayıt ve şartların bulunduğu anlaşıldığı takdirde, komisyonlar ilgili idareye şartnameleri düzelttirmek üzere ihaleyi erteler. Bu durumda ihale, yeniden düzenlenecek şartnameye ve 19 uncu madde uyarınca yapılacak ilana göre göre yürütülür.\n\n(Son fıkra Mülga: 2/3/1984 - 2990/5 md.)",
+    "KANUN:2886:MADDE:14": "İhale komisyonları eksiksiz olarak toplanır. Komisyon kararları çoğunlukla alınır. Oyların eşit olması halinde başkanın bulunduğu taraf çoğunlukta kabul edilir. Kararlarda çekimser kalınamaz. Muhalif kalan üye karşı oy gerekçesine kararın altına yazarak imzalamak zorundadır. Komisyon başkan ve üyeleri, oy ve kararlarından sorumludurlar.",
+    "KANUN:2886:MADDE:15": "İhale suretiyle yapılacak işler için bir işlem dosyası düzenlenir. Bu dosyada onay belgesi, varsa tahmin edilen bedele ilişkin hesap tutanağı, şartname ve ekleri, gerekli projeler, ilana ilişkin belge ve gazete nüshaları, sözleşme tasarısı ile saklanmasında yarar görülen diğer belgeler bulunur.\n\nŞartnamelerde tekniğe uygun olmayan veya gerçekleşmesi mümkün bulunmayan kayıt ve şartların bulunduğu anlaşıldığı takdirde, komisyonlar ilgili idareye şartnameleri düzelttirmek üzere ihaleyi erteler. Bu durumda ihale, yeniden düzenlenecek şartnameye ve 19 uncu madde uyarınca yapılacak ilana göre göre yürütülür.",
     "KANUN:2886:MADDE:16": "İdarece ihalelerin en elverişli koşullarla sonuçlandırılmasını sağlamak amacıyla, isteklilerde belirli mali ve teknik yeterlik ve nitelikler aranabilir. Bunları tespite yarayan belgelerin neler olduğu, şartnamelerde gösterilir.\n\nİstekliler şartnamelerde yazılı belgeleri eksiksiz vermek ve Türkiye'de tebligat için adres göstermek zorundadır.\n\nYapım işleriyle her türlü etüt, proje, kontrollük ve müşavirlik hizmetlerine ait ihalelerde, isteklilerde aranacak niteliklerin ve istenecek belgelerin neler olacağı, ne yolda ve kimlerce verileceği ve müteahhit sicillerinin ne biçimde tutulacağı Cumhurbaşkanınca çıkarılan yönetmelikle gösterilir.",
     "KANUN:2886:MADDE:17": "İhale konusu olan işler aşağıdaki esas ve usullere göre isteklilere ilan yoluyla duyurulur:\n\n1. İhalenin yapılacağı yerdeki ilanlar:\n\na) İhaleler, ihalenin yapılacağı yerde çıkan bir gazete ve bir internet haber sitesinde duyurulur.\n\nGazete ve internet haber sitesi ile yapılacak ilk ilan ile ihale günü arası 10 günden, son ilan ile ihale günü arası 5 günden az olamaz.\n\nb) Gazete çıkmayan veya internet haber sitesi yönetimi bulunmayan yerlerdeki ihalelerin ilanı, bu fıkranın (a) bendinde yer alan süreler içinde Basın İlân Kurumu İlan Portalında yayınlanır.\n\n2. Diğer şehirlerde yapılacak ilanlar:\n\nTahmin edilen bedeli her yıl Genel Bütçe Kanunu ile belirlenecek miktarı aşan ihale konusu işler (1) numaralı fıkraya göre yapılacak ilanlardan başka, bir internet haber sitesi ve trajı göz önüne alınarak ili Basın-İlan Kurumunca tespit olunacak günlük gazetelerden birinde, ihale tarihinden an az 10 gün önce birer defa daha ilan edilir.\n\n3. Resmi Gazete ile yapılacak ilanlar:\n\nTahmin edilen bedeli (2) numaralı fıkra uyarınca belirlenecek miktarın üç katını aşan ihale konusu işler, ihale tarihinden en az 10 gün önce bir defa da Resmi Gazete'de ilan edilir.\n\n4. İdareler, işin önem ve özelliğine göre bu ilanları yurt içinde ve yurt dışında çıkan başka gazeteler veya internet haber siteleri ya da öteki yayın araçları ile de ayrıca yayınlatabilirler.\n\n5. Pazarlık usulü ile yapılacak ihaleler için idareler, ilan yapıp yapmamakta serbesttirler.",
     "KANUN:2886:MADDE:18": "İlanlarda aşağıdaki hususların belirtilmesi zorunludur.\n\na) İhale konusu olan işin niteliği, yeri ve miktarı,\n\nb) Şartname ve eklerinin nereden ve hangi şartlarla alınacağı,\n\nc) İhalenin nerede, hangi tarih ve saatte ve hangi usulle yapılacağı,\n\nd) Varsa tahmin edilen bedel ve geçici teminat miktarı,\n\ne) İsteklilerden aranılan belgelerin neler olduğu,\n\nf) Kapalı teklif usulüyle yapılacak ihalelerde, tekliflerin hangi tarih ve saate kadar nereye verileceği.",
@@ -1232,7 +1337,7 @@
     "KANUN:2886:MADDE:38": "Teklifler ilanda belirtilen saate kadar, sıra numaralı alındılar karşılığında komisyon başkanlığına verilir. Alındı numarası zarfın üzerine yazılır. Teklifler iadeli taahhütlü olarak da gönderilebilir. Bu takdirde dış zarfın üzerine komisyon başkanlığının adresi ile hangi işe ait olduğu, isteklinin adı ve soyadı ile açık adresi yazılır. Posta ile gönderilecek tekliflerin ilanda belirtilen saate kadar komisyon başkanlığına ulaşması şarttır. Postadaki gecikme nedeniyle işleme konulmayacak olan tekliflerin alınış zamanı bir tutanakla tespit edilir.\n\nKomisyon başkanlığına verilen teklifler herhangi bir sebeple geri alınamaz.",
     "KANUN:2886:MADDE:39": "Tekliflerin açılma saati gelince, kaç teklif verilmiş olduğu bir tutanakla belirtildikten sonra dış zarflar hazır bulunan istekliler önünde alınış sırasına göre açılarak, istenilen belgelerin ve geçici teminatın tam olarak verilmiş olup olmadığı aranır. Dış zarfın üzerindeki alındı sıra numarası iç zarfın üzerine de yazılır.\n\nBelgeleri ile teminatı usulüne uygun ve tam olmayan isteklilerin teklif mektubunu taşıyan iş zarfları açılmayarak başkaca işleme konulmadan, diğer belgelerle birlikte kendilerine veya vekillerine iade olunur. Bunlar ihaleye katılamazlar.",
     "KANUN:2886:MADDE:40": "Teklif mektuplarını taşıyan iç zarflar açılmadan önce, ihaleye katılacaklardan başkası ihale odasından çıkarılır. Bundan sonra zarflar numara sırası ile açılarak, teklifler komisyon başkanı tarafından okunur veya okutulur ve bir listesi yapılır. Bu liste komisyon başkanı ve üyeleri tarafından imzalanır.\n\nŞartnameye uymayan veya başka şartlar taşıyan veya 37 nci maddenin son fıkrası hükmüne uygun olmayan teklif mektupları kabul edilmez.\n\n Kapalı teklif usûlü ile yapılan artırma ihalelerinde; geçerli en yüksek teklifin altında olmamak üzere, oturumda hazır bulunan isteklilerden sözlü veya yazılı teklif alınmak suretiyle ihale sonuçlandırılır.\n\n Ancak, geçerli teklif sayısının üçten fazla olması durumunda bu işlem, geçerli en yüksek teklif üzerinden, oturumda hazır bulunan en yüksek üç teklif sahibi istekliyle, bu üç teklif ile aynı olan birden fazla teklifin bulunması halinde ise bu istekliler dahil edilmek suretiyle yapılır.\n\n Komisyon, uygun gördüğü her aşamada oturumda hazır bulunan isteklilerden yazılı son tekliflerini alarak ihaleyi sonuçlandırabilir. Bu husus, ihale komisyonunca ikinci bir tutanakla tespit edilir.",
-    "KANUN:2886:MADDE:41": "40 ıncı madde gereğince kabul edilen teklifler incelenerek:\n\na) İhalenin yapıldığı, ancak ita amirinin onayına bağlı kaldığı\n\nb) Tekliflerin daha ayrıntılı bir şekilde incelenmesi için süreye ihtiyaç duyulduğu ve şartnamelerde daha uzun bir süre öngörülmemiş ise ihalenin 15 günü geçmemek üzere başka Bu madde başlığı \"İç zarfların açılması :\"iken, 25/1/2007 tarihli ve 5577 sayılı Kanunun 1 inci maddesiyle metne işlendiği şekilde değiştirilmiştir. bir güne bırakıldığı,\n\nc) İhalenin yapılmadığı,\n\nHususlarından birine karar verilir ve bu husus gerekçeli bir karar veya karar özeti halinde yazılarak, komisyon başkan ve üyeleri tarafından imzalanır ve durum hazır bulunanlara bildirilir.",
+    "KANUN:2886:MADDE:41": "40 ıncı madde gereğince kabul edilen teklifler incelenerek:\n\na) İhalenin yapıldığı, ancak ita amirinin onayına bağlı kaldığı\n\nb) Tekliflerin daha ayrıntılı bir şekilde incelenmesi için süreye ihtiyaç duyulduğu ve şartnamelerde daha uzun bir süre öngörülmemiş ise ihalenin 15 günü geçmemek üzere başka bir güne bırakıldığı,\n\nc) İhalenin yapılmadığı,\n\nHususlarından birine karar verilir ve bu husus gerekçeli bir karar veya karar özeti halinde yazılarak, komisyon başkan ve üyeleri tarafından imzalanır ve durum hazır bulunanlara bildirilir.",
     "KANUN:2886:MADDE:42": "",
     "KANUN:2886:MADDE:43": "Kapalı teklif usulü ile yapılan ihalelerde, istekli çıkmadığı veya teklif olunan bedel komisyonca uygun görülmediği takdirde, ya yeniden aynı usulle ihale açılır veya idare yararı görüldüğü takdirde, ihalenin bitiş tarihinden itibaren 15 gün içinde iş pazarlıkla yaptırılır.\n\nİşin pazarlığa bırakılması halinde şartnamede belirtilen nitelik ve şartların aynen muhafazası zorunludur. Yeni ihale yapılıncaya kadar geçecek günler içinde aynı nitelikler korunarak günlük ihtiyaçlar oranında pazarlıkla mal alınabilir. Ancak ihale, şartnamede belirtilen nitelikte mal bulunmaması sebebiyle geri kalmış ise günlük ihtiyaçlar şartnameye bağlı kalmaksızın temin edilebilir.\n\nBELLİ İSTEKLİLER ARASINDA KAPALI TEKLİF USULÜ",
     "KANUN:2886:MADDE:44": "Uçak, harp gemisi, harp mühimmatı, elektronik cihaz, askeri tesisat ve levazımat, silah ve malzeme sistemleri, savunma sanayii ile ilgili faaliyetler ve bunlara ait her türlü yedek parça alımı; barajlar, enerji santralleri, sulama tesisleri, limanlar, rıhtımlar, hava meydanları, demiryolları, lokomotifler, karayolları, tüneller, köprüler, akaryakıt tesisleri, özelliği bulunan yapım işleri bedii ve teknik hususiyetleri taşıyan sanat işleri, kentlerin ulaşım sistemlerine ilişkin planlar, kentlerin harita, nazım ve imar planları, su, kanalizasyon ve enerji tesisleri ile bunların etüt ve proje işlerinin ihalesi; diğer ihale usulleri yerine teknik yeterlilikleri ve güçleri idarece kabul edilmiş en az üç istekli arasında kapalı teklif usulü ile yaptırılabilir.\n\nZorunlu nedenlerle üçten az istekliden teklif almak gerektiği takdirde Cumhurbaşkanınca bu hususta ayrıca karar alınması şarttır.\n\nBu madde hükümlerine göre yapılacak ihalelerde, ihaleye katılacak isteklilerin isimleri belirtilmek suretiyle bizzat ilgili veya bağlı bulunulan bakanın onayının alınması zorunludur.\n\nBu ihalelerle ilan yapılması zorunlu değildir. Gerekli görülen hallerde ihaleye davet edilecek isteklilerin seçimi için 17, 18 ve 19 uncu maddeleri hükümlerine bağlı kalınmaksızın önseçim ilanı yapılabilir.\n\nAÇIK TEKLİF USULÜ",
@@ -1266,7 +1371,7 @@
     "KANUN:2886:MADDE:72": "Kamu yararına çalışan derneklere, kuruluş gayelerine uygun olarak kullanılmak üzere, Hazinenin özel mülkiyetinde kayıtlı bulunan ve kamu hizmetlerine tahsisli olmayan taşınmaz malları, satış tarihindeki alım satım rayici nazara alınarak kıymet takdiri suretiyle satılabilir.\n\nBu yolla edinilen taşınmaz mallar veriliş maksadı dışında kullanılamaz ve satılamaz. Ancak, satış tarihinden itibaren en az yirmi yıl geçen ve veriliş maksadına uygun olarak kullanılan taşınmazların, mevcut faaliyet aksatılmaksızın kısmen veya tamamen ticari amaçlarla değerlendirilmesinin kuruluş gayelerine daha fazla hizmet edeceği hallerde, elde edilecek gelirin yüzde otuzunun Hazineye verilmesi koşuluyla taşınmazların satış dahil değerlendirilmesine Maliye Bakanlığınca belirlenecek usul ve esaslara göre izin verilebilir.\n\nBeş yıl içinde kuruluş gayesine uygun olarak kullanılmadığı takdirde, taşınmaz mal, satış bedeli üzerinden Hazinece geri alınır.",
     "KANUN:2886:MADDE:73": "Tarihi ve bedii değeri olan taşınmaz mallar Kültür ve Turizm Bakanlığının görüşü alınarak, Maliye Bakanlığınca çıkarılacak bir yönetmelikte tespit olunacak esas ve şartlara göre, Maliye Bakanlığınca kiraya verilebilir.\n\nVakıflara ait özel hükümler saklıdır.",
     "KANUN:2886:MADDE:74": "Tarihi ve bedii değeri olanlar hariç Hazinenin özel mülkiyetindeki yerlerin satışı, kiraya verilmesi, trampası ve mülkiyetin gayri ayni hak tesisi ile Devletin hüküm ve tasarrufu altındaki yerlerin kiraya verilmesi, mülkiyetin gayri ayni hak tesisi esasları Maliye Bakanlığınca çıkarılacak yönetmelikte belirlenir.",
-    "KANUN:2886:MADDE:75": "Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz malları, özel bütçeli idarelerin mülkiyetinde bulunan taşınmaz mallar ve Vakıflar Genel Müdürlüğü ile idare ve temsil ettiği mazbut vakıflara ait taşınmaz malların, gerçek ve tüzelkişilerce işgali üzerine, fuzuli şagilden, bu Kanunun 9 uncu maddesindeki yerlerden sorulmak suretiyle, idareden taşınmaz ve değerleme konusunda işin ehli veya uzmanı üç kişiden oluşan komisyonca tespit tarihinden geriye doğru beş yılı geçmemek üzere tespit ve takdir edilecek ecrimisil istenir. Ecrimisil talep edilebilmesi için, idarelerin işgalden dolayı bir zarara uğramış olması gerekmez ve fuzuli şagilin kusuru aranmaz.212223\n\n Ecrimisile itiraz edilmemesi halinde yüzde yirmi, peşin ödenmesi halinde ise ayrıca yüzde onbeş indirim uygulanır. Ecrimisil fuzuli şagil tarafından rızaen ödenmez ise, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre tahsil olunur.\n\nKira sözleşmesinin bitim tarihinden itibaren, işgalin devam etmesi halinde, sözleşmede hüküm varsa ona göre hareket edilir. Aksi halde ecrimisil alınır.\n\nİşgal edilen taşınmaz mal, idarenin talebi üzerine, bulunduğu yer mülkiye amirince en geç 15 gün içinde tahliye ettirilerek, idareye teslim edilir.\n\n Köy sınırları içerisinde yer alan Hazinenin özel mülkiyetinde veya Devletin hüküm ve tasarrufu altında bulunan taşınmazların işgalcilerinden tahsil edilen ecrimisil gelirlerinin yüzde beşi, 442 sayılı Köy Kanununda belirlenen görevlerde kullanılmak kaydıyla, tahsilatı izleyen ay içinde bu gelirlerin elde edildiği köy tüzel kişiliği hesabına aktarılmak üzere emanet nitelikli hesaplara kaydedilir. Maliye Bakanlığı bu oranı iki katına kadar artırmaya yetkilidir.\n\nMahalli komisyonların yetkileri: 20/2/2008 tarihli ve 5737 sayılı Kanunun 79 uncu maddesiyle bu fıkrada yer alan “Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz” ibaresinden sonra gelmek üzere “malları ve Vakıflar Genel Müdürlüğü ile idare ve temsil ettiği mazbut vakıflara ait taşınmaz” ibaresi eklenmiştir. 23/7/2010 tarihli ve 6009 sayılı Kanunun 24 üncü maddesiyle, bu fıkrada yer alan “13 üncü maddesinde gösterilen komisyonca takdir ve tespit edilecek” ibaresi “idareden taşınmaz ve değerleme konusunda işin ehli veya uzmanı üç kişiden oluşan komisyonca tespit tarihinden geriye doğru beş yılı geçmemek üzere tespit ve takdir edilecek” şeklinde değiştirilmiştir. 21/3/2018 tarihli ve 7103 sayılı Kanunun 26 ncı maddesiyle, bu fıkranın birinci cümlesine “Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz malları” ibaresinden sonra gelmek üzere “, özel bütçeli idarelerin mülkiyetinde bulunan taşınmaz mallar” ibaresi eklenmiş ve aynı fıkranın ikinci cümlesinde yer alan “Hazinenin” ibaresi “idarelerin” şeklinde değiştirilmiştir.",
+    "KANUN:2886:MADDE:75": "Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz malları, özel bütçeli idarelerin mülkiyetinde bulunan taşınmaz mallar ve Vakıflar Genel Müdürlüğü ile idare ve temsil ettiği mazbut vakıflara ait taşınmaz malların, gerçek ve tüzelkişilerce işgali üzerine, fuzuli şagilden, bu Kanunun 9 uncu maddesindeki yerlerden sorulmak suretiyle, idareden taşınmaz ve değerleme konusunda işin ehli veya uzmanı üç kişiden oluşan komisyonca tespit tarihinden geriye doğru beş yılı geçmemek üzere tespit ve takdir edilecek ecrimisil istenir. Ecrimisil talep edilebilmesi için, idarelerin işgalden dolayı bir zarara uğramış olması gerekmez ve fuzuli şagilin kusuru aranmaz.212223\n\n Ecrimisile itiraz edilmemesi halinde yüzde yirmi, peşin ödenmesi halinde ise ayrıca yüzde onbeş indirim uygulanır. Ecrimisil fuzuli şagil tarafından rızaen ödenmez ise, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre tahsil olunur.\n\nKira sözleşmesinin bitim tarihinden itibaren, işgalin devam etmesi halinde, sözleşmede hüküm varsa ona göre hareket edilir. Aksi halde ecrimisil alınır.\n\nİşgal edilen taşınmaz mal, idarenin talebi üzerine, bulunduğu yer mülkiye amirince en geç 15 gün içinde tahliye ettirilerek, idareye teslim edilir.\n\n Köy sınırları içerisinde yer alan Hazinenin özel mülkiyetinde veya Devletin hüküm ve tasarrufu altında bulunan taşınmazların işgalcilerinden tahsil edilen ecrimisil gelirlerinin yüzde beşi, 442 sayılı Köy Kanununda belirlenen görevlerde kullanılmak kaydıyla, tahsilatı izleyen ay içinde bu gelirlerin elde edildiği köy tüzel kişiliği hesabına aktarılmak üzere emanet nitelikli hesaplara kaydedilir. Maliye Bakanlığı bu oranı iki katına kadar artırmaya yetkilidir.",
     "KANUN:2886:MADDE:76": "Taşınır ve taşınmaz malların satış, kira, trampa edilmesi ve mülkiyetin gayri ayni hak tesislerinde, mahalli komisyonların ne miktara kadar ihaleye selahiyetleri oldukları, her yıl Genel Bütçe Kanununda gösterilir.",
     "KANUN:2886:MADDE:77": "Kızılay derneğinde bulunan ilaçlarla, sağlık araç ve gereçleri, idarelerce doğrudan doğruya satın alınabilir.",
     "KANUN:2886:MADDE:78": "Kanunlar gereğince tedavisi sağlanan kişilerin kullanması gereken ilaç ve gereçlerin, ilgililer tarafından eczanelerden alınması halinde, idarelerle eczaneler arasında yapılacak anlaşmalar Maliye Bakanlığınca tespit edilecek esas ve usullere göre yapılır.",
@@ -1339,10 +1444,9 @@
     "KANUN:2886:MADDE:13:FIKRA:5": "İl özel idarelerine ait ihaleler, il daimi encümenince, belediyelere ait ihaleler belediye encümenince bu Kanun hükümlerine güre yürütülür.",
     "KANUN:2886:MADDE:13:FIKRA:6": "Komisyonlara yardımcı olmak üzere, ihale kararlarına katılmamak şartı ile gereği kadar memur ve uzman da görevlendirilebilir.",
     "KANUN:2886:MADDE:14:FIKRA:1": "İhale komisyonları eksiksiz olarak toplanır. Komisyon kararları çoğunlukla alınır. Oyların eşit olması halinde başkanın bulunduğu taraf çoğunlukta kabul edilir. Kararlarda çekimser kalınamaz. Muhalif kalan üye karşı oy gerekçesine kararın altına yazarak imzalamak zorundadır. Komisyon başkan ve üyeleri, oy ve kararlarından sorumludurlar.",
-    "KANUN:2886:MADDE:14:FIKRA:2": "İhale işlem dosyasının düzenlenmesi: 2/7/2018 tarihli ve 700 sayılı KHK’nin 81 inci maddesiyle, bu fıkrada yer alan “Milli Savunma ve Maliye Bakanlıklarınca birlikte hazırlanacak ve Bakanlar Kurulunca çıkarılacak bir kararname” ibaresi “Cumhurbaşkanı kararı” şeklinde değiştirilmiştir.",
     "KANUN:2886:MADDE:15:FIKRA:1": "İhale suretiyle yapılacak işler için bir işlem dosyası düzenlenir. Bu dosyada onay belgesi, varsa tahmin edilen bedele ilişkin hesap tutanağı, şartname ve ekleri, gerekli projeler, ilana ilişkin belge ve gazete nüshaları, sözleşme tasarısı ile saklanmasında yarar görülen diğer belgeler bulunur.",
     "KANUN:2886:MADDE:15:FIKRA:2": "Şartnamelerde tekniğe uygun olmayan veya gerçekleşmesi mümkün bulunmayan kayıt ve şartların bulunduğu anlaşıldığı takdirde, komisyonlar ilgili idareye şartnameleri düzelttirmek üzere ihaleyi erteler. Bu durumda ihale, yeniden düzenlenecek şartnameye ve 19 uncu madde uyarınca yapılacak ilana göre göre yürütülür.",
-    "KANUN:2886:MADDE:15:FIKRA:3": "(Son fıkra Mülga: 2/3/1984 - 2990/5 md.)",
+    "KANUN:2886:MADDE:15:FIKRA:3": "",
     "KANUN:2886:MADDE:16:FIKRA:1": "İdarece ihalelerin en elverişli koşullarla sonuçlandırılmasını sağlamak amacıyla, isteklilerde belirli mali ve teknik yeterlik ve nitelikler aranabilir. Bunları tespite yarayan belgelerin neler olduğu, şartnamelerde gösterilir.",
     "KANUN:2886:MADDE:16:FIKRA:2": "İstekliler şartnamelerde yazılı belgeleri eksiksiz vermek ve Türkiye'de tebligat için adres göstermek zorundadır.",
     "KANUN:2886:MADDE:16:FIKRA:3": "Yapım işleriyle her türlü etüt, proje, kontrollük ve müşavirlik hizmetlerine ait ihalelerde, isteklilerde aranacak niteliklerin ve istenecek belgelerin neler olacağı, ne yolda ve kimlerce verileceği ve müteahhit sicillerinin ne biçimde tutulacağı Cumhurbaşkanınca çıkarılan yönetmelikle gösterilir.",
@@ -1494,7 +1598,6 @@
     "KANUN:2886:MADDE:75:FIKRA:3": "Kira sözleşmesinin bitim tarihinden itibaren, işgalin devam etmesi halinde, sözleşmede hüküm varsa ona göre hareket edilir. Aksi halde ecrimisil alınır.",
     "KANUN:2886:MADDE:75:FIKRA:4": "İşgal edilen taşınmaz mal, idarenin talebi üzerine, bulunduğu yer mülkiye amirince en geç 15 gün içinde tahliye ettirilerek, idareye teslim edilir.",
     "KANUN:2886:MADDE:75:FIKRA:5": "Köy sınırları içerisinde yer alan Hazinenin özel mülkiyetinde veya Devletin hüküm ve tasarrufu altında bulunan taşınmazların işgalcilerinden tahsil edilen ecrimisil gelirlerinin yüzde beşi, 442 sayılı Köy Kanununda belirlenen görevlerde kullanılmak kaydıyla, tahsilatı izleyen ay içinde bu gelirlerin elde edildiği köy tüzel kişiliği hesabına aktarılmak üzere emanet nitelikli hesaplara kaydedilir. Maliye Bakanlığı bu oranı iki katına kadar artırmaya yetkilidir.",
-    "KANUN:2886:MADDE:75:FIKRA:6": "Mahalli komisyonların yetkileri: 20/2/2008 tarihli ve 5737 sayılı Kanunun 79 uncu maddesiyle bu fıkrada yer alan “Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz” ibaresinden sonra gelmek üzere “malları ve Vakıflar Genel Müdürlüğü ile idare ve temsil ettiği mazbut vakıflara ait taşınmaz” ibaresi eklenmiştir. 23/7/2010 tarihli ve 6009 sayılı Kanunun 24 üncü maddesiyle, bu fıkrada yer alan “13 üncü maddesinde gösterilen komisyonca takdir ve tespit edilecek” ibaresi “idareden taşınmaz ve değerleme konusunda işin ehli veya uzmanı üç kişiden oluşan komisyonca tespit tarihinden geriye doğru beş yılı geçmemek üzere tespit ve takdir edilecek” şeklinde değiştirilmiştir. 21/3/2018 tarihli ve 7103 sayılı Kanunun 26 ncı maddesiyle, bu fıkranın birinci cümlesine “Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz malları” ibaresinden sonra gelmek üzere “, özel bütçeli idarelerin mülkiyetinde bulunan taşınmaz mallar” ibaresi eklenmiş ve aynı fıkranın ikinci cümlesinde yer alan “Hazinenin” ibaresi “idarelerin” şeklinde değiştirilmiştir.",
     "KANUN:2886:MADDE:76:FIKRA:1": "Taşınır ve taşınmaz malların satış, kira, trampa edilmesi ve mülkiyetin gayri ayni hak tesislerinde, mahalli komisyonların ne miktara kadar ihaleye selahiyetleri oldukları, her yıl Genel Bütçe Kanununda gösterilir.",
     "KANUN:2886:MADDE:77:FIKRA:1": "Kızılay derneğinde bulunan ilaçlarla, sağlık araç ve gereçleri, idarelerce doğrudan doğruya satın alınabilir.",
     "KANUN:2886:MADDE:78:FIKRA:1": "Kanunlar gereğince tedavisi sağlanan kişilerin kullanması gereken ilaç ve gereçlerin, ilgililer tarafından eczanelerden alınması halinde, idarelerle eczaneler arasında yapılacak anlaşmalar Maliye Bakanlığınca tespit edilecek esas ve usullere göre yapılır.",
@@ -1578,7 +1681,7 @@
     "KANUN:2886:MADDE:35:FIKRA:1:BENT:D": "Pazarlık usulü,",
     "KANUN:2886:MADDE:35:FIKRA:1:BENT:E": "Yarışma usulü.",
     "KANUN:2886:MADDE:41:FIKRA:1:BENT:A": "İhalenin yapıldığı, ancak ita amirinin onayına bağlı kaldığı",
-    "KANUN:2886:MADDE:41:FIKRA:1:BENT:B": "Tekliflerin daha ayrıntılı bir şekilde incelenmesi için süreye ihtiyaç duyulduğu ve şartnamelerde daha uzun bir süre öngörülmemiş ise ihalenin 15 günü geçmemek üzere başka Bu madde başlığı \"İç zarfların açılması :\"iken, 25/1/2007 tarihli ve 5577 sayılı Kanunun 1 inci maddesiyle metne işlendiği şekilde değiştirilmiştir. bir güne bırakıldığı,",
+    "KANUN:2886:MADDE:41:FIKRA:1:BENT:B": "Tekliflerin daha ayrıntılı bir şekilde incelenmesi için süreye ihtiyaç duyulduğu ve şartnamelerde daha uzun bir süre öngörülmemiş ise ihalenin 15 günü geçmemek üzere başka bir güne bırakıldığı,",
     "KANUN:2886:MADDE:41:FIKRA:1:BENT:C": "İhalenin yapılmadığı,",
     "KANUN:2886:MADDE:51:FIKRA:1:BENT:A": "Yer, özellik (askeri birliklerin kuruluş özellikleri dahil) ve nitelikleri itibariyle her yıl Genel Bütçe Kanununda gösterilecek belli tutarları aşmayan ve süreklilik göstermeyen, bu Kanunun 1 inci maddesinde gösterilen işler,",
     "KANUN:2886:MADDE:51:FIKRA:1:BENT:B": "Silahlı Kuvvetlerin manevra ve planlı tatbikatlarının gerektirdiği ve acele olarak temini zorunlu her türlü ihtiyaçları; Silahlı Kuvvetler için Genelkurmay Başkanlığınca, güvenlik kuvvetleri için İçişleri Bakanlığınca tespit edilecek özel durumlardaki her türlü ihtiyaçları ve taşıma işleri,",

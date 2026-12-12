@@ -2,13 +2,13 @@
   "norm_id": "KANUN:5018",
   "file_id": "kanun_5018",
   "stats": {
-    "total_events": 483,
-    "inline_events": 249,
+    "total_events": 479,
+    "inline_events": 245,
     "footnote_events": 125,
     "footnote_matched_specific": 124,
     "footnote_fallback": 1,
     "table_events": 109,
-    "resolved_instrument_events": 477,
+    "resolved_instrument_events": 473,
     "unique_amending_instruments": 108,
     "clean_text_nodes": 862
   },
@@ -1086,21 +1086,6 @@
     {
       "id": "DEG:KANUN:5018:INLINE:65",
       "norm_id": "KANUN:5018",
-      "target_node_id": "KANUN:5018:MADDE:27:FIKRA:2",
-      "source_channel": "inline",
-      "islem_turu": "EKLEME",
-      "edge_type": "ADDED_BY",
-      "degistiren_tur": "KANUN",
-      "degistiren_no": "5436",
-      "degistiren_norm_id": "KANUN:5436",
-      "degistiren_madde": "10",
-      "tarih": "2005-12-22",
-      "kaynak_sayfa": 16,
-      "raw_text": "Ek ikinci fıkra: 22/12/2005-5436/10 md."
-    },
-    {
-      "id": "DEG:KANUN:5018:INLINE:66",
-      "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28:FIKRA:3",
       "source_channel": "inline",
       "islem_turu": "EKLEME",
@@ -1114,7 +1099,7 @@
       "raw_text": "Ek fıkra: 3/10/2016-KHK-676/33 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:67",
+      "id": "DEG:KANUN:5018:INLINE:66",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28:FIKRA:3",
       "source_channel": "inline",
@@ -1129,7 +1114,7 @@
       "raw_text": "Aynen kabul: 1/2/2018-7070/28 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:68",
+      "id": "DEG:KANUN:5018:INLINE:67",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28:FIKRA:5",
       "source_channel": "inline",
@@ -1144,7 +1129,7 @@
       "raw_text": "Ek fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:69",
+      "id": "DEG:KANUN:5018:INLINE:68",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28:FIKRA:5",
       "source_channel": "inline",
@@ -1159,7 +1144,7 @@
       "raw_text": "Değişik: 25/4/2007-5628/2 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:70",
+      "id": "DEG:KANUN:5018:INLINE:69",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28:FIKRA:5",
       "source_channel": "inline",
@@ -1174,7 +1159,7 @@
       "raw_text": "Ek cümle: 20/8/2016-6745/57 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:71",
+      "id": "DEG:KANUN:5018:INLINE:70",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28:FIKRA:6",
       "source_channel": "inline",
@@ -1189,7 +1174,7 @@
       "raw_text": "Ek fıkra: 10/9/2014-6552/14 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:72",
+      "id": "DEG:KANUN:5018:INLINE:71",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:30:FIKRA:3",
       "source_channel": "inline",
@@ -1204,7 +1189,7 @@
       "raw_text": "Değişik son fıkra: 22/12/2005-5463/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:73",
+      "id": "DEG:KANUN:5018:INLINE:72",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:31:FIKRA:4",
       "source_channel": "inline",
@@ -1219,7 +1204,7 @@
       "raw_text": "Ek fıkra: 29/6/2012-6338/13 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:74",
+      "id": "DEG:KANUN:5018:INLINE:73",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:31:FIKRA:4",
       "source_channel": "inline",
@@ -1234,7 +1219,7 @@
       "raw_text": "Değişik son cümle: 2/7/2018-KHK-703/213 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:75",
+      "id": "DEG:KANUN:5018:INLINE:74",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:33:FIKRA:1",
       "source_channel": "inline",
@@ -1249,52 +1234,7 @@
       "raw_text": "Değişik son cümle: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:76",
-      "norm_id": "KANUN:5018",
-      "target_node_id": "KANUN:5018:MADDE:33:FIKRA:3",
-      "source_channel": "inline",
-      "islem_turu": "EKLEME",
-      "edge_type": "ADDED_BY",
-      "degistiren_tur": "KANUN",
-      "degistiren_no": "5436",
-      "degistiren_norm_id": "KANUN:5436",
-      "degistiren_madde": "10",
-      "tarih": "2005-12-22",
-      "kaynak_sayfa": 20,
-      "raw_text": "Ek üçüncü fıkra: 22/12/2005-5436/10 md."
-    },
-    {
-      "id": "DEG:KANUN:5018:INLINE:77",
-      "norm_id": "KANUN:5018",
-      "target_node_id": "KANUN:5018:MADDE:33:FIKRA:5",
-      "source_channel": "inline",
-      "islem_turu": "EKLEME",
-      "edge_type": "ADDED_BY",
-      "degistiren_tur": "KANUN",
-      "degistiren_no": "5436",
-      "degistiren_norm_id": "KANUN:5436",
-      "degistiren_madde": "10",
-      "tarih": "2005-12-22",
-      "kaynak_sayfa": 20,
-      "raw_text": "Ek son fıkra: 22/12/2005-5436/10 md."
-    },
-    {
-      "id": "DEG:KANUN:5018:INLINE:78",
-      "norm_id": "KANUN:5018",
-      "target_node_id": "KANUN:5018:MADDE:33:FIKRA:5",
-      "source_channel": "inline",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
-      "degistiren_tur": "KHK",
-      "degistiren_no": "703",
-      "degistiren_norm_id": "KHK:703",
-      "degistiren_madde": "213",
-      "tarih": "2018-07-02",
-      "kaynak_sayfa": 20,
-      "raw_text": "Değişik fıkra: 2/7/2018-KHK-703/213 md."
-    },
-    {
-      "id": "DEG:KANUN:5018:INLINE:79",
+      "id": "DEG:KANUN:5018:INLINE:75",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:35:FIKRA:1",
       "source_channel": "inline",
@@ -1309,7 +1249,7 @@
       "raw_text": "Değişik birinci fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:80",
+      "id": "DEG:KANUN:5018:INLINE:76",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:35:FIKRA:8",
       "source_channel": "inline",
@@ -1324,7 +1264,7 @@
       "raw_text": "Ek fıkra: 3/10/2016-KHK-676/34 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:81",
+      "id": "DEG:KANUN:5018:INLINE:77",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:35:FIKRA:8",
       "source_channel": "inline",
@@ -1339,7 +1279,7 @@
       "raw_text": "Aynen kabul: 1/2/2018-7070/29 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:82",
+      "id": "DEG:KANUN:5018:INLINE:78",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:42:FIKRA:2",
       "source_channel": "inline",
@@ -1354,7 +1294,7 @@
       "raw_text": "Değişik fıkra: 2/7/2018-KHK-703/213 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:83",
+      "id": "DEG:KANUN:5018:INLINE:79",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:44:FIKRA:1",
       "source_channel": "inline",
@@ -1369,7 +1309,7 @@
       "raw_text": "Değişik ikinci cümle: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:84",
+      "id": "DEG:KANUN:5018:INLINE:80",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:44:FIKRA:2",
       "source_channel": "inline",
@@ -1384,7 +1324,7 @@
       "raw_text": "Değişik ikinci fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:85",
+      "id": "DEG:KANUN:5018:INLINE:81",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:50:FIKRA:1",
       "source_channel": "inline",
@@ -1399,7 +1339,7 @@
       "raw_text": "Mülga ikinci ve üçüncü fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:86",
+      "id": "DEG:KANUN:5018:INLINE:82",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:51:FIKRA:2",
       "source_channel": "inline",
@@ -1414,7 +1354,7 @@
       "raw_text": "Ek fıkra: 29/6/2012-6338/14 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:87",
+      "id": "DEG:KANUN:5018:INLINE:83",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:52:FIKRA:4",
       "source_channel": "inline",
@@ -1429,7 +1369,7 @@
       "raw_text": "Ek fıkra: 24/7/2008-5793/33 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:88",
+      "id": "DEG:KANUN:5018:INLINE:84",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:53:FIKRA:4",
       "source_channel": "inline",
@@ -1444,7 +1384,7 @@
       "raw_text": "Ek fıkra: 24/7/2008-5793/34 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:89",
+      "id": "DEG:KANUN:5018:INLINE:85",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:55:FIKRA:1",
       "source_channel": "inline",
@@ -1459,7 +1399,7 @@
       "raw_text": "Değişik birinci fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:90",
+      "id": "DEG:KANUN:5018:INLINE:86",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:57:FIKRA:1",
       "source_channel": "inline",
@@ -1474,7 +1414,7 @@
       "raw_text": "Değişik birinci fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:91",
+      "id": "DEG:KANUN:5018:INLINE:87",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:57:FIKRA:3",
       "source_channel": "inline",
@@ -1489,7 +1429,7 @@
       "raw_text": "Mülga son fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:92",
+      "id": "DEG:KANUN:5018:INLINE:88",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:60:FIKRA:5",
       "source_channel": "inline",
@@ -1504,7 +1444,7 @@
       "raw_text": "Değişik fıkra: 25/4/2007-5628/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:93",
+      "id": "DEG:KANUN:5018:INLINE:89",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:61:FIKRA:1",
       "source_channel": "inline",
@@ -1519,7 +1459,7 @@
       "raw_text": "Değişik birinci fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:94",
+      "id": "DEG:KANUN:5018:INLINE:90",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:61:FIKRA:7",
       "source_channel": "inline",
@@ -1534,7 +1474,7 @@
       "raw_text": "Ek cümle: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:95",
+      "id": "DEG:KANUN:5018:INLINE:91",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:61:FIKRA:7",
       "source_channel": "inline",
@@ -1549,7 +1489,7 @@
       "raw_text": "Değişik: 24/7/2008-5793/35 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:96",
+      "id": "DEG:KANUN:5018:INLINE:92",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:62:FIKRA:5",
       "source_channel": "inline",
@@ -1564,7 +1504,7 @@
       "raw_text": "Değişik son fıkra: 24/7/2008-5793/36 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:97",
+      "id": "DEG:KANUN:5018:INLINE:93",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:63:FIKRA:2",
       "source_channel": "inline",
@@ -1579,7 +1519,7 @@
       "raw_text": "Ek cümle: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:98",
+      "id": "DEG:KANUN:5018:INLINE:94",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:65:FIKRA:3",
       "source_channel": "inline",
@@ -1594,7 +1534,7 @@
       "raw_text": "Değişik ilk cümle: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:99",
+      "id": "DEG:KANUN:5018:INLINE:95",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:66:FIKRA:1",
       "source_channel": "inline",
@@ -1609,7 +1549,7 @@
       "raw_text": "Değişik fıkra: 2/7/2018-KHK-703/213 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:100",
+      "id": "DEG:KANUN:5018:INLINE:96",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:71:FIKRA:1",
       "source_channel": "inline",
@@ -1624,7 +1564,7 @@
       "raw_text": "Değişik birinci fıkra: 25/4/2007-5628/4 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:101",
+      "id": "DEG:KANUN:5018:INLINE:97",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:71:FIKRA:4",
       "source_channel": "inline",
@@ -1639,7 +1579,7 @@
       "raw_text": "Değişik üçüncü fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:102",
+      "id": "DEG:KANUN:5018:INLINE:98",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:71:FIKRA:6",
       "source_channel": "inline",
@@ -1654,7 +1594,7 @@
       "raw_text": "Değişik son fıkra: 25/4/2007-5628/4 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:103",
+      "id": "DEG:KANUN:5018:INLINE:99",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:78:FIKRA:2",
       "source_channel": "inline",
@@ -1669,7 +1609,7 @@
       "raw_text": "Değişik ikinci fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:104",
+      "id": "DEG:KANUN:5018:INLINE:100",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:EK_MADDE:2:FIKRA:6",
       "source_channel": "inline",
@@ -1684,7 +1624,7 @@
       "raw_text": "Değişik fıkra: 2/7/2018-KHK-703/213 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:105",
+      "id": "DEG:KANUN:5018:INLINE:101",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:GECICI_MADDE:5:FIKRA:5",
       "source_channel": "inline",
@@ -1699,7 +1639,7 @@
       "raw_text": "Ek fıkra: 24/7/2008-5793/37 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:106",
+      "id": "DEG:KANUN:5018:INLINE:102",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:GECICI_MADDE:11:FIKRA:1",
       "source_channel": "inline",
@@ -1714,7 +1654,7 @@
       "raw_text": "Mülga birinci fıkra: 24/7/2008-5793/38 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:107",
+      "id": "DEG:KANUN:5018:INLINE:103",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:GECICI_MADDE:11:FIKRA:2",
       "source_channel": "inline",
@@ -1729,7 +1669,7 @@
       "raw_text": "Değişik ikinci fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:108",
+      "id": "DEG:KANUN:5018:INLINE:104",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:GECICI_MADDE:11:FIKRA:3",
       "source_channel": "inline",
@@ -1744,7 +1684,7 @@
       "raw_text": "Değişik üçüncü fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:109",
+      "id": "DEG:KANUN:5018:INLINE:105",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:GECICI_MADDE:11:FIKRA:4",
       "source_channel": "inline",
@@ -1759,7 +1699,7 @@
       "raw_text": "Mülga dördüncü fıkra: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:110",
+      "id": "DEG:KANUN:5018:INLINE:106",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:3",
       "source_channel": "inline",
@@ -1774,7 +1714,7 @@
       "raw_text": "Değişik:RG-16/10/2020-7254/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:111",
+      "id": "DEG:KANUN:5018:INLINE:107",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:6",
       "source_channel": "inline",
@@ -1789,7 +1729,7 @@
       "raw_text": "Değişik: 22/12/2005-5436/12 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:112",
+      "id": "DEG:KANUN:5018:INLINE:108",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:8",
       "source_channel": "inline",
@@ -1804,7 +1744,7 @@
       "raw_text": "Ek: 14/7/2010-6005/2 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:113",
+      "id": "DEG:KANUN:5018:INLINE:109",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:9",
       "source_channel": "inline",
@@ -1819,67 +1759,67 @@
       "raw_text": "Ek: 14/7/2010-6005/2 md."
     },
     {
+      "id": "DEG:KANUN:5018:INLINE:110",
+      "norm_id": "KANUN:5018",
+      "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:10",
+      "source_channel": "inline",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "6005",
+      "degistiren_norm_id": "KANUN:6005",
+      "degistiren_madde": "2",
+      "tarih": "2010-07-14",
+      "kaynak_sayfa": 60,
+      "raw_text": "Ek: 14/7/2010-6005/2 md."
+    },
+    {
+      "id": "DEG:KANUN:5018:INLINE:111",
+      "norm_id": "KANUN:5018",
+      "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:10",
+      "source_channel": "inline",
+      "islem_turu": "DEGISIKLIK",
+      "edge_type": "AMENDED_BY",
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "6287",
+      "degistiren_norm_id": "KANUN:6287",
+      "degistiren_madde": "22",
+      "tarih": "2012-03-30",
+      "kaynak_sayfa": 60,
+      "raw_text": "Değişik: 30/3/2012-6287/22 md."
+    },
+    {
+      "id": "DEG:KANUN:5018:INLINE:112",
+      "norm_id": "KANUN:5018",
+      "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:11",
+      "source_channel": "inline",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "6005",
+      "degistiren_norm_id": "KANUN:6005",
+      "degistiren_madde": "2",
+      "tarih": "2010-07-14",
+      "kaynak_sayfa": 60,
+      "raw_text": "Ek: 14/7/2010-6005/2 md."
+    },
+    {
+      "id": "DEG:KANUN:5018:INLINE:113",
+      "norm_id": "KANUN:5018",
+      "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:11",
+      "source_channel": "inline",
+      "islem_turu": "DEGISIKLIK",
+      "edge_type": "AMENDED_BY",
+      "degistiren_tur": "KANUN",
+      "degistiren_no": "6287",
+      "degistiren_norm_id": "KANUN:6287",
+      "degistiren_madde": "22",
+      "tarih": "2012-03-30",
+      "kaynak_sayfa": 60,
+      "raw_text": "Değişik: 30/3/2012-6287/22 md."
+    },
+    {
       "id": "DEG:KANUN:5018:INLINE:114",
-      "norm_id": "KANUN:5018",
-      "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:10",
-      "source_channel": "inline",
-      "islem_turu": "EKLEME",
-      "edge_type": "ADDED_BY",
-      "degistiren_tur": "KANUN",
-      "degistiren_no": "6005",
-      "degistiren_norm_id": "KANUN:6005",
-      "degistiren_madde": "2",
-      "tarih": "2010-07-14",
-      "kaynak_sayfa": 60,
-      "raw_text": "Ek: 14/7/2010-6005/2 md."
-    },
-    {
-      "id": "DEG:KANUN:5018:INLINE:115",
-      "norm_id": "KANUN:5018",
-      "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:10",
-      "source_channel": "inline",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
-      "degistiren_tur": "KANUN",
-      "degistiren_no": "6287",
-      "degistiren_norm_id": "KANUN:6287",
-      "degistiren_madde": "22",
-      "tarih": "2012-03-30",
-      "kaynak_sayfa": 60,
-      "raw_text": "Değişik: 30/3/2012-6287/22 md."
-    },
-    {
-      "id": "DEG:KANUN:5018:INLINE:116",
-      "norm_id": "KANUN:5018",
-      "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:11",
-      "source_channel": "inline",
-      "islem_turu": "EKLEME",
-      "edge_type": "ADDED_BY",
-      "degistiren_tur": "KANUN",
-      "degistiren_no": "6005",
-      "degistiren_norm_id": "KANUN:6005",
-      "degistiren_madde": "2",
-      "tarih": "2010-07-14",
-      "kaynak_sayfa": 60,
-      "raw_text": "Ek: 14/7/2010-6005/2 md."
-    },
-    {
-      "id": "DEG:KANUN:5018:INLINE:117",
-      "norm_id": "KANUN:5018",
-      "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:11",
-      "source_channel": "inline",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
-      "degistiren_tur": "KANUN",
-      "degistiren_no": "6287",
-      "degistiren_norm_id": "KANUN:6287",
-      "degistiren_madde": "22",
-      "tarih": "2012-03-30",
-      "kaynak_sayfa": 60,
-      "raw_text": "Değişik: 30/3/2012-6287/22 md."
-    },
-    {
-      "id": "DEG:KANUN:5018:INLINE:118",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:12",
       "source_channel": "inline",
@@ -1894,7 +1834,7 @@
       "raw_text": "Ek: 14/7/2010-6005/2 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:119",
+      "id": "DEG:KANUN:5018:INLINE:115",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:13",
       "source_channel": "inline",
@@ -1909,7 +1849,7 @@
       "raw_text": "Ek: 31/3/2011-6218/2 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:120",
+      "id": "DEG:KANUN:5018:INLINE:116",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:13",
       "source_channel": "inline",
@@ -1924,7 +1864,7 @@
       "raw_text": "Değişik:21/2/2019-7167/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:121",
+      "id": "DEG:KANUN:5018:INLINE:117",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:14",
       "source_channel": "inline",
@@ -1939,7 +1879,7 @@
       "raw_text": "Ek: 22/1/2013-6410/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:122",
+      "id": "DEG:KANUN:5018:INLINE:118",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:15",
       "source_channel": "inline",
@@ -1954,7 +1894,7 @@
       "raw_text": "Ek: 27/3/2015-6639/6 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:123",
+      "id": "DEG:KANUN:5018:INLINE:119",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:16",
       "source_channel": "inline",
@@ -1969,7 +1909,7 @@
       "raw_text": "Ek: 31/3/2015-6640/7 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:124",
+      "id": "DEG:KANUN:5018:INLINE:120",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:17",
       "source_channel": "inline",
@@ -1984,7 +1924,7 @@
       "raw_text": "Ek: 31/3/2015-6640/7 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:125",
+      "id": "DEG:KANUN:5018:INLINE:121",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:18",
       "source_channel": "inline",
@@ -1999,7 +1939,7 @@
       "raw_text": "Ek: 31/3/2015-6640/7 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:126",
+      "id": "DEG:KANUN:5018:INLINE:122",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:19",
       "source_channel": "inline",
@@ -2014,7 +1954,7 @@
       "raw_text": "Ek: 1/4/2015-6641/6 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:127",
+      "id": "DEG:KANUN:5018:INLINE:123",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:20",
       "source_channel": "inline",
@@ -2029,7 +1969,7 @@
       "raw_text": "Ek: 20/8/2016-6745/22 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:128",
+      "id": "DEG:KANUN:5018:INLINE:124",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:21",
       "source_channel": "inline",
@@ -2044,7 +1984,7 @@
       "raw_text": "Ek: 20/8/2016-6745/22 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:129",
+      "id": "DEG:KANUN:5018:INLINE:125",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:22",
       "source_channel": "inline",
@@ -2059,7 +1999,7 @@
       "raw_text": "Ek: 18/6/2017-7033/81 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:130",
+      "id": "DEG:KANUN:5018:INLINE:126",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:23",
       "source_channel": "inline",
@@ -2074,7 +2014,7 @@
       "raw_text": "Ek: 18/6/2017-7033/81 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:131",
+      "id": "DEG:KANUN:5018:INLINE:127",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:23",
       "source_channel": "inline",
@@ -2089,7 +2029,7 @@
       "raw_text": "Değişik: 6/12/2017-7063/6 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:132",
+      "id": "DEG:KANUN:5018:INLINE:128",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:24",
       "source_channel": "inline",
@@ -2104,7 +2044,7 @@
       "raw_text": "Değişik: 17/1/2019-7161/39 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:133",
+      "id": "DEG:KANUN:5018:INLINE:129",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:25",
       "source_channel": "inline",
@@ -2119,7 +2059,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:134",
+      "id": "DEG:KANUN:5018:INLINE:130",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:26",
       "source_channel": "inline",
@@ -2134,7 +2074,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:135",
+      "id": "DEG:KANUN:5018:INLINE:131",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:27",
       "source_channel": "inline",
@@ -2149,7 +2089,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:136",
+      "id": "DEG:KANUN:5018:INLINE:132",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:28",
       "source_channel": "inline",
@@ -2164,7 +2104,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:137",
+      "id": "DEG:KANUN:5018:INLINE:133",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:29",
       "source_channel": "inline",
@@ -2179,7 +2119,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:138",
+      "id": "DEG:KANUN:5018:INLINE:134",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:30",
       "source_channel": "inline",
@@ -2194,7 +2134,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:139",
+      "id": "DEG:KANUN:5018:INLINE:135",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:31",
       "source_channel": "inline",
@@ -2209,7 +2149,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:140",
+      "id": "DEG:KANUN:5018:INLINE:136",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:32",
       "source_channel": "inline",
@@ -2224,7 +2164,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:141",
+      "id": "DEG:KANUN:5018:INLINE:137",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:33",
       "source_channel": "inline",
@@ -2239,7 +2179,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:142",
+      "id": "DEG:KANUN:5018:INLINE:138",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:34",
       "source_channel": "inline",
@@ -2254,7 +2194,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:143",
+      "id": "DEG:KANUN:5018:INLINE:139",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:35",
       "source_channel": "inline",
@@ -2269,7 +2209,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:144",
+      "id": "DEG:KANUN:5018:INLINE:140",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:36",
       "source_channel": "inline",
@@ -2284,7 +2224,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:145",
+      "id": "DEG:KANUN:5018:INLINE:141",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:37",
       "source_channel": "inline",
@@ -2299,7 +2239,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:146",
+      "id": "DEG:KANUN:5018:INLINE:142",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:38",
       "source_channel": "inline",
@@ -2314,7 +2254,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:147",
+      "id": "DEG:KANUN:5018:INLINE:143",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39",
       "source_channel": "inline",
@@ -2329,7 +2269,7 @@
       "raw_text": "Ek: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:148",
+      "id": "DEG:KANUN:5018:INLINE:144",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:41",
       "source_channel": "inline",
@@ -2344,7 +2284,7 @@
       "raw_text": "Değişik:RG-16/10/2020-7254/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:149",
+      "id": "DEG:KANUN:5018:INLINE:145",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:44",
       "source_channel": "inline",
@@ -2359,7 +2299,7 @@
       "raw_text": "Değişik: 16/5/2006-5502/42 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:150",
+      "id": "DEG:KANUN:5018:INLINE:146",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:13:FIKRA:1:BENT:K",
       "source_channel": "inline",
@@ -2374,7 +2314,7 @@
       "raw_text": "Değişik:RG-16/10/2020-7254/2 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:151",
+      "id": "DEG:KANUN:5018:INLINE:147",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:18:FIKRA:2:BENT:G",
       "source_channel": "inline",
@@ -2389,7 +2329,7 @@
       "raw_text": "Mülga: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:152",
+      "id": "DEG:KANUN:5018:INLINE:148",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:20:FIKRA:1:BENT:A",
       "source_channel": "inline",
@@ -2404,7 +2344,7 @@
       "raw_text": "Değişik: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:153",
+      "id": "DEG:KANUN:5018:INLINE:149",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:20:FIKRA:1:BENT:B",
       "source_channel": "inline",
@@ -2419,7 +2359,7 @@
       "raw_text": "Değişik: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:154",
+      "id": "DEG:KANUN:5018:INLINE:150",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:20:FIKRA:1:BENT:C",
       "source_channel": "inline",
@@ -2434,7 +2374,7 @@
       "raw_text": "Değişik: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:155",
+      "id": "DEG:KANUN:5018:INLINE:151",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:20:FIKRA:1:BENT:E",
       "source_channel": "inline",
@@ -2449,7 +2389,7 @@
       "raw_text": "Ek: 29/6/2012-6338/11 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:156",
+      "id": "DEG:KANUN:5018:INLINE:152",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:20:FIKRA:1:BENT:F",
       "source_channel": "inline",
@@ -2464,7 +2404,7 @@
       "raw_text": "Değişik: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:157",
+      "id": "DEG:KANUN:5018:INLINE:153",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:27:FIKRA:1:BENT:E",
       "source_channel": "inline",
@@ -2479,7 +2419,7 @@
       "raw_text": "Değişik: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:158",
+      "id": "DEG:KANUN:5018:INLINE:154",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:27:FIKRA:1:BENT:F",
       "source_channel": "inline",
@@ -2494,7 +2434,7 @@
       "raw_text": "Değişik: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:159",
+      "id": "DEG:KANUN:5018:INLINE:155",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:27:FIKRA:1:BENT:G",
       "source_channel": "inline",
@@ -2509,7 +2449,7 @@
       "raw_text": "Ek: 25/4/2007-5628/1 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:160",
+      "id": "DEG:KANUN:5018:INLINE:156",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:27:FIKRA:1:BENT:G",
       "source_channel": "inline",
@@ -2524,7 +2464,7 @@
       "raw_text": "Değişik: 3/10/2016-KHK-676/32 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:161",
+      "id": "DEG:KANUN:5018:INLINE:157",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:27:FIKRA:1:BENT:G",
       "source_channel": "inline",
@@ -2539,7 +2479,7 @@
       "raw_text": "Aynen kabul: 1/2/2018-7070/27 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:162",
+      "id": "DEG:KANUN:5018:INLINE:158",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:27:FIKRA:1:BENT:H",
       "source_channel": "inline",
@@ -2554,7 +2494,7 @@
       "raw_text": "Ek: 24/7/2008-5793/32 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:163",
+      "id": "DEG:KANUN:5018:INLINE:159",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:27:FIKRA:1:BENT:I",
       "source_channel": "inline",
@@ -2569,7 +2509,7 @@
       "raw_text": "Ek: 4/4/2015-6645/77 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:164",
+      "id": "DEG:KANUN:5018:INLINE:160",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:36:FIKRA:1:BENT:A",
       "source_channel": "inline",
@@ -2584,7 +2524,7 @@
       "raw_text": "Değişik: 2/7/2018-KHK-703/213 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:165",
+      "id": "DEG:KANUN:5018:INLINE:161",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:42:FIKRA:3:BENT:G",
       "source_channel": "inline",
@@ -2599,7 +2539,7 @@
       "raw_text": "Ek: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:166",
+      "id": "DEG:KANUN:5018:INLINE:162",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:56:FIKRA:1:BENT:E",
       "source_channel": "inline",
@@ -2614,7 +2554,7 @@
       "raw_text": "Değişik: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:167",
+      "id": "DEG:KANUN:5018:INLINE:163",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:67:FIKRA:1:BENT:İ",
       "source_channel": "inline",
@@ -2629,7 +2569,7 @@
       "raw_text": "Değişik: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:168",
+      "id": "DEG:KANUN:5018:INLINE:164",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:67:FIKRA:1:BENT:L",
       "source_channel": "inline",
@@ -2644,7 +2584,7 @@
       "raw_text": "Ek: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:169",
+      "id": "DEG:KANUN:5018:INLINE:165",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:71:FIKRA:2:BENT:F",
       "source_channel": "inline",
@@ -2659,7 +2599,7 @@
       "raw_text": "Mülga: 22/12/2005-5436/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:170",
+      "id": "DEG:KANUN:5018:INLINE:166",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:9",
       "source_channel": "inline",
@@ -2674,7 +2614,7 @@
       "raw_text": "Değişik:20/5/2021-7319/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:171",
+      "id": "DEG:KANUN:5018:INLINE:167",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:10",
       "source_channel": "inline",
@@ -2689,7 +2629,7 @@
       "raw_text": "Ek:20/5/2021-7319/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:172",
+      "id": "DEG:KANUN:5018:INLINE:168",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:11",
       "source_channel": "inline",
@@ -2704,7 +2644,7 @@
       "raw_text": "Değişik:4/11/2021-7341/18 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:173",
+      "id": "DEG:KANUN:5018:INLINE:169",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:35",
       "source_channel": "inline",
@@ -2719,7 +2659,7 @@
       "raw_text": "Mülga:18/7/2021-7333/14 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:174",
+      "id": "DEG:KANUN:5018:INLINE:170",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:40",
       "source_channel": "inline",
@@ -2734,7 +2674,7 @@
       "raw_text": "Değişik:4/11/2021-7341/18 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:175",
+      "id": "DEG:KANUN:5018:INLINE:171",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:4:BENT:42",
       "source_channel": "inline",
@@ -2749,7 +2689,7 @@
       "raw_text": "Ek:4/11/2021-7341/18 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:176",
+      "id": "DEG:KANUN:5018:INLINE:172",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:2",
       "source_channel": "inline",
@@ -2764,7 +2704,7 @@
       "raw_text": "Değişik: 17/2/2011-6114/11 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:177",
+      "id": "DEG:KANUN:5018:INLINE:173",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:15",
       "source_channel": "inline",
@@ -2779,7 +2719,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:178",
+      "id": "DEG:KANUN:5018:INLINE:174",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:20",
       "source_channel": "inline",
@@ -2794,7 +2734,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:179",
+      "id": "DEG:KANUN:5018:INLINE:175",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:29",
       "source_channel": "inline",
@@ -2809,7 +2749,7 @@
       "raw_text": "Değişik: 18/6/2017-7033/81 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:180",
+      "id": "DEG:KANUN:5018:INLINE:176",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:31",
       "source_channel": "inline",
@@ -2824,7 +2764,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:181",
+      "id": "DEG:KANUN:5018:INLINE:177",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:32",
       "source_channel": "inline",
@@ -2839,7 +2779,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:182",
+      "id": "DEG:KANUN:5018:INLINE:178",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:35",
       "source_channel": "inline",
@@ -2854,7 +2794,7 @@
       "raw_text": "Değişik: 20/8/2016-6745/22 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:183",
+      "id": "DEG:KANUN:5018:INLINE:179",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:37",
       "source_channel": "inline",
@@ -2869,7 +2809,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:184",
+      "id": "DEG:KANUN:5018:INLINE:180",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:38",
       "source_channel": "inline",
@@ -2884,7 +2824,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:185",
+      "id": "DEG:KANUN:5018:INLINE:181",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:39",
       "source_channel": "inline",
@@ -2899,7 +2839,7 @@
       "raw_text": "Değişik: 21/10/2014-6562/4 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:186",
+      "id": "DEG:KANUN:5018:INLINE:182",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:47",
       "source_channel": "inline",
@@ -2914,7 +2854,7 @@
       "raw_text": "Ek: 16/5/2012-6307/4 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:187",
+      "id": "DEG:KANUN:5018:INLINE:183",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:48",
       "source_channel": "inline",
@@ -2929,7 +2869,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:188",
+      "id": "DEG:KANUN:5018:INLINE:184",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:49",
       "source_channel": "inline",
@@ -2944,7 +2884,7 @@
       "raw_text": "Değişik: 18/6/2017-7033/81 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:189",
+      "id": "DEG:KANUN:5018:INLINE:185",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:53",
       "source_channel": "inline",
@@ -2959,7 +2899,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:190",
+      "id": "DEG:KANUN:5018:INLINE:186",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:56",
       "source_channel": "inline",
@@ -2974,7 +2914,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:191",
+      "id": "DEG:KANUN:5018:INLINE:187",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:56",
       "source_channel": "inline",
@@ -2989,7 +2929,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:192",
+      "id": "DEG:KANUN:5018:INLINE:188",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:57",
       "source_channel": "inline",
@@ -3004,7 +2944,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:193",
+      "id": "DEG:KANUN:5018:INLINE:189",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:58",
       "source_channel": "inline",
@@ -3019,7 +2959,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:194",
+      "id": "DEG:KANUN:5018:INLINE:190",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:59",
       "source_channel": "inline",
@@ -3034,7 +2974,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:195",
+      "id": "DEG:KANUN:5018:INLINE:191",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:59",
       "source_channel": "inline",
@@ -3049,7 +2989,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:196",
+      "id": "DEG:KANUN:5018:INLINE:192",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:60",
       "source_channel": "inline",
@@ -3064,7 +3004,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:197",
+      "id": "DEG:KANUN:5018:INLINE:193",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:61",
       "source_channel": "inline",
@@ -3079,7 +3019,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:198",
+      "id": "DEG:KANUN:5018:INLINE:194",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:61",
       "source_channel": "inline",
@@ -3094,7 +3034,7 @@
       "raw_text": "Değişik: 30/3/2012-6287/22 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:199",
+      "id": "DEG:KANUN:5018:INLINE:195",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:62",
       "source_channel": "inline",
@@ -3109,7 +3049,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md"
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:200",
+      "id": "DEG:KANUN:5018:INLINE:196",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:62",
       "source_channel": "inline",
@@ -3124,7 +3064,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:201",
+      "id": "DEG:KANUN:5018:INLINE:197",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:63",
       "source_channel": "inline",
@@ -3139,7 +3079,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:202",
+      "id": "DEG:KANUN:5018:INLINE:198",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:63",
       "source_channel": "inline",
@@ -3154,7 +3094,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:203",
+      "id": "DEG:KANUN:5018:INLINE:199",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:64",
       "source_channel": "inline",
@@ -3169,7 +3109,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:204",
+      "id": "DEG:KANUN:5018:INLINE:200",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:65",
       "source_channel": "inline",
@@ -3184,7 +3124,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:205",
+      "id": "DEG:KANUN:5018:INLINE:201",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:66",
       "source_channel": "inline",
@@ -3199,7 +3139,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:206",
+      "id": "DEG:KANUN:5018:INLINE:202",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:67",
       "source_channel": "inline",
@@ -3214,7 +3154,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:207",
+      "id": "DEG:KANUN:5018:INLINE:203",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:67",
       "source_channel": "inline",
@@ -3229,7 +3169,7 @@
       "raw_text": "Değişik: 9/5/2018-7141/10 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:208",
+      "id": "DEG:KANUN:5018:INLINE:204",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:68",
       "source_channel": "inline",
@@ -3244,7 +3184,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:209",
+      "id": "DEG:KANUN:5018:INLINE:205",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:69",
       "source_channel": "inline",
@@ -3259,7 +3199,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:210",
+      "id": "DEG:KANUN:5018:INLINE:206",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:70",
       "source_channel": "inline",
@@ -3274,7 +3214,7 @@
       "raw_text": "Ek: 1/3/2006-5467/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:211",
+      "id": "DEG:KANUN:5018:INLINE:207",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:71",
       "source_channel": "inline",
@@ -3289,7 +3229,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:212",
+      "id": "DEG:KANUN:5018:INLINE:208",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:72",
       "source_channel": "inline",
@@ -3304,7 +3244,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:213",
+      "id": "DEG:KANUN:5018:INLINE:209",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:73",
       "source_channel": "inline",
@@ -3319,7 +3259,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:214",
+      "id": "DEG:KANUN:5018:INLINE:210",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:74",
       "source_channel": "inline",
@@ -3334,7 +3274,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:215",
+      "id": "DEG:KANUN:5018:INLINE:211",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:75",
       "source_channel": "inline",
@@ -3349,7 +3289,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:216",
+      "id": "DEG:KANUN:5018:INLINE:212",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:75",
       "source_channel": "inline",
@@ -3364,7 +3304,7 @@
       "raw_text": "Değişik: 30/10/2013-6501/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:217",
+      "id": "DEG:KANUN:5018:INLINE:213",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:76",
       "source_channel": "inline",
@@ -3379,7 +3319,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:218",
+      "id": "DEG:KANUN:5018:INLINE:214",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:77",
       "source_channel": "inline",
@@ -3394,7 +3334,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:219",
+      "id": "DEG:KANUN:5018:INLINE:215",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:78",
       "source_channel": "inline",
@@ -3409,7 +3349,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:220",
+      "id": "DEG:KANUN:5018:INLINE:216",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:79",
       "source_channel": "inline",
@@ -3424,7 +3364,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:221",
+      "id": "DEG:KANUN:5018:INLINE:217",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:80",
       "source_channel": "inline",
@@ -3439,7 +3379,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:222",
+      "id": "DEG:KANUN:5018:INLINE:218",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:80",
       "source_channel": "inline",
@@ -3454,7 +3394,7 @@
       "raw_text": "Değişik: 19/4/2012-6296/4 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:223",
+      "id": "DEG:KANUN:5018:INLINE:219",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:81",
       "source_channel": "inline",
@@ -3469,7 +3409,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:224",
+      "id": "DEG:KANUN:5018:INLINE:220",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:82",
       "source_channel": "inline",
@@ -3484,7 +3424,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:225",
+      "id": "DEG:KANUN:5018:INLINE:221",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:83",
       "source_channel": "inline",
@@ -3499,7 +3439,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:226",
+      "id": "DEG:KANUN:5018:INLINE:222",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:84",
       "source_channel": "inline",
@@ -3514,7 +3454,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:227",
+      "id": "DEG:KANUN:5018:INLINE:223",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:85",
       "source_channel": "inline",
@@ -3529,7 +3469,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:228",
+      "id": "DEG:KANUN:5018:INLINE:224",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:86",
       "source_channel": "inline",
@@ -3544,7 +3484,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:229",
+      "id": "DEG:KANUN:5018:INLINE:225",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:87",
       "source_channel": "inline",
@@ -3559,7 +3499,7 @@
       "raw_text": "Ek: 17/5/2007-5662/9 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:230",
+      "id": "DEG:KANUN:5018:INLINE:226",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:88",
       "source_channel": "inline",
@@ -3574,7 +3514,7 @@
       "raw_text": "Ek: 22/5/2008-5765/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:231",
+      "id": "DEG:KANUN:5018:INLINE:227",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:89",
       "source_channel": "inline",
@@ -3589,7 +3529,7 @@
       "raw_text": "Ek: 22/5/2008-5765/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:232",
+      "id": "DEG:KANUN:5018:INLINE:228",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:90",
       "source_channel": "inline",
@@ -3604,7 +3544,7 @@
       "raw_text": "Ek: 22/5/2008-5765/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:233",
+      "id": "DEG:KANUN:5018:INLINE:229",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:91",
       "source_channel": "inline",
@@ -3619,7 +3559,7 @@
       "raw_text": "Ek: 22/5/2008-5765/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:234",
+      "id": "DEG:KANUN:5018:INLINE:230",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:92",
       "source_channel": "inline",
@@ -3634,7 +3574,7 @@
       "raw_text": "Ek: 22/5/2008-5765/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:235",
+      "id": "DEG:KANUN:5018:INLINE:231",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:93",
       "source_channel": "inline",
@@ -3649,7 +3589,7 @@
       "raw_text": "Ek: 22/5/2008-5765/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:236",
+      "id": "DEG:KANUN:5018:INLINE:232",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:94",
       "source_channel": "inline",
@@ -3664,7 +3604,7 @@
       "raw_text": "Ek: 22/5/2008-5765/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:237",
+      "id": "DEG:KANUN:5018:INLINE:233",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:95",
       "source_channel": "inline",
@@ -3679,7 +3619,7 @@
       "raw_text": "Ek: 22/5/2008-5765/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:238",
+      "id": "DEG:KANUN:5018:INLINE:234",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:95",
       "source_channel": "inline",
@@ -3694,7 +3634,7 @@
       "raw_text": "Değişik: 20/8/2016-6745/22 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:239",
+      "id": "DEG:KANUN:5018:INLINE:235",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:96",
       "source_channel": "inline",
@@ -3709,7 +3649,7 @@
       "raw_text": "Ek: 22/5/2008-5765/3 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:240",
+      "id": "DEG:KANUN:5018:INLINE:236",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:97",
       "source_channel": "inline",
@@ -3724,7 +3664,7 @@
       "raw_text": "Ek: 1/4/2010-5979/4 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:241",
+      "id": "DEG:KANUN:5018:INLINE:237",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:98",
       "source_channel": "inline",
@@ -3739,7 +3679,7 @@
       "raw_text": "Ek: 14/7/2010-6005/2 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:242",
+      "id": "DEG:KANUN:5018:INLINE:238",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:98",
       "source_channel": "inline",
@@ -3754,7 +3694,7 @@
       "raw_text": "(Değişik: 20/8/2016-6745/22 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:243",
+      "id": "DEG:KANUN:5018:INLINE:239",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:99",
       "source_channel": "inline",
@@ -3769,7 +3709,7 @@
       "raw_text": "Ek: 14/7/2010-6005/2 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:244",
+      "id": "DEG:KANUN:5018:INLINE:240",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:B",
       "source_channel": "inline",
@@ -3784,7 +3724,7 @@
       "raw_text": "Değişik:RG-16/10/2020-7254/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:245",
+      "id": "DEG:KANUN:5018:INLINE:241",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:43",
       "source_channel": "inline",
@@ -3799,7 +3739,7 @@
       "raw_text": "Ek:18/7/2021-7333/14 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:246",
+      "id": "DEG:KANUN:5018:INLINE:242",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:44",
       "source_channel": "inline",
@@ -3814,7 +3754,7 @@
       "raw_text": "Ek:18/1/2023-7432/11 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:247",
+      "id": "DEG:KANUN:5018:INLINE:243",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:45",
       "source_channel": "inline",
@@ -3829,7 +3769,7 @@
       "raw_text": "Ek:7/11/2023-7471/5 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:248",
+      "id": "DEG:KANUN:5018:INLINE:244",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:46",
       "source_channel": "inline",
@@ -3844,7 +3784,7 @@
       "raw_text": "Ek:12/3/2025-7545/19 md."
     },
     {
-      "id": "DEG:KANUN:5018:INLINE:249",
+      "id": "DEG:KANUN:5018:INLINE:245",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:39:BENT:47",
       "source_channel": "inline",
@@ -3859,15 +3799,15 @@
       "raw_text": "Ek:10/7/2025-7553/11 md."
     },
     {
-      "id": "DEG:KANUN:5018:FN:250",
+      "id": "DEG:KANUN:5018:FN:246",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:2:FIKRA:3",
       "source_channel": "footnote",
       "footnote_id": "FN_1",
       "footnote_label": "1",
       "match_method": "fikra_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "5436",
       "degistiren_norm_id": "KANUN:5436",
@@ -3877,7 +3817,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle, bu fıkraya \"25\" ibaresinden sonra gelmek üzere, \"42\" ibaresi; \"43\" ibaresinden sonra gelmek üzere, \"44\" ibaresi ve \"76\" ibaresinden sonra gelmek üzere, \"78\" ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:251",
+      "id": "DEG:KANUN:5018:FN:247",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:E",
       "source_channel": "footnote",
@@ -3895,15 +3835,15 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle, bu bentte yer alan \"ve bunların kurdukları birlik ve idareyi\" ibaresi, \"ile bunlara bağlı veya bunların kurdukları veya üye oldukları birlik ve idareleri\" olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:252",
+      "id": "DEG:KANUN:5018:FN:248",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:3:FIKRA:1:BENT:H",
       "source_channel": "footnote",
       "footnote_id": "FN_3",
       "footnote_label": "3",
       "match_method": "bent_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KHK",
       "degistiren_no": "703",
       "degistiren_norm_id": "KHK:703",
@@ -3913,15 +3853,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle (h) bendinde yer alan “Kanunlarına” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnamelerine” ibaresi eklenmiş ve (j) bendinde yer alan “ilgili kanunlarında” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnamelerinde” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:253",
+      "id": "DEG:KANUN:5018:FN:249",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:4:FIKRA:2",
       "source_channel": "footnote",
       "footnote_id": "FN_4",
       "footnote_label": "4",
       "match_method": "fikra_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KHK",
       "degistiren_no": "703",
       "degistiren_norm_id": "KHK:703",
@@ -3931,7 +3871,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “ilgili kanunlarında” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnamelerinde” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:254",
+      "id": "DEG:KANUN:5018:FN:250",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:5:FIKRA:2",
       "source_channel": "footnote",
@@ -3949,7 +3889,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığınca” ibaresi “Cumhurbaşkanı tarafından” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:255",
+      "id": "DEG:KANUN:5018:FN:251",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:6:FIKRA:4",
       "source_channel": "footnote",
@@ -3967,7 +3907,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Hazine Müsteşarlığı ve Türkiye Cumhuriyet Merkez Bankasının görüşünü almak suretiyle Maliye Bakanlığı” ibaresi “Türkiye Cumhuriyet Merkez Bankasının görüşünü almak suretiyle Hazine ve Maliye Bakanlığı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:256",
+      "id": "DEG:KANUN:5018:FN:252",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:7:FIKRA:3",
       "source_channel": "footnote",
@@ -3985,7 +3925,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığınca” ibaresi “Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:257",
+      "id": "DEG:KANUN:5018:FN:253",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:9",
       "source_channel": "footnote",
@@ -4003,7 +3943,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasında yer alan “kalkınma planları,” ibaresinden sonra gelmek üzere “Cumhurbaşkanı tarafından belirlenen politikalar,” ibaresi ve üçüncü fıkrasında yer alan “stratejik planların” ibaresinden sonra gelmek üzere “politikalar,” ibaresi eklenmiş ve aynı fıkrada yer alan “esasların belirlenmesine Devlet Planlama Teşkilatı Müsteşarlığı yetkilidir” ibaresi “esaslar Cumhurbaşkanı tarafından belirlenir” şeklinde, beşinci fıkrasında yer alan “hususları belirlemeye Maliye Bakanlığı yetkilidir” ibaresi “hususlar Cumhurbaşkanı tarafından belirlenir” şeklinde, altıncı fıkrasında yer alan “Maliye Bakanlığı, Devlet Planlama Teşkilatı Müsteşarlığı ve ilgili kamu idaresi tarafından birlikte tespit edilecek olan” ibaresi “Cumhurbaşkanı tarafından ilgili kamu idaresi için uygun görülen” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:258",
+      "id": "DEG:KANUN:5018:FN:254",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:9",
       "source_channel": "footnote",
@@ -4021,7 +3961,7 @@
       "raw_text": "16/10/2020 tarihli ve 7254 sayılı Kanunun 1 inci maddesiyle bu madde başlığı metne işlendiği şekilde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:259",
+      "id": "DEG:KANUN:5018:FN:255",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:9:FIKRA:5",
       "source_channel": "footnote",
@@ -4039,7 +3979,7 @@
       "raw_text": "20/5/2021 tarihli ve 7319 sayılı Kanunun 8 inci maddesiyle, bu fıkrada yer alan “orta vadeli mali plan,” ibaresi madde metninden çıkarılmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:260",
+      "id": "DEG:KANUN:5018:FN:256",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:10",
       "source_channel": "footnote",
@@ -4057,15 +3997,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasında yer alan “ hükümet politikasının uygulanması ile bakanlıklarının ve bakanlıklarına” ibaresi “Cumhurbaşkanı tarafından belirlenen politikaların uygulanması ile bakanlıkların ve bakanlıklara” şeklinde, ikinci fıkrasında yer alan “Başbakana ve Türkiye Büyük Millet Meclisine” ibaresi “Cumhurbaşkanına” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:261",
+      "id": "DEG:KANUN:5018:FN:257",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:10:FIKRA:1",
       "source_channel": "footnote",
       "footnote_id": "FN_12",
       "footnote_label": "12",
       "match_method": "fikra_glued_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "6114",
       "degistiren_norm_id": "KANUN:6114",
@@ -4075,7 +4015,7 @@
       "raw_text": "17/2/2011 tarihli ve 6114 sayılı Kanunun 11 inci maddesiyle, bu maddede yer alan “Yükseköğretim Kurulu,” ibaresinden sonra gelmek üzere “Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı,” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:262",
+      "id": "DEG:KANUN:5018:FN:258",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:10:FIKRA:1",
       "source_channel": "footnote",
@@ -4093,7 +4033,7 @@
       "raw_text": "29/11/2018 tarihli ve 7153 sayılı Kanunun 28 inci maddesiyle bu fıkrada yer alan “İçişleri” ibaresi “Çevre ve Şehircilik” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:263",
+      "id": "DEG:KANUN:5018:FN:259",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:10:FIKRA:3",
       "source_channel": "footnote",
@@ -4111,7 +4051,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle bu fıkrada yer alan \"planları\" ibaresi, \"programları\" olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:264",
+      "id": "DEG:KANUN:5018:FN:260",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:11",
       "source_channel": "footnote",
@@ -4129,7 +4069,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasında yer alan “müsteşar,” ibaresi “ve” şeklinde, ikinci fıkrasında yer alan “bu Kanunda” ibaresi “kanunlar ile Cumhurbaşkanlığı kararnamelerinde” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:265",
+      "id": "DEG:KANUN:5018:FN:261",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:11:FIKRA:3",
       "source_channel": "footnote",
@@ -4147,7 +4087,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle bu fıkrada yer alan\", malî kontrol yetkilisi\" ve \"ile muhasebe yetkilisi\" ibareleri metinden çıkarılmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:266",
+      "id": "DEG:KANUN:5018:FN:262",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:12",
       "source_channel": "footnote",
@@ -4165,15 +4105,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin dördüncü fıkrasında yer alan “özel kanunla” ibaresi “kanunla veya Cumhurbaşkanlığı kararnamesiyle” şeklinde, beşinci fıkrasında yer alan “özel kanunlarla” ibaresi “kanunla veya Cumhurbaşkanlığı kararnamesiyle” şeklinde, altıncı fıkrasında yer alan “kanunla” ibaresi “kanunla veya Cumhurbaşkanlığı kararnamesiyle” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:267",
+      "id": "DEG:KANUN:5018:FN:263",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:13:FIKRA:1:BENT:B",
       "source_channel": "footnote",
       "footnote_id": "FN_18",
       "footnote_label": "18",
       "match_method": "bent_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KHK",
       "degistiren_no": "703",
       "degistiren_norm_id": "KHK:703",
@@ -4183,7 +4123,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu bentte yer alan “kanunlarla” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnameleriyle” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:268",
+      "id": "DEG:KANUN:5018:FN:264",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:13:FIKRA:1:BENT:E",
       "source_channel": "footnote",
@@ -4201,7 +4141,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle bu bentte yer alan \"Bütçe, hükümetin malî işlemlerinin kapsamlı ve saydam bir şekilde görünmesini sağlar.\" ibaresi, \"Bütçe, kamu malî işlemlerinin kapsamlı ve saydam bir şekilde görünmesini sağlar.\" olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:269",
+      "id": "DEG:KANUN:5018:FN:265",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:15",
       "source_channel": "footnote",
@@ -4219,7 +4159,7 @@
       "raw_text": "29/6/2012 tarihli ve 6338 sayılı Kanunun 10 uncu maddesiyle bu maddenin başlığı “Merkezî yönetim bütçe kanununun kapsamı” iken metne işlendiği şekilde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:270",
+      "id": "DEG:KANUN:5018:FN:266",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:15:FIKRA:2",
       "source_channel": "footnote",
@@ -4237,7 +4177,7 @@
       "raw_text": "Anayasa Mahkemesinin 2/6/2009 tarihli ve E.: 2004/10, K.: 2009/68 sayılı Kararı ile bu fıkrada yer alan “… ve kısmen veya tamamen uygulanmayacak …” ibaresi iptal edilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:271",
+      "id": "DEG:KANUN:5018:FN:267",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:16",
       "source_channel": "footnote",
@@ -4255,7 +4195,7 @@
       "raw_text": "20/5/2021 tarihli ve 7319 sayılı Kanunun 8 inci maddesiyle, bu başlıkta yer alan “, malî plan” ibaresi başlık metninden çıkarılmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:272",
+      "id": "DEG:KANUN:5018:FN:268",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:16",
       "source_channel": "footnote",
@@ -4273,7 +4213,7 @@
       "raw_text": "26/9/2011 tarihli ve 659 sayılı KHK’nın 17 nci maddesiyle bu maddenin ikinci fıkrasında yer alan “Mayıs ayının sonuna kadar” ibaresi “en geç Eylül ayının ilk haftası sonuna kadar” şeklinde, üçüncü fıkrasında yer alan “Haziran” ibaresi “en geç Eylül” şeklinde ve dördüncü fıkrasında yer alan “Haziran ayının sonuna kadar” ibaresi “en geç Eylül ayının onbeşine kadar” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:273",
+      "id": "DEG:KANUN:5018:FN:269",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:16:FIKRA:2",
       "source_channel": "footnote",
@@ -4291,7 +4231,7 @@
       "raw_text": "20/5/2021 tarihli ve 7319 sayılı Kanunun 8 inci maddesiyle, bu fıkrada yer alan “de kapsayacak şekilde onaylanan” ibaresi “, gelecek üç yıla ilişkin toplam gelir ve gider tahminlerini, bütçe dengesi ve borçlanma durumu ile kamu idarelerinin ödenek teklif tavanlarını içeren” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:274",
+      "id": "DEG:KANUN:5018:FN:270",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:17:FIKRA:1:BENT:A",
       "source_channel": "footnote",
@@ -4309,7 +4249,7 @@
       "raw_text": "20/5/2021 tarihli ve 7319 sayılı Kanunun 8 inci maddesiyle, bu bentte yer alan “program ve malî planda” ibaresi “programda” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:275",
+      "id": "DEG:KANUN:5018:FN:271",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:17:FIKRA:3",
       "source_channel": "footnote",
@@ -4327,7 +4267,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkralarda yer alan “Maliye Bakanlığınca” ibareleri “Cumhurbaşkanlığı tarafından şeklinde, “Maliye Bakanlığı” ibareleri “Cumhurbaşkanlığına” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:276",
+      "id": "DEG:KANUN:5018:FN:272",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:17:FIKRA:5",
       "source_channel": "footnote",
@@ -4345,7 +4285,7 @@
       "raw_text": "26/9/2011 tarihli ve 659 sayılı KHK’nın 17 nci maddesiyle bu fıkrada yer alan “Temmuz” ibaresi “en geç Eylül” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:277",
+      "id": "DEG:KANUN:5018:FN:273",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:18",
       "source_channel": "footnote",
@@ -4363,7 +4303,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin başlığında yer alan “tasarısının” ibaresi “teklifinin” şeklinde, ikinci fıkrasında yer alan “tasarısına” ibaresi “teklifine” şeklinde değiştirilmiş ve aynı fıkrada yer alan “dikkate alınmak üzere” ibaresinden sonra gelmek üzere “Cumhurbaşkanlığı tarafından” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:278",
+      "id": "DEG:KANUN:5018:FN:274",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:18:FIKRA:2:BENT:A",
       "source_channel": "footnote",
@@ -4381,15 +4321,15 @@
       "raw_text": "20/5/2021 tarihli ve 7319 sayılı Kanunun 8 inci maddesiyle, bu bentte yer alan “Orta vadeli malî planı” ibaresi “Orta vadeli programı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:279",
+      "id": "DEG:KANUN:5018:FN:275",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:18:FIKRA:4",
       "source_channel": "footnote",
       "footnote_id": "FN_30",
       "footnote_label": "30",
       "match_method": "fikra_glued_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "5436",
       "degistiren_norm_id": "KANUN:5436",
@@ -4399,7 +4339,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle, bu fıkranın başına “Türkiye Büyük Millet Meclisi ve Sayıştay ile” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:280",
+      "id": "DEG:KANUN:5018:FN:276",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:18:FIKRA:4",
       "source_channel": "footnote",
@@ -4417,7 +4357,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığına” ibaresi “Cumhurbaşkanlığına” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:281",
+      "id": "DEG:KANUN:5018:FN:277",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:19:FIKRA:1",
       "source_channel": "footnote",
@@ -4435,7 +4375,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin başlığında ve birinci fıkrasında yer alan “tasarısının” ibareleri “teklifinin” şeklinde değiştirilmiş ve aynı fıkrada yer alan “bölümler halinde” ibaresi madde metninden çıkarılmış, ikinci fıkrasında yer alan “Devlet Planlama Teşkilatı Müsteşarlığı tarafından hazırlanır ve” ibaresi madde metninden çıkarılmış ve aynı fıkrada yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:282",
+      "id": "DEG:KANUN:5018:FN:278",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:20",
       "source_channel": "footnote",
@@ -4453,7 +4393,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasının (a) bendinde yer alan “Maliye Bakanlığına” ibaresi “Cumhurbaşkanlığına” şeklinde, (a) ve (c) bentlerinde yer alan “Maliye Bakanlığınca” ibareleri “Cumhurbaşkanlığı tarafından” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:283",
+      "id": "DEG:KANUN:5018:FN:279",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:20:FIKRA:1:BENT:E",
       "source_channel": "footnote",
@@ -4471,7 +4411,7 @@
       "raw_text": "29/6/2012 tarihli ve 6338 sayılı Kanunun 11 inci maddesiyle, bu maddeye (d) bendinden sonra gelmek üzere (e) bendi eklenmiş ve mevcut bentler buna göre teselsül ettirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:284",
+      "id": "DEG:KANUN:5018:FN:280",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:20:FIKRA:1:BENT:G",
       "source_channel": "footnote",
@@ -4489,7 +4429,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle (e) bendinde yer alan “Maliye Bakanlığınca” ibaresi “Cumhurbaşkanlığı tarafından” şeklinde değiştirilmiş ve (g) bendinde yer alan “Bakanlar Kurulu kararıyla” ibaresi madde metninden çıkarılmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:285",
+      "id": "DEG:KANUN:5018:FN:281",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:21:FIKRA:2",
       "source_channel": "footnote",
@@ -4507,7 +4447,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığı” ibaresi “Cumhurbaşkanlığı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:286",
+      "id": "DEG:KANUN:5018:FN:282",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:22:FIKRA:2",
       "source_channel": "footnote",
@@ -4525,7 +4465,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanı” ibaresi “Hazine ve Maliye Bakanı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:287",
+      "id": "DEG:KANUN:5018:FN:283",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:23:FIKRA:1",
       "source_channel": "footnote",
@@ -4543,7 +4483,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasının birinci cümlesinde yer alan “Maliye Bakanlığı bütçesine” ibaresi yürürlükten kaldırılmış, aynı fıkranın ikinci cümlesinde yer alan “Maliye Bakanı” ibaresi “Cumhurbaşkanı” şeklinde ve ikinci fıkrasında yer alan “Maliye Bakanlığınca” ibaresi “Cumhurbaşkanlığı tarafından” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:288",
+      "id": "DEG:KANUN:5018:FN:284",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:23:FIKRA:1",
       "source_channel": "footnote",
@@ -4561,7 +4501,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle, bu fıkrada yer alan “(I) sayılı cetvelde yer alan idarelerin\" ibaresi, \"(I) sayılı cetvelde yer alan idareler ile (II) sayılı cetvelde yer alan idarelerden merkezî yönetim bütçe kanununda gösterilecek olanların\" olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:289",
+      "id": "DEG:KANUN:5018:FN:285",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:24",
       "source_channel": "footnote",
@@ -4579,7 +4519,7 @@
       "raw_text": "27/3/2015 tarihli ve 6639 sayılı Kanunun 39 uncu maddesiyle, bu fıkrada yer alan “Hükümet icapları” ibaresi “Devlet ve Hükümet icapları” şeklinde, “Başbakanlık bütçesine” ibaresi “Cumhurbaşkanlığı ve Başbakanlık bütçelerine” şeklinde ve “Başbakanın ve ailesinin” ibaresi “Cumhurbaşkanının, Başbakanın ve ailelerinin” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:290",
+      "id": "DEG:KANUN:5018:FN:286",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:24",
       "source_channel": "footnote",
@@ -4597,7 +4537,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasında yer alan “ve Başbakanlık bütçelerine” ibaresi “bütçesine” şeklinde değiştirilmiş, “Kanunlarla” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnameleriyle” ibaresi eklenmiş ve aynı fıkrada yer alan “dışında ve Cumhurbaşkanının, Başbakanın ve ailelerinin” ibaresi “dışında, Cumhurbaşkanının ve ailesinin” şeklinde değiştirilmiş, ikinci fıkrasında yer alan “Başbakanlık” ibaresi “Cumhurbaşkanlığı” şeklinde ve aynı fıkrada yer alan “Başbakan” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiş, üçüncü fıkrasında yer alan “Başbakan, Maliye Bakanı ve ilgili Bakan tarafından imzalanan kararname esaslarına” ibaresi “Cumhurbaşkanı tarafından belirlenen esaslara” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:291",
+      "id": "DEG:KANUN:5018:FN:287",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:25",
       "source_channel": "footnote",
@@ -4615,15 +4555,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin üçüncü fıkrasında yer alan “Kalkınma Bakanlığının vizesine” ibaresi “ vizeye” şeklinde, dördüncü fıkrasında yer alan “Devlet Planlama Teşkilatı Müsteşarlığınca” ibaresi “Cumhurbaşkanlığınca” şeklinde, beşinci fıkrasında yer alan “ Maliye Bakanlığına ve Devlet Planlama Teşkilatı Müsteşarlığına” ibaresi “ Cumhurbaşkanlığına ve Hazine ve Maliye Bakanlığına” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:292",
+      "id": "DEG:KANUN:5018:FN:288",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:26:FIKRA:1",
       "source_channel": "footnote",
       "footnote_id": "FN_43",
       "footnote_label": "43",
       "match_method": "fikra_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KHK",
       "degistiren_no": "703",
       "degistiren_norm_id": "KHK:703",
@@ -4633,15 +4573,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkranın birinci cümlesinde yer alan “sözleşme esaslarına veya kanun” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnamesi” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:293",
+      "id": "DEG:KANUN:5018:FN:289",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:27:FIKRA:1:BENT:D",
       "source_channel": "footnote",
       "footnote_id": "FN_44",
       "footnote_label": "44",
       "match_method": "bent_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "5436",
       "degistiren_norm_id": "KANUN:5436",
@@ -4651,7 +4591,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle bu bentte yer alan \"taşıma,\" ibaresinden sonra gelmek üzere \"koruma ve güvenlik,\" ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:294",
+      "id": "DEG:KANUN:5018:FN:290",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28:FIKRA:2",
       "source_channel": "footnote",
@@ -4669,7 +4609,7 @@
       "raw_text": "3/10/2016 tarihli ve 676 sayılı KHK’nin 33 üncü maddesiyle, bu maddenin ikinci fıkrasında yer alan “ilgisine göre” ile “veya İçişleri Bakanlığı” ibareleri yürürlükten kaldırılmış, daha sonra bu hüküm 1/2/2018 tarihli ve 7070 sayılı Kanunun 28 inci maddesiyle aynen kabul edilerek kanunlaşmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:295",
+      "id": "DEG:KANUN:5018:FN:291",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28:FIKRA:1",
       "source_channel": "footnote",
@@ -4687,7 +4627,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle bu fıkrada yer alan \"Maliye Bakanlığı ve Devlet Planlama Teşkilatı Müsteşarlığının görüşü üzerine\" ibaresi metinden çıkarılmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:296",
+      "id": "DEG:KANUN:5018:FN:292",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28:FIKRA:4",
       "source_channel": "footnote",
@@ -4705,15 +4645,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığının uygun görüşünü almak kaydıyla” ibaresi “Cumhurbaşkanlığının onayıyla” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:297",
+      "id": "DEG:KANUN:5018:FN:293",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28",
       "source_channel": "footnote",
       "footnote_id": "FN_48",
       "footnote_label": "48",
       "match_method": "single_madde_on_page",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "5793",
       "degistiren_norm_id": "KANUN:5793",
@@ -4723,15 +4663,15 @@
       "raw_text": "24/7/2008 tarihli ve 5793 sayılı Kanunun 46 ncı maddesiyle; bu fıkrada yer alan \"müşavirlik hizmetleri,\" ibaresinden sonra gelmek üzere \"ulusal araştırma geliştirme kurumlarının süreli ve süresiz yayın alımları,\" ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:298",
+      "id": "DEG:KANUN:5018:FN:294",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28",
       "source_channel": "footnote",
       "footnote_id": "FN_49",
       "footnote_label": "49",
       "match_method": "single_madde_on_page",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "6514",
       "degistiren_norm_id": "KANUN:6514",
@@ -4741,7 +4681,7 @@
       "raw_text": "2/1/2014 tarihli ve 6514 sayılı Kanunun 51 inci maddesiyle, bu fıkrada yer alan “kit karşılığı cihaz,” ibaresinden sonra gelmek üzere “ilaç, tıbbi cihaz,” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:299",
+      "id": "DEG:KANUN:5018:FN:295",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28",
       "source_channel": "footnote",
@@ -4759,7 +4699,7 @@
       "raw_text": "10/9/2014 tarihli ve 6552 sayılı Kanunun 14 üncü maddesiyle, bu fıkrada yer alan “finansal kiralama suretiyle temini;” ibaresinden sonra gelmek üzere “afet ve acil durumlar için kurulan lojistik depoların işletilmesiyle ilgili hizmetleri,” ibaresi eklenmiş; “temizlik, yemek, koruma ve güvenlik ile” ibaresi “yemek (beşinci fıkra kapsamındaki yemek hizmetleri hariç) ve” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:300",
+      "id": "DEG:KANUN:5018:FN:296",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:28",
       "source_channel": "footnote",
@@ -4777,7 +4717,7 @@
       "raw_text": "20/8/2016 tarihli ve 6745 sayılı Kanunun 57 nci maddesiyle, bu fıkrada yer alan “ve okullara sağlanan internet erişim hizmetleri, harita, plan, proje, etüt ve müşavirlik hizmetleri,” ibaresi “, internet erişim hizmetleri, deniz haberleşmesi ve seyir güvenliği haberleşme hizmetleri, 5/11/2008 tarihli ve 5809 sayılı Elektronik Haberleşme Kanunu kapsamındaki elektronik haberleşme hizmetleri, elektrik ve doğalgaz alımları, harita, plan, proje, etüt ve müşavirlik hizmetleri, 17/2/2011 tarihli ve 6114 sayılı Kanuna göre yapılan sınav işlemleri ile sınırlı olmak üzere basım, dağıtım, nakil, kamera kaydı ve izlenmesi ile sınav güvenliği ve gizliliği kapsamındaki alımlar,” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:301",
+      "id": "DEG:KANUN:5018:FN:297",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "footnote",
@@ -4795,7 +4735,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığının uygun görüşünün alınması kaydıyla” ibaresi “Cumhurbaşkanlığının onayıyla” şeklinde, “Maliye Bakanlığının teklifi üzerine Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:302",
+      "id": "DEG:KANUN:5018:FN:298",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:29",
       "source_channel": "footnote",
@@ -4813,7 +4753,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasında yer alan “kanuni” ibaresi “kanunda veya Cumhurbaşkanlığı kararnamesinde” şeklinde, ikinci fıkrasında yer alan “Maliye Bakanlığınca hazırlanarak Bakanlar Kurulunca çıkarılacak” ibaresi “Cumhurbaşkanı tarafından çıkarılan” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:303",
+      "id": "DEG:KANUN:5018:FN:299",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:30",
       "source_channel": "footnote",
@@ -4831,7 +4771,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasında yer alan “Maliye Bakanı” ibaresi “Cumhurbaşkanı” şeklinde, aynı fıkrada yer alan “kanun, tüzük, yönetmelik ve kararnamelerle” ibaresi “kanun ve diğer mevzuatla” şeklinde, ikinci fıkrasında yer alan “Maliye Bakanlığına” ibaresi “Cumhurbaşkanlığına” ve aynı fıkrada yer alan “Maliye Bakanı” ibaresi “Cumhurbaşkanı” şeklinde, üçüncü fıkrasında yer alan “Maliye Bakanlığı” ibaresi “Cumhurbaşkanlığı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:304",
+      "id": "DEG:KANUN:5018:FN:300",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:31",
       "source_channel": "footnote",
@@ -4849,15 +4789,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin ikinci fıkrasında yer alan “Maliye Bakanlığının” ibaresi “Hazine ve Maliye Bakanlığının” şeklinde değiştirilmiş, üçüncü fıkrasında yer alan “Kanunların” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnamelerinin” ibaresi eklenmiş, beşinci fıkrasında yer alan “Maliye Bakanlığınca” ibaresi “Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:305",
+      "id": "DEG:KANUN:5018:FN:301",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:31:FIKRA:2",
       "source_channel": "footnote",
       "footnote_id": "FN_56",
       "footnote_label": "56",
       "match_method": "fikra_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "7153",
       "degistiren_norm_id": "KANUN:7153",
@@ -4867,7 +4807,7 @@
       "raw_text": "29/11/2018 tarihli ve 7153 sayılı Kanunun 28 inci maddesiyle bu fıkraya “İçişleri” ibaresinden sonra gelmek üzere “veya Çevre ve Şehircilik” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:306",
+      "id": "DEG:KANUN:5018:FN:302",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:32:FIKRA:2",
       "source_channel": "footnote",
@@ -4885,7 +4825,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “kanun, tüzük ve yönetmelikler ile” ibaresi “kanun ve” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:307",
+      "id": "DEG:KANUN:5018:FN:303",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:33:FIKRA:3",
       "source_channel": "footnote",
@@ -4903,15 +4843,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığınca” ibaresi “Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:308",
+      "id": "DEG:KANUN:5018:FN:304",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:33:FIKRA:5",
       "source_channel": "footnote",
       "footnote_id": "FN_59",
       "footnote_label": "59",
       "match_method": "fikra_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "7153",
       "degistiren_norm_id": "KANUN:7153",
@@ -4921,7 +4861,7 @@
       "raw_text": "29/11/2018 tarihli ve 7153 sayılı Kanunun 28 inci maddesiyle bu fıkraya “İçişleri” ibaresinden sonra gelmek üzere “veya Çevre ve Şehircilik” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:309",
+      "id": "DEG:KANUN:5018:FN:305",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:34",
       "source_channel": "footnote",
@@ -4939,7 +4879,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 2 nci maddesiyle bu madde başlığı “Ödenemeyen giderler ve emanet hesapları” iken, metne işlendiği şekilde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:310",
+      "id": "DEG:KANUN:5018:FN:306",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:34:FIKRA:4",
       "source_channel": "footnote",
@@ -4957,7 +4897,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkranın birinci cümlesinde yer alan “Maliye Bakanlığınca” ibaresi “Cumhurbaşkanlığı tarafından” şeklinde, üçüncü cümlesinde yer alan “Maliye Bakanlığınca” ibaresi ise “Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:311",
+      "id": "DEG:KANUN:5018:FN:307",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:35",
       "source_channel": "footnote",
@@ -4975,7 +4915,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle, bu maddenin üçüncü fıkrasının ikinci cümlesinde yer alan \"diğer kamu idarelerinde üst yönetici tarafından ilgili idare bütçesinde açılacak özel bir tertibe\" ibaresi, \"diğer kamu idarelerinde ise üst yönetici tarafından idare bütçesinin ilgili tertibine\" şeklinde değiştirilmiş; altıncı fıkrasında yer alan \"ve oranlarının belirlenmesi,\" ibaresinden sonra gelmek üzere \"zorunlu hallerde yapılacak harcamalar için ön ödemenin tutarı ve mahsup süresi,\" ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:312",
+      "id": "DEG:KANUN:5018:FN:308",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:35",
       "source_channel": "footnote",
@@ -4993,7 +4933,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin ikinci fıkrasında yer alan “kanunların” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnamelerinin” ibaresi eklenmiş, üçüncü fıkrasında yer alan “Maliye Bakanı” ibaresi “Cumhurbaşkanı” şeklinde ve altıncı fıkrasında yer alan “Maliye Bakanlığınca hazırlanacak ve Bakanlar Kurulunca çıkarılacak” ibaresi “Cumhurbaşkanı tarafından çıkarılan” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:313",
+      "id": "DEG:KANUN:5018:FN:309",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:37",
       "source_channel": "footnote",
@@ -5011,15 +4951,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin ikinci fıkrasında yer alan “Maliye Bakanlığı” ibaresi “Hazine ve Maliye Bakanlığı” şeklinde, üçüncü fıkrasında yer alan “Maliye Bakanı” ibaresi “Hazine ve Maliye Bakanı” şeklinde, dördüncü fıkrasında yer alan “Maliye Bakanlığınca” ibaresi “Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:314",
+      "id": "DEG:KANUN:5018:FN:310",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:37:FIKRA:2",
       "source_channel": "footnote",
       "footnote_id": "FN_65",
       "footnote_label": "65",
       "match_method": "fikra_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "5436",
       "degistiren_norm_id": "KANUN:5436",
@@ -5029,7 +4969,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle, bu fıkrada yer alan \"Maliye Bakanlığı\" ibaresinden sonra gelmek üzere \"veya tarh ve tahakkuka ilgili mevzuatına göre yetkili idareler\" ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:315",
+      "id": "DEG:KANUN:5018:FN:311",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:39:FIKRA:2",
       "source_channel": "footnote",
@@ -5047,7 +4987,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “ilgili kanunlarında” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnamelerinde” ibaresi eklenmiş ve “Maliye Bakanlığının” ibaresi “Hazine ve Maliye Bakanlığının” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:316",
+      "id": "DEG:KANUN:5018:FN:312",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:40:FIKRA:2",
       "source_channel": "footnote",
@@ -5065,7 +5005,7 @@
       "raw_text": "24/7/2008 tarihli ve 5793 sayılı Kanunun 46 ncı maddesiyle; bu fıkranın birinci cümlesinde yer alan \"bütçelerine\" ibaresi madde metninden çıkartılmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:317",
+      "id": "DEG:KANUN:5018:FN:313",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:40:FIKRA:4",
       "source_channel": "footnote",
@@ -5083,7 +5023,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanı” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:318",
+      "id": "DEG:KANUN:5018:FN:314",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:41",
       "source_channel": "footnote",
@@ -5101,7 +5041,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci ve ikinci fıkralarında yer alan “Maliye Bakanlığına” ibareleri “Cumhurbaşkanlığına” şeklinde, üçüncü fıkrasında yer alan “Maliye Bakanlığınca” ibaresi “Cumhurbaşkanlığı tarafından” ve aynı fıkrada yer alan “Maliye Bakanlığı” ibaresi “Cumhurbaşkanlığı” şeklinde, altıncı fıkrasında yer alan “Maliye Bakanlığı” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiş ve aynı fıkrada yer alan “İçişleri Bakanlığı ve” ibaresi madde metninden çıkarılmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:319",
+      "id": "DEG:KANUN:5018:FN:315",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:41:FIKRA:2",
       "source_channel": "footnote",
@@ -5119,7 +5059,7 @@
       "raw_text": "29/11/2018 tarihli ve 7153 sayılı Kanunun 28 inci maddesiyle, bu fıkrada yer alan “İçişleri” ibareleri “Çevre ve Şehircilik” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:320",
+      "id": "DEG:KANUN:5018:FN:316",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:42",
       "source_channel": "footnote",
@@ -5137,7 +5077,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle 42 nci maddenin üçüncü fıkrasında yer alan “tasarısının” ibaresi “teklifinin” şeklinde ve aynı fıkrada yer alan “Maliye Bakanlığı” ibaresi “Hazine ve Maliye Bakanlığı” şeklinde, dördüncü fıkrasında yer alan “Maliye Bakanlığınca” ibaresi “Hazine ve Maliye Bakanlığınca” şeklinde, beşinci fıkrasında yer alan “tasarısı” ibareleri “teklifi” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:321",
+      "id": "DEG:KANUN:5018:FN:317",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:42",
       "source_channel": "footnote",
@@ -5155,7 +5095,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle, üçüncü fıkraya (g) bendi eklenmiş ve mevcut “(g)” bendi “h” bendi olarak teselsül ettirilmiş; dördüncü fıkrada yer alan yer alan \"Kamu idareleri\" ibaresi, \"Merkezî yönetim kapsamındaki kamu idareleri\" olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:322",
+      "id": "DEG:KANUN:5018:FN:318",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:43",
       "source_channel": "footnote",
@@ -5173,7 +5113,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasında yer alan “tasarısının” ibaresi “teklifinin” şeklinde, üçüncü fıkrasında yer alan “tasarısı” ibaresi “teklifi” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:323",
+      "id": "DEG:KANUN:5018:FN:319",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:44:FIKRA:1",
       "source_channel": "footnote",
@@ -5191,7 +5131,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığınca hazırlanacak ve Bakanlar Kurulu tarafından çıkarılacak” ibaresi “Cumhurbaşkanı tarafından çıkarılan” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:324",
+      "id": "DEG:KANUN:5018:FN:320",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:44:FIKRA:2",
       "source_channel": "footnote",
@@ -5209,7 +5149,7 @@
       "raw_text": "24/7/2008 tarihli ve 5793 sayılı Kanunun 46 ncı maddesiyle; bu fıkrada yer alan \"savunma ve güvenlik amaçlı\" ibaresi madde metninden çıkarılmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:325",
+      "id": "DEG:KANUN:5018:FN:321",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:44:FIKRA:2",
       "source_channel": "footnote",
@@ -5227,7 +5167,7 @@
       "raw_text": "31/10/2016 tarihli ve 678 sayılı KHK’nin 10 uncu maddesiyle, bu fıkrada yer alan “Türk Silahlı Kuvvetleri (Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı dahil)” ibaresi “Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı” şeklinde değiştirilmiş; daha sonra bu hüküm 1/2/2018 tarihli ve 7071 sayılı Kanunun 10 uncu maddesiyle aynen kabul edilerek kanunlaşmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:326",
+      "id": "DEG:KANUN:5018:FN:322",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:44:FIKRA:2",
       "source_channel": "footnote",
@@ -5245,7 +5185,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Millî Savunma, İçişleri ve Maliye bakanlıklarınca birlikte hazırlanarak Bakanlar Kurulunca yürürlüğe konulacak” ibaresi “Cumhurbaşkanı tarafından çıkarılan” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:327",
+      "id": "DEG:KANUN:5018:FN:323",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:45",
       "source_channel": "footnote",
@@ -5263,7 +5203,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasında yer alan “Maliye Bakanlığı” ibaresi “Çevre ve Şehircilik Bakanlığı” şeklinde ve üçüncü fıkrasında yer alan “Maliye Bakanlığınca” ibaresi “Çevre ve Şehircilik Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:328",
+      "id": "DEG:KANUN:5018:FN:324",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:46",
       "source_channel": "footnote",
@@ -5281,15 +5221,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasında yer alan “Maliye Bakanlığı” ibaresi “Çevre ve Şehircilik Bakanlığı” şeklinde ve aynı fıkrada yer alan “özel kanunlarında” ibaresi “kanunlarında ve Cumhurbaşkanlığı kararnamelerinde” şeklinde, ikinci fıkrasında yer alan “Bakanlar Kurulu” ibaresi “Cumhurbaşkanı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:329",
+      "id": "DEG:KANUN:5018:FN:325",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:47:FIKRA:1",
       "source_channel": "footnote",
       "footnote_id": "FN_80",
       "footnote_label": "80",
       "match_method": "fikra_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KHK",
       "degistiren_no": "703",
       "degistiren_norm_id": "KHK:703",
@@ -5299,7 +5239,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “kanunlarında” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnamelerinde” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:330",
+      "id": "DEG:KANUN:5018:FN:326",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:47:FIKRA:2",
       "source_channel": "footnote",
@@ -5317,7 +5257,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığı” ibaresi “Çevre ve Şehircilik Bakanlığı” şeklinde ve aynı fıkrada yer alan “Maliye Bakanlığınca” ibaresi “Çevre ve Şehircilik Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:331",
+      "id": "DEG:KANUN:5018:FN:327",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:49:FIKRA:3",
       "source_channel": "footnote",
@@ -5335,7 +5275,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığı bünyesinde; Sayıştay Başkanlığı, Maliye Bakanlığı, Devlet Planlama Teşkilâtı Müsteşarlığı, Hazine Müsteşarlığı” ibaresi “Hazine ve Maliye Bakanlığı bünyesinde; Sayıştay Başkanlığı, Hazine ve Maliye Bakanlığı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:332",
+      "id": "DEG:KANUN:5018:FN:328",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:49:FIKRA:5",
       "source_channel": "footnote",
@@ -5353,7 +5293,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 18 maddesi ile 49 uncu maddenin beşinci ve altıncı fıkralarının 1/1/2007 tarihinde yürürlüğe gereceği hüküm altına alınmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:333",
+      "id": "DEG:KANUN:5018:FN:329",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:49",
       "source_channel": "footnote",
@@ -5371,7 +5311,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle 49 uncu maddenin beşinci fıkrasında yer alan “ilgili idarelerin de görüşü alınarak Maliye Bakanlığınca belirlenir ve Bakanlar Kurulu kararıyla yürürlüğe konulacak” ibaresi “Cumhurbaşkanı tarafından çıkarılan” şeklinde, altıncı fıkrasında yer alan “Maliye Bakanlığınca” ibareleri “Hazine ve Maliye Bakanlığınca” şeklinde ve aynı fıkrada yer alan “Maliye Bakanlığının” ibaresi “Hazine ve Maliye Bakanlığının” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:334",
+      "id": "DEG:KANUN:5018:FN:330",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:49:FIKRA:6",
       "source_channel": "footnote",
@@ -5389,7 +5329,7 @@
       "raw_text": "29/11/2018 tarihli ve 7153 sayılı Kanunun 28 inci maddesiyle bu fıkrada yer alan “İçişleri Bakanlığınca” ibaresi “İçişleri ile Çevre ve Şehircilik bakanlıklarınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:335",
+      "id": "DEG:KANUN:5018:FN:331",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:50",
       "source_channel": "footnote",
@@ -5407,7 +5347,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle, 50 maddenin madde başlığında yer alan \"ve kullanılacak belgeler\" ibaresi metinden çıkarılmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:336",
+      "id": "DEG:KANUN:5018:FN:332",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:51:FIKRA:4",
       "source_channel": "footnote",
@@ -5425,7 +5365,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığı” ibaresi “Hazine ve Maliye Bakanlığı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:337",
+      "id": "DEG:KANUN:5018:FN:333",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:51:FIKRA:4",
       "source_channel": "footnote",
@@ -5443,7 +5383,7 @@
       "raw_text": "24/7/2008 tarihli ve 5793 sayılı Kanunun 46 ncı maddesiyle; bu fıkranın son cümlesinde yer alan \"beş\" ibaresi \"iki\" olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:338",
+      "id": "DEG:KANUN:5018:FN:334",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:52:FIKRA:4",
       "source_channel": "footnote",
@@ -5461,7 +5401,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Devlet Planlama Teşkilatı Müsteşarlığı, Hazine Müsteşarlığı,” ibaresi yürürlükten kaldırılmış ve aynı fıkrada yer alan “Maliye Bakanlığı” ibaresi “Hazine ve Maliye Bakanlığı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:339",
+      "id": "DEG:KANUN:5018:FN:335",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:53",
       "source_channel": "footnote",
@@ -5479,7 +5419,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci, ikinci ve dördüncü fıkralarında yer alan “Maliye Bakanlığınca” ibareleri “Hazine ve Maliye Bakanlığınca” şeklinde, birinci fıkrasında yer alan “Maliye Bakanlığına” ibaresi “Hazine ve Maliye Bakanlığına” şeklinde ve dördüncü fıkrasında yer alan “Maliye Bakanlığının” ibaresi “Hazine ve Maliye Bakanlığının” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:340",
+      "id": "DEG:KANUN:5018:FN:336",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:54:FIKRA:1",
       "source_channel": "footnote",
@@ -5497,7 +5437,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığına” ibaresi “Hazine ve Maliye Bakanlığına” şeklinde ve “Maliye Bakanı” ibaresi “Hazine ve Maliye Bakanı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:341",
+      "id": "DEG:KANUN:5018:FN:337",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:55:FIKRA:2",
       "source_channel": "footnote",
@@ -5515,7 +5455,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle bu fıkrada yer alan \"harcama öncesi\" ibaresi \"iç\" olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:342",
+      "id": "DEG:KANUN:5018:FN:338",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:55:FIKRA:2",
       "source_channel": "footnote",
@@ -5533,7 +5473,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “malî yönetim ve iç kontrol” ibaresi “mali yönetim ve kontrol” şeklinde ve aynı fıkrada yer alan “Maliye Bakanlığınca” ibaresi “Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:343",
+      "id": "DEG:KANUN:5018:FN:339",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:58",
       "source_channel": "footnote",
@@ -5551,7 +5491,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 6 ncı maddesiyle bu madde başlığı “Harcama öncesi kontrol” iken, metne işlendiği şekilde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:344",
+      "id": "DEG:KANUN:5018:FN:340",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:58:FIKRA:4",
       "source_channel": "footnote",
@@ -5569,7 +5509,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığınca” ibaresi “Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:345",
+      "id": "DEG:KANUN:5018:FN:341",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:60",
       "source_channel": "footnote",
@@ -5587,7 +5527,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle 60 ıncı maddenin üçüncü fıkrasında yer alan “teşkilat kanunlarında” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnamelerinde” ibaresi eklenmiş, aynı fıkrada yer alan “Maliye Bakanlığınca hazırlanarak Bakanlar Kurulunca çıkarılacak” ibaresi “Cumhurbaşkanı tarafından çıkarılan” şeklinde, altıncı fıkrasında yer alan “Maliye Bakanlığı” ibaresi “Hazine ve Maliye Bakanlığı” şeklinde ve “Maliye Bakanlığınca” ibareleri “Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:346",
+      "id": "DEG:KANUN:5018:FN:342",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:61",
       "source_channel": "footnote",
@@ -5605,7 +5545,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle bu madde başlığı “Muhasebe hizmetleri” iken, metne işlendiği şekilde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:347",
+      "id": "DEG:KANUN:5018:FN:343",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:61",
       "source_channel": "footnote",
@@ -5623,7 +5563,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle, dördüncü fıkrada yer alan \"Malî kontrol yetkilisine de bildirilmek şartıyla, belgesi eksik veya hatalı\" ibaresi, \"Belgesi eksik veya hatalı\"; yedinci fıkrasında yer alan \"muhasebe mutemedidir.\" ibaresi, \"muhasebe yetkilisi mutemedidir.\"; \"Muhasebe mutemetleri\" ibaresi, \"Muhasebe yetkilisi mutemetleri\", \"Muhasebe mutemetlerinin\" ibaresi, \"Muhasebe yetkilisi mutemetlerinin\" olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:348",
+      "id": "DEG:KANUN:5018:FN:344",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:61",
       "source_channel": "footnote",
@@ -5641,7 +5581,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle 61 inci maddenin altıncı fıkrasında yer alan “Maliye Bakanlığı” ibaresi “Hazine ve Maliye Bakanlığı” şeklinde ve yedinci fıkrasında yer alan “Maliye Bakanlığınca” ibaresi “Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:349",
+      "id": "DEG:KANUN:5018:FN:345",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:61:FIKRA:2",
       "source_channel": "footnote",
@@ -5659,7 +5599,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “9.12.1994 tarihli ve 4059 sayılı Kanun hükümleri saklı kalmak kaydıyla, genel bütçe kapsamındaki kamu idarelerinin muhasebe hizmetleri Maliye Bakanlığınca” ibaresi “Genel bütçe kapsamındaki kamu idarelerinin muhasebe hizmetleri Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:350",
+      "id": "DEG:KANUN:5018:FN:346",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:61:FIKRA:7",
       "source_channel": "footnote",
@@ -5677,7 +5617,7 @@
       "raw_text": "24/7/2008 tarihli ve 5793 sayılı Kanunun 35 inci maddesiyle bu fıkrada yer alan \"birinci\" ibaresi \"ikinci\" şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:351",
+      "id": "DEG:KANUN:5018:FN:347",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:62",
       "source_channel": "footnote",
@@ -5695,7 +5635,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin üçüncü fıkrasında yer alan “9.12.1994 tarihli ve 4059 sayılı Kanun hükümleri saklı kalmak kaydıyla genel bütçe kapsamındaki kamu idarelerinde muhasebe yetkilisi Maliye Bakanlığınca” ibaresi “Genel bütçe kapsamındaki kamu idarelerinde muhasebe yetkilisi Hazine ve Maliye Bakanlığınca” şeklinde, dördüncü fıkrasında yer alan “Maliye Bakanlığınca” ibaresi “Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:352",
+      "id": "DEG:KANUN:5018:FN:348",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:62:FIKRA:5",
       "source_channel": "footnote",
@@ -5713,7 +5653,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığınca hazırlanan ve Bakanlar Kurulu tarafından yürürlüğe konulan” ibaresi “Hazine ve Maliye Bakanlığınca çıkarılan” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:353",
+      "id": "DEG:KANUN:5018:FN:349",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:63:FIKRA:2",
       "source_channel": "footnote",
@@ -5731,7 +5671,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle, bu maddenin birinci fıkranın birinci cümlesinde yer alan \"ve nesnel güvence sağlayan danışmanlık faaliyetidir.\" ibaresi, \", nesnel güvence sağlama ve danışmanlık faaliyetidir.” şeklinde değiştirilmiş, bu maddenin birinci fıkrasının ikinci cümlesi ikinci fıkra olarak düzenlenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:354",
+      "id": "DEG:KANUN:5018:FN:350",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:64:FIKRA:2:BENT:D",
       "source_channel": "footnote",
@@ -5749,7 +5689,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle bu bentte yer alan, \"izlemek\" ibaresi, \"denetlemek\" şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:355",
+      "id": "DEG:KANUN:5018:FN:351",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:65",
       "source_channel": "footnote",
@@ -5767,7 +5707,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin ikinci fıkrasının birinci cümlesinde yer alan “Maliye Bakanlığınca” ibaresi madde metninden çıkarılmış ve dördüncü cümlesinde yer alan “İç Denetim Koordinasyon Kurulu tarafından hazırlanarak Maliye Bakanlığınca çıkarılacak” ibaresi “Cumhurbaşkanı tarafından çıkarılan” şeklinde, üçüncü fıkrasında yer alan “İç Denetim Koordinasyon Kurulunca hazırlanarak, Maliye Bakanlığının teklifi üzerine Bakanlar Kurulunca çıkarılacak” ibaresi “Cumhurbaşkanı tarafından çıkarılan” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:356",
+      "id": "DEG:KANUN:5018:FN:352",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:66:FIKRA:2",
       "source_channel": "footnote",
@@ -5785,7 +5725,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye” ibaresi “ Hazine ve Maliye” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:357",
+      "id": "DEG:KANUN:5018:FN:353",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:67:FIKRA:1:BENT:H",
       "source_channel": "footnote",
@@ -5803,7 +5743,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu bentte yer alan “Maliye” ibaresi “ Hazine ve Maliye” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:358",
+      "id": "DEG:KANUN:5018:FN:354",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:68:FIKRA:8",
       "source_channel": "footnote",
@@ -5821,7 +5761,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle bu madde başlığı “Sayıştayın denetlenmesi” şeklinde değiştirilmiş ve maddenin başına “Türkiye Büyük Millet Meclisi ve” ibaresi eklenmiş; daha sonra maddenin başlığında ve metninde yer alan “Türkiye Büyük Millet Meclisi ve” ibareleri 23/7/2010 tarihli ve 6009 sayılı Kanunun 55 inci maddesiyle çıkarılmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:FN:359",
+      "id": "DEG:KANUN:5018:FN:355",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:71:FIKRA:6",
       "source_channel": "footnote",
@@ -5839,15 +5779,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Maliye Bakanlığının teklifi üzerine Bakanlar Kurulu tarafından çıkarılacak” ibaresi “Cumhurbaşkanı tarafından çıkarılan” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:360",
+      "id": "DEG:KANUN:5018:FN:356",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:72:FIKRA:1",
       "source_channel": "footnote",
       "footnote_id": "FN_111",
       "footnote_label": "111",
       "match_method": "fikra_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KHK",
       "degistiren_no": "703",
       "degistiren_norm_id": "KHK:703",
@@ -5857,15 +5797,15 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Kanunların” ibaresinden sonra gelmek üzere “veya Cumhurbaşkanlığı kararnamelerinin” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:361",
+      "id": "DEG:KANUN:5018:FN:357",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:74:FIKRA:1",
       "source_channel": "footnote",
       "footnote_id": "FN_112",
       "footnote_label": "112",
       "match_method": "fikra_exact_p+0",
-      "islem_turu": "DEGISIKLIK",
-      "edge_type": "AMENDED_BY",
+      "islem_turu": "EKLEME",
+      "edge_type": "ADDED_BY",
       "degistiren_tur": "KANUN",
       "degistiren_no": "5436",
       "degistiren_norm_id": "KANUN:5436",
@@ -5875,7 +5815,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle, bu maddede yer alan \"başlamak üzere\" ibaresinden sonra gelmek üzere, \"zamanaşımını kesen ve durduran genel hükümler saklı kalmak kaydıyla\" ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:362",
+      "id": "DEG:KANUN:5018:FN:358",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:77:FIKRA:2",
       "source_channel": "footnote",
@@ -5893,7 +5833,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “tümüyle” ve “belirgin” ibareleri yürürlükten kaldırılmış, aynı fıkrada yer alan “Başbakanın” ibaresi “Cumhurbaşkanının” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:363",
+      "id": "DEG:KANUN:5018:FN:359",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:78:FIKRA:1",
       "source_channel": "footnote",
@@ -5911,7 +5851,7 @@
       "raw_text": "21/4/2005 tarihli ve 5335 sayılı Kanunun 28 inci maddesiyle, bu fıkranın ikinci cümlesinde yer alan \"merkezi yönetim bütçe kanununda gösterilir.\" ibaresi, \"Bakanlar Kurulunca belirlenir.\" şeklinde ve üçüncü cümlesinde yer alan \"merkezi yönetim bütçe kanununda belirtilen\" ibaresi, \"Bakanlar Kurulunca belirlenen\" şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:364",
+      "id": "DEG:KANUN:5018:FN:360",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:78:FIKRA:1",
       "source_channel": "footnote",
@@ -5929,7 +5869,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Bakanlar Kurulunca” ibareleri “Cumhurbaşkanı tarafından” şeklinde ve “Maliye Bakanlığınca” ibaresi “Hazine ve Maliye Bakanlığınca” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:365",
+      "id": "DEG:KANUN:5018:FN:361",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:MADDE:80",
       "source_channel": "footnote",
@@ -5947,7 +5887,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddede yer alan “Maliye Bakanlığı” ibaresi “Hazine ve Maliye Bakanlığı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:366",
+      "id": "DEG:KANUN:5018:FN:362",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:EK_MADDE:1:FIKRA:1",
       "source_channel": "footnote",
@@ -5965,7 +5905,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu fıkrada yer alan “Cumhurbaşkanlığı Genel Sekreteri tarafından atanan” ibaresi “Cumhurbaşkanlığı tarafından görevlendirilen” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:367",
+      "id": "DEG:KANUN:5018:FN:363",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:EK_MADDE:2",
       "source_channel": "footnote",
@@ -5983,7 +5923,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddenin birinci fıkrasında yer alan “Hazine Müsteşarlığı” ibaresi “Hazine ve Maliye Bakanlığı” şeklinde, üçüncü fıkrasında yer alan “Maliye Bakanı ve Hazine Müsteşarlığının bağlı olduğu Bakanın birlikte teklifi üzerine Başbakanın onayı ile” ibaresi “Cumhurbaşkanı tarafından” şeklinde, dördüncü fıkrasında yer alan “Maliye Bakanlığı ile Hazine Müsteşarlığınca müştereken” ibaresi “Hazine ve Maliye Bakanlığı tarafından” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:368",
+      "id": "DEG:KANUN:5018:FN:364",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:EK_MADDE:4",
       "source_channel": "footnote",
@@ -6001,7 +5941,7 @@
       "raw_text": "2/7/2018 tarihli ve 703 sayılı Kanun Hükmünde Kararnamenin 213 üncü maddesiyle bu maddede yer alan “Maliye Bakanlığı” ibareleri “Hazine ve Maliye Bakanlığı” şeklinde değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:369",
+      "id": "DEG:KANUN:5018:FN:365",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:GECICI_MADDE:4:FIKRA:1",
       "source_channel": "footnote",
@@ -6019,7 +5959,7 @@
       "raw_text": "22/12/2005 tarihli ve 5436 sayılı Kanunun 10 uncu maddesiyle bu maddede yer alan “31.12.2004” ibareleri, “31.12.2007” olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:370",
+      "id": "DEG:KANUN:5018:FN:366",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:GECICI_MADDE:11:FIKRA:2",
       "source_channel": "footnote",
@@ -6037,7 +5977,7 @@
       "raw_text": "28/12/2007 tarihli ve 26740 Mükerrer sayılı Resmî Gazete’de yayımlanan 14/12/2007 tarihli ve 5724 sayılı 2008 Yılı Merkezi Yönetim Bütçe Kanununun 28 inci maddesiyle \"31.12.2007\" ibaresinin \"31.12.2008\" olarak uygulanacağı hüküm altına alınmıştır. Daha sonra 24/7/2008 tarihli ve 5793 sayılı Kanunun 38 inci maddesiyle bu fıkrada yer alan yer alan \"31.12.2007\" ibaresi \"31/12/2010\" olarak değiştirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:371",
+      "id": "DEG:KANUN:5018:FN:367",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:GECICI_MADDE:14:FIKRA:1",
       "source_channel": "footnote",
@@ -6055,7 +5995,7 @@
       "raw_text": "Bu maddede sözü edilen kadrolar için, 24/12/2003 tarihli ve 25326 sayılı Resmi Gazete’ye bakınız."
     },
     {
-      "id": "DEG:KANUN:5018:FN:372",
+      "id": "DEG:KANUN:5018:FN:368",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:GECICI_MADDE:19",
       "source_channel": "footnote",
@@ -6073,7 +6013,7 @@
       "raw_text": "2/1/2014 tarihli ve 6514 sayılı Kanunun 51 inci maddesiyle, bu maddede yer alan “2008-2015 yılları arasında” ibaresi “2023 yılına kadar” şeklinde değiştirilmiş ve aynı maddede yer alan “yedi yıla kadar” ibaresinden sonra gelmek üzere “, gemi hastane kiralanmasında ise on beş yıla kadar” ibaresi eklenmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:373",
+      "id": "DEG:KANUN:5018:FN:369",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:2",
       "source_channel": "footnote",
@@ -6091,7 +6031,7 @@
       "raw_text": "20/5/2021 tarihli ve 7319 sayılı Kanunun 10 uncu maddesiyle, bu Cetvele 9 uncu sıradan sonra gelmek üzere 10 uncu sıra eklenmiş ve mevcut sıra numaraları buna göre teselsül ettirilmiştir."
     },
     {
-      "id": "DEG:KANUN:5018:FN:374",
+      "id": "DEG:KANUN:5018:FN:370",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018:ISLENEMEYEN:5793:GECICI_MADDE:2:FIKRA:7:BENT:72",
       "source_channel": "footnote",
@@ -6109,7 +6049,7 @@
       "raw_text": "19/6/2008 tarihli ve 5773 sayılı Kanunun 2 nci maddesiyle 28/3/1983 tarihli ve 2809 sayılı Kanuna eklenen Geçici 38 inci maddede; 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununda Ağrı Dağı Üniversitesine yapılmış olan atıfların Ağrı İbrahim Çeçen Üniversitesine yapılmış sayılacağı hüküm altına alınmıştır."
     },
     {
-      "id": "DEG:KANUN:5018:TBL:375",
+      "id": "DEG:KANUN:5018:TBL:371",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6127,7 +6067,7 @@
       "raw_text": "5263 | (I) Sayılı Cetvel | 9/12/2004"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:376",
+      "id": "DEG:KANUN:5018:TBL:372",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6145,7 +6085,7 @@
       "raw_text": "5273 | (II) Sayılı Cetvel | 15/12/2004"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:377",
+      "id": "DEG:KANUN:5018:TBL:373",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6163,7 +6103,7 @@
       "raw_text": "5286 | (I) Sayılı Cetvel | 28/1/2005"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:378",
+      "id": "DEG:KANUN:5018:TBL:374",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6181,7 +6121,7 @@
       "raw_text": "5335 | 78 | 27/4/2005"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:379",
+      "id": "DEG:KANUN:5018:TBL:375",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6199,7 +6139,7 @@
       "raw_text": "5345 | (I) Sayılı Cetvel | 16/5/2005"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:380",
+      "id": "DEG:KANUN:5018:TBL:376",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6217,7 +6157,7 @@
       "raw_text": "5429 | (I) Sayılı Cetvel | 18/11/2005"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:381",
+      "id": "DEG:KANUN:5018:TBL:377",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6235,7 +6175,7 @@
       "raw_text": "5431 | (II) Sayılı Cetvel | 18/11/2005"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:382",
+      "id": "DEG:KANUN:5018:TBL:378",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6253,7 +6193,7 @@
       "raw_text": "5436 | 65 inci maddenin son fıkranın ilk cümlesi, 67/i, Geçici Madde 4’teki ibare değişikliği, Geçici Madde 5, Geçici Madde 11’in ikinci fıkrası, (I) sayılı Cetvel, (II) sayılı Cetvel, (III) sayılı Cetvel, (IV) sayılı Cetvel | 24/12/2005"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:383",
+      "id": "DEG:KANUN:5018:TBL:379",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6271,7 +6211,7 @@
       "raw_text": " | 2, 3, 10, 11, 13, 14, 17, 18, 20, 21, 23, 27, 28, 30, 31, 33, 34, 35, 37, 41, 42, 44, 47, 49 uncu maddenin beşinci ve altıncı fıkraları dışındaki fıkraları, 50, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 67, 69, 71, 74, 75, 76, 78, Ek Madde 1, Geçici Madde 6, 7, Geçici Madde 11 in dördüncü fıkrası | 1/1/2006"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:384",
+      "id": "DEG:KANUN:5018:TBL:380",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6289,7 +6229,7 @@
       "raw_text": " | 49 uncu maddenin beşinci ve altıncı fıkraları | 1/1/2007"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:385",
+      "id": "DEG:KANUN:5018:TBL:381",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6307,7 +6247,7 @@
       "raw_text": "5467 | (II) sayılı Cetvel | 17/3/2006"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:386",
+      "id": "DEG:KANUN:5018:TBL:382",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6325,7 +6265,7 @@
       "raw_text": "5502 | (I) sayılı Cetvel, (IV) sayılı Cetvel | 20/5/2006"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:387",
+      "id": "DEG:KANUN:5018:TBL:383",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6343,7 +6283,7 @@
       "raw_text": "5538 | (I) sayılı Cetvel, (II) Sayılı Cetvel | 1/1/2006 tarihinden geçerli olmak üzere 12/7/2006"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:388",
+      "id": "DEG:KANUN:5018:TBL:384",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6361,7 +6301,7 @@
       "raw_text": " | Ek Madde 2, Geçici Madde 15 | 12/7/2006"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:389",
+      "id": "DEG:KANUN:5018:TBL:385",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6379,7 +6319,7 @@
       "raw_text": "5544 | (II) Sayılı Cetvel | 7/10/2006"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:390",
+      "id": "DEG:KANUN:5018:TBL:386",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6397,7 +6337,7 @@
       "raw_text": "5548 | (II) Sayılı Cetvel | 13/10/2006"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:391",
+      "id": "DEG:KANUN:5018:TBL:387",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6415,7 +6355,7 @@
       "raw_text": "5628 | 27, 28, 60, 71, Geçici Madde 16, Geçici Madde 17 | 4/5/2007"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:392",
+      "id": "DEG:KANUN:5018:TBL:388",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6433,7 +6373,7 @@
       "raw_text": "5662 | (II) Sayılı Cetvel | 29/5/2007"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:393",
+      "id": "DEG:KANUN:5018:TBL:389",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6451,7 +6391,7 @@
       "raw_text": "5765 | (II) Sayılı Cetvel | 31/5/2007"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:394",
+      "id": "DEG:KANUN:5018:TBL:390",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6469,7 +6409,7 @@
       "raw_text": "5793 | 9, 10, 27, 28, 40, 44, 51, 52, 53, 61, 62, Geçici Madde 5, Geçici Madde 11, Geçici Madde 18, Geçici Madde 19, İşlenemeyen hükümler | 6/8/2008"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:395",
+      "id": "DEG:KANUN:5018:TBL:391",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6487,7 +6427,7 @@
       "raw_text": "Anayasa Mahkemesinin 25/12/2008 tarihli ve E.: 2006/140, K.: 2008/185 sayılı Kararı | (II) Sayılı Cetvel (Kamu Denetçiliği Kurumu) | 4/4/2009"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:396",
+      "id": "DEG:KANUN:5018:TBL:392",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6505,7 +6445,7 @@
       "raw_text": "5902 | (I) sayılı Cetvel | 17/6/2009"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:397",
+      "id": "DEG:KANUN:5018:TBL:393",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6523,7 +6463,7 @@
       "raw_text": "5917 | 6, (III) sayılı Cetvel | 10/7/2009"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:398",
+      "id": "DEG:KANUN:5018:TBL:394",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6541,7 +6481,7 @@
       "raw_text": " | (II) sayılı Cetvel | 1/1/2010"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:399",
+      "id": "DEG:KANUN:5018:TBL:395",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6559,7 +6499,7 @@
       "raw_text": "5952 | (I) sayılı Cetvel | 4/3/2010"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:400",
+      "id": "DEG:KANUN:5018:TBL:396",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6577,7 +6517,7 @@
       "raw_text": "5978 | (II) sayılı Cetvel | 6/4/2010"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:401",
+      "id": "DEG:KANUN:5018:TBL:397",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6595,7 +6535,7 @@
       "raw_text": "5979 | (II) sayılı Cetvel | 10/4/2010"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:402",
+      "id": "DEG:KANUN:5018:TBL:398",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6613,7 +6553,7 @@
       "raw_text": "6001 | (I) sayılı Cetvel, (II) Sayılı Cetvel | 13/7/2010"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:403",
+      "id": "DEG:KANUN:5018:TBL:399",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6631,7 +6571,7 @@
       "raw_text": "6005 | (II) sayılı Cetvel | 21/7/2010"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:404",
+      "id": "DEG:KANUN:5018:TBL:400",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6649,7 +6589,7 @@
       "raw_text": "6009 | 69 | 1/8/2010"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:405",
+      "id": "DEG:KANUN:5018:TBL:401",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6667,7 +6607,7 @@
       "raw_text": "6087 | (I) sayılı Cetvel | 18/12/2010"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:406",
+      "id": "DEG:KANUN:5018:TBL:402",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6685,7 +6625,7 @@
       "raw_text": "6093 | (II) sayılı Cetvel | 30/12/2010"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:407",
+      "id": "DEG:KANUN:5018:TBL:403",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6703,7 +6643,7 @@
       "raw_text": "6114 | 10, (II) sayılı Cetvel | 3/3/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:408",
+      "id": "DEG:KANUN:5018:TBL:404",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6721,7 +6661,7 @@
       "raw_text": "6218 | (II) sayılı Cetvel | 14/4/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:409",
+      "id": "DEG:KANUN:5018:TBL:405",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6739,7 +6679,7 @@
       "raw_text": "6225 | Geçici Madde 19 | 26/4/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:410",
+      "id": "DEG:KANUN:5018:TBL:406",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6757,7 +6697,7 @@
       "raw_text": "KHK/643 | (I) ve (II) Sayılı Cetvel | 12/6/2011 tarihinde yapılan"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:411",
+      "id": "DEG:KANUN:5018:TBL:407",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6775,7 +6715,7 @@
       "raw_text": "KHK/644 | (I) Sayılı Cetvel | 12/6/2011 tarihinde yapılan milletvekili seçiminden sonra kurulan ilk Bakanlar Kurulu üyelerinin atandığı tarihte"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:412",
+      "id": "DEG:KANUN:5018:TBL:408",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6793,7 +6733,7 @@
       "raw_text": "KHK/648 | (II) Sayılı Cetvel | 17/8/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:413",
+      "id": "DEG:KANUN:5018:TBL:409",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6811,7 +6751,7 @@
       "raw_text": "KHK/649 | (II) Sayılı Cetvel | 17/8/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:414",
+      "id": "DEG:KANUN:5018:TBL:410",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6829,7 +6769,7 @@
       "raw_text": "KHK/655 | (I) Sayılı Cetvel | 1/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:415",
+      "id": "DEG:KANUN:5018:TBL:411",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6847,7 +6787,7 @@
       "raw_text": "KHK/656 | (II) Sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:416",
+      "id": "DEG:KANUN:5018:TBL:412",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6865,7 +6805,7 @@
       "raw_text": "KHK/657 | (I) sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:417",
+      "id": "DEG:KANUN:5018:TBL:413",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6883,7 +6823,7 @@
       "raw_text": "KHK/662 | (I) sayılı Cetvel, (II) Sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:418",
+      "id": "DEG:KANUN:5018:TBL:414",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6901,7 +6841,7 @@
       "raw_text": "KHK/658 | (II) sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:419",
+      "id": "DEG:KANUN:5018:TBL:415",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6919,7 +6859,7 @@
       "raw_text": "KHK/659 | 16, 17 | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:420",
+      "id": "DEG:KANUN:5018:TBL:416",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6937,7 +6877,7 @@
       "raw_text": "KHK/660 | (III) sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:421",
+      "id": "DEG:KANUN:5018:TBL:417",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6955,7 +6895,7 @@
       "raw_text": "KHK/663 | (I) sayılı Cetvel, (II) Sayılı Cetvel | 2/11/2011"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:422",
+      "id": "DEG:KANUN:5018:TBL:418",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6973,7 +6913,7 @@
       "raw_text": "6287 | 20, (II) sayılı Cetvel | 11/4/2012"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:423",
+      "id": "DEG:KANUN:5018:TBL:419",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -6991,7 +6931,7 @@
       "raw_text": "6296 | (II) sayılı Cetvel | 27/4/2012"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:424",
+      "id": "DEG:KANUN:5018:TBL:420",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7009,7 +6949,7 @@
       "raw_text": "6307 | (II) sayılı Cetvel | 31/5/2012"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:425",
+      "id": "DEG:KANUN:5018:TBL:421",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7027,7 +6967,7 @@
       "raw_text": "6328 | (II) sayılı Cetvel | 29/6/2012"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:426",
+      "id": "DEG:KANUN:5018:TBL:422",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7045,7 +6985,7 @@
       "raw_text": "6332 | (II) sayılı Cetvel | 29/6/2012"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:427",
+      "id": "DEG:KANUN:5018:TBL:423",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7063,7 +7003,7 @@
       "raw_text": "6338 | 15, 20, 25, 31, 51, 79 | 1/1/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:428",
+      "id": "DEG:KANUN:5018:TBL:424",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7081,7 +7021,7 @@
       "raw_text": "6410 | (II) sayılı Cetvel | 31/1/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:429",
+      "id": "DEG:KANUN:5018:TBL:425",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7099,7 +7039,7 @@
       "raw_text": "6458 | (I) sayılı Cetvel | 11/4/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:430",
+      "id": "DEG:KANUN:5018:TBL:426",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7117,7 +7057,7 @@
       "raw_text": "6456 | Geçici Madde 21 | 18/4/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:431",
+      "id": "DEG:KANUN:5018:TBL:427",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7135,7 +7075,7 @@
       "raw_text": "6501 | (II) sayılı Cetvel | 7/11/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:432",
+      "id": "DEG:KANUN:5018:TBL:428",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7153,7 +7093,7 @@
       "raw_text": "6514 | 28, Geçici Madde 19 | 18/1/2013"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:433",
+      "id": "DEG:KANUN:5018:TBL:429",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7171,7 +7111,7 @@
       "raw_text": "6552 | 28 | 11/9/2014"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:434",
+      "id": "DEG:KANUN:5018:TBL:430",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7189,7 +7129,7 @@
       "raw_text": "6562 | (II) sayılı Cetvel | 4/11/2014"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:435",
+      "id": "DEG:KANUN:5018:TBL:431",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7207,7 +7147,7 @@
       "raw_text": "6569 | (II) sayılı Cetvel | 26/11/2014"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:436",
+      "id": "DEG:KANUN:5018:TBL:432",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7225,7 +7165,7 @@
       "raw_text": "6639 | 24, (II) sayılı Cetvel | 15/4/2015"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:437",
+      "id": "DEG:KANUN:5018:TBL:433",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7243,7 +7183,7 @@
       "raw_text": "6640 | (II) sayılı Cetvel | 23/4/2015"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:438",
+      "id": "DEG:KANUN:5018:TBL:434",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7261,7 +7201,7 @@
       "raw_text": "6641 | (II) sayılı Cetvel | 23/4/2015"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:439",
+      "id": "DEG:KANUN:5018:TBL:435",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7279,7 +7219,7 @@
       "raw_text": "6645 | 27 | 23/4/2015"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:440",
+      "id": "DEG:KANUN:5018:TBL:436",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7297,7 +7237,7 @@
       "raw_text": "6698 | (III) sayılı Cetvel | 7/4/2016"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:441",
+      "id": "DEG:KANUN:5018:TBL:437",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7315,7 +7255,7 @@
       "raw_text": "6701 | (II) sayılı Cetvel | 20/4/2016"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:442",
+      "id": "DEG:KANUN:5018:TBL:438",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7333,7 +7273,7 @@
       "raw_text": "KHK/676 | 11, 27, 28, 35 | 29/10/2016"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:443",
+      "id": "DEG:KANUN:5018:TBL:439",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7351,7 +7291,7 @@
       "raw_text": "KHK/678 | 44 | 22/11/2016"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:444",
+      "id": "DEG:KANUN:5018:TBL:440",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7369,7 +7309,7 @@
       "raw_text": "6761 | 21 | 1/1/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:445",
+      "id": "DEG:KANUN:5018:TBL:441",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7387,7 +7327,7 @@
       "raw_text": "6764 | Ek Madde 3 | 9/12/2016"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:446",
+      "id": "DEG:KANUN:5018:TBL:442",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7405,7 +7345,7 @@
       "raw_text": "6769 | (II) sayılı Cetvel | 10/1/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:447",
+      "id": "DEG:KANUN:5018:TBL:443",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7423,7 +7363,7 @@
       "raw_text": "7033 | (II) sayılı Cetvel | 1/7/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:448",
+      "id": "DEG:KANUN:5018:TBL:444",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7441,7 +7381,7 @@
       "raw_text": "KHK/694 | 24, (I) sayılı Cetvel | 25/8/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:449",
+      "id": "DEG:KANUN:5018:TBL:445",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7459,7 +7399,7 @@
       "raw_text": "7060 | (II) sayılı Cetvel | 18/11/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:450",
+      "id": "DEG:KANUN:5018:TBL:446",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7477,7 +7417,7 @@
       "raw_text": "7061 | Ek Madde 4 | 5/12/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:451",
+      "id": "DEG:KANUN:5018:TBL:447",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7495,7 +7435,7 @@
       "raw_text": "7063 | (II) sayılı Cetvel | 20/12/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:452",
+      "id": "DEG:KANUN:5018:TBL:448",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7513,7 +7453,7 @@
       "raw_text": "KHK/696 | (III) sayılı Cetvel | 24/12/2017"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:453",
+      "id": "DEG:KANUN:5018:TBL:449",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7531,7 +7471,7 @@
       "raw_text": "7070 | 11, 27, 28, 35 | 8/3/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:454",
+      "id": "DEG:KANUN:5018:TBL:450",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7549,7 +7489,7 @@
       "raw_text": "7071 | 44 | 8/3/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:455",
+      "id": "DEG:KANUN:5018:TBL:451",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7567,7 +7507,7 @@
       "raw_text": "7078 | 24, (I) sayılı Cetvel | 8/3/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:456",
+      "id": "DEG:KANUN:5018:TBL:452",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7585,7 +7525,7 @@
       "raw_text": "7079 | (III) sayılı Cetvel | 8/3/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:457",
+      "id": "DEG:KANUN:5018:TBL:453",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7603,7 +7543,7 @@
       "raw_text": "7141 | (II) sayılı Cetvel | 18/5/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:458",
+      "id": "DEG:KANUN:5018:TBL:454",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7621,7 +7561,7 @@
       "raw_text": "KHK/702 | (III) sayılı Cetvel | 24/6/2018 tarihinde birlikte yapılan Türkiye Büyük Millet Meclisi ve Cumhurbaşkanlığı seçimleri sonucunda Cumhurbaşkanının andiçerek göreve başladığı tarihte"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:459",
+      "id": "DEG:KANUN:5018:TBL:455",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7639,7 +7579,7 @@
       "raw_text": "KHK/703 | 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 51, 52, 53, 54, 55, 58, 60, 61, 62, 65, 66, 67, 71, 72, 75, 77, 78, 80, Ek Madde 1, Ek Madde 2, Ek Madde 4, Ek Madde 5, Ek Madde 6, Geçici Madde 13, Geçici Madde 22 | 24/6/2018 tarihinde birlikte yapılan Türkiye Büyük Millet Meclisi ve Cumhurbaşkanlığı seçimleri sonucunda Cumhurbaşkanının andiçerek göreve başladığı tarihte (9/7/2018)"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:460",
+      "id": "DEG:KANUN:5018:TBL:456",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7657,7 +7597,7 @@
       "raw_text": "4 numaralı Cumhurbaşkanlığı Kararnamesi | (I) sayılı Cetvel, (II) sayılı Cetvel | 15/7/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:461",
+      "id": "DEG:KANUN:5018:TBL:457",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7675,7 +7615,7 @@
       "raw_text": "19 numaralı Cumhurbaşkanlığı Kararnamesi | (I) sayılı Cetvel | 11/10/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:462",
+      "id": "DEG:KANUN:5018:TBL:458",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7693,7 +7633,7 @@
       "raw_text": "23 numaralı Cumhurbaşkanlığı Kararnamesi | (II) Sayılı Cetvel | 13/12/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:463",
+      "id": "DEG:KANUN:5018:TBL:459",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7711,7 +7651,7 @@
       "raw_text": "7153 | 10, 31, 33, 41, 49 | 10/12/2018"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:464",
+      "id": "DEG:KANUN:5018:TBL:460",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7729,7 +7669,7 @@
       "raw_text": "7161 | (II) Sayılı Cetvel | 18/1/2019"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:465",
+      "id": "DEG:KANUN:5018:TBL:461",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7747,7 +7687,7 @@
       "raw_text": "7167 | (II) Sayılı Cetvel | 28/2/2019"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:466",
+      "id": "DEG:KANUN:5018:TBL:462",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7765,7 +7705,7 @@
       "raw_text": "34 numaralı Cumhurbaşkanlığı Kararnamesi | (II) Sayılı Cetvel | 2/5/2019"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:467",
+      "id": "DEG:KANUN:5018:TBL:463",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7783,7 +7723,7 @@
       "raw_text": "47 numaralı Cumhurbaşkanlığı Kararnamesi | (III) Sayılı Cetvel | 18/10/2019"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:468",
+      "id": "DEG:KANUN:5018:TBL:464",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7801,7 +7741,7 @@
       "raw_text": "57 numaralı Cumhurbaşkanlığı Kararnamesi | (II) Sayılı Cetvel | 28/3/2020"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:469",
+      "id": "DEG:KANUN:5018:TBL:465",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7819,7 +7759,7 @@
       "raw_text": "7244 | Ek Madde 7 | 17/4/2020"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:470",
+      "id": "DEG:KANUN:5018:TBL:466",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7837,7 +7777,7 @@
       "raw_text": "Anayasa | (I) Sayılı Cetvel | 23/7/2020"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:471",
+      "id": "DEG:KANUN:5018:TBL:467",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7855,7 +7795,7 @@
       "raw_text": "Mahkemesinin 11/6/2020 tarihli ve E.:2018/155; K.:2020/27 sayılı kararı |  | "
     },
     {
-      "id": "DEG:KANUN:5018:TBL:472",
+      "id": "DEG:KANUN:5018:TBL:468",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7873,7 +7813,7 @@
       "raw_text": "7254 | 9,13,15,17, (I) Sayılı Cetvel, (II) Sayılı Cetvel, (III) Sayılı Cetvel | 16/10/2020"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:473",
+      "id": "DEG:KANUN:5018:TBL:469",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7891,7 +7831,7 @@
       "raw_text": "7319 | 9, 14, 16, 17, 18, Ek Madde 8, (I) Sayılı Cetvel | 25/5/2021"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:474",
+      "id": "DEG:KANUN:5018:TBL:470",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7909,7 +7849,7 @@
       "raw_text": "7333 | (I) Sayılı Cetvel, (II) Sayılı Cetvel | 30/6/2021 tarihinden itibaren geçerli olmak üzere yayımı tarihinde (28/7/2021)"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:475",
+      "id": "DEG:KANUN:5018:TBL:471",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7927,7 +7867,7 @@
       "raw_text": "7341 | (I) Sayılı Cetvel | 6/11/2021"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:476",
+      "id": "DEG:KANUN:5018:TBL:472",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7945,7 +7885,7 @@
       "raw_text": "7349 | Geçici Madde 23 | 25/12/2021"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:477",
+      "id": "DEG:KANUN:5018:TBL:473",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7963,7 +7903,7 @@
       "raw_text": "Anayasa Mahkemesinin 13/10/2022 Tarihli ve E: 2021/133, K: 2022/120 Sayılı Kararı | Geçici Madde 23 | 13/10/2022"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:478",
+      "id": "DEG:KANUN:5018:TBL:474",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7981,7 +7921,7 @@
       "raw_text": "7432 | (II) Sayılı Cetvel | 26/1/2023"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:479",
+      "id": "DEG:KANUN:5018:TBL:475",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -7999,7 +7939,7 @@
       "raw_text": "7471 | (II) Sayılı Cetvel | 9/11/2023"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:480",
+      "id": "DEG:KANUN:5018:TBL:476",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -8017,7 +7957,7 @@
       "raw_text": "Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K: 2023/212 Sayılı Kararı | 14 | 4/6/2024"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:481",
+      "id": "DEG:KANUN:5018:TBL:477",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -8035,7 +7975,7 @@
       "raw_text": "7521 | Ek Madde 9 | 26/7/2024"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:482",
+      "id": "DEG:KANUN:5018:TBL:478",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -8053,7 +7993,7 @@
       "raw_text": "7545 | (II) Sayılı Cetvel | 19/3/2025"
     },
     {
-      "id": "DEG:KANUN:5018:TBL:483",
+      "id": "DEG:KANUN:5018:TBL:479",
       "norm_id": "KANUN:5018",
       "target_node_id": "KANUN:5018",
       "source_channel": "amendment_table",
@@ -8098,13 +8038,13 @@
     "KANUN:5018:MADDE:24": "Örtülü ödenek; kapalı istihbarat ve kapalı savunma hizmetleri, Devletin millî güvenliği ve yüksek menfaatleri ile Devlet itibarının gerekleri, siyasi, sosyal ve kültürel amaçlar ve olağanüstü hizmetlerle ilgili Devlet ve Hükümet icapları için kullanılmak üzere Cumhurbaşkanlığı bütçesine konulan ödenektir. Kanunlarla veya Cumhurbaşkanlığı kararnameleriyle verilen görevlerin gerektirdiği istihbarat hizmetlerini yürüten diğer kamu idarelerinin bütçelerine de örtülü ödenek konulabilir. Örtülü ödenek, bu amaçlar dışında, Cumhurbaşkanının ve ailesinin kişisel harcamaları ile siyasi partilerin idare, propaganda ve seçim ihtiyaçlarında kullanılamaz. İlgili yılda bu amaçla tahsis edilen ödenekler toplamı, genel bütçe başlangıç ödenekleri toplamının binde beşini geçemez.\n\nCumhurbaşkanlığı ve diğer ilgili idare bütçelerinde yer alan örtülü ödeneklerin kullanılma yeri, giderin kimin tarafından yapılacağı, hesapların tutulma ve kapatılma yöntemi, gideri yapanın değişmesi halinde yeni yetkiliye hangi belgelerin aktarılacağı Cumhurbaşkanı tarafından belirlenir.\n\nÖrtülü ödeneklere ilişkin giderler Cumhurbaşkanı tarafından belirlenen esaslara göre gerçekleştirilir ve ödenir.",
     "KANUN:5018:MADDE:25": "Kamu yatırım projeleri ilgili mevzuat hükümleri çerçevesinde hazırlanır, uygulanır ve izlenir.\n\n Millî Savunma Bakanlığı, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı bütçelerinin mal ve hizmet alım giderlerine ilişkin tertiplerinde yer alan savunma sektörü, altyapı, inşa, iskân ve tesisleriyle NATO altyapı yatırımlarının gerektirdiği inşa ve tesisler ve bunlara ilişkin kamulaştırmalar ile stratejik hedef planı içinde yer alan alım ve hizmetler, vizeye bağlı olmayıp yılı yatırım programına ek yatırım cetvellerinde yer almaz.\n\nBu Kanuna ekli (III) sayılı cetvelde yer alan idarelerin yatırım nitelikli projelerine, bilgi için yılı yatırım programında yer verilir. Ayrıca, sosyal güvenlik kurumları ve mahallî idarelerin yatırımlarının uygulanması ve izlenmesine ilişkin usul ve esaslar Cumhurbaşkanlığınca belirlenir.\n\nKamu yatırım projelerinin gerçekleşme ve uygulama sonuçları, ilgili kamu idaresi tarafından izleyen yılın Mart ayı sonuna kadar bir rapor halinde Sayıştay Başkanlığına, Cumhurbaşkanlığına ve Hazine ve Maliye Bakanlığına gönderilir.\n\n Proje maliyeti, Yılı Programının Uygulanması, Koordinasyonu ve İzlenmesine Dair Cumhurbaşkanı Kararında belirlenecek sınırın üzerinde bulunan, afetlerle ilgili olanlar hariç, yeni kamu yatırım projesi teklifleri fayda- maliyet veya maliyet-etkinlik analizleri ile çevresel analizleri içerecek şekilde yapılabilirlik etüdü ile birlikte sunulur.",
     "KANUN:5018:MADDE:26": "Yüklenme, usulüne uygun olarak düzenlenmiş sözleşme esaslarına veya kanun veya Cumhurbaşkanlığı kararnamesi hükmüne dayanılarak iş yaptırılması, mal veya hizmet alınması karşılığında geleceğe yönelik bir ödeme yükümlülüğüne girilmesidir. Bütçede yeterli ödeneği bulunmayan işler için yüklenmeye girişilemez. Yüklenme süresi malî yılla sınırlıdır. Harcama yetkilileri, tahsis edilen ödenekler dahilinde yüklenmeye girebilirler. Yüklenmeye girişilen tutara ait ödenekler saklı tutulur; başka iş yaptırılması, mal veya hizmet alınması için kullanılamaz.",
-    "KANUN:5018:MADDE:27": "Niteliğinden dolayı malî yılla sınırlı tutulamayan ve sürekliliği bulunan aşağıdaki iş ve hizmetler için; her iş itibarıyla, bütçelerinde öngörülen ödeneklerin yüzde ellisini, izleyen yılın Haziran ayını geçmemek ve yüklenme süresi on iki ayı aşmamak üzere, ilgili üst yöneticinin onayıyla ertesi yıla geçen yüklenmelere girişilebilir:\n\na) Türk Silahlı Kuvvetlerinin yapım, onarım, etüt ve proje işleri, araştırma-geliştirme projeleri, giyecek ve yiyecek alımları, makine-teçhizat, silah-mühimmat-teçhizat alımlarıyla bunların bakım, onarım ve imalat işleri.\n\nb) Yiyecek, yakacak, akaryakıt ve madeni yağ ihtiyaçları.\n\nc) Temini ve korunması güç olan ilaç, aşı, serum ve tıbbi sarf malzemeleri.\n\nd) Süreli yayın alımı, taşıma, koruma ve güvenlik, temizlik ve yemek hizmetleri.\n\ne) Taşıtların malî sorumluluk sigortası ile yurt dışından tedariki yapılan silah, silah-teçhizat ve mühimmat sevkinin her türlü riske karşı sigortalanması amacıyla yaptırılan nakliyat sigortası.\n\nf) Makine-teçhizat, yol ve otoyol, bilgisayar ve haberleşme sistemlerinin bakım işleri; her türlü onarım işleri ile elektronik bilgi erişim hizmetleri.\n\ng) Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığının yapım, onarım, etüt ve proje işleri, araştırma-geliştirme projeleri, yiyecek ve giyecek alımları makine-teçhizat ile silah, mühimmat ve teçhizat alımlarıyla bunların bakım, onarım ve imalat işleri.\n\nh) Milli İstihbarat Teşkilatı Müsteşarlığının etüt ve proje işleri, araştırma-geliştirme projeleri, makine, silah-mühimmat, teçhizat ve sistem alımlarıyla bunların bakım, onarım ve imalat işleri.\n\nı) Türkiye İş Kurumu tarafından yürütülen aktif işgücü hizmetleri kapsamında kurs ve programlar,\n\n Ancak (d) bendinde sayılan işler için bütçelerinde ödeneklerin yüzde ellisinin aşılmayacağı hükmü Millî Eğitim Bakanlığı için aranmaz.",
+    "KANUN:5018:MADDE:27": "Niteliğinden dolayı malî yılla sınırlı tutulamayan ve sürekliliği bulunan aşağıdaki iş ve hizmetler için; her iş itibarıyla, bütçelerinde öngörülen ödeneklerin yüzde ellisini, izleyen yılın Haziran ayını geçmemek ve yüklenme süresi on iki ayı aşmamak üzere, ilgili üst yöneticinin onayıyla ertesi yıla geçen yüklenmelere girişilebilir:\n\na) Türk Silahlı Kuvvetlerinin yapım, onarım, etüt ve proje işleri, araştırma-geliştirme projeleri, giyecek ve yiyecek alımları, makine-teçhizat, silah-mühimmat-teçhizat alımlarıyla bunların bakım, onarım ve imalat işleri.\n\nb) Yiyecek, yakacak, akaryakıt ve madeni yağ ihtiyaçları.\n\nc) Temini ve korunması güç olan ilaç, aşı, serum ve tıbbi sarf malzemeleri.\n\nd) Süreli yayın alımı, taşıma, koruma ve güvenlik, temizlik ve yemek hizmetleri.\n\ne) Taşıtların malî sorumluluk sigortası ile yurt dışından tedariki yapılan silah, silah-teçhizat ve mühimmat sevkinin her türlü riske karşı sigortalanması amacıyla yaptırılan nakliyat sigortası.\n\nf) Makine-teçhizat, yol ve otoyol, bilgisayar ve haberleşme sistemlerinin bakım işleri; her türlü onarım işleri ile elektronik bilgi erişim hizmetleri.\n\ng) Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığının yapım, onarım, etüt ve proje işleri, araştırma-geliştirme projeleri, yiyecek ve giyecek alımları makine-teçhizat ile silah, mühimmat ve teçhizat alımlarıyla bunların bakım, onarım ve imalat işleri.\n\nh) Milli İstihbarat Teşkilatı Müsteşarlığının etüt ve proje işleri, araştırma-geliştirme projeleri, makine, silah-mühimmat, teçhizat ve sistem alımlarıyla bunların bakım, onarım ve imalat işleri.\n\nı) Türkiye İş Kurumu tarafından yürütülen aktif işgücü hizmetleri kapsamında kurs ve programlar,\n\n(Ek ikinci fıkra: 22/12/2005-5436/10 md.) Ancak (d) bendinde sayılan işler için bütçelerinde ödeneklerin yüzde ellisinin aşılmayacağı hükmü Millî Eğitim Bakanlığı için aranmaz.",
     "KANUN:5018:MADDE:28": "Merkezî yönetim kapsamındaki kamu idareleri, bir malî yıl içinde tamamlanması mümkün olmayan yatırım projeleri için gelecek yıllara yaygın yüklenmeye girişebilir.\n\nTürk Silahlı Kuvvetleri Stratejik Hedef Planında yer alan projeler için 2.7.1992 tarihli ve 3833 sayılı Kanun çerçevesinde gelecek yıllara yaygın yüklenmelere girişmeye, (…) Milli Savunma Bakanlığı (…) yetkilidir.\n\n Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığının bir mali yıl içinde tamamlanması mümkün olmayan asayiş ve güvenlik hizmetlerine yönelik alımları için gelecek yıllara yaygın yüklenmelere girişmeye İçişleri Bakanlığı yetkilidir.\n\nDışişleri Bakanlığı, Cumhurbaşkanlığının onayıyla, yabancı ülkelerde dış temsilcilik binası veya arsa satın alınması, bina yaptırılması veya kiralanması için gelecek yıllara yaygın yüklenmelere girişebilir.\n\n Yılı bütçesinde ödeneği bulunması ve merkezî yönetim kapsamındaki idareler için Cumhurbaşkanlığının onayıyla; satın alma suretiyle edinilmesi ekonomik olmayan her türlü makine-teçhizat, cihazlar ve taşıtlar ile hava ambulansı ve yangınla mücadele amacıyla hava ve deniz araçlarının kiralanması veya finansal kiralama suretiyle temini; afet ve acil durumlar için kurulan lojistik depoların işletilmesiyle ilgili hizmetleri, yemek (beşinci fıkra kapsamındaki yemek hizmetleri hariç) ve personel taşıma hizmetleri, 16/6/2005 tarihli ve 5369 sayılı Kanuna göre sağlanan sabit ve ankesörlü telefon hizmetleri ile acil yardım çağrıları hizmetleri, internet erişim hizmetleri, deniz haberleşmesi ve seyir güvenliği haberleşme hizmetleri, 5/11/2008 tarihli ve 5809 sayılı Elektronik Haberleşme Kanunu kapsamındaki elektronik haberleşme hizmetleri, elektrik ve doğalgaz alımları, harita, plan, proje, etüt ve müşavirlik hizmetleri, 17/2/2011 tarihli ve 6114 sayılı Kanuna göre yapılan sınav işlemleri ile sınırlı olmak üzere basım, dağıtım, nakil, kamera kaydı ve izlenmesi ile sınav güvenliği ve gizliliği kapsamındaki alımlar, ulusal araştırma geliştirme kurumlarının süreli ve süresiz yayın alımları, orman ağaçlandırma ve amenajman işleri, kit karşılığı cihaz, ilaç, tıbbi cihaz, aşı ve anti-serum alımı için; süresi üç yılı geçmemek, finansal kiralama suretiyle temin edileceklerde ise dört yıl olmak üzere üst yöneticinin onayıyla gelecek yıllara yaygın yüklenmeye girişilebilir. Bu fıkrada sayılanlar dışında, birden fazla yıla yaygın olması zorunluluğu bulunan veya ekonomik olan diğer mal ve hizmet alımlarını, yüklenme süresi 3 yılı geçmemek üzere belirlemeye ve bu fıkrada belirlenen süreleri beş katına kadar artırmaya Cumhurbaşkanı yetkilidir.4849505152\n\n Genel yönetim kapsamındaki kamu idarelerinin, 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanununun 62 nci maddesinin birinci fıkrasının (e) bendi kapsamında olan işlerden sürekli nitelikte olanlara ilişkin hizmet alımlarında, yüklenme süresi üç yıl olup, işin niteliğinden veya süresinden kaynaklanan zorunlu hâllerde bu süre gerekçesi gösterilmek şartıyla üst yöneticinin onayıyla kısaltılabilir.",
     "KANUN:5018:MADDE:29": "Gerçek veya tüzel kişilere kanunda veya Cumhurbaşkanlığı kararnamesinde dayanağı olmadan kamu kaynağı kullandırılamaz, yardımda bulunulamaz veya menfaat sağlanamaz. Ancak, genel yönetim kapsamındaki kamu idarelerinin bütçelerinde öngörülmüş olmak kaydıyla; kamu yararı gözetilerek dernek, vakıf, birlik, kurum, kuruluş, sandık ve benzeri teşekküllere yardım yapılabilir.\n\nBu yardımların yapılması, kullanılması, izlenmesi, denetlenmesi ve kamuoyuna açıklanmasına ilişkin esas ve usuller Cumhurbaşkanı tarafından çıkarılan yönetmelikle belirlenir.",
     "KANUN:5018:MADDE:30": "Cumhurbaşkanı, merkezî yönetim bütçe kanununun uygulamasına ilişkin olarak; harcamalarda tasarrufu sağlamak, tutarlı, dengeli ve etkili bir bütçe politikası yürütmek için gelir ve giderlere ilişkin kanun ve diğer mevzuatla belirlenmiş konularda uygulamaları düzenlemek üzere gerekli önlemleri almaya, standartları belirlemeye, sınırlamalar koymaya, kamu istihdam politikasının belirlenmesine ve uygulanmasına yön vermeye, bütçe harcama ve gerçekleşmelerini izlemeye, ödeneklerin dağıtım ve kullanımını belirli esaslara bağlamaya ve bu hususlarda kamu idareleri için uyulması zorunlu düzenlemeleri yapmaya yetkilidir.\n\nGenel yönetimin tüm gelir ve giderleri ile borç ve malî imkânlarının tespitinin ve takibinin yapılabilmesi amacıyla, genel yönetim kapsamındaki kamu idareleri ve merkezî yönetim bütçesinden yardım alan kurum, kuruluş, vakıf ve dernekler ile benzeri teşekküller; gelir ve gider tahminlerini, malî tablolarını, birbirleriyle olan borç ve alacak durumlarını, personel giderlerine ilişkin her türlü bilgi ve belgeleri, istenilmesi halinde Cumhurbaşkanlığına vermek zorundadırlar. Bilgi, belge ve hesap durumlarını ibraz etmeyen veya uygun harcama yapmayan kamu idareleri ve diğer kuruluşlarla ilgili olarak gerekli önlemleri almaya Cumhurbaşkanı yetkilidir.\n\n Genel yönetim kapsamındaki idareler bütçelerinin ilk altı aylık uygulama sonuçları, ikinci altı aya ilişkin beklentiler ve hedefler ile faaliyetlerini; Cumhurbaşkanlığı ise merkezî yönetim bütçe kanununun ilk altı aylık uygulama sonuçları, finansman durumu, ikinci altı aya ilişkin beklentiler ve hedefler ile faaliyetleri kapsayan malî durumu temmuz ayı içinde kamuoyuna açıklar.",
     "KANUN:5018:MADDE:31": "Bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi harcama yetkilisidir.\n\nAncak, teşkilât yapısı ve personel durumu gibi nedenlerle harcama yetkililerinin belirlenmesinde güçlük bulunan idareler ile bütçelerinde harcama birimleri sınıflandırılmayan idarelerde harcama yetkisi, üst yönetici veya üst yöneticinin belirleyeceği kişiler tarafından; mahallî idarelerde İçişleri veya Çevre ve Şehircilik Bakanlığının, diğer idarelerde ise Hazine ve Maliye Bakanlığının uygun görüşü üzerine yürütülebilir.\n\nKanunların veya Cumhurbaşkanlığı kararnamelerinin verdiği yetkiye istinaden yönetim kurulu, icra komitesi, komisyon ve benzeri kurul veya komite kararıyla yapılan harcamalarda, harcama yetkisinden doğan sorumluluk kurul, komite veya komisyona ait olur.\n\n Yükseköğretim Kurulu ile üniversiteler ve yüksek teknoloji enstitülerinde, harcama yetkilileri ödenek gönderme belgesiyle belirlenir. Bu idarelerde ödenek gönderme belgesi ile ödenek gönderilen birimler harcama birimi, kendisine ödenek gönderilen birimin en üst yöneticisi ise harcama yetkilisidir. Bütçe ödeneklerinin ilgili birimlere dağılımının planlanması ve kullanılmasına ilişkin usûl ve esaslar Cumhurbaşkanlığı, ödenek gönderme belgesine bağlanmasına ilişkin usul ve esaslar ise Hazine ve Maliye Bakanlığı tarafından belirlenir.\n\nGenel yönetim kapsamındaki kamu idarelerinde; idareler, merkez ve merkez dışı birimler ve görev unvanları itibarıyla harcama yetkililerinin belirlenmesine, harcama yetkisinin bir üst yönetim kademesinde birleştirilmesine ve devredilmesine ilişkin usûl ve esaslar Hazine ve Maliye Bakanlığınca belirlenir. Harcama yetkisinin devredilmesi, yetkiyi devredenin idarî sorumluluğunu ortadan kaldırmaz.\n\nHarcama yetkilileri bütçede öngörülen ödenekleri kadar, ödenek gönderme belgesiyle kendisine ödenek verilen harcama yetkilileri ise tahsis edilen ödenek tutarında harcama yapabilir.",
     "KANUN:5018:MADDE:32": "Bütçelerden harcama yapılabilmesi, harcama yetkilisinin harcama talimatı vermesiyle mümkündür. Harcama talimatlarında hizmet gerekçesi, yapılacak işin konusu ve tutarı, süresi, kullanılabilir ödeneği, gerçekleştirme usulü ile gerçekleştirmeyle görevli olanlara ilişkin bilgiler yer alır.\n\nHarcama yetkilileri, harcama talimatlarının bütçe ilke ve esaslarına, kanun ve diğer mevzuata uygun olmasından, ödeneklerin etkili, ekonomik ve verimli kullanılmasından ve bu Kanun çerçevesinde yapmaları gereken diğer işlemlerden sorumludur.",
-    "KANUN:5018:MADDE:33": "Bütçelerden bir giderin yapılabilmesi için iş, mal veya hizmetin belirlenmiş usul ve esaslara uygun olarak alındığının veya gerçekleştirildiğinin, görevlendirilmiş kişi veya komisyonlarca onaylanması ve gerçekleştirme belgelerinin düzenlenmiş olması gerekir. Giderlerin gerçekleştirilmesi; harcama yetkililerince belirlenen görevli tarafından düzenlenen ödeme emri belgesinin harcama yetkilisince imzalanması ve tutarın hak sahibine ödenmesiyle tamamlanır.\n\nGerçekleştirme görevlileri, harcama talimatı üzerine; işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması görevlerini yürütürler.\n\n Elektronik ortamda oluşturulan ortak bir veri tabanından yararlanmak suretiyle yapılacak harcamalarda, veri giriş işlemleri gerçekleştirme görevi sayılır. Bu fıkranın uygulanmasına ilişkin esas ve usûller Hazine ve Maliye Bakanlığınca belirlenir.\n\nGerçekleştirme görevlileri, bu Kanun çerçevesinde yapmaları gereken iş ve işlemlerden sorumludurlar.\n\n Kamu borç yönetimine ilişkin olanlar da dahil giderin çeşidine göre aranacak gerçekleştirme belgelerinin şekil ve türleri merkezî yönetim kapsamındaki kamu idareleri için Hazine ve Maliye Bakanlığınca, mahallî idareler için İçişleri veya Çevre ve Şehircilik Bakanlığınca, sosyal güvenlik kurumları için de bağlı veya ilgili oldukları bakanlıklar tarafından, Hazine ve Maliye Bakanlığının uygun görüşü alınmak suretiyle çıkarılacak yönetmeliklerle belirlenir.",
+    "KANUN:5018:MADDE:33": "Bütçelerden bir giderin yapılabilmesi için iş, mal veya hizmetin belirlenmiş usul ve esaslara uygun olarak alındığının veya gerçekleştirildiğinin, görevlendirilmiş kişi veya komisyonlarca onaylanması ve gerçekleştirme belgelerinin düzenlenmiş olması gerekir. Giderlerin gerçekleştirilmesi; harcama yetkililerince belirlenen görevli tarafından düzenlenen ödeme emri belgesinin harcama yetkilisince imzalanması ve tutarın hak sahibine ödenmesiyle tamamlanır.\n\nGerçekleştirme görevlileri, harcama talimatı üzerine; işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması görevlerini yürütürler.\n\n(Ek üçüncü fıkra: 22/12/2005-5436/10 md.) Elektronik ortamda oluşturulan ortak bir veri tabanından yararlanmak suretiyle yapılacak harcamalarda, veri giriş işlemleri gerçekleştirme görevi sayılır. Bu fıkranın uygulanmasına ilişkin esas ve usûller Hazine ve Maliye Bakanlığınca belirlenir.\n\nGerçekleştirme görevlileri, bu Kanun çerçevesinde yapmaları gereken iş ve işlemlerden sorumludurlar.\n\n(Ek son fıkra: 22/12/2005-5436/10 md.; Değişik fıkra: 2/7/2018-KHK-703/213 md.) Kamu borç yönetimine ilişkin olanlar da dahil giderin çeşidine göre aranacak gerçekleştirme belgelerinin şekil ve türleri merkezî yönetim kapsamındaki kamu idareleri için Hazine ve Maliye Bakanlığınca, mahallî idareler için İçişleri veya Çevre ve Şehircilik Bakanlığınca, sosyal güvenlik kurumları için de bağlı veya ilgili oldukları bakanlıklar tarafından, Hazine ve Maliye Bakanlığının uygun görüşü alınmak suretiyle çıkarılacak yönetmeliklerle belirlenir.",
     "KANUN:5018:MADDE:34": "Ödeme emri belgesine bağlandığı halde ödenemeyen tutarlar, bütçeye gider yazılarak emanet hesaplarına alınır ve buradan ödenir. Ancak, malın alındığı veya hizmetin yapıldığı malî yılı izleyen beşinci yılın sonuna kadar talep edilmeyen emanet hesaplarındaki tutarlar bütçeye gelir kaydedilir. Gelir kaydedilen tutarlar, mahkeme kararı üzerine ödenir.\n\nKamu idarelerinin nakit mevcudunun tüm ödemeleri karşılayamaması halinde giderler, muhasebe kayıtlarına alınma sırasına göre ödenir. Ancak, sırasıyla kanunları gereğince diğer kamu idarelerine ödenmesi gereken vergi, resim, harç, prim, fon kesintisi, pay ve benzeri tutarlara, tarifeye bağlı ödemelere, ilama bağlı borçlara, ödenmemesi halinde gecikme cezası veya faiz gibi ek yük getirecek borçlara ve ödenmesi talep edilen emanet hesaplarındaki tutarlara öncelik verilir.\n\nİlgili olduğu malî yılın sonundan başlayarak beş yıl içinde alacaklıları tarafından geçerli bir mazerete dayanmaksızın, yazılı talep edilmediğinden veya belgeleri verilmediğinden dolayı ödenemeyen borçlar zamanaşımına uğrayarak kamu idareleri lehine düşer.\n\nGenel bütçe kapsamındaki kamu idarelerinde, bir taahhüde ve harcama talimatına dayanmayan giderlere ilişkin olup, Cumhurbaşkanlığı tarafından belirlenecek ekonomik kodlardan yapılan ve bütçede ödeneği öngörülmüş olmakla birlikte, oluştuğu yer ve zamanda ödeneği bulunmayan giderler; dayanağını oluşturan harcama belgeleri de eklenmek suretiyle usûlüne göre gerçekleştirilerek ilgili hesaplara alınır ve ödeneğinin gelmesini müteakip ödenir. Bu tutarlara ilişkin ödenek gönderme belgeleri, en geç malî yılın sonuna kadar muhasebe birimine gönderilerek muhasebeleştirme işlemleri tamamlanır. Bu fıkranın uygulanmasına ilişkin usûl ve esaslar Hazine ve Maliye Bakanlığınca belirlenir.",
     "KANUN:5018:MADDE:35": "Harcama yetkilisinin uygun görmesi ve karşılığı ödeneğin saklı tutulması kaydıyla, ilgili kanunlarda öngörülen haller ile gerçekleştirme işlemlerinin tamamlanması beklenilemeyecek ivedi veya zorunlu giderler için avans vermek veya kredi açmak suretiyle ön ödeme yapılabilir. Verilecek avansın üst sınırları merkezî yönetim bütçe kanununda gösterilir.\n\nSözleşmesinde belirtilmek ve yüklenme tutarının yüzde otuzunu geçmemek üzere, yüklenicilere, teminat karşılığında bütçe dışı avans ödenebilir. İlgili kanunların veya Cumhurbaşkanlığı kararnamelerinin bütçe dışı avans ödenmesine ilişkin hükümleri saklıdır.\n\nAçılmış akreditiflere ilişkin kredi artıkları ertesi yıla devredilmekle birlikte ödenekleri iptal olunur. Devredilen kredi artıklarının karşılığı, genel bütçe kapsamındaki kamu idarelerinde Cumhurbaşkanı, diğer kamu idarelerinde ise üst yönetici tarafından idare bütçesinin ilgili tertibine ödenek kaydolunur.\n\nSözleşmelerin bitim tarihlerinde henüz bir kısım hizmet yerine getirilememiş veya zorunlu nedenlerle sözleşmenin uygulanmasına başlanılamamış ancak, ilgili idarece ek süre verilmiş ve bu süre ertesi malî yıla taşmış ise; yıl sonunda yüklenme artığı devredilir ve bu tutarlara ilişkin ödenekler hakkında akreditiflerle ilgili hükümler uygulanır. Devredilen yüklenme artığı karşılığı hizmet ek süre içinde yerine getirilerek kanıtlayıcı belgeleri verildiğinde, tutarı hizmetin yapıldığı yıl bütçesine gider kaydıyla ödenir.\n\nHer mutemet ön ödemelerden harcadığı tutara ilişkin kanıtlayıcı belgeleri, ilgili kanunlarında belirtilmemiş olması halinde avanslarda bir ay, kredilerde üç ay içinde muhasebe yetkilisine vermek ve artan tutarı iade etmekle yükümlüdür. Süresi içerisinde mahsup edilmeyen avanslar hakkında 21.7.1953 tarihli ve 6183 sayılı Kanun hükümleri uygulanır.\n\nMerkezî yönetim kapsamındaki kamu idarelerinde ön ödeme şekilleri, devir ve mahsup işlemleri, yapılacak ön ödemelerin idareler ve gider türleri itibarıyla miktarı ve oranlarının belirlenmesi, zorunlu hallerde yapılacak harcamalar için ön ödemenin tutarı ve mahsup süresi, mutemetlerin görevlendirilmesi ve diğer işlemlere ilişkin usul ve esaslar Cumhurbaşkanı tarafından çıkarılan yönetmelikle düzenlenir. Diğer kamu idarelerinde ön ödemeye ilişkin usul ve esaslar bu madde hükümleri dikkate alınmak suretiyle ilgili mevzuatlarında düzenlenir.\n\n2.7.1992 tarihli ve 3833 sayılı Kanunun avans ve kredi işlemlerine ilişkin hükümleri saklıdır.\n\n Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığının bir mali yıl içinde tamamlanması mümkün olmayan asayiş ve güvenlik hizmetlerine yönelik alımlarının avans ve kredi işlemlerine ilişkin usuller İçişleri Bakanlığınca çıkarılan yönetmelik ile düzenlenir.",
     "KANUN:5018:MADDE:36": "Gelirlerin toplanmasında aşağıdaki ilkelere uyulur:\n\na) Gelir politikaları ve uygulamaları konusunda ilkeler, amaçlar, stratejiler ve taahhütler her malî yıl başında kamuoyuna duyurulur.\n\nb) Mükellef ve sorumlulara vergi, resim, harç ve benzeri malî yükümlülüklerini kolayca yerine getirebilmeleri için gerekli hizmetler sağlanır.\n\nc) Mükellef ve sorumluların vergiye uyumu teşvik edilir.\n\nd) Hakların korunması ve yükümlülükler konusunda mükelleflerin bilgilendirilmesi için ilgili idareler tarafından gerekli önlemler alınır.",
@@ -8271,7 +8211,7 @@
     "KANUN:5018:MADDE:25:FIKRA:6": "Proje maliyeti, Yılı Programının Uygulanması, Koordinasyonu ve İzlenmesine Dair Cumhurbaşkanı Kararında belirlenecek sınırın üzerinde bulunan, afetlerle ilgili olanlar hariç, yeni kamu yatırım projesi teklifleri fayda- maliyet veya maliyet-etkinlik analizleri ile çevresel analizleri içerecek şekilde yapılabilirlik etüdü ile birlikte sunulur.",
     "KANUN:5018:MADDE:26:FIKRA:1": "Yüklenme, usulüne uygun olarak düzenlenmiş sözleşme esaslarına veya kanun veya Cumhurbaşkanlığı kararnamesi hükmüne dayanılarak iş yaptırılması, mal veya hizmet alınması karşılığında geleceğe yönelik bir ödeme yükümlülüğüne girilmesidir. Bütçede yeterli ödeneği bulunmayan işler için yüklenmeye girişilemez. Yüklenme süresi malî yılla sınırlıdır. Harcama yetkilileri, tahsis edilen ödenekler dahilinde yüklenmeye girebilirler. Yüklenmeye girişilen tutara ait ödenekler saklı tutulur; başka iş yaptırılması, mal veya hizmet alınması için kullanılamaz.",
     "KANUN:5018:MADDE:27:FIKRA:1": "Niteliğinden dolayı malî yılla sınırlı tutulamayan ve sürekliliği bulunan aşağıdaki iş ve hizmetler için; her iş itibarıyla, bütçelerinde öngörülen ödeneklerin yüzde ellisini, izleyen yılın Haziran ayını geçmemek ve yüklenme süresi on iki ayı aşmamak üzere, ilgili üst yöneticinin onayıyla ertesi yıla geçen yüklenmelere girişilebilir:",
-    "KANUN:5018:MADDE:27:FIKRA:2": "Ancak (d) bendinde sayılan işler için bütçelerinde ödeneklerin yüzde ellisinin aşılmayacağı hükmü Millî Eğitim Bakanlığı için aranmaz.",
+    "KANUN:5018:MADDE:27:FIKRA:2": "(Ek ikinci fıkra: 22/12/2005-5436/10 md.) Ancak (d) bendinde sayılan işler için bütçelerinde ödeneklerin yüzde ellisinin aşılmayacağı hükmü Millî Eğitim Bakanlığı için aranmaz.",
     "KANUN:5018:MADDE:28:FIKRA:1": "Merkezî yönetim kapsamındaki kamu idareleri, bir malî yıl içinde tamamlanması mümkün olmayan yatırım projeleri için gelecek yıllara yaygın yüklenmeye girişebilir.",
     "KANUN:5018:MADDE:28:FIKRA:2": "Türk Silahlı Kuvvetleri Stratejik Hedef Planında yer alan projeler için 2.7.1992 tarihli ve 3833 sayılı Kanun çerçevesinde gelecek yıllara yaygın yüklenmelere girişmeye, (…) Milli Savunma Bakanlığı (…) yetkilidir.",
     "KANUN:5018:MADDE:28:FIKRA:3": "Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığının bir mali yıl içinde tamamlanması mümkün olmayan asayiş ve güvenlik hizmetlerine yönelik alımları için gelecek yıllara yaygın yüklenmelere girişmeye İçişleri Bakanlığı yetkilidir.",
@@ -8293,9 +8233,9 @@
     "KANUN:5018:MADDE:32:FIKRA:2": "Harcama yetkilileri, harcama talimatlarının bütçe ilke ve esaslarına, kanun ve diğer mevzuata uygun olmasından, ödeneklerin etkili, ekonomik ve verimli kullanılmasından ve bu Kanun çerçevesinde yapmaları gereken diğer işlemlerden sorumludur.",
     "KANUN:5018:MADDE:33:FIKRA:1": "Bütçelerden bir giderin yapılabilmesi için iş, mal veya hizmetin belirlenmiş usul ve esaslara uygun olarak alındığının veya gerçekleştirildiğinin, görevlendirilmiş kişi veya komisyonlarca onaylanması ve gerçekleştirme belgelerinin düzenlenmiş olması gerekir. Giderlerin gerçekleştirilmesi; harcama yetkililerince belirlenen görevli tarafından düzenlenen ödeme emri belgesinin harcama yetkilisince imzalanması ve tutarın hak sahibine ödenmesiyle tamamlanır.",
     "KANUN:5018:MADDE:33:FIKRA:2": "Gerçekleştirme görevlileri, harcama talimatı üzerine; işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması görevlerini yürütürler.",
-    "KANUN:5018:MADDE:33:FIKRA:3": "Elektronik ortamda oluşturulan ortak bir veri tabanından yararlanmak suretiyle yapılacak harcamalarda, veri giriş işlemleri gerçekleştirme görevi sayılır. Bu fıkranın uygulanmasına ilişkin esas ve usûller Hazine ve Maliye Bakanlığınca belirlenir.",
+    "KANUN:5018:MADDE:33:FIKRA:3": "(Ek üçüncü fıkra: 22/12/2005-5436/10 md.) Elektronik ortamda oluşturulan ortak bir veri tabanından yararlanmak suretiyle yapılacak harcamalarda, veri giriş işlemleri gerçekleştirme görevi sayılır. Bu fıkranın uygulanmasına ilişkin esas ve usûller Hazine ve Maliye Bakanlığınca belirlenir.",
     "KANUN:5018:MADDE:33:FIKRA:4": "Gerçekleştirme görevlileri, bu Kanun çerçevesinde yapmaları gereken iş ve işlemlerden sorumludurlar.",
-    "KANUN:5018:MADDE:33:FIKRA:5": "Kamu borç yönetimine ilişkin olanlar da dahil giderin çeşidine göre aranacak gerçekleştirme belgelerinin şekil ve türleri merkezî yönetim kapsamındaki kamu idareleri için Hazine ve Maliye Bakanlığınca, mahallî idareler için İçişleri veya Çevre ve Şehircilik Bakanlığınca, sosyal güvenlik kurumları için de bağlı veya ilgili oldukları bakanlıklar tarafından, Hazine ve Maliye Bakanlığının uygun görüşü alınmak suretiyle çıkarılacak yönetmeliklerle belirlenir.",
+    "KANUN:5018:MADDE:33:FIKRA:5": "(Ek son fıkra: 22/12/2005-5436/10 md.; Değişik fıkra: 2/7/2018-KHK-703/213 md.) Kamu borç yönetimine ilişkin olanlar da dahil giderin çeşidine göre aranacak gerçekleştirme belgelerinin şekil ve türleri merkezî yönetim kapsamındaki kamu idareleri için Hazine ve Maliye Bakanlığınca, mahallî idareler için İçişleri veya Çevre ve Şehircilik Bakanlığınca, sosyal güvenlik kurumları için de bağlı veya ilgili oldukları bakanlıklar tarafından, Hazine ve Maliye Bakanlığının uygun görüşü alınmak suretiyle çıkarılacak yönetmeliklerle belirlenir.",
     "KANUN:5018:MADDE:34:FIKRA:1": "Ödeme emri belgesine bağlandığı halde ödenemeyen tutarlar, bütçeye gider yazılarak emanet hesaplarına alınır ve buradan ödenir. Ancak, malın alındığı veya hizmetin yapıldığı malî yılı izleyen beşinci yılın sonuna kadar talep edilmeyen emanet hesaplarındaki tutarlar bütçeye gelir kaydedilir. Gelir kaydedilen tutarlar, mahkeme kararı üzerine ödenir.",
     "KANUN:5018:MADDE:34:FIKRA:2": "Kamu idarelerinin nakit mevcudunun tüm ödemeleri karşılayamaması halinde giderler, muhasebe kayıtlarına alınma sırasına göre ödenir. Ancak, sırasıyla kanunları gereğince diğer kamu idarelerine ödenmesi gereken vergi, resim, harç, prim, fon kesintisi, pay ve benzeri tutarlara, tarifeye bağlı ödemelere, ilama bağlı borçlara, ödenmemesi halinde gecikme cezası veya faiz gibi ek yük getirecek borçlara ve ödenmesi talep edilen emanet hesaplarındaki tutarlara öncelik verilir.",
     "KANUN:5018:MADDE:34:FIKRA:3": "İlgili olduğu malî yılın sonundan başlayarak beş yıl içinde alacaklıları tarafından geçerli bir mazerete dayanmaksızın, yazılı talep edilmediğinden veya belgeleri verilmediğinden dolayı ödenemeyen borçlar zamanaşımına uğrayarak kamu idareleri lehine düşer.",

@@ -10,7 +10,7 @@
     "table_events": 0,
     "resolved_instrument_events": 0,
     "unique_amending_instruments": 0,
-    "clean_text_nodes": 59
+    "clean_text_nodes": 57
   },
   "unique_amenders": [],
   "events": [],
@@ -28,7 +28,7 @@
     "CBK:7:MADDE:11": "(1) Başkanlık görev, yetki ve sorumluluk alanına giren konularda idarî düzenlemeler yapabilir.",
     "CBK:7:MADDE:12": "(1) Mevzuatta Savunma Sanayii Müsteşarlığına yapılan atıflar Savunma Sanayii Başkanlığına, Savunma Sanayii Müsteşarına yapılan atıflar Savunma Sanayii Başkamna, Savunma Sanayii müsteşar yardımcılarına yapılan atıflar Savunma Sanayii başkan yardımcılarına yapılmış sayılır.",
     "CBK:7:MADDE:13": "(1) Bu Cumhurbaşkanlığı Kararnamesi yayımı tarihinde yürürlüğe girer.",
-    "CBK:7:MADDE:14": "(1) Bu Cumhurbaşkanlığı Kararnamesi hükümlerini Cumhurbaşkanı yürütür.\n\nRecep Tayyip ERDOĞAN\n\nCUMHURBAŞKANI",
+    "CBK:7:MADDE:14": "(1) Bu Cumhurbaşkanlığı Kararnamesi hükümlerini Cumhurbaşkanı yürütür.",
     "CBK:7:MADDE:1:FIKRA:1": "Bu Cumhurbaşkanlığı Kararnamesinin amacı, Savunma Sanayii Başkanlığı kuruluş, görev, yetki ve sorumluluklarını düzenlemektir.",
     "CBK:7:MADDE:2:FIKRA:1": "Bu Cumhurbaşkanlığı Kararnamesinde geçen; ifade eder.",
     "CBK:7:MADDE:3:FIKRA:1": "Cumhurbaşkanına bağlı ve tüzel kişiliği haiz Savunma Sanayii Başkanlığı kurulmuştur. Başkanlık başkan, başkan yardımcıları ve hizmet birimlerinden oluşur. Yurtdışı ve taşra teşkilatı kurmaya yetkilidir.",
@@ -48,8 +48,6 @@
     "CBK:7:MADDE:12:FIKRA:1": "Mevzuatta Savunma Sanayii Müsteşarlığına yapılan atıflar Savunma Sanayii Başkanlığına, Savunma Sanayii Müsteşarına yapılan atıflar Savunma Sanayii Başkamna, Savunma Sanayii müsteşar yardımcılarına yapılan atıflar Savunma Sanayii başkan yardımcılarına yapılmış sayılır.",
     "CBK:7:MADDE:13:FIKRA:1": "Bu Cumhurbaşkanlığı Kararnamesi yayımı tarihinde yürürlüğe girer.",
     "CBK:7:MADDE:14:FIKRA:1": "Bu Cumhurbaşkanlığı Kararnamesi hükümlerini Cumhurbaşkanı yürütür.",
-    "CBK:7:MADDE:14:FIKRA:2": "Recep Tayyip ERDOĞAN",
-    "CBK:7:MADDE:14:FIKRA:3": "CUMHURBAŞKANI",
     "CBK:7:MADDE:2:FIKRA:1:BENT:A": "Başkanlık: Savunma Sanayii Başkanlığını,",
     "CBK:7:MADDE:2:FIKRA:1:BENT:B": "Fon: Savunma Sanayii Destekleme Fonunu,",
     "CBK:7:MADDE:2:FIKRA:1:BENT:C": "Komite: Savunma Sanayii İcra Komitesini,",
