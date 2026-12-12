@@ -10,23 +10,23 @@
     "D5_L4"
   ],
   "metrics": {
-    "calls": 4441,
-    "total_tokens": 15948633,
+    "calls": 4516,
+    "total_tokens": 16240783,
     "cached_tokens": 1545024,
-    "credits": 14.79185,
+    "credits": 14.802653,
     "retries": 782
   },
-  "current_phase": "D2",
+  "current_phase": "D3",
   "status": "done",
-  "message": "D2 tamamlandı: 4734 doğrulanmış soru (% 99.73 çift-aile uzlaşı) -> dataset_qa_5000.jsonl",
+  "message": "D3 tamamlandı: 500 Dayanıklılık Gold Test + 9804 Train / 1428 Val İP4 LoRA üçlüsü hazır!",
   "progress_pct": 100.0,
-  "updated_at": "2026-12-12 22:28:01",
+  "updated_at": "2026-12-12 22:29:20",
   "models": {
     "qwen3-embedding-8b": {
-      "calls": 683,
-      "total_tokens": 2876062,
+      "calls": 758,
+      "total_tokens": 3168212,
       "cached_tokens": 0,
-      "credits": 0.106409
+      "credits": 0.117212
     },
     "qwen3.8-flash-next": {
       "calls": 135,
