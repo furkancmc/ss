@@ -10,17 +10,17 @@
     "D5_L4"
   ],
   "metrics": {
-    "calls": 4165,
-    "total_tokens": 14794350,
-    "cached_tokens": 1544704,
-    "credits": 10.09146,
-    "retries": 722
+    "calls": 4171,
+    "total_tokens": 14825103,
+    "cached_tokens": 1545024,
+    "credits": 10.116547,
+    "retries": 723
   },
-  "current_phase": "D3",
+  "current_phase": "D5_L4",
   "status": "done",
-  "message": "D3 tamamlandı: 500 Dayanıklılık Gold Test + 9918 Train / 1485 Val İP4 LoRA üçlüsü hazır!",
+  "message": "v1.1_clean TAMAMLANDI: HardNeg ROC-AUC=0.8828 (All=0.9408), Alpha=0.3125, Onarılan=190, Değiştirilen=71!",
   "progress_pct": 100.0,
-  "updated_at": "2026-12-12 20:09:54",
+  "updated_at": "2026-12-12 20:20:04",
   "models": {
     "qwen3-embedding-8b": {
       "calls": 603,
@@ -35,10 +35,10 @@
       "credits": 0.201798
     },
     "deepseek-v4.1-flash": {
-      "calls": 150,
-      "total_tokens": 413017,
-      "cached_tokens": 54976,
-      "credits": 0.341984
+      "calls": 156,
+      "total_tokens": 443770,
+      "cached_tokens": 55296,
+      "credits": 0.367071
     },
     "gemma-4-31b": {
       "calls": 123,
