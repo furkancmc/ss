@@ -533,7 +533,9 @@ def process_norm_amendments(
             continue
         rows = tbl.get("rows", [])
         # İlk satır başlık, sonraki satırlar veri
-        for row in rows[1:]:
+        # Devam sayfası tablosunda başlık satırı yoktur: ilk satır veridir
+        data_rows = rows if tbl.get("is_amendment_continuation") else rows[1:]
+        for row in data_rows:
             if not row or not any(c.strip() for c in row):
                 continue
             col0 = row[0].strip() if len(row) > 0 else ""

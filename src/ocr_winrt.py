@@ -130,6 +130,7 @@ OCR_WORD_FIXES: list[tuple[str, str]] = [
     ("içişleri ve Milli Savunma", "İçişleri ve Milli Savunma"),
     ("Genelkurmay Başkam ", "Genelkurmay Başkanı "),
     ("Savunma Sanayii Başkamna", "Savunma Sanayii Başkanına"),
+    ("Başkamna", "Başkanına"),  # satır başına düşen artık (önceki satırdaki ön ek eşleşmez)
     ("Savunma Sanayübaşkan", "Savunma Sanayii başkan"),
     ("modem silah", "modern silah"),
     ("Modem silah", "Modern silah"),

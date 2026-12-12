@@ -149,7 +149,38 @@ def is_amendment_table(rows: list[list[str]]) -> bool:
     sample = " ".join(
         (cell or "") for r in rows[:3] for cell in r
     ).lower()
+    # Türkçe uyumlu küçültme: "İ".lower() 'i̇' (noktalı birleşik) üretir ve anahtar kelimeyle eşleşmez
+    sample = sample.replace("İ", "i").replace("I", "ı").lower()
     return any(kw in sample for kw in AMENDMENT_TABLE_KEYWORDS)
+
+
+_CONT_DATE_RE = re.compile(r"\d{1,2}\s*/\s*\d{1,2}\s*/\s*\d{4}")
+
+
+def propagate_amendment_continuations(tables: list[dict[str, Any]]) -> int:
+    """Başlıksız devam sayfası tablolarını (önceki sayfadaki değişiklik listesinin devamı) işaretler.
+
+    Kural: aynı sütun sayısı, bir önceki sayfadaki son tablo değişiklik listesi ve her satırın son sütunu
+    tarih ise devam tablosudur. 657'deki 'yürürlükten kaldırılan mevzuat' listeleri başka düzendedir
+    (kendi maddelerine ait olay değildir), bu yüzden bilerek işaretlenmez."""
+    n = 0
+    prev: dict[str, Any] | None = None
+    for t in tables:
+        rows = t.get("rows") or []
+        if (
+            not t.get("is_amendment_table")
+            and prev is not None
+            and prev.get("is_amendment_table")
+            and t.get("page") == prev.get("page", -9) + 1
+            and t.get("col_count") == prev.get("col_count")
+            and rows
+            and all(len(r) >= 3 and _CONT_DATE_RE.search(r[-1] or "") for r in rows)
+        ):
+            t["is_amendment_table"] = True
+            t["is_amendment_continuation"] = True
+            n += 1
+        prev = t
+    return n
 
 
 def extract_page_tables(page: pymupdf.Page, page_num: int) -> list[dict[str, Any]]:
@@ -231,6 +262,43 @@ def find_footnote_hlines(
     )
 
 
+
+def split_increasing_numbers(digits: str) -> list[int] | None:
+    """Bitişik yazılmış dipnot numaralarını (örn. '212223', '111314', '8910') artan 1-3 haneli sayılara böler.
+
+    En az boşluklu (ardışığa en yakın) bölme seçilir; belirsizlikte bölme yapılmaz (None)."""
+    n = len(digits)
+    best: dict[int, tuple[int, list[int]]] = {}
+
+    def solve(i: int, prev: int) -> tuple[int, list[int]] | None:
+        if i == n:
+            return (0, [])
+        key = i * 1000 + prev
+        if key in best:
+            return best[key]
+        res: tuple[int, list[int]] | None = None
+        for ln in (1, 2, 3):
+            if i + ln > n or (ln > 1 and digits[i] == "0"):
+                continue
+            val = int(digits[i : i + ln])
+            if val <= prev or val > 400:
+                continue
+            sub = solve(i + ln, val)
+            if sub is None:
+                continue
+            gap = (val - prev - 1) if prev else 0
+            cand = (sub[0] + gap, [val] + sub[1])
+            if res is None or cand[0] < res[0]:
+                res = cand
+        best[key] = res  # type: ignore[assignment]
+        return res
+
+    out = solve(0, 0)
+    if out is None or len(out[1]) < 2 or out[0] > 3:
+        return None
+    return out[1]
+
+
 def render_line_with_superscripts(
     line: dict[str, Any], body_font_size: float, in_footnote: bool
 ) -> tuple[str, int]:
@@ -262,6 +330,16 @@ def render_line_with_superscripts(
             fn_label = stripped.strip("()")
             parts.append(f"[FN:{fn_label}]")
             sup_count += 1
+        elif (
+            not in_footnote
+            and re.fullmatch(r"\d{4,9}", stripped)
+            and (is_sup_flag or is_small)
+            and split_increasing_numbers(stripped)
+        ):
+            # '798081' gibi bitişik üst simge dipnot numaraları tek tek [FN:n] olur
+            for num in split_increasing_numbers(stripped) or []:
+                parts.append(f"[FN:{num}]")
+                sup_count += 1
         elif in_footnote and stripped and is_fn_token and (is_sup_flag or sz <= body_font_size - 2.5):
             # Dipnot içindeki baştaki dipnot numarası (ör. 6.5pt '1') -> okunaklı '[1] '
             fn_label = stripped.strip("()")
@@ -518,6 +596,7 @@ def parse_structured_footnotes(pages: list[dict[str, Any]]) -> list[dict[str, An
     last_page = 0
 
     fn_entry_re = re.compile(r"^(?:\[(\d{1,3})\]|\((\d{1,3})\))\s*(.*)$")
+    bare_fn_re = re.compile(r"^(\d{1,3})\s+((?:\d{1,2}/\d{1,2}/\d{4}|Bu\s|Anayasa|AYM).*)$")
 
     for p in pages:
         pnum = p["page"]
@@ -529,9 +608,15 @@ def parse_structured_footnotes(pages: list[dict[str, Any]]) -> list[dict[str, An
                 # Aynı satırda birden fazla dipnot başlamış olabilir mi? (örn. 3238: '... (2) 15/8/2017...')
                 # Önce satır başı kontrolü
                 m = fn_entry_re.match(line)
+                if m is None and current is not None and str(current.get("label", "")).isdigit():
+                    # Köşeli/parantezsiz düz rakamla başlayan dipnot (örn. 657 s.28: '104 2/7/2018 tarihli...'):
+                    # yalnızca bir önceki etiketin hemen devamı ise ve tarih/atıf ile başlıyorsa yeni dipnot say
+                    mb = bare_fn_re.match(line)
+                    if mb and int(mb.group(1)) == int(current["label"]) + 1:
+                        m = mb
                 if m:
-                    label = m.group(1) or m.group(2)
-                    rest = m.group(3).strip()
+                    label = m.group(1) or (m.group(2) if m.re is fn_entry_re else None)
+                    rest = m.group(3).strip() if m.re is fn_entry_re else m.group(2).strip()
                     if current is not None:
                         footnotes.append(current)
                     current = {
@@ -619,6 +704,7 @@ def assemble_document(
 
     full_body = "".join(body_parts)
     footnotes = parse_structured_footnotes(clean_pages)
+    propagate_amendment_continuations(all_tables)
     amendment_table_count = sum(1 for t in all_tables if t.get("is_amendment_table"))
 
     return {
