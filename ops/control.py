@@ -30,13 +30,14 @@ def read_cmd() -> str:
     return cmd if cmd in ("run", "pause", "stop") else "run"
 
 
-def write_cmd(cmd: str) -> None:
+def write_cmd(cmd: str, path: Path | None = None) -> None:
     if cmd not in ("run", "pause", "stop"):
         raise ValueError(f"Geçersiz komut: {cmd}")
-    CONTROL_PATH.parent.mkdir(parents=True, exist_ok=True)
-    tmp = CONTROL_PATH.with_suffix(".tmp")
+    path = path if path is not None else CONTROL_PATH
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps({"cmd": cmd, "ts": time.time()}), encoding="utf-8")
-    tmp.replace(CONTROL_PATH)
+    tmp.replace(path)
 
 
 def check_control(poll_seconds: float = 2.0) -> None:

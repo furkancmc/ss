@@ -2,7 +2,9 @@ const pages = {
   overview: ["Genel bakış", "Araştırma", "M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"],
   graph: ["Graf gezgini", "Araştırma", "M4 6l8 6 8-8 M12 12l7 8 M4 18l8-6 M2 4h4v4H2z M10 10h4v4h-4z M18 2h4v4h-4z M17 18h4v4h-4z M2 16h4v4H2z"],
   questions: ["Soru seti", "Araştırma", "M4 5h7l1 2 1-2h7v14h-7l-1 2-1-2H4z M12 7v13"],
-  robustness: ["Dayanıklılık seti", "Araştırma", "M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z M8 12l3 3 5-6"]
+  robustness: ["Dayanıklılık seti", "Araştırma", "M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z M8 12l3 3 5-6"],
+  models: ["Model ve maliyet", "İzleme", "M3 20h18 M5 16V9h3v7z M11 16V4h3v12z M17 16v-5h3v5z"],
+  operations: ["Akış ve kalite", "İzleme", "M2 12h5l3-8 4 16 3-8h5"]
 };
 export const esc = value => String(value ?? "").replace(/[&<>"']/g, s => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[s]));
 export const fmt = v => v == null ? "Henüz bağlanmadı" : typeof v === "number" ? v.toLocaleString("tr-TR",{maximumFractionDigits:6}) : esc(v);
@@ -92,6 +94,7 @@ export async function render() {
     let html;
     if(page==="overview") html=await overview();
     else if(page==="graph") html=await (await import("./graph.js")).graph(params);
+    else if(page==="models" || page==="operations") html=await (await import("./operations.js"))[page](params);
     else html=await browse(page,params);
     if(serial===generation) content.innerHTML=html;
   } catch(err) {

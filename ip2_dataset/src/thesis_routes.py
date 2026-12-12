@@ -6,7 +6,7 @@ from . import thesis_data as data
 
 WEB = Path(__file__).resolve().parents[1] / "web"
 ASSETS = {"index.html": "text/html", "style.css": "text/css", "app.js": "text/javascript",
-          "graph.js": "text/javascript"}
+          "graph.js": "text/javascript", "operations.js": "text/javascript"}
 
 
 def serve(handler, parsed):
@@ -20,6 +20,11 @@ def serve(handler, parsed):
             elif route == "graph":
                 from .thesis_graph import graph
                 payload = graph(params)
+            elif route == "models":
+                from .evren_async import MODEL_PRICING_PER_1M
+                state = data.read_source(data.DATA / "pipeline_state.json") or {}
+                payload = {"models": state.get("models", {}), "metrics": state.get("metrics", {}),
+                           "phase": state.get("current_phase"), "pricing": MODEL_PRICING_PER_1M}
             elif route in data.FILES:
                 payload = data.browse(route, params)
             else:

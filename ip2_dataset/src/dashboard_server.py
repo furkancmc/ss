@@ -375,6 +375,7 @@ def build_ops_payload() -> dict[str, Any]:
         "run": run, "control": ctrl.get("cmd", "run"), "tail": tail,
         "models": st.get("models", {}), "metrics": st.get("metrics", {}),
         "phase": st.get("current_phase"), "message": st.get("message"),
+        "progress_pct": st.get("progress_pct"), "updated_at": st.get("updated_at"),
     }
 
 
@@ -502,7 +503,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
             if cmd not in ("run", "pause", "stop"):
                 self._send_json({"ok": False, "error": "geçersiz komut"}, 400)
                 return
-            write_cmd(cmd)
+            write_cmd(cmd, OPS_DIR / "control.json")
             self._send_json({"ok": True, "cmd": cmd})
             return
         if parsed.path == "/api/review":
