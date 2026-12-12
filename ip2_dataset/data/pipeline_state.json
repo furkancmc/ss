@@ -10,23 +10,23 @@
     "D5_L4"
   ],
   "metrics": {
-    "calls": 4007,
-    "total_tokens": 14189343,
+    "calls": 4088,
+    "total_tokens": 14498126,
     "cached_tokens": 1544704,
-    "credits": 10.069076,
+    "credits": 10.080501,
     "retries": 722
   },
-  "current_phase": "D4",
+  "current_phase": "D2",
   "status": "done",
-  "message": "D4 tamamlandı: 355 Gold Test + 200 Train Spot insan doğrulama paketi hazır (http://localhost:8765 üzerinden de onaylanabilir).",
+  "message": "D2 tamamlandı: 4801 doğrulanmış soru (% 87.38 çift-aile uzlaşı) -> dataset_qa_5000.jsonl",
   "progress_pct": 100.0,
-  "updated_at": "2026-12-12 19:45:13",
+  "updated_at": "2026-12-12 20:08:26",
   "models": {
     "qwen3-embedding-8b": {
-      "calls": 445,
-      "total_tokens": 1966677,
+      "calls": 526,
+      "total_tokens": 2275460,
       "cached_tokens": 0,
-      "credits": 0.072766
+      "credits": 0.084191
     },
     "qwen3.8-flash-next": {
       "calls": 135,
