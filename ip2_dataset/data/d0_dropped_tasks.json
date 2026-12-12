@@ -1864,5 +1864,59 @@
     "reason": "konu_korpusta_var",
     "category": "abstention",
     "split": "test"
+  },
+  {
+    "task_id": "T_AUTH_VA_1247",
+    "reason": "mulga_kapsami_icin_degisim",
+    "category": "authority_temporal",
+    "split": "val"
+  },
+  {
+    "task_id": "T_AUTH_VA_1249",
+    "reason": "mulga_kapsami_icin_degisim",
+    "category": "authority_temporal",
+    "split": "val"
+  },
+  {
+    "task_id": "T_AUTH_VA_1257",
+    "reason": "mulga_kapsami_icin_degisim",
+    "category": "authority_temporal",
+    "split": "val"
+  },
+  {
+    "task_id": "T_AUTH_VA_1256",
+    "reason": "mulga_kapsami_icin_degisim",
+    "category": "authority_temporal",
+    "split": "val"
+  },
+  {
+    "task_id": "T_AUTH_TE_1269",
+    "reason": "mulga_kapsami_icin_degisim",
+    "category": "authority_temporal",
+    "split": "test"
+  },
+  {
+    "task_id": "T_AUTH_TE_1261",
+    "reason": "mulga_kapsami_icin_degisim",
+    "category": "authority_temporal",
+    "split": "test"
+  },
+  {
+    "task_id": "T_AUTH_TE_1264",
+    "reason": "mulga_kapsami_icin_degisim",
+    "category": "authority_temporal",
+    "split": "test"
+  },
+  {
+    "task_id": "T_AUTH_TE_1263",
+    "reason": "mulga_kapsami_icin_degisim",
+    "category": "authority_temporal",
+    "split": "test"
+  },
+  {
+    "task_id": "T_AUTH_TE_1268",
+    "reason": "mulga_kapsami_icin_degisim",
+    "category": "authority_temporal",
+    "split": "test"
   }
 ]

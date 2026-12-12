@@ -1456,7 +1456,11 @@
       "val": 94,
       "test": 93
     },
-    "val_test_mulga_iptal_tasks": 0
+    "val_test_mulga_iptal_tasks": 9,
+    "mulga_patch": {
+      "added": 9,
+      "removed": 9
+    }
   },
   "tasks": [
     {
@@ -25524,24 +25528,6 @@
       ]
     },
     {
-      "task_id": "T_AUTH_VA_1247",
-      "category": "authority_temporal",
-      "split": "val",
-      "model": "deepseek-v4.1-flash",
-      "num_questions": 4,
-      "hop_count": 1,
-      "requires_regulation": false,
-      "nodes": [
-        {
-          "id": "KANUN:6136:EK_MADDE:6",
-          "name": "6136 Ek Md.6",
-          "norm_ad": "KANUN:6136",
-          "baslik": "Yürürlük Durumu: YURURLUKTE | İşlem: AMENDED_BY (KHK:694 / 2017-08-15) | Not: 15/8/2017 tarihli ve 694 sayılı KHK’nin 21 inci maddesiyle, bu maddede yer alan “İçişleri Bakanlığının görüşü alınarak Milli İstihbarat Teşkilatı tarafından hazırlanıp Başbakanca” ibaresi “Cumhurbaşkanınca” şeklinde deği",
-          "metin": "Milli İstihbarat Teşkilatının demirbaş silahları, yedek parça ve mermileri ile Teşkilat mensuplarının yurt içinden temin edecekleri veya yurt dışına gittiklerinde bir defaya mahsus olmak üzere gümrük vergi, resim ve harçlarını ödemek suretiyle getirecekler zati silah ve mermilerinin yurda sokulmasına dair usul ve esaslar Cumhurbaşkanınca onaylanan yönetmelikte belirtilir. Bu yönetmelik Resmi Gazetede yayımlanmaz."
-        }
-      ]
-    },
-    {
       "task_id": "T_AUTH_VA_1248",
       "category": "authority_temporal",
       "split": "val",
@@ -25556,24 +25542,6 @@
           "norm_ad": "KANUN:657",
           "baslik": "Yürürlük Durumu: YURURLUKTE | İşlem: AMENDED_BY (KHK:318 / 1988-03-28) | Not: Değişik - 28/3/1988 – KHK-318/3 md.",
           "metin": "Bulundukları yerden başka yerlerdeki görevlere nakledilen ve 62 nci maddede belirtilen süre içinde yeni görevlerinde işe başlayan memurlarla,yer değiştirme suretiyle başka kurumlara atanan memurların aylıkları, işe başladıkları tarihi takip eden aybaşından itibaren yeni görev yerinde ödenir. Eski görev yerinde alınan aylıklar için kurumlar arasında herhangi bir hesaplaşma yapılmaz."
-        }
-      ]
-    },
-    {
-      "task_id": "T_AUTH_VA_1249",
-      "category": "authority_temporal",
-      "split": "val",
-      "model": "deepseek-v4.1-flash",
-      "num_questions": 4,
-      "hop_count": 1,
-      "requires_regulation": false,
-      "nodes": [
-        {
-          "id": "KANUN:657:MADDE:180",
-          "name": "657 Md.180",
-          "norm_ad": "KANUN:657",
-          "baslik": "Yürürlük Durumu: YURURLUKTE | İşlem: AMENDED_BY (KHK:12 / 1974-05-30) | Not: Değişik: 30/5/1974 – KHK-12",
-          "metin": "Sürekli görevle yurt dışına atanan memurların aylıkları görevlerine başladıkları tarihten itibaren; sürekli görevle yurt dışına gönderilen veya kurumların yurt dışı kuruluşlarına dahil kadrolarında görev alan memurlardan görevlerine başladıktan sonra yurt içinde veya yurt dışında başka bir göreve atananların aylıkları ise atanma emrinin tebliği tarihini izleyen onbeşinci gün sonuna kadar 156 ncı maddedeki esaslara göre ödenir.\n\nYurt dışında bulunanlardan yerlerine atananların gelişine kadar bekleme emri alanların aylıkları, atama emirlerinin tebliğ tarihinden itibaren, iki ayı geçmemek üzere a"
         }
       ]
     },
@@ -25686,42 +25654,6 @@
       ]
     },
     {
-      "task_id": "T_AUTH_VA_1256",
-      "category": "authority_temporal",
-      "split": "val",
-      "model": "deepseek-v4.1-flash",
-      "num_questions": 4,
-      "hop_count": 1,
-      "requires_regulation": false,
-      "nodes": [
-        {
-          "id": "KANUN:4735:GECICI_MADDE:5:FIKRA:4",
-          "name": "4735 Geç.Md.5 F.4",
-          "norm_ad": "KANUN:4735",
-          "baslik": "Kurum: Cumhurbaşkanı / Cumhurbaşkanlığı | Görev Türü: YETKI",
-          "metin": "Bu madde kapsamında ek fiyat farkı verilebilecek alım türlerini, ürün ve girdileri, ek fiyat farkı verilmesi veya sözleşmenin devri için idareye başvuru süreleri ile devir işlemlerinin tamamlanacağı süre dâhil ek fiyat farkı hesaplamalarına ve sözleşmelerin devrine ilişkin esas ve usulleri tespite Cumhurbaşkanı yetkilidir."
-        }
-      ]
-    },
-    {
-      "task_id": "T_AUTH_VA_1257",
-      "category": "authority_temporal",
-      "split": "val",
-      "model": "deepseek-v4.1-flash",
-      "num_questions": 4,
-      "hop_count": 1,
-      "requires_regulation": false,
-      "nodes": [
-        {
-          "id": "KANUN:6136:MADDE:6",
-          "name": "6136 Md.6",
-          "norm_ad": "KANUN:6136",
-          "baslik": "Yürürlük Durumu: YURURLUKTE | İşlem: AMENDED_BY (KANUN:3684 / 1990-11-22) | Not: Değişik: 22/11/1990 - 3684/1 md.",
-          "metin": "Bu Kanun kapsamına giren silahlar için verilen taşıma ve bulundurma ruhsatları yenileme harcı alınmak şartı ile beş yıl için geçerlidir. Ruhsatların veriliş sebeplerinin ortadan kalkması halinde ruhsat sahibi durumu ruhsatı veren makama altı ay içinde bildirmekle yükümlüdür. Aksine hareket edenler ile süresi dolduğu halde altı ay içerisinde ruhsatını yeniletmeyenlerin ruhsatları iptal edilir. Ancak, gerekli şartları haiz olan kişilere üçbin Türk Lirası idari para cezası ödemeleri kaydıyla tekrar ruhsat verilebilir. Bu fıkra hükmüne göre idari para cezası vermeye mülki amir yetkilidir.\n\n Ancak,"
-        }
-      ]
-    },
-    {
       "task_id": "T_AUTH_VA_1258",
       "category": "authority_temporal",
       "split": "val",
@@ -25776,24 +25708,6 @@
       ]
     },
     {
-      "task_id": "T_AUTH_TE_1261",
-      "category": "authority_temporal",
-      "split": "test",
-      "model": "deepseek-v4.1-flash",
-      "num_questions": 4,
-      "hop_count": 1,
-      "requires_regulation": false,
-      "nodes": [
-        {
-          "id": "KANUN:657:GECICI_MADDE:43:FIKRA:7",
-          "name": "657 Geç.Md.43 F.7",
-          "norm_ad": "KANUN:657",
-          "baslik": "Kurum: Devlet Personel Başkanlığı (Mülga) | Görev Türü: YETKI",
-          "metin": "Bu maddenin uygulanmasında ortaya çıkabilecek tereddütleri gidermeye Devlet Personel Başkanlığı yetkilidir."
-        }
-      ]
-    },
-    {
       "task_id": "T_AUTH_TE_1262",
       "category": "authority_temporal",
       "split": "test",
@@ -25808,42 +25722,6 @@
           "norm_ad": "KANUN:657",
           "baslik": "Yürürlük Durumu: YURURLUKTE | İşlem: AMENDED_BY (KANUN:2670 / 1982-05-12) | Not: Değişik: 12/5/1982 - 2670/25 md.",
           "metin": "Kurumlarda yer değiştirme suretiyle atanmalar; hizmetlerin gereklerine, özelliklerine, Türkiyenin ekonomik, sosyal, kültürel ve ulaşım şartları yönünden benzerlik ve yakınlık gösteren iller gruplandırılarak tespit edilen bölgeler arasında adil ve dengeli bir sistem içinde yapılır.\n\n Yeniden veya yer değiştirme suretiyle yapılacak atamalarda; aile birimini muhafaza etmek bakımından kurumlar arasında gerekli koordinasyon sağlanarak memur olan diğer eşin de isteği halinde ataması, atamaya tabi tutulan memurun atandığı yere 74 ve 76 ncı maddelerde belirtilen esaslar çerçevesinde yapılır. Yer değiş"
-        }
-      ]
-    },
-    {
-      "task_id": "T_AUTH_TE_1263",
-      "category": "authority_temporal",
-      "split": "test",
-      "model": "deepseek-v4.1-flash",
-      "num_questions": 4,
-      "hop_count": 1,
-      "requires_regulation": false,
-      "nodes": [
-        {
-          "id": "KANUN:4749:MADDE:9:FIKRA:4",
-          "name": "4749 Md.9 F.4",
-          "norm_ad": "KANUN:4749",
-          "baslik": "Kurum: Millî Savunma Bakanlığı | Görev Türü: YETKI",
-          "metin": "Yurt dışı kaynaklardan hibe olarak yıl içinde elde edilecek imkânların Türk Lirası karşılıklarını Müsteşarlığın teklifi üzerine gereğine göre bütçeye gelir veya gelir-ödenek-gider kaydetmeye, dış kaynaklardan veya uluslararası antlaşmalarla bağış ve kredi yoluyla gelecek her çeşit malzemenin navlun ve dışalımla ilgili vergi ve resimlerinin ödenmesi amacı ile bunların karşılığını, ilgili bütçelerinde mevcut veya yeni açılacak tertiplere ödenek kaydetmeye ve gereken işlemleri yapmaya, Millî Savunma Bakanlığı, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı ihtiyaçları için yabancı devletlerden askerî yardım yoluyla veya diğer yollardan fiilen sağlanacak malzeme ve eşya bedellerini, genel bütçenin (B) işaretli cetveline gelir ve karşılıklarını da bu bütçelerde açılacak özel tertiplere ödenek ve gider kaydetmeye Maliye Bakanı yetkilidir."
-        }
-      ]
-    },
-    {
-      "task_id": "T_AUTH_TE_1264",
-      "category": "authority_temporal",
-      "split": "test",
-      "model": "deepseek-v4.1-flash",
-      "num_questions": 4,
-      "hop_count": 1,
-      "requires_regulation": false,
-      "nodes": [
-        {
-          "id": "KANUN:657:MADDE:164",
-          "name": "657 Md.164",
-          "norm_ad": "KANUN:657",
-          "baslik": "Yürürlük Durumu: YURURLUKTE | İşlem: AMENDED_BY (KHK:12 / 1974-05-30) | Not: Değişik: 30/5/1974 – KHK-12",
-          "metin": "Memurlara aylıkları her ayın başında peşin ödenir. Emekliye ayrılma ve ölüm hallerinde o aya ait peşin ödenen aylık, geri alınmaz.\n\nSözleşmeli personelin ücretleri sözleşme şartlarına göre; geçici personelin gündelikleri gün hesabıyla hafta veya ay sonlarında ödenir.\n\n Aylıklarını 657 sayılı Devlet Memurları Kanunu, 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu, 3466 sayılı Uzman Jandarma Kanunu, 2802 sayılı Hakimler ve Savcılar Kanunu ve 2914 sayılı Yükseköğretim Personel Kanunu hükümlerine göre almakta bulunan Devlet memurları ve diğer kamu görevlileri (sözleşmeli statüdeki personel dah"
         }
       ]
     },
@@ -25898,42 +25776,6 @@
           "norm_ad": "KANUN:5018",
           "baslik": "Kurum: Hazine ve Maliye Bakanlığı | Görev Türü: YETKI",
           "metin": "Genel yönetim kapsamındaki kamu idarelerinin topladığı vergi, resim, harç ve benzeri gelirlerden diğer idare, kurum ve kuruluşlara verilecek paylar, geliri toplayan kamu idaresi bütçesine bu amaçla konulacak ödeneklerden karşılanır. Malî yıl içinde kullanılabilecek ödenek miktarı, ilgili kanun hükümleri uyarınca tahsil edilen miktar dikkate alınarak hesaplanacak pay miktarını geçemez. Hesaplanan pay tutarının, bu amaçla tahsis edilen ödenek tutarını aşması halinde, aradaki farkı geçmemek kaydıyla ödenek eklemesi yapmaya genel bütçe kapsamındaki idarelerde Hazine ve Maliye Bakanı, diğer idarelerde üst yöneticiler yetkilidir."
-        }
-      ]
-    },
-    {
-      "task_id": "T_AUTH_TE_1268",
-      "category": "authority_temporal",
-      "split": "test",
-      "model": "deepseek-v4.1-flash",
-      "num_questions": 4,
-      "hop_count": 1,
-      "requires_regulation": false,
-      "nodes": [
-        {
-          "id": "KANUN:4749:MADDE:9:FIKRA:3",
-          "name": "4749 Md.9 F.3",
-          "norm_ad": "KANUN:4749",
-          "baslik": "Kurum: Cumhurbaşkanı / Cumhurbaşkanlığı | Görev Türü: YETKI",
-          "metin": "Türkiye Cumhuriyeti adına yabancı ülke ve kuruluşlara yapılacak savunma ve güvenlik amaçlı hibe ve yardımlarla ilgili görüşmelerde bulunmaya ve anlaşmalar imzalamaya, Cumhurbaşkanı veya Cumhurbaşkanı kararı ile belirlenecek kişi ve kuruluşlar yetkilidir. Yabancı ülkelere bu amaçla verilecek hibe ve yardım karşılıkları Milli Savunma Bakanlığı ve İçişleri Bakanlığı bütçelerine konulacak ödenekten karşılanır. Söz konusu anlaşmalar Cumhurbaşkanı kararı ile yürürlüğe girer. Anlaşmada belirtilen nakdî hibe ve yardımlar bütçeye gider kaydedilerek T.C. Merkez Bankasında ilgili ülke adına döviz cinsinden açılacak hesaba aktarılabilir. Ödemeler, anlaşma hükümleri çerçevesinde ve Maliye Bakanlığınca belirlenecek esaslar dahilinde ilgili hesaptan yaptırılır.313233"
-        }
-      ]
-    },
-    {
-      "task_id": "T_AUTH_TE_1269",
-      "category": "authority_temporal",
-      "split": "test",
-      "model": "deepseek-v4.1-flash",
-      "num_questions": 4,
-      "hop_count": 1,
-      "requires_regulation": false,
-      "nodes": [
-        {
-          "id": "KANUN:2920:MADDE:141",
-          "name": "2920 Md.141",
-          "norm_ad": "KANUN:2920",
-          "baslik": "Yürürlük Durumu: YURURLUKTE | İşlem: AMENDED_BY (KANUN:5728 / 2008-01-23) | Not: Bu madde başlığı “Hürriyeti bağlayıcı cezayı ve para cezasını gerektiren davranışlar“ iken, 23/1/2008 tarihli ve 5728 sayılı Kanunun 434 üncü maddesiyle metne işlendiği şekilde değiştirilmiştir.",
-          "metin": "Bu Kanunun 7, 36, 91, 92 ve 94 üncü maddeleri ile 93 üncü maddenin (b), (c), (e) ve (g) bentlerine aykırı davranışta bulunanlar, altı aydan üç yıla kadar hapis cezası ile cezalandırılır.\n\nBu Kanunun 31 ve 32 nci maddeleri ile 9 uncu maddesinin birinci fıkrası ve 93 üncü maddesinin (a), (d), (f) ve (h) bentlerine aykırı davranışta bulunanlar, iki aydan iki yıla kadar hapis cezası ile cezalandırılır."
         }
       ]
     },
@@ -31436,6 +31278,168 @@
           "norm_ad": "Savunma Sanayii Güvenliği Yönetmeliği",
           "baslik": "Amaç",
           "metin": "(1) Bu Yönetmeliğin amacı, savunma sanayii kapsamında yapılan andlaşmalarda yer verilen ve doğrudan satın alma, müşterek proje programlarına katılım, teşvik veya yatırım yolu ile tedarik edilecek veya savunma sanayii, teknoloji ve teçhizatı sahasında araştırma, geliştirme, imalat ve montaj yapan gerçek ve tüzel kişilerle bu konularda çalışan şahıslara ait her türlü gizlilik dereceli bilgi, belge, proje, malzeme ve hizmetlerin ve bunlarla ilgili yerlerin güvenliğinin ve korunmasının sağlanmasına ilişkin usul ve esasları düzenlemektir."
+        }
+      ]
+    },
+    {
+      "task_id": "T_AUTH_VA_9000",
+      "category": "authority_temporal",
+      "split": "val",
+      "model": "deepseek-v4.1-flash",
+      "num_questions": 4,
+      "hop_count": 1,
+      "requires_regulation": false,
+      "nodes": [
+        {
+          "id": "KANUN:657:MADDE:194",
+          "name": "657 Md.194 (MULGA)",
+          "norm_ad": "KANUN:657",
+          "baslik": "Yürürlük Durumu: MULGA | İşlem: REPEALED_BY (KANUN:2946 / 1983-11-09) | Not: Mülga: 9/11/1983 - 2946/12 md.",
+          "metin": "(Mülga: 9/11/1983 - 2946/12 md.)"
+        }
+      ]
+    },
+    {
+      "task_id": "T_AUTH_VA_9001",
+      "category": "authority_temporal",
+      "split": "val",
+      "model": "deepseek-v4.1-flash",
+      "num_questions": 4,
+      "hop_count": 1,
+      "requires_regulation": false,
+      "nodes": [
+        {
+          "id": "KANUN:3238:GECICI_MADDE:7",
+          "name": "3238 Geç.Md.7 (MULGA)",
+          "norm_ad": "KANUN:3238",
+          "baslik": "Yürürlük Durumu: MULGA | İşlem: REPEALED_BY (KHK:703 / 2018-07-02) | Not: Mülga: 2/7/2018 - KHK/703/121 md.",
+          "metin": "(Ek: 21/4/2005 – 5335/15 md. ;Mülga: 2/7/2018 - KHK/703/121 md.)"
+        }
+      ]
+    },
+    {
+      "task_id": "T_AUTH_VA_9002",
+      "category": "authority_temporal",
+      "split": "val",
+      "model": "deepseek-v4.1-flash",
+      "num_questions": 4,
+      "hop_count": 1,
+      "requires_regulation": false,
+      "nodes": [
+        {
+          "id": "KANUN:657:MADDE:173",
+          "name": "657 Md.173 (MULGA)",
+          "norm_ad": "KANUN:657",
+          "baslik": "Yürürlük Durumu: MULGA | İşlem: REPEALED_BY (KHK:2 / 1972-12-23) | Not: Mülga: 23/12/1972 – KHK-2/5 md.",
+          "metin": "(Mülga: 23/12/1972 – KHK-2/5 md.)"
+        }
+      ]
+    },
+    {
+      "task_id": "T_AUTH_VA_9003",
+      "category": "authority_temporal",
+      "split": "val",
+      "model": "deepseek-v4.1-flash",
+      "num_questions": 4,
+      "hop_count": 1,
+      "requires_regulation": true,
+      "nodes": [
+        {
+          "id": "YONETMELIK:91_1779:MADDE:32",
+          "name": "Yön.91/1779 Md.32 (MULGA)",
+          "norm_ad": "YONETMELIK:91_1779",
+          "baslik": "Yürürlük Durumu: MULGA | İşlem: REPEALED_BY ( / 1999-12-02) | Not: Mülga: 2/12/1999 - 99/13749 K.",
+          "metin": "(Mülga: 2/12/1999 - 99/13749 K.)"
+        }
+      ]
+    },
+    {
+      "task_id": "T_AUTH_TE_9004",
+      "category": "authority_temporal",
+      "split": "test",
+      "model": "deepseek-v4.1-flash",
+      "num_questions": 4,
+      "hop_count": 1,
+      "requires_regulation": false,
+      "nodes": [
+        {
+          "id": "KANUN:3238:GECICI_MADDE:1",
+          "name": "3238 Geç.Md.1 (MULGA)",
+          "norm_ad": "KANUN:3238",
+          "baslik": "Yürürlük Durumu: MULGA | İşlem: REPEALED_BY (KHK:703 / 2018-07-02) | Not: Mülga: 2/7/2018 - KHK/703/121 md.",
+          "metin": "(Mülga: 2/7/2018 - KHK/703/121 md.)"
+        }
+      ]
+    },
+    {
+      "task_id": "T_AUTH_TE_9005",
+      "category": "authority_temporal",
+      "split": "test",
+      "model": "deepseek-v4.1-flash",
+      "num_questions": 4,
+      "hop_count": 1,
+      "requires_regulation": false,
+      "nodes": [
+        {
+          "id": "KANUN:657:MADDE:38",
+          "name": "657 Md.38 (MULGA)",
+          "norm_ad": "KANUN:657",
+          "baslik": "Yürürlük Durumu: MULGA | İşlem: REPEALED_BY (KANUN:6111 / 2011-02-13) | Not: Mülga: 13/2/2011 - 6111/117 md.",
+          "metin": "(Mülga: 13/2/2011 - 6111/117 md.)"
+        }
+      ]
+    },
+    {
+      "task_id": "T_AUTH_TE_9006",
+      "category": "authority_temporal",
+      "split": "test",
+      "model": "deepseek-v4.1-flash",
+      "num_questions": 4,
+      "hop_count": 1,
+      "requires_regulation": false,
+      "nodes": [
+        {
+          "id": "KANUN:657:MADDE:230",
+          "name": "657 Md.230 (MULGA)",
+          "norm_ad": "KANUN:657",
+          "baslik": "Yürürlük Durumu: MULGA | İşlem: REPEALED_BY (KHK:12 / 1974-05-30) | Not: Mülga: 30/5/1974 – KHK-12/7 md.",
+          "metin": "(Mülga: 30/5/1974 – KHK-12/7 md.; aynen kabul: 15/5/1975 - 1897/7 md.)"
+        }
+      ]
+    },
+    {
+      "task_id": "T_AUTH_TE_9007",
+      "category": "authority_temporal",
+      "split": "test",
+      "model": "deepseek-v4.1-flash",
+      "num_questions": 4,
+      "hop_count": 1,
+      "requires_regulation": false,
+      "nodes": [
+        {
+          "id": "KANUN:657:MADDE:112",
+          "name": "657 Md.112 (MULGA)",
+          "norm_ad": "KANUN:657",
+          "baslik": "Yürürlük Durumu: MULGA | İşlem: REPEALED_BY (KANUN:6111 / 2011-02-13) | Not: Mülga: 13/2/2011 - 6111/117 md.",
+          "metin": "(Mülga: 13/2/2011 - 6111/117 md.)"
+        }
+      ]
+    },
+    {
+      "task_id": "T_AUTH_TE_9008",
+      "category": "authority_temporal",
+      "split": "test",
+      "model": "deepseek-v4.1-flash",
+      "num_questions": 4,
+      "hop_count": 1,
+      "requires_regulation": false,
+      "nodes": [
+        {
+          "id": "KANUN:657:MADDE:121",
+          "name": "657 Md.121 (MULGA)",
+          "norm_ad": "KANUN:657",
+          "baslik": "Yürürlük Durumu: MULGA | İşlem: REPEALED_BY (KANUN:6111 / 2011-02-13) | Not: Mülga: 13/2/2011 - 6111/117 md.",
+          "metin": "(Mülga: 13/2/2011 - 6111/117 md.)"
         }
       ]
     }
