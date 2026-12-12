@@ -19,3 +19,7 @@ Savunma sanayii ve kamu hukuku eksenindeki 16 mevzuat PDF'inden (15 Kanun + 1 Cu
 - 6136 Sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun
 - 657 Sayılı Devlet Memurları Kanunu
 - Savunma Sanayii Başkanlığı Hakkında Cumhurbaşkanlığı Kararnamesi
+
+## Mevzuat Atlası
+
+Proje kökünde sanal ortam etkin durumdayken `python -m ip2_dataset.src.dashboard_server --port 8766` komutunu çalıştırın. [Mevzuat Atlası](http://127.0.0.1:8766/tez) aynı sunucuda [soru izleme paneli](http://127.0.0.1:8766/) ve [akış paneli](http://127.0.0.1:8766/ops) ile birlikte açılır. Ayrı bir Git çalışma dizininden canlı veriyi izlemek için sunucuyu başlatmadan önce PowerShell'de `$env:MEVZUAT_DATA_ROOT` değişkenini canlı deponun tam yoluna ayarlayın. Graf özeti Adım 6 envanterinin anlık görüntüsüdür. Her kalite göstergesinin kaynak raporu ekranda belirtilir.

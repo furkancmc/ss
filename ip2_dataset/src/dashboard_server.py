@@ -25,8 +25,10 @@ from typing import Any
 from urllib.parse import parse_qs, urlparse
 
 from ops.control import write_cmd
+from . import thesis_routes
+from .thesis_data import ROOT, read_source
 
-ROOT_DIR = Path(__file__).resolve().parent.parent.parent
+ROOT_DIR = ROOT
 DATA_DIR = ROOT_DIR / "ip2_dataset" / "data"
 STATE_PATH = DATA_DIR / "pipeline_state.json"
 RAW_QA_PATH = DATA_DIR / "d1_raw_qa.jsonl"
@@ -38,22 +40,7 @@ HUMAN_LOG_PATH = DATA_DIR / "d4_human_reviews.jsonl"
 
 
 def read_jsonl_safe(path: Path) -> list[dict[str, Any]]:
-    if not path.exists():
-        return []
-    rows: list[dict[str, Any]] = []
-    try:
-        with path.open("r", encoding="utf-8") as f:
-            for line in f:
-                s = line.strip()
-                if not s:
-                    continue
-                try:
-                    rows.append(json.loads(s))
-                except json.JSONDecodeError:
-                    continue
-    except OSError:
-        return []
-    return rows
+    return read_source(path) or []
 
 
 def build_status_payload(cat_filter: str = "", split_filter: str = "", search: str = "", source: str = "auto", limit: int = 40) -> dict[str, Any]:
@@ -463,6 +450,8 @@ class DashboardHandler(BaseHTTPRequestHandler):
 
     def do_GET(self) -> None:
         parsed = urlparse(self.path)
+        if thesis_routes.serve(self, parsed):
+            return
         if parsed.path in ("/", "/index.html"):
             raw = HTML_PAGE.encode("utf-8")
             self.send_response(200)
