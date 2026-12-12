@@ -1,57 +1,62 @@
 {
   "dataset_version": "ip2_v1.0",
-  "qa_total": 4702,
+  "qa_total": 4801,
   "qa_by_split": {
-    "test": 355,
-    "val": 347,
-    "train": 4000
+    "test": 1000,
+    "val": 495,
+    "train": 3306
   },
   "qa_by_category": {
-    "single_article": 1054,
+    "single_article": 1077,
+    "multi_hop": 1155,
     "law_regulation": 824,
+    "authority_temporal": 519,
     "definition": 408,
-    "authority_temporal": 515,
-    "multi_hop": 1135,
-    "abstention": 766
+    "abstention": 818
   },
   "qa_by_model": {
-    "gemma-4-31b": 2164,
+    "gemma-4-31b": 2190,
+    "deepseek-v4.1-flash": 1672,
     "glm-5.3": 121,
-    "deepseek-v4.1-flash": 1651,
-    "qwen3.8-flash-next": 766
+    "qwen3.8-flash-next": 818
   },
-  "abstain_total": 766,
-  "abstain_pct": 16.29,
+  "abstain_total": 818,
+  "abstain_pct": 17.04,
   "human_audit_gold_test_csv": "ip2_dataset\\data\\d4_human_audit_gold_test_500.csv",
   "human_audit_train_spot_csv": "ip2_dataset\\data\\d4_human_audit_train_spot_200.csv",
   "d2_validation": {
     "raw_total": 5327,
     "dual_consensus_pass_raw": 4365,
-    "after_dedup_total": 4808,
-    "final_selected_total": 4702,
-    "final_dual_consensus_pct": 88.79,
+    "after_dedup_total": 4807,
+    "final_selected_total": 4801,
+    "final_dual_consensus_pct": 87.38,
     "final_by_split": {
-      "test": 355,
-      "val": 347,
-      "train": 4000
+      "test": 1000,
+      "val": 495,
+      "train": 3306
     },
     "final_by_category": {
-      "single_article": 1098,
+      "single_article": 1124,
       "definition": 407,
-      "multi_hop": 1095,
-      "law_regulation": 823,
-      "authority_temporal": 513,
-      "abstention": 766
+      "multi_hop": 1116,
+      "law_regulation": 822,
+      "authority_temporal": 514,
+      "abstention": 818
     },
-    "final_abstain_count": 766,
+    "final_abstain_count": 818,
     "shortfalls": {
-      "test:multi_hop": 102,
-      "test:law_regulation": 78,
-      "val:definition": 50,
-      "val:multi_hop": 53,
-      "val:law_regulation": 80,
-      "train:definition": 48,
-      "train:law_regulation": 19
+      "test:definition": 10,
+      "test:multi_hop": 6,
+      "test:law_regulation": 2,
+      "test:authority_temporal": 1,
+      "val:definition": 4,
+      "val:multi_hop": 14,
+      "train:single_article": 199,
+      "train:definition": 53,
+      "train:multi_hop": 294,
+      "train:law_regulation": 64,
+      "train:authority_temporal": 118,
+      "train:abstention": 66
     }
   },
   "d3_robustness": {
@@ -71,17 +76,17 @@
       "REFINE_AND_ANSWER": 125,
       "ABSTAIN": 62
     },
-    "ip4_lora_train_total": 12000,
+    "ip4_lora_train_total": 9918,
     "ip4_lora_train_by_label": {
-      "DOGRU": 3400,
-      "BELIRSIZ": 3400,
-      "YANLIS": 5200
+      "DOGRU": 2772,
+      "BELIRSIZ": 2772,
+      "YANLIS": 4374
     },
-    "ip4_lora_val_total": 1041,
+    "ip4_lora_val_total": 1485,
     "ip4_lora_val_by_label": {
-      "DOGRU": 267,
-      "BELIRSIZ": 267,
-      "YANLIS": 507
+      "DOGRU": 395,
+      "BELIRSIZ": 395,
+      "YANLIS": 695
     }
   }
 }
