@@ -136,13 +136,15 @@
       "baslik": "Uygulanmaya dair esaslar",
       "degisiklik_notu": null,
       "sira": 7,
-      "metin": "(Değişik birinci fıkra: 2/1/2017-KHK-681/58 md.; Aynen kabul: 1/2/2018-7073/58 md.) Bu Kanun hükümlerinin uygulanmasına dair her türlü faaliyet ve muamelelerin yapılmasına ilişkin usul ve esaslar, Cumhurbaşkanı kararı ile tespit edilir.[FN:8]\n\nBu Kanuna göre yapılması gereken her türlü faaliyet ve muameleler 1050 sayılı Muhasebe-i Umumiye Kanunu ve 2886 sayılı Devlet İhale Kanunu hükümlerine tabi değildir.[FN:9]\n\n(Değişik: 11/2/2014-6519/50 md.) Bu Kanun kapsamında, dost veya müttefik devletlere ve bu devletlerde bulunan kamu veya özel nitelikteki kurum ve kuruluşlara mal veya hizmetin hibesi, mübadelesi veya yardım olarak verilmesi işlemleri ile ilgili andlaşmaları imzalamaya, Cumhurbaşkanı kararıyla belirlenecek kişi ve kuruluşlar yetkilidir. Bu andlaşmalarda değişiklik yapmaya Milli Savunma Bakanı yetkilidir. Söz konusu andlaşmalar, andlaşmada aksine bir hüküm bulunmamak kaydıyla, imza tarihi itibarıyla Cumhurbaşkanı kararıyla yürürlüğe girer.1011\n\n(Ek fıkra: 2/1/2017-KHK-681/58 md.; Aynen kabul: 1/2/2018-7073/58 md.) Parasal limiti ve cinsi her yıl Cumhurbaşkanı tarafından belirlenen mal veya hizmetlerin, anlaşma akdedilmeksizin dost veya müttefik devletlere ve bu devletlerde bulunan kamu veya özel nitelikteki kurum ve kuruluşlara hibesi, mübadelesi veya yardım olarak verilmesine Milli Savunma Bakanı yetkilidir.[FN:12]",
+      "metin": "(Değişik birinci fıkra: 2/1/2017-KHK-681/58 md.; Aynen kabul: 1/2/2018-7073/58 md.) Bu Kanun hükümlerinin uygulanmasına dair her türlü faaliyet ve muamelelerin yapılmasına ilişkin usul ve esaslar, Cumhurbaşkanı kararı ile tespit edilir.[FN:8]\n\nBu Kanuna göre yapılması gereken her türlü faaliyet ve muameleler 1050 sayılı Muhasebe-i Umumiye Kanunu ve 2886 sayılı Devlet İhale Kanunu hükümlerine tabi değildir.[FN:9]\n\n(Değişik: 11/2/2014-6519/50 md.) Bu Kanun kapsamında, dost veya müttefik devletlere ve bu devletlerde bulunan kamu veya özel nitelikteki kurum ve kuruluşlara mal veya hizmetin hibesi, mübadelesi veya yardım olarak verilmesi işlemleri ile ilgili andlaşmaları imzalamaya, Cumhurbaşkanı kararıyla belirlenecek kişi ve kuruluşlar yetkilidir. Bu andlaşmalarda değişiklik yapmaya Milli Savunma Bakanı yetkilidir. Söz konusu andlaşmalar, andlaşmada aksine bir hüküm bulunmamak kaydıyla, imza tarihi itibarıyla Cumhurbaşkanı kararıyla yürürlüğe girer.[FN:10][FN:11]\n\n(Ek fıkra: 2/1/2017-KHK-681/58 md.; Aynen kabul: 1/2/2018-7073/58 md.) Parasal limiti ve cinsi her yıl Cumhurbaşkanı tarafından belirlenen mal veya hizmetlerin, anlaşma akdedilmeksizin dost veya müttefik devletlere ve bu devletlerde bulunan kamu veya özel nitelikteki kurum ve kuruluşlara hibesi, mübadelesi veya yardım olarak verilmesine Milli Savunma Bakanı yetkilidir.[FN:12]",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 5,
       "bitis_sayfa": 5,
       "fn_refs": [
         "8",
         "9",
+        "10",
+        "11",
         "12"
       ],
       "table_refs": []
@@ -631,11 +633,14 @@
       "no": "3",
       "numarali": false,
       "sira": 3,
-      "metin": "(Değişik: 11/2/2014-6519/50 md.) Bu Kanun kapsamında, dost veya müttefik devletlere ve bu devletlerde bulunan kamu veya özel nitelikteki kurum ve kuruluşlara mal veya hizmetin hibesi, mübadelesi veya yardım olarak verilmesi işlemleri ile ilgili andlaşmaları imzalamaya, Cumhurbaşkanı kararıyla belirlenecek kişi ve kuruluşlar yetkilidir. Bu andlaşmalarda değişiklik yapmaya Milli Savunma Bakanı yetkilidir. Söz konusu andlaşmalar, andlaşmada aksine bir hüküm bulunmamak kaydıyla, imza tarihi itibarıyla Cumhurbaşkanı kararıyla yürürlüğe girer.1011",
+      "metin": "(Değişik: 11/2/2014-6519/50 md.) Bu Kanun kapsamında, dost veya müttefik devletlere ve bu devletlerde bulunan kamu veya özel nitelikteki kurum ve kuruluşlara mal veya hizmetin hibesi, mübadelesi veya yardım olarak verilmesi işlemleri ile ilgili andlaşmaları imzalamaya, Cumhurbaşkanı kararıyla belirlenecek kişi ve kuruluşlar yetkilidir. Bu andlaşmalarda değişiklik yapmaya Milli Savunma Bakanı yetkilidir. Söz konusu andlaşmalar, andlaşmada aksine bir hüküm bulunmamak kaydıyla, imza tarihi itibarıyla Cumhurbaşkanı kararıyla yürürlüğe girer.[FN:10][FN:11]",
       "durum": "YURURLUKTE",
       "kaynak_sayfa": 5,
       "bitis_sayfa": 5,
-      "fn_refs": [],
+      "fn_refs": [
+        "10",
+        "11"
+      ],
       "table_refs": []
     },
     {
